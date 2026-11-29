@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7593,11 +7593,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-11-28T18:36:11+01:00",
-      "evidence": "Fresh Metricool 28 Nov–6 Dec five scheduled rows; reserve deep analysis dfe85f36-6b37-4dc0-a0d0-7e5161623531 completed, exact media match 59cbf763-c0c2-4031-9e52-86a785ee9cb4, no allocation.",
+      "lastVerifiedAtOslo": "2026-11-29T08:38:00+01:00",
+      "evidence": "Fresh Bizarre future five scheduled rows and exact reserve analysis completed, same prior QA-approved unallocated media; What If no eligible reserve.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-11-28T18:36:11+01:00",
-      "whatIfEvidence": "Fresh AI Tuber list and original blackout export; no approved revised master or reserve, empty Metricool queue. 55 credits. Direct owner upload authorization failed.",
+      "whatIfLastVerifiedAtOslo": "2026-11-29T08:38:00+01:00",
+      "whatIfEvidence": "Fresh Metricool zero rows Nov29–Dec7, public latest Gravity Nov26, AITuber 55 credits; exact v3 partial private master not QA-approved. No reserve.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -9113,7 +9113,7 @@
     "creditsObservedAfterSubmit": 165,
     "interimDifference": 187,
     "finalCostUnconfirmed": true,
-    "currentStage": "PARTIAL_REPAIR_DRAFT_EXPORTED_QA_HOLD_NOT_BOOKED",
+    "currentStage": "PARTIAL_REPAIR_V3_EXPORTED_UPLOADED_NOT_QA_APPROVED",
     "recentGPSProject": "c928875a-4187-4185-ad66-563e900a26b6 EXPORTED QA HOLD, preserved and not re-generated; no confirmed Sunday booking; user's new requested subject gets editorial priority",
     "visualAuditMandatory": [
       "Immediate real moving city electrical blackout 0–2s with spoken and readable WHAT IF…?",
@@ -9136,10 +9136,10 @@
     "creditsObservedAfterCompletedGenerationAndThumbnail": 125,
     "latestObservedCreditDelta": 227,
     "finalLineItemCostUnverified": true,
-    "qaStatus": "FAIL_HOLD",
-    "bookingStatus": "NO_METRICOOL_BOOKING_AI_TUBER_QUEUE_UNVERIFIED",
+    "qaStatus": "FAIL_HOLD_PARTIAL_REPAIR_V3",
+    "bookingStatus": "NO_VERIFIED_BOOKING",
     "publishStatus": "NOT_PUBLISHED",
-    "lastChecked": "2026-11-27T18:35:46+01:00",
+    "lastChecked": "2026-11-29T08:38:00+01:00",
     "source": "AI Tuber authenticated get_video and get_subscription",
     "next": "Use persisted repair draft as non-approved intermediate; source actual factory-stop and same-faucet water-failure and recovery motion, then correct opening hold/captions and complete full audio/video QA; no new spend without verified cost and no new credit purchases.",
     "qaReport": {
@@ -9227,6 +9227,53 @@
       "booking": "NO BOOKING; do not schedule draft",
       "published": false,
       "newAITuberCreditsSpentThisRun": 0
+    },
+    "repairDraft20261129": {
+      "status": "PARTIAL_REPAIR_V3_EXPORTED_UPLOADED_NOT_QA_APPROVED",
+      "sourceV2MediaId": "d18ca246-1afc-4ab4-8e04-aa0e8193aa5e",
+      "sourceV2Hash": "b5802517471e7f5439a59917b7a399346d2a998996e696aaafd65c6c0aa69c48",
+      "privateMasterMediaId": "06eba812-f526-4d83-9a4a-c76c67395ae8",
+      "privateMasterUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/06eba812-f526-4d83-9a4a-c76c67395ae8.mp4",
+      "sha256": "619a40145ec8e66b08db4b3b0d6f508c73de32c01d26131b93c8052074bf24a5",
+      "durationSeconds": 160.683,
+      "bytes": 152607229,
+      "videoFrames": 4820,
+      "resolution": "1920x1080",
+      "fullDecode": "PASS",
+      "audioStreamSha256": "05ff9202611f58f92fb51772fe55a8cb4ce1630785759cab05367f7823b09c16",
+      "audioUnchanged": true,
+      "uploadEvidence": "Higgsfield sandbox upload HTTP 200; media_confirm returned uploaded. Private media, not a provider booking.",
+      "repairs": [
+        "Recovered exact v2 through hosted media sandbox after local DNS error, verified SHA256.",
+        "61.9–65.67s and 72.8–77.07s: same stock faucet with visible flowing water then glass under dry faucet, using first no-flow seconds slowed, labeled hypothetical scenario and water-pressure loss; source Pexels 4484511. A recurring object gives continuity, not same verified family.",
+        "127.5–132.43s: reversed original generated Manhattan blackout clip to depict lights returning as explicitly hypothetical Day 30; sampled actual revised frames show progression from darkness to lights.",
+        "144–148.9s: replaced contradictory running-tap imagery with water infrastructure/pipe footage already used in source, labeled water systems still need repairs.",
+        "155.6–160.67s: replaced misleading gas flame ending with same dry faucet/empty-glass shot, payoff POWER ON. WATER STILL OFF. Inspected actual rendered samples at middle, restoration and ending. Used original audio stream without re-recording."
+      ],
+      "sources": [
+        {
+          "url": "https://www.pexels.com/video/filling-a-glass-of-water-4484511/",
+          "sha256": "5c53298838a8e7fff56cbee435757bfeab2e582a43bc80d6f04f6336b9253fff",
+          "use": "actual licensed moving hand and glass; earlier frames flow, initial frames dry; not proof of tap opening in real outage"
+        },
+        {
+          "url": "https://cdn.pixabay.com/video/2021/07/12/81241-576082910_small.mp4",
+          "sha256": "67887e66b35abc3fbe3d30a3d6b2a0d58c683cff9c3f9fc49140d5bd42ce2116",
+          "use": "existing source industrial pipes/inspection illustration"
+        },
+        {
+          "clipId": "d76b7063-d0fa-4919-8caf-13c0547575d1",
+          "sha256": "f7df18ade718179c3acede49dcfd4feac7ef7b6fe10ec46da3f100a305101e51",
+          "use": "reversed existing generated clip, clearly fictional"
+        }
+      ],
+      "remaining": [
+        "Dry shot is a slowed real moving hand/glass beneath faucet, but no visibly opened valve/continuous same-family story. Not equivalent to fully verified pressure-failure action.",
+        "Actual v3 samples show brief remaining gas-flame shot near 155.0–155.6; remove before final QA. Opening dark hold, caption continuity and factory deceleration still need review.",
+        "No full perceptual AV pass: full decode, preserved audio hash, ending/middle speech transcriptions, and sampled visuals are insufficient to certify full AV, voice/music and all pivotal shots. No QA approval or booking.",
+        "AI Tuber project edit/global publication queue/AutoPilot not exposed by API; owner YouTube permissions unresolved as last checked. Public lookup and Metricool cannot prove hidden direct booking absence."
+      ],
+      "creditsSpentNewGeneration": 0
     }
   },
   "publicationPreflight20261127": {
@@ -10307,5 +10354,175 @@
       "existingBookingsChanged": false
     },
     "editorialRule": "User 28 Nov: title sparks concrete question; first two seconds visual curiosity; every scene a new clue, consequence or twist; ending answers title; historical evidence vs hypothetical causal escalation. No old asteroid repost."
+  },
+  "whatIfAgentCheck20261129": {
+    "checkedAtOslo": "2026-11-29T08:38:00+01:00",
+    "earliestSlot": "2026-11-29 18:00 long-form blackout: 48h export deadline and yesterday QA/booking deadline missed; Monday export deadline also missed.",
+    "queue": {
+      "metricoolBrandId": 7751348,
+      "range": "2026-11-29 through 2026-12-07",
+      "metricoolRows": 0,
+      "aiTuberLatest": "Blackout, rogue wave, GPS, volcano, gravity, Mars; no new film generation in latest records.",
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "channelStatus": "connected, not proof of publishing permission",
+      "publicLatestLong": {
+        "title": "What If Earth's Gravity Doubled for 24 Hours?",
+        "url": "https://www.youtube.com/watch?v=2OldLaPls1Y",
+        "publishedAt": "2026-11-26T17:11:39Z",
+        "views": 9
+      },
+      "publicLatestShort": {
+        "title": "What If Earth's Air Vanished for 60 Seconds?",
+        "url": "https://www.youtube.com/shorts/WKL9VDGgi6M",
+        "publishedAt": "2026-11-20T17:19:40Z",
+        "views": 232
+      },
+      "ownedYouTubeAccess": "Previously expired/revoked/missing permissions, not retried today; no full direct library clearance.",
+      "autopilot": "No fresh UI read-back; latest Nov26 paused/draft-only; no global publication list in API catalog."
+    },
+    "repair": {
+      "status": "PARTIAL_REPAIR_V3_EXPORTED_UPLOADED_NOT_QA_APPROVED",
+      "sourceV2MediaId": "d18ca246-1afc-4ab4-8e04-aa0e8193aa5e",
+      "sourceV2Hash": "b5802517471e7f5439a59917b7a399346d2a998996e696aaafd65c6c0aa69c48",
+      "privateMasterMediaId": "06eba812-f526-4d83-9a4a-c76c67395ae8",
+      "privateMasterUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/06eba812-f526-4d83-9a4a-c76c67395ae8.mp4",
+      "sha256": "619a40145ec8e66b08db4b3b0d6f508c73de32c01d26131b93c8052074bf24a5",
+      "durationSeconds": 160.683,
+      "bytes": 152607229,
+      "videoFrames": 4820,
+      "resolution": "1920x1080",
+      "fullDecode": "PASS",
+      "audioStreamSha256": "05ff9202611f58f92fb51772fe55a8cb4ce1630785759cab05367f7823b09c16",
+      "audioUnchanged": true,
+      "uploadEvidence": "Higgsfield sandbox upload HTTP 200; media_confirm returned uploaded. Private media, not a provider booking.",
+      "repairs": [
+        "Recovered exact v2 through hosted media sandbox after local DNS error, verified SHA256.",
+        "61.9–65.67s and 72.8–77.07s: same stock faucet with visible flowing water then glass under dry faucet, using first no-flow seconds slowed, labeled hypothetical scenario and water-pressure loss; source Pexels 4484511. A recurring object gives continuity, not same verified family.",
+        "127.5–132.43s: reversed original generated Manhattan blackout clip to depict lights returning as explicitly hypothetical Day 30; sampled actual revised frames show progression from darkness to lights.",
+        "144–148.9s: replaced contradictory running-tap imagery with water infrastructure/pipe footage already used in source, labeled water systems still need repairs.",
+        "155.6–160.67s: replaced misleading gas flame ending with same dry faucet/empty-glass shot, payoff POWER ON. WATER STILL OFF. Inspected actual rendered samples at middle, restoration and ending. Used original audio stream without re-recording."
+      ],
+      "sources": [
+        {
+          "url": "https://www.pexels.com/video/filling-a-glass-of-water-4484511/",
+          "sha256": "5c53298838a8e7fff56cbee435757bfeab2e582a43bc80d6f04f6336b9253fff",
+          "use": "actual licensed moving hand and glass; earlier frames flow, initial frames dry; not proof of tap opening in real outage"
+        },
+        {
+          "url": "https://cdn.pixabay.com/video/2021/07/12/81241-576082910_small.mp4",
+          "sha256": "67887e66b35abc3fbe3d30a3d6b2a0d58c683cff9c3f9fc49140d5bd42ce2116",
+          "use": "existing source industrial pipes/inspection illustration"
+        },
+        {
+          "clipId": "d76b7063-d0fa-4919-8caf-13c0547575d1",
+          "sha256": "f7df18ade718179c3acede49dcfd4feac7ef7b6fe10ec46da3f100a305101e51",
+          "use": "reversed existing generated clip, clearly fictional"
+        }
+      ],
+      "remaining": [
+        "Dry shot is a slowed real moving hand/glass beneath faucet, but no visibly opened valve/continuous same-family story. Not equivalent to fully verified pressure-failure action.",
+        "Actual v3 samples show brief remaining gas-flame shot near 155.0–155.6; remove before final QA. Opening dark hold, caption continuity and factory deceleration still need review.",
+        "No full perceptual AV pass: full decode, preserved audio hash, ending/middle speech transcriptions, and sampled visuals are insufficient to certify full AV, voice/music and all pivotal shots. No QA approval or booking.",
+        "AI Tuber project edit/global publication queue/AutoPilot not exposed by API; owner YouTube permissions unresolved as last checked. Public lookup and Metricool cannot prove hidden direct booking absence."
+      ],
+      "creditsSpentNewGeneration": 0
+    },
+    "credits": {
+      "AI_TuberBalance": 55,
+      "plan": "Studio 10000 monthly",
+      "newGeneration": 0,
+      "newPurchases": 0,
+      "stockShortCost": "observed 31s 42 credits; 35–40s indicative 47–67, actual binding estimate unavailable; 55 balance insufficient at upper bound. No additional generation.",
+      "vidIQPublicLookups": 2,
+      "vidIQCreditsPerLookup": 5
+    },
+    "reserve": {
+      "whatifCount": 0,
+      "reason": "V3 draft and existing held films not eligible; no documented new PASS and no verified unallocated approved candidate.",
+      "bizarreCount": 1,
+      "bizarreMediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+      "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+      "evidence": "Fresh completed analysis exact media match and five existing future Metricool rows unchanged; prior verified unallocated QA PASS preserved."
+    },
+    "independentMonday": {
+      "title": "What If Both Engines Failed at 35,000 Feet?",
+      "status": "Actual source asset preflight advanced; no narrated export, no booking; no generation without binding affordable estimate.",
+      "sourceChecks": [
+        {
+          "id": "18516198",
+          "sha256": "d6e092f262fb62e1f369ee759d3f173223d8156747dab169ebfe45d539c06aa7",
+          "duration": 5.993333,
+          "assessment": "Native vertical moving wing and clouds, visibly reviewed sample; suitable opening base, not evidence of actual engine loss."
+        },
+        {
+          "id": "3620476",
+          "sha256": "d08d5512fc9f8882a20c7ca9bba7bff234282290709ae99f2d936455084fd990",
+          "duration": 37.205,
+          "assessment": "Actual moving approach front-view, plane too small in initial sampled sequence; need tighter framing and vertical test."
+        },
+        {
+          "id": "9511656",
+          "sha256": "d46ac70c9f599f1291bc95fed444b36d3b2d611bf06a4b06f09c8055124cda51",
+          "duration": 34.24,
+          "assessment": "Actual moving runway approach, aircraft distant; touchdown not confirmed at useful scale, reject as final WOW until better shot."
+        }
+      ],
+      "next": "Find verified closer touchdown and aircraft continuity; create clearly hypothetical thrust/altitude-energy graphic, keep narration from approved brief and exact voice; no new paid generation before cost confirmation."
+    },
+    "lookahead": [
+      {
+        "date": "2026-11-29",
+        "format": "16:9",
+        "exportDeadline": "2026-11-27 18:00",
+        "bookingDeadline": "2026-11-28 18:00",
+        "status": "V3 private partial repair, both deadlines missed; HOLD, no booking"
+      },
+      {
+        "date": "2026-11-30",
+        "format": "Short",
+        "exportDeadline": "2026-11-28 18:00",
+        "bookingDeadline": "2026-11-29 18:00",
+        "status": "Actual source preflight, export deadline missed; no approved reserve"
+      },
+      {
+        "date": "2026-12-02",
+        "format": "16:9",
+        "exportDeadline": "2026-11-30 18:00",
+        "bookingDeadline": "2026-12-01 18:00",
+        "status": "No approved film or booking; earliest long slot after Sunday"
+      },
+      {
+        "date": "2026-12-04",
+        "format": "Short",
+        "exportDeadline": "2026-12-02 18:00",
+        "bookingDeadline": "2026-12-03 18:00",
+        "status": "Lightning-car editorial brief pending feasible source/cost; unbooked"
+      },
+      {
+        "date": "2026-12-06",
+        "format": "16:9",
+        "exportDeadline": "2026-12-04 18:00",
+        "bookingDeadline": "2026-12-05 18:00",
+        "status": "Unbooked; no approved reserve"
+      },
+      {
+        "date": "2026-12-07",
+        "format": "Short",
+        "exportDeadline": "2026-12-05 18:00",
+        "bookingDeadline": "2026-12-06 18:00",
+        "status": "Unbooked"
+      }
+    ],
+    "analytics": "Public views at different ages not retention evidence; no causal comparison. Test title promise plus visible consequence at 0–2s and strong callback; public asteroid 310 views, Gravity 9; no same-age data.",
+    "compliance": {
+      "newAITuberGenerations": 0,
+      "newPurchases": 0,
+      "bookings": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "existingBookingsChanged": false
+    },
+    "editorialRule": "User Nov28: every scene a new consequence or twist; strong concrete title and visual curiosity in 0–2s; finish title answer."
   }
 }
