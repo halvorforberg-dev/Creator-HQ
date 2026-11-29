@@ -10663,5 +10663,48 @@
       "existingBookingsChanged": false,
       "publications": 0
     }
+  },
+  "scriptFirstCreditEfficiency20261129": {
+    "decisionAtOslo": "2026-11-29",
+    "source": "User: very few credits left; spend more time on detailed scripts before production to save credits and raise quality",
+    "status": "ACTIVE_MANDATORY",
+    "appliesTo": [
+      "Bizarre Past",
+      "What If in 40 Seconds"
+    ],
+    "purpose": "Front-load free/low-cost research, manuscript editing and camera-ready motion prompts. Reduce speculative scene generation and retakes while strengthening hooks, continuity and payoff.",
+    "currentReadOnlyBalances": {
+      "whatIfAiTuber": {
+        "credits": 55,
+        "monthlyCredits": 10000,
+        "verified": "2026-11-29",
+        "source": "authenticated get_subscription"
+      },
+      "bizarreHiggsfield": {
+        "credits": 146.59,
+        "plan": "ultra",
+        "verified": "2026-11-29",
+        "source": "authenticated balance"
+      }
+    },
+    "requiredBeforeAnyGeneration": [
+      "Pick earliest unready release slot from a verified 7+ day production plan and check queue/duplicates/reserves; do not alter existing confirmed bookings.",
+      "Research facts/uncertainties and choose a single unambiguous scientific/historical question with a surprising evidence-based answer. Record proof links or label hypothetical mechanisms.",
+      "Draft the entire spoken English script first. Revise it at least twice: one pass for hook, pacing, non-repetition and coherent cause/effect; a second pass for scientific/historical accuracy, authentic voice tone and a clear visible final payoff. Do not buy credits to test an unfinished idea.",
+      "Prepare a locked beat sheet with each scene's exact spoken words, seconds, subject/location/time, shot size/camera movement, physical action (verb), transitions, sound design, audio-visual sync, exact source or reusable clip ID, text placement and continuity anchor.",
+      "Include a concrete no-guessing description of the crucial observable effect: for disaster scenarios, the disaster must visually HAPPEN on the screen (wave crashes onto coast, plant physically stops, city lights turn off, etc). Hypothetical landmark shots geographically plausible and clearly fictional.",
+      "For Bizarre Past specify checked historical facts, old cheerful approved narration style, visible artifact and on-screen distinction between source and speculation. For What If, visible and audible WHAT IF in first 2 seconds, escalating consequences and distinctive scientific WOW ending.",
+      "Run a desk QA / paper edit before rendering. Remove weak shots and all gaps between narration and visuals, ensure every scene adds a new fact, consequence or twist, and pre-mark required impact shots as cannot-skip. If storyboard cannot depict them within available credits, rework the concept FOR FREE rather than generate an inevitably inadequate video.",
+      "Inventory approved existing footage, narration, reusable assets and safe licensed stock. Assign zero extra generation credits wherever possible; do not substitute nonmatching stock for essential impact action. Where needed, estimate exact new seconds/number of shots/voice/edit/render/retake costs using a binding read-only quote; set a per-film cap no greater than confirmed available credits and preserve a reserve if feasible.",
+      "Require a documented production package under data/ or comparable project location: title options, full script, scene timing, animation/motion prompt per needed shot, source list, footage reuse map, contingency for weak output, total cost estimate and credit authorization state. Manus and shot list must be labeled APPROVED_PREPRODUCTION, never confused with MP4/QA or booking.",
+      "Only once complete and priced, create exactly required missing shots in the correct channel tool; check each before spending on additional clips. No entire-film regeneration to fix one bad scene. Respect source voice matching and media rights."
+    ],
+    "postProduction": [
+      "Render full MP4 (ideally 1080p) and perform real full audio/video QA against every locked storyboard beat before booking; no scene-list-only pass, no generic montage or mismatched animations.",
+      "Preserve productionReliability20261125 deadlines: export 48h before slot; QA and provider booking by 18:00 day before; preflight 16:35, postflight 18:35. If overdue, make a feasible correction without skipping QA; do not invent a reserve.",
+      "Record actual spend vs quote and the scene-specific reason for any retake, using lessons to minimize next film's cost."
+    ],
+    "hardLimits": "No purchase of credits, paid ads, new subscription, Telegram or Little Wild. Never promise production/publishing solely because detailed script exists. If budget cannot cover visual quality, finish the valuable script/storyboard and mark VIDEO NOT PRODUCED rather than use remaining credits on known weak output. Existing bookings intact.",
+    "priority": "Script writing, research, storyboard and asset inventory are useful independent work even when a paid generation cannot proceed. Prioritize next earliest vacant slots and one actual QA-approved reserve per active channel when budget permits."
   }
 }
