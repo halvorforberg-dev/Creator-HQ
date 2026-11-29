@@ -9113,7 +9113,7 @@
     "creditsObservedAfterSubmit": 165,
     "interimDifference": 187,
     "finalCostUnconfirmed": true,
-    "currentStage": "REVISED_123_9_SEC_BOOKED_METRICOOL_PENDING",
+    "currentStage": "REVISED_123_9_SEC_PUBLISHED_METRICOOL_CONFIRMED",
     "recentGPSProject": "c928875a-4187-4185-ad66-563e900a26b6 EXPORTED QA HOLD, preserved and not re-generated; no confirmed Sunday booking; user's new requested subject gets editorial priority",
     "visualAuditMandatory": [
       "Immediate real moving city electrical blackout 0–2s with spoken and readable WHAT IF…?",
@@ -9137,11 +9137,11 @@
     "latestObservedCreditDelta": 227,
     "finalLineItemCostUnverified": true,
     "qaStatus": "TECHNICAL_DECODE_AND_ASR_PASS; SELECTED_VISUAL_FRAMES_REVIEWED; FULL_PERCEPTUAL_AV_PASS_NOT_CLAIMED",
-    "bookingStatus": "METRICOOL_PENDING_CONFIRMED",
-    "publishStatus": "PENDING_NOT_PUBLISHED",
-    "lastChecked": "2026-11-29T08:38:00+01:00",
+    "bookingStatus": "METRICOOL_PUBLISHED_CONFIRMED",
+    "publishStatus": "PUBLISHED",
+    "lastChecked": "2026-11-29T18:59:16+01:00",
     "source": "AI Tuber authenticated get_video and get_subscription",
-    "next": "Use persisted repair draft as non-approved intermediate; source actual factory-stop and same-faucet water-failure and recovery motion, then correct opening hold/captions and complete full audio/video QA; no new spend without verified cost and no new credit purchases.",
+    "next": "No further release action for this video. Never duplicate original or revised export. Preserve existing full perceptual AV review limitation; evaluate performance when available.",
     "qaReport": {
       "title": "What If the Entire World Lost Power for 30 Days?",
       "videoId": "74b3bc0d-1e52-42f2-86a8-5c94e623023d",
@@ -9304,18 +9304,24 @@
         "uuid": "9222189280555517559",
         "brandId": 7751348,
         "network": "youtube",
-        "status": "PENDING",
+        "status": "PUBLISHED",
         "scheduledFor": "2026-11-29T18:47:00+01:00",
         "autoPublish": true,
         "providerMedia": "https://static.metricool.com/planner/202611/7751348-file-2886874855909766773.mp4",
         "verified": "Metricool createScheduledPost and getScheduledPosts read-back",
-        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7751348&openWithPostUuid=9222189280555517559"
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7751348&openWithPostUuid=9222189280555517559",
+        "provider": "Metricool",
+        "detailedStatus": "Published",
+        "platformVideoId": "S7HxDG14zVA",
+        "publicUrl": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+        "verifiedAt": "2026-11-29T18:59:16+01:00",
+        "verification": "Authenticated getScheduledPosts exact matching post ID, UUID and media. Provider confirms PUBLISHED and publicUrl. Actual publication timestamp not supplied."
       },
       "purchaseCredits": 0,
       "ads": 0,
       "telegram": 0,
       "littleWild": 0,
-      "warning": "Do not publish AI Tuber original 160.683s or earlier private edits; this is one existing queued publication. Verify PUBLISHED and live video URL after schedule."
+      "warning": "PUBLISHED confirmed for exact revised booking. Never reupload this edit or earlier masters."
     }
   },
   "publicationPreflight20261127": {
@@ -10824,7 +10830,7 @@
     },
     "whatif": {
       "title": "What If the Entire World Lost Power for 30 Days?",
-      "status": "NO_VERIFIED_PUBLICATION_QA_HOLD",
+      "status": "PUBLISHED_REVISED_MASTER_PROVIDER_CONFIRMED",
       "generation": "completed",
       "originalExport": "completed, not final QA-approved",
       "v4": {
@@ -10845,7 +10851,7 @@
         "remaining": "Actual visual frame files generated but native image contents not returned in this run; no perceptual confirmation of gas removal, exact splice, 54 ms duration difference or full audio/visual quality. Dry tap opening not verified. Do not publish. No global direct AITuber queue/duplicate clearance."
       },
       "source": "Fresh AI Tuber get_video, list_videos, channel connected; fresh Metricool What If zero rows Nov29–Dec7; public vidIQ long uploads latest Gravity Nov26; no blackout public result. AI Tuber API supports known publication ID only, no global queue, no blackout publication ID. Existing analysis jobs show no exact V4 full AV result.",
-      "publicLatest": "https://www.youtube.com/watch?v=2OldLaPls1Y",
+      "publicLatest": "https://www.youtube.com/watch?v=S7HxDG14zVA",
       "qa": "V4 actual full perceptual QA still absent; previous original deep analysis FAIL, cannot transfer verdict to revised file. No paid QA started without cost confirmation.",
       "reserveCount": 0,
       "credits": 55,
@@ -10880,7 +10886,22 @@
           "date": "2026-12-07",
           "status": "No verified QA-approved booking; no approved reserve"
         }
-      ]
+      ],
+      "latestPublication": {
+        "provider": "Metricool",
+        "network": "youtube",
+        "status": "PUBLISHED",
+        "detailedStatus": "Published",
+        "platformVideoId": "S7HxDG14zVA",
+        "publicUrl": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+        "verifiedAt": "2026-11-29T18:59:16+01:00",
+        "postId": 446638294,
+        "uuid": "9222189280555517559",
+        "brandId": 7751348,
+        "scheduledFor": "2026-11-29T18:47:00+01:00",
+        "providerMedia": "https://static.metricool.com/planner/202611/7751348-file-2886874855909766773.mp4",
+        "verification": "Authenticated getScheduledPosts exact matching post ID, UUID and media. Provider confirms PUBLISHED and publicUrl. Actual publication timestamp not supplied."
+      }
     },
     "actions": {
       "generationCredits": 0,
