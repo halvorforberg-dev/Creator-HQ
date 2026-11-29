@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T16:35:00+01:00",
+  "updatedAt": "2026-11-29T18:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -605,27 +605,29 @@
         "latestDraftMediaId": "86a544dc-79df-4ef1-bd66-4f463a1aeecb",
         "latestDraftSha256": "1dfacfac26b21675734ac820abd6a65a20687424d7d07030cfa9325785090fab"
       },
-      "summary": "Sunday 29 Nov release remains blocked before 18:00. Actual V4 edit replaced known residual gas-shot interval at 154.936–155.603 with existing dry-faucet clip. Private exported file 160.737s, audio unchanged, tail decodes, but exact splice and dry valve-opening scene still unverified visually and full AV QA missing. Direct AITuber queue not enumerable, no verified booking. No What If reserve; 55 credits. Monday also lacks QA-approved export/booking.",
-      "action": "Inspect exact V4 frame sequence and full AV, confirm 54ms duration difference acceptable and correct dry-tap action; resolve direct publishing/duplicate clearance before booking. No release on technical evidence alone. Continue Monday source prep within cost and voice requirements.",
+      "summary": "Sunday blackout missed verified publication. Original export completed; V4 private revised export exists but exact full perceptual AV QA and direct provider queue remain unverified. No public blackout video in fresh vidIQ list; Metricool zero rows through Dec7. Monday has detailed shot-lock brief but no approved export or booking. No What If reserve.",
+      "action": "Review exact V4 with full perceptual AV and confirm direct provider queue/permissions before release. Complete Monday storyboard assets and exact voice within confirmed cost; no speculative generation.",
       "channel": "What If in 40 Seconds",
       "state": "open",
       "severity": "blocker",
       "category": "quality_gate_blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-27T16:35:00+01:00",
-      "lastCheckedAt": "2026-11-29T16:35:00+01:00",
+      "lastCheckedAt": "2026-11-29T18:35:00+01:00",
       "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
       "latestPostflight": {
-        "date": "2026-11-28T18:36:11+01:00",
-        "bookingDeadlineMissed": true,
+        "date": "2026-11-29",
+        "status": "NO_VERIFIED_PUBLICATION",
         "metricoolRows": 0,
+        "publicLatest": "https://www.youtube.com/watch?v=2OldLaPls1Y",
         "directBooking": "UNVERIFIED",
         "reserveCount": 0,
         "balance": 55,
-        "repair": "SOURCE_PREFLIGHT_ONLY; exact v2 inaccessible",
-        "newCreditsPurchased": 0
+        "repair": "No exact V4 perceptual QA result found in existing analysis jobs; revised private file remains held. Independent Monday manuscript and motion storyboard saved.",
+        "brief": "data/whatif-dual-engine-loss-short-shotlock-2026-11-29.md",
+        "newGenerationCredits": 0
       }
     }
   ]
