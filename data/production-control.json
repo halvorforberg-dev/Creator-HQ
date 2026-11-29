@@ -7593,11 +7593,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-11-29T16:35:00+01:00",
-      "evidence": "Fresh completed reserve analysis exact media match, five Bizarre posts unchanged; What If no approved reserve, V4 private draft only.",
+      "lastVerifiedAtOslo": "2026-11-29T18:35:00+01:00",
+      "evidence": "Fresh exact reserve analysis readback; current Sunday post published, four future Bizarre bookings preserved, reserve not allocated.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-11-29T16:35:00+01:00",
-      "whatIfEvidence": "Fresh Metricool zero rows Nov29–Dec7, public latest Gravity Nov26, AITuber 55 credits; exact v3 partial private master not QA-approved. No reserve.",
+      "whatIfLastVerifiedAtOslo": "2026-11-29T18:35:00+01:00",
+      "whatIfEvidence": "Fresh AI Tuber export/queue catalog, Metricool zero rows through Dec7 and vidIQ public latest Gravity Nov26. No exact V4 QA approval or reserve.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -10706,5 +10706,150 @@
     ],
     "hardLimits": "No purchase of credits, paid ads, new subscription, Telegram or Little Wild. Never promise production/publishing solely because detailed script exists. If budget cannot cover visual quality, finish the valuable script/storyboard and mark VIDEO NOT PRODUCED rather than use remaining credits on known weak output. Existing bookings intact.",
     "priority": "Script writing, research, storyboard and asset inventory are useful independent work even when a paid generation cannot proceed. Prioritize next earliest vacant slots and one actual QA-approved reserve per active channel when budget permits."
+  },
+  "publicationPostflight20261129": {
+    "checkedAtOslo": "2026-11-29T18:35:00+01:00",
+    "lookaheadThrough": "2026-12-07",
+    "bizarre": {
+      "title": "They Opened Jesus’ Tomb—What Did They Find?",
+      "metricoolBrandId": 7296504,
+      "postId": 443204423,
+      "status": "PUBLISHED_BOTH",
+      "youtube": {
+        "status": "PUBLISHED",
+        "id": "KdQXM0tU140",
+        "url": "https://www.youtube.com/watch?v=KdQXM0tU140"
+      },
+      "tiktok": {
+        "status": "PUBLISHED",
+        "id": "7713640429475908886",
+        "url": "https://www.tiktok.com/@bizzare.past/video/7713640429475908886"
+      },
+      "source": "Fresh authenticated Metricool result provider statuses with IDs and public URLs; independent web direct URL access unavailable.",
+      "futureBookings": [
+        {
+          "date": "2026-11-30",
+          "title": "This 4,500-Year-Old Diary Reveals How Stone Reached the Great Pyramid",
+          "id": 445221926,
+          "uuid": "-483800662805034080",
+          "time": "18:00",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "autoPublish": true,
+          "mediaPresent": true
+        },
+        {
+          "date": "2026-12-02",
+          "title": "The Ancient Blessing Hidden Inside Two Silver Scrolls",
+          "id": 444027305,
+          "uuid": "-6247129281501248812",
+          "time": "18:00",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "autoPublish": true,
+          "mediaPresent": true
+        },
+        {
+          "date": "2026-12-04",
+          "title": "This 3,000-Year-Old Toe Could Walk",
+          "id": 445210364,
+          "uuid": "1078325573965465939",
+          "time": "18:00",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "autoPublish": true,
+          "mediaPresent": true
+        },
+        {
+          "date": "2026-12-06",
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+          "id": 445256438,
+          "uuid": "3396284480668780621",
+          "time": "18:00",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "autoPublish": true,
+          "mediaPresent": true
+        }
+      ],
+      "reserve": {
+        "count": 1,
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "evidence": "Fresh completed exact-media analysis plus documented prior QA and no conflicting booking."
+      },
+      "nextUnbooked": "2026-12-07"
+    },
+    "whatif": {
+      "title": "What If the Entire World Lost Power for 30 Days?",
+      "status": "NO_VERIFIED_PUBLICATION_QA_HOLD",
+      "generation": "completed",
+      "originalExport": "completed, not final QA-approved",
+      "v4": {
+        "status": "PRIVATE_V4_EXPORTED_UPLOADED_NOT_QA_APPROVED",
+        "mediaId": "86a544dc-79df-4ef1-bd66-4f463a1aeecb",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/86a544dc-79df-4ef1-bd66-4f463a1aeecb.mp4",
+        "sha256": "1dfacfac26b21675734ac820abd6a65a20687424d7d07030cfa9325785090fab",
+        "sourceV3Sha256": "619a40145ec8e66b08db4b3b0d6f508c73de32c01d26131b93c8052074bf24a5",
+        "repair": "Verified exact V3 download. Full render timed out and produced empty file; recovered using keyframe-aligned stream-copy head and short re-encoded tail. Replaced known residual gas interval 154.936–155.603 with first 0.667s of subsequent existing dry-faucet payoff, then existing end. No new generation. Upload HTTP 200 and media_confirm uploaded.",
+        "durationSeconds": 160.737,
+        "videoDuration": 160.736328,
+        "audioDuration": 160.683,
+        "videoFrames": 4822,
+        "bytes": 155127325,
+        "audioSha256": "05ff9202611f58f92fb51772fe55a8cb4ce1630785759cab05367f7823b09c16",
+        "audioUnchanged": true,
+        "tailDecodeFrom150s": "PASS",
+        "remaining": "Actual visual frame files generated but native image contents not returned in this run; no perceptual confirmation of gas removal, exact splice, 54 ms duration difference or full audio/visual quality. Dry tap opening not verified. Do not publish. No global direct AITuber queue/duplicate clearance."
+      },
+      "source": "Fresh AI Tuber get_video, list_videos, channel connected; fresh Metricool What If zero rows Nov29–Dec7; public vidIQ long uploads latest Gravity Nov26; no blackout public result. AI Tuber API supports known publication ID only, no global queue, no blackout publication ID. Existing analysis jobs show no exact V4 full AV result.",
+      "publicLatest": "https://www.youtube.com/watch?v=2OldLaPls1Y",
+      "qa": "V4 actual full perceptual QA still absent; previous original deep analysis FAIL, cannot transfer verdict to revised file. No paid QA started without cost confirmation.",
+      "reserveCount": 0,
+      "credits": 55,
+      "monday": {
+        "title": "What If Both Engines Failed at 35,000 Feet?",
+        "status": "SCRIPT_SHOTLOCK_ONLY_NOT_BOOKED",
+        "brief": "data/whatif-dual-engine-loss-short-shotlock-2026-11-29.md",
+        "correction": "Added exact English narration, hook alternatives, timed motion, reusable verified stock references, zero-generation vector options, cost and visual acceptance tests; still need matching close touchdown and voice/cost/QA and direct queue checks. No production claim."
+      },
+      "lookahead": [
+        {
+          "date": "2026-11-29",
+          "status": "No verified QA-approved booking; no approved reserve"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "No verified QA-approved booking; no approved reserve"
+        },
+        {
+          "date": "2026-12-02",
+          "status": "No verified QA-approved booking; no approved reserve"
+        },
+        {
+          "date": "2026-12-04",
+          "status": "No verified QA-approved booking; no approved reserve"
+        },
+        {
+          "date": "2026-12-06",
+          "status": "No verified QA-approved booking; no approved reserve"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "No verified QA-approved booking; no approved reserve"
+        }
+      ]
+    },
+    "actions": {
+      "generationCredits": 0,
+      "analysisCredits": 0,
+      "vidIQReadCredits": 5,
+      "purchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "existingBookingsChanged": false,
+      "uploads": 0
+    }
   }
 }
