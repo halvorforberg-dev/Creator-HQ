@@ -605,15 +605,15 @@
         "latestDraftMediaId": "86a544dc-79df-4ef1-bd66-4f463a1aeecb",
         "latestDraftSha256": "1dfacfac26b21675734ac820abd6a65a20687424d7d07030cfa9325785090fab"
       },
-      "summary": "Sunday blackout missed verified publication. Original export completed; V4 private revised export exists but exact full perceptual AV QA and direct provider queue remain unverified. No public blackout video in fresh vidIQ list; Metricool zero rows through Dec7. Monday has detailed shot-lock brief but no approved export or booking. No What If reserve.",
-      "action": "Review exact V4 with full perceptual AV and confirm direct provider queue/permissions before release. Complete Monday storyboard assets and exact voice within confirmed cost; no speculative generation.",
+      "summary": "29.11 kl 18:43 Oslo: Bruker ba eksplisitt om publisering etter konkret forbedring. Ny strammere 123.9s master er rendret i 1080p, lastet opp, teknisk dekodet og har komplett ASR fortellerstemme; utvalgte visuelle nøkkeløyeblikk inspisert og fabrikk-overlay flyttet til korrekt shot. Metricool post 446638294 er BOOKET/PENDING kl 18:47 til riktig What If YouTube. Full kontinuerlig subjektiv AV-QA er fortsatt ikke dokumentert, så ikke merk QA PASS; PUBLISHED og offentlig URL gjenstår. IKKE publiser gammel 161s original eller andre versjoner.",
+      "action": "Kontroller eksakt Metricool YouTube post 446638294, uuid 9222189280555517559 etter 18:47 29.11, få PUBLISHED/FAILED og offentlig YouTube URL. Oppdater produksjonskontroll og alert tilsvarende. Ingen ekstra sendinger, videokreditter eller automatiske nye publiseringer.",
       "channel": "What If in 40 Seconds",
       "state": "open",
       "severity": "blocker",
       "category": "quality_gate_blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-27T16:35:00+01:00",
-      "lastCheckedAt": "2026-11-29T18:35:00+01:00",
+      "lastCheckedAt": "2026-11-29T18:43:00+01:00",
       "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
@@ -628,6 +628,19 @@
         "repair": "No exact V4 perceptual QA result found in existing analysis jobs; revised private file remains held. Independent Monday manuscript and motion storyboard saved.",
         "brief": "data/whatif-dual-engine-loss-short-shotlock-2026-11-29.md",
         "newGenerationCredits": 0
+      },
+      "latestProgressAt": "2026-11-29 18:43 Europe/Oslo",
+      "latestBooking": {
+        "status": "PENDING",
+        "network": "youtube",
+        "brandId": 7751348,
+        "postId": 446638294,
+        "uuid": "9222189280555517559",
+        "scheduledAt": "2026-11-29T18:47:00+01:00",
+        "newVideoHash": "4d1deb62ad2c07c1aa48e68220c76be7863ce8a57ab3d2958ab45423f11a16f6",
+        "durationSec": 123.9,
+        "mediaId": "95d59d2f-9f9a-4b94-95bd-d0dcd88d5977",
+        "fullSubjectiveQaPassed": false
       }
     }
   ]
