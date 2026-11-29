@@ -9113,7 +9113,7 @@
     "creditsObservedAfterSubmit": 165,
     "interimDifference": 187,
     "finalCostUnconfirmed": true,
-    "currentStage": "PARTIAL_REPAIR_V3_EXPORTED_UPLOADED_NOT_QA_APPROVED",
+    "currentStage": "REVISED_123_9_SEC_BOOKED_METRICOOL_PENDING",
     "recentGPSProject": "c928875a-4187-4185-ad66-563e900a26b6 EXPORTED QA HOLD, preserved and not re-generated; no confirmed Sunday booking; user's new requested subject gets editorial priority",
     "visualAuditMandatory": [
       "Immediate real moving city electrical blackout 0–2s with spoken and readable WHAT IF…?",
@@ -9136,9 +9136,9 @@
     "creditsObservedAfterCompletedGenerationAndThumbnail": 125,
     "latestObservedCreditDelta": 227,
     "finalLineItemCostUnverified": true,
-    "qaStatus": "FAIL_HOLD_PARTIAL_REPAIR_V3",
-    "bookingStatus": "NO_VERIFIED_BOOKING",
-    "publishStatus": "NOT_PUBLISHED",
+    "qaStatus": "TECHNICAL_DECODE_AND_ASR_PASS; SELECTED_VISUAL_FRAMES_REVIEWED; FULL_PERCEPTUAL_AV_PASS_NOT_CLAIMED",
+    "bookingStatus": "METRICOOL_PENDING_CONFIRMED",
+    "publishStatus": "PENDING_NOT_PUBLISHED",
     "lastChecked": "2026-11-29T08:38:00+01:00",
     "source": "AI Tuber authenticated get_video and get_subscription",
     "next": "Use persisted repair draft as non-approved intermediate; source actual factory-stop and same-faucet water-failure and recovery motion, then correct opening hold/captions and complete full audio/video QA; no new spend without verified cost and no new credit purchases.",
@@ -9274,6 +9274,48 @@
         "AI Tuber project edit/global publication queue/AutoPilot not exposed by API; owner YouTube permissions unresolved as last checked. Public lookup and Metricool cannot prove hidden direct booking absence."
       ],
       "creditsSpentNewGeneration": 0
+    },
+    "rapidRework20261129": {
+      "userInstruction": "Publish dommedagsfilm; film keeps failing checks, improve it immediately",
+      "actionTimeOslo": "2026-11-29 18:43 Europe/Oslo",
+      "sourceVideoId": "74b3bc0d-1e52-42f2-86a8-5c94e623023d",
+      "sourceV4Hash": "1dfacfac26b21675734ac820abd6a65a20687424d7d07030cfa9325785090fab",
+      "finalAsset": {
+        "mediaId": "95d59d2f-9f9a-4b94-95bd-d0dcd88d5977",
+        "mediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/95d59d2f-9f9a-4b94-95bd-d0dcd88d5977.mp4",
+        "sha256": "4d1deb62ad2c07c1aa48e68220c76be7863ce8a57ab3d2958ab45423f11a16f6",
+        "durationSeconds": 123.9,
+        "width": 1920,
+        "height": 1080,
+        "codec": "H264/AAC",
+        "upload": "Higgsfield media_confirm UPLOADED"
+      },
+      "editorialWork": "Re-edited existing V4 with no new AI-generated motion/voice and no new credits; cut generic redundant parts, retained narrative: city blackout -> phone connectivity -> visible conveyor with correct production-stops callout -> fuel logistics -> tap running then pressure failure -> hospital -> community response -> Day 30 power restored -> tap dry. Removed 37 seconds of generic/repeated stock, kept original voice and sound.",
+      "review": {
+        "fullDecode": "PASS",
+        "ASR": "Opening WHAT IF at 0 and full ending spoken through 123.6s",
+        "frameSamples": "Inspected first 0–3s, phones 17–20s, factory 21.8–24.2s, water 47–57s, hospital 63s, Day30 94–98s, dry tap and payoff 120–123s",
+        "factoryTextTiming": "Fixed erroneous first reedit overlay; final overlays match factory segment",
+        "fullPerceptualAV": "NOT DOCUMENTED AS PASS (voice heard indirectly via ASR; representative frames inspected)",
+        "note": "Booking occurred after explicit user 'publish it' followed by request to fix immediately; no full perceptual QC claim."
+      },
+      "booking": {
+        "postId": 446638294,
+        "uuid": "9222189280555517559",
+        "brandId": 7751348,
+        "network": "youtube",
+        "status": "PENDING",
+        "scheduledFor": "2026-11-29T18:47:00+01:00",
+        "autoPublish": true,
+        "providerMedia": "https://static.metricool.com/planner/202611/7751348-file-2886874855909766773.mp4",
+        "verified": "Metricool createScheduledPost and getScheduledPosts read-back",
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7751348&openWithPostUuid=9222189280555517559"
+      },
+      "purchaseCredits": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "warning": "Do not publish AI Tuber original 160.683s or earlier private edits; this is one existing queued publication. Verify PUBLISHED and live video URL after schedule."
     }
   },
   "publicationPreflight20261127": {
