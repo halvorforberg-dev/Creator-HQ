@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T18:36:11+01:00",
+  "updatedAt": "2026-11-29",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -533,7 +533,7 @@
       "action": "Reconnect exact What If channel with necessary authorization if user chooses; avoid repeated reconnect prompts or any unauthorized scope changes. No duplicate upload or bypass of QA.",
       "ownerActionRequired": true,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-11-27T18:35:46+01:00",
+      "lastCheckedAt": "2026-11-29T08:38:00+01:00",
       "userApprovalReceivedForReconnect": true,
       "latestAttempt": {
         "selectedBrand": "What if in 35 seconds",
@@ -543,7 +543,8 @@
         ],
         "providerResult": "insufficient_scopes",
         "completedReconnect": false
-      }
+      },
+      "latestStatus": "Fresh public latest upload Nov26 and Metricool queue empty through Dec7; API connected flag still not sufficient, owner authorization previously rejected, no new reconnect attempted."
     },
     {
       "id": "whatif-gps-final-av-qc-2026-11-26",
@@ -599,21 +600,21 @@
         "mediaId": "de2844f7-c918-4bbc-8bfc-f7f31db57c1c",
         "analysisId": "9e68ca25-4b1a-4d8e-bb6a-238587e50a83",
         "latestEvidence": "Authenticated Metricool brand settings/getScheduledPosts, AI Tuber get_video/list_videos/list_channels/get_subscription, video-analysis reserve status; local DNS download failure; public web player unavailable; vidIQ owner access rejected.",
-        "control": "data/production-control.json#publicationPostflight20261128",
+        "control": "data/production-control.json#whatIfAgentCheck20261129",
         "draftSha256": "ce52bbe065c540f0db135ddb2bd526ad07c4f6cc089c233f5167bea992462850",
-        "latestDraftMediaId": "d18ca246-1afc-4ab4-8e04-aa0e8193aa5e",
-        "latestDraftSha256": "b5802517471e7f5439a59917b7a399346d2a998996e696aaafd65c6c0aa69c48"
+        "latestDraftMediaId": "06eba812-f526-4d83-9a4a-c76c67395ae8",
+        "latestDraftSha256": "619a40145ec8e66b08db4b3b0d6f508c73de32c01d26131b93c8052074bf24a5"
       },
-      "summary": "Sunday 29 Nov blackout missed Saturday 18:00 QA/booking deadline. Metricool authenticated 28 Nov–6 Dec queue empty; AI Tuber original 161s generated/exported, private repaired v2 not full AV PASS. Tried fetching v2 for zero-credit revision; DNS failure and alternative download inaccessible. Found candidate faucet footage listings, but not verified actual action; no new master. Dry tap and coherent payoff, opening/caption pacing, convincing factory stop and full exact-master AV QA remain. No eligible reserve; 55 AI Tuber credits observed. Direct YouTube owner authorization expired/revoked/missing, API only offers publication by known ID. No verified booking or publication; not a confirmed provider upload failure.",
-      "action": "Restore access to the persisted v2 MP4; verify and replace final dry-tap sequence, preserve audio/voice, complete full perceptual QA and duplicate-safe provider read-back. Confirm actual cost before further paid generation. Reconnect YouTube owner access if required for complete queue clearance. Independent Monday aviation source preflight recorded; no approved export. Do not publish unchecked, buy credits, send Telegram or duplicate any existing video.",
+      "summary": "Sunday 29 Nov blackout missed QA and booking deadline Saturday 18:00. Recovered exact v2 and produced private v3 1080p with actual stock same-faucet flowing/empty-glass contrast, fictional skyline relighting and new dry-faucet payoff; upload HTTP 200 and media confirmed. Audio stream hash unchanged, full decode PASS. Still no actual visible valve opening or same-family continuity, brief residual gas shot near 155s, and full perceptual AV QA not passed. Fresh Metricool Nov29–Dec7 zero What If rows; public latest Gravity Nov26; direct owner permission and full AITuber queue unresolved. No eligible reserve; 55 AI Tuber credits, no new spend or publication.",
+      "action": "Remove residual gas shot, verify coherent actual dry-tap action and complete exact-master full audiovisual QA; verify direct publication queue and rights before booking; no duplicate. Monday independent aviation clip preflight completed on three downloaded sources, closer touchdown/vertical framing still needed; no generation without binding affordable cost. No new purchases.",
       "channel": "What If in 40 Seconds",
       "state": "open",
       "severity": "blocker",
       "category": "quality_gate_blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-27T16:35:00+01:00",
-      "lastCheckedAt": "2026-11-28T18:36:11+01:00",
-      "notificationRevision": 1,
+      "lastCheckedAt": "2026-11-29T08:38:00+01:00",
+      "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
       "latestPostflight": {
