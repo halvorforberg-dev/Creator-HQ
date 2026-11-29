@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-29T16:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -599,22 +599,22 @@
         "exportId": "a7374259-3498-44e7-a03c-2c35e3e1d097",
         "mediaId": "de2844f7-c918-4bbc-8bfc-f7f31db57c1c",
         "analysisId": "9e68ca25-4b1a-4d8e-bb6a-238587e50a83",
-        "latestEvidence": "Authenticated Metricool brand settings/getScheduledPosts, AI Tuber get_video/list_videos/list_channels/get_subscription, video-analysis reserve status; local DNS download failure; public web player unavailable; vidIQ owner access rejected.",
-        "control": "data/production-control.json#whatIfAgentCheck20261129",
+        "latestEvidence": "Fresh authenticated Metricool queues (five Bizarre posts, zero What If), AI Tuber channel/video/subscription, reserve exact media analysis readback; exact V3 SHA verified and V4 private upload confirmed HTTP 200. Tail decode PASS, unchanged audio stream SHA, but native visual frames not returned and no perceptual full AV pass.",
+        "control": "data/production-control.json#publicationPreflight20261129",
         "draftSha256": "ce52bbe065c540f0db135ddb2bd526ad07c4f6cc089c233f5167bea992462850",
-        "latestDraftMediaId": "06eba812-f526-4d83-9a4a-c76c67395ae8",
-        "latestDraftSha256": "619a40145ec8e66b08db4b3b0d6f508c73de32c01d26131b93c8052074bf24a5"
+        "latestDraftMediaId": "86a544dc-79df-4ef1-bd66-4f463a1aeecb",
+        "latestDraftSha256": "1dfacfac26b21675734ac820abd6a65a20687424d7d07030cfa9325785090fab"
       },
-      "summary": "Sunday 29 Nov blackout missed QA and booking deadline Saturday 18:00. Recovered exact v2 and produced private v3 1080p with actual stock same-faucet flowing/empty-glass contrast, fictional skyline relighting and new dry-faucet payoff; upload HTTP 200 and media confirmed. Audio stream hash unchanged, full decode PASS. Still no actual visible valve opening or same-family continuity, brief residual gas shot near 155s, and full perceptual AV QA not passed. Fresh Metricool Nov29–Dec7 zero What If rows; public latest Gravity Nov26; direct owner permission and full AITuber queue unresolved. No eligible reserve; 55 AI Tuber credits, no new spend or publication.",
-      "action": "Remove residual gas shot, verify coherent actual dry-tap action and complete exact-master full audiovisual QA; verify direct publication queue and rights before booking; no duplicate. Monday independent aviation clip preflight completed on three downloaded sources, closer touchdown/vertical framing still needed; no generation without binding affordable cost. No new purchases.",
+      "summary": "Sunday 29 Nov release remains blocked before 18:00. Actual V4 edit replaced known residual gas-shot interval at 154.936–155.603 with existing dry-faucet clip. Private exported file 160.737s, audio unchanged, tail decodes, but exact splice and dry valve-opening scene still unverified visually and full AV QA missing. Direct AITuber queue not enumerable, no verified booking. No What If reserve; 55 credits. Monday also lacks QA-approved export/booking.",
+      "action": "Inspect exact V4 frame sequence and full AV, confirm 54ms duration difference acceptable and correct dry-tap action; resolve direct publishing/duplicate clearance before booking. No release on technical evidence alone. Continue Monday source prep within cost and voice requirements.",
       "channel": "What If in 40 Seconds",
       "state": "open",
       "severity": "blocker",
       "category": "quality_gate_blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-27T16:35:00+01:00",
-      "lastCheckedAt": "2026-11-29T08:38:00+01:00",
-      "notificationRevision": 2,
+      "lastCheckedAt": "2026-11-29T16:35:00+01:00",
+      "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
       "latestPostflight": {
