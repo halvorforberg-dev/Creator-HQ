@@ -7594,11 +7594,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-11-30T16:35:00+01:00",
-      "evidence": "Fresh deep-analysis status completed exact asset; downloaded actual reserve SHA matches prior QA, full decode PASS, 1080x1920 37.408s, no allocation or matching queue row; prior documented QA preserved.",
+      "lastVerifiedAtOslo": "2026-11-30T18:39:51+01:00",
+      "evidence": "Fresh completed exact media analysis and fresh Metricool queue no allocation; exact downloaded SHA and technical decode verified earlier 16:35 today; documented prior QA remains valid. No new full subjective review claimed.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-11-30T16:35:00+01:00",
-      "whatIfEvidence": "Fresh Metricool through Dec7 only published blackout; fresh AI Tuber latest catalog and channel status, no aviation master; previous held assets not approved; no global direct queue. 55 credits and no binding quote.",
+      "whatIfLastVerifiedAtOslo": "2026-11-30T18:39:51+01:00",
+      "whatIfEvidence": "Fresh provider queue, AI Tuber catalog/channel/subscription; no narrated approved master or verified reserve. New silent touchdown source asset does not qualify.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -7848,7 +7848,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-11-30T08:00:00+01:00",
+  "lastUpdatedAt": "2026-11-30T18:39:51+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -11100,7 +11100,30 @@
         "technicalDecode": "PASS",
         "visualReview": "Six sampled initial states inspected; corrected landing geometry and edge clipping, second render full technical decode. Not final full AV QA; silent schematic, no provider upload."
       },
-      "remaining": "Real matched cabin before/after and touchdown footage or approved motion reconstruction; exact approved voice, binding credit estimate, final 1080p export full subjective AV QA, complete direct duplicate/queue clearance and booking. Both export/booking deadlines missed."
+      "remaining": "Real matched cabin before/after and touchdown footage or approved motion reconstruction; exact approved voice, binding credit estimate, final 1080p export full subjective AV QA, complete direct duplicate/queue clearance and booking. Both export/booking deadlines missed.",
+      "touchdownRecovery": {
+        "status": "PERSISTED_SILENT_MOTION_ASSET_ONLY",
+        "sourceAttempt": "Previously checked Pexels 37773542 page now returned HTTP 403 in fresh sandbox; no usable reframe was claimed. Created original explicitly labelled schematic landing close-up instead, no new paid generation.",
+        "mediaId": "50dbc276-6719-49df-b1ea-7872650d3208",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/50dbc276-6719-49df-b1ea-7872650d3208.mp4",
+        "sha256": "431f8b5e72b2be924088895d816a2106bb3d3e18d1d6785658455ce8c477ab94",
+        "durationSeconds": 6,
+        "width": 1080,
+        "height": 1920,
+        "bytes": 259484,
+        "fullDecode": "PASS",
+        "sampledFrames": [
+          0.2,
+          1.4,
+          2.6,
+          2.9,
+          4,
+          5.8
+        ],
+        "assessment": "Actual rendered frames show wheels descending, contact with runway at 2.7s, then rolling. Clear mechanism for illustrative ending; not photorealistic or archival, no narration, not accepted as full cinematic master or QA reserve.",
+        "upload": "HTTP 200 then media_confirm uploaded",
+        "creditsSpent": 0
+      }
     },
     "wednesday": {
       "title": "What If the Suez Canal Closed for 30 Days?",
@@ -11271,6 +11294,140 @@
       "littleWild": 0,
       "bookingChanges": 0,
       "newPublications": 0
+    }
+  },
+  "publicationPostflight20261130": {
+    "checkedAtOslo": "2026-11-30T18:39:51+01:00",
+    "lookaheadThrough": "2026-12-07T23:59:59+01:00",
+    "bizarre": {
+      "today": {
+        "postId": 445221926,
+        "uuid": "-483800662805034080",
+        "title": "This 4,500-Year-Old Diary Reveals How Stone Reached the Great Pyramid",
+        "status": "PUBLISHED_PROVIDER_CONFIRMED",
+        "scheduledFor": "2026-11-30T18:00:00+01:00",
+        "youtube": {
+          "status": "PUBLISHED",
+          "id": "2eUM6AmKGWM",
+          "url": "https://www.youtube.com/shorts/2eUM6AmKGWM"
+        },
+        "tiktok": {
+          "status": "PUBLISHED",
+          "id": "7714012202713238806",
+          "url": "https://www.tiktok.com/@bizzare.past/video/7714012202713238806"
+        },
+        "verification": "Fresh authenticated Metricool exact post/media, both providers PUBLISHED with public URLs; actual publication timestamp not supplied."
+      },
+      "tomorrow": "No scheduled release or row",
+      "futureBookings": [
+        {
+          "id": 444027305,
+          "date": "2026-12-02",
+          "youtube": "PENDING",
+          "tiktok": "PENDING"
+        },
+        {
+          "id": 445210364,
+          "date": "2026-12-04",
+          "youtube": "PENDING",
+          "tiktok": "PENDING"
+        },
+        {
+          "id": 445256438,
+          "date": "2026-12-06",
+          "youtube": "PENDING",
+          "tiktok": "PENDING"
+        }
+      ],
+      "reserve": {
+        "count": 1,
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "sha256": "f4ab3d4078b21b0244a626996db86227b716945ca4d87ae475ef5e8866c3e691",
+        "evidence": "Fresh completed exact media analysis and fresh Metricool queue no allocation; exact downloaded SHA and technical decode verified earlier 16:35 today; documented prior QA remains valid. No new full subjective review claimed."
+      }
+    },
+    "whatif": {
+      "brandId": 7751348,
+      "aiTuberChannelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "channelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+      "connected": true,
+      "priorRelease": {
+        "postId": 446638294,
+        "status": "PUBLISHED",
+        "id": "S7HxDG14zVA",
+        "url": "https://www.youtube.com/watch?v=S7HxDG14zVA"
+      },
+      "today": {
+        "status": "NO_VERIFIED_PUBLICATION",
+        "title": "What If Both Engines Failed at 35,000 Feet?",
+        "evidence": "Fresh Metricool only previous blackout PUBLISHED; fresh AI Tuber catalog latest Nov27 original blackout, no aviation project; channel connected but global queue unavailable. No matching narrated master or approved reserve.",
+        "correction": {
+          "status": "PERSISTED_SILENT_MOTION_ASSET_ONLY",
+          "sourceAttempt": "Previously checked Pexels 37773542 page now returned HTTP 403 in fresh sandbox; no usable reframe was claimed. Created original explicitly labelled schematic landing close-up instead, no new paid generation.",
+          "mediaId": "50dbc276-6719-49df-b1ea-7872650d3208",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/50dbc276-6719-49df-b1ea-7872650d3208.mp4",
+          "sha256": "431f8b5e72b2be924088895d816a2106bb3d3e18d1d6785658455ce8c477ab94",
+          "durationSeconds": 6,
+          "width": 1080,
+          "height": 1920,
+          "bytes": 259484,
+          "fullDecode": "PASS",
+          "sampledFrames": [
+            0.2,
+            1.4,
+            2.6,
+            2.9,
+            4,
+            5.8
+          ],
+          "assessment": "Actual rendered frames show wheels descending, contact with runway at 2.7s, then rolling. Clear mechanism for illustrative ending; not photorealistic or archival, no narration, not accepted as full cinematic master or QA reserve.",
+          "upload": "HTTP 200 then media_confirm uploaded",
+          "creditsSpent": 0
+        },
+        "remaining": "Exact voice, affordable binding quote, coherent human reaction, final narrated master with full perceptual AV QA and direct queue clearance. Do not publish silent source clip or older QA-failed films."
+      },
+      "tomorrow": "No scheduled release or Metricool row",
+      "credits": 55,
+      "reserveCount": 0
+    },
+    "lookahead": [
+      {
+        "date": "2026-12-01",
+        "bizarre": "No planned release; no Metricool row",
+        "whatif": "No planned release; no Metricool row; direct queue unavailable"
+      },
+      {
+        "date": "2026-12-02",
+        "bizarre": "Both PENDING post 444027305 18:00",
+        "whatif": "Suez candidate script only, export deadline missed 18:00 today; QA/booking due Dec1 18:00"
+      },
+      {
+        "date": "2026-12-04",
+        "bizarre": "Both PENDING post 445210364 18:00",
+        "whatif": "No verified final/booking; export Dec2, booking Dec3"
+      },
+      {
+        "date": "2026-12-06",
+        "bizarre": "Both PENDING post 445256438 18:00",
+        "whatif": "No verified final/booking; export Dec4, booking Dec5"
+      },
+      {
+        "date": "2026-12-07",
+        "bizarre": "Jerusalem Chronicle master exported, voice A/B HOLD; no booking; deadlines Dec5/6. Roman reserve available.",
+        "whatif": "No verified final/booking; export Dec5, booking Dec6"
+      }
+    ],
+    "compliance": {
+      "newPaidGenerations": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingChanges": 0,
+      "newPublications": 0,
+      "privateSourceAssetUploads": 1
     }
   }
 }
