@@ -10997,5 +10997,55 @@
       "providerEvidence": null
     },
     "blocker": "One listening decision remains: compare final master narration with the approved older Herculaneum reference. Exact voice ID is verified, but provider booking must wait for a documented perceptual match."
+  },
+  "bizarrePastProviderCheck20261130": {
+    "verifiedAtOslo": "2026-11-30T08:35:00+01:00",
+    "metricoolBrand": {
+      "brandId": 7296504,
+      "label": "BIZZARE PAST",
+      "timezone": "Europe/Oslo",
+      "youtubeChannelId": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktokAccount": "bizzare.past"
+    },
+    "pending": [
+      {
+        "date": "2026-11-30T18:00:00+01:00",
+        "title": "This 4,500-Year-Old Diary Reveals How Stone Reached the Great Pyramid",
+        "postId": 445221926,
+        "uuid": "-483800662805034080",
+        "youtube": "PENDING",
+        "tiktok": "PENDING"
+      },
+      {
+        "date": "2026-12-02T18:00:00+01:00",
+        "title": "The Ancient Blessing Hidden Inside Two Silver Scrolls",
+        "postId": 444027305,
+        "uuid": "-6247129281501248812",
+        "youtube": "PENDING",
+        "tiktok": "PENDING"
+      },
+      {
+        "date": "2026-12-04T18:00:00+01:00",
+        "title": "This 3,000-Year-Old Toe Could Walk",
+        "postId": 445210364,
+        "uuid": "1078325573965465939",
+        "youtube": "PENDING",
+        "tiktok": "PENDING"
+      },
+      {
+        "date": "2026-12-06T18:00:00+01:00",
+        "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+        "postId": 445256438,
+        "uuid": "3396284480668780621",
+        "youtube": "PENDING",
+        "tiktok": "PENDING"
+      }
+    ],
+    "dec7ProviderBooking": "ABSENT",
+    "userAction": {
+      "required": true,
+      "action": "Rename the Metricool/TikTok profile display name from BIZZARE PAST to BIZARRE PAST in TikTok profile settings; the connected handle is bizzare.past."
+    },
+    "evidence": "Authenticated Metricool getBrandSettings and getScheduledPosts for 2026-11-30 through 2026-12-08."
   }
 }
