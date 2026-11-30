@@ -3,7 +3,7 @@
   "createdAtOslo": "2026-11-30T08:00:00+01:00",
   "channel": "Bizarre Past",
   "targetSlot": "2026-12-07T18:00:00+01:00",
-  "status": "APPROVED_PREPRODUCTION_VIDEO_NOT_YET_PRODUCED",
+  "status": "MASTER_EXPORTED_TECHNICAL_AV_QA_PASS_VOICE_AB_REQUIRED_NOT_BOOKED",
   "coordination": "Monday Short only. Wednesday and Sunday agents/scopes untouched. Existing bookings through Dec 6 preserved.",
   "project": {
     "provider": "Higgsfield",
@@ -191,5 +191,68 @@
     "textOverlayPlan": "PASS; brief small overlays only",
     "budget": "PASS for five shots plus one scene/image/voice contingency within current balance",
     "generationDecision": "AUTHORIZED_WITHIN_PACKAGE_CAP; inspect every completed scene before spending contingency."
+  },
+  "production": {
+    "completedAtOslo": "2026-11-30T08:30:00+01:00",
+    "imageJobs": [
+      "da160d8a-959d-430d-8d5f-72f09ff4cf4c",
+      "878d7039-6ae1-488a-9afe-a82ff2f77deb",
+      "24263b1b-6162-4f9d-9806-0be01ded0e1e",
+      "17a58724-7157-4544-9d63-7a5ec482df66",
+      "2a2a37fd-e785-4bb8-ac17-eef3ffb7629e"
+    ],
+    "videoJobs": [
+      "aafb09ee-a22d-4ad3-b7d5-5638963a2c43",
+      "c960944c-6a87-46f3-ad65-ff247113d36c",
+      "f3f959ea-678a-4b7c-a484-fcc5adfdeb76",
+      "e1946f1f-a522-4f99-beb8-d6fc9336a766",
+      "d2081a2a-7d89-4678-b432-d8307312e2ca"
+    ],
+    "exactLockedVoiceJob": "2c00ba65-baec-496b-bf9a-85f1113264d9",
+    "rejectedEarlierWordingVoiceJob": "43363840-6ecd-4bc0-871a-ae14b2f9fc4a",
+    "musicJob": "21bdfe07-e814-4c07-806a-ad0c5592017d",
+    "finalMaster": {
+      "mediaId": "0089bc91-27d8-456b-88d4-4f61d8e33096",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/0089bc91-27d8-456b-88d4-4f61d8e33096.mp4",
+      "libraryFileId": "libfile_fde3_f-e318bce17ca88191859df9b998f77b21_a051186db4148191abb75d7b8656c8bb",
+      "durationSeconds": 39.605,
+      "width": 1080,
+      "height": 1920,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "subtitles": "burned-in",
+      "aiReconstructionDisclosure": true
+    },
+    "technicalQA": {
+      "fullDecode": "PASS",
+      "blackFramesLongerThanPoint3Seconds": "PASS",
+      "freezesLongerThan1Point5Seconds": "PASS",
+      "audioSilenceLongerThanPoint8Seconds": "PASS",
+      "fiveSceneActionAndPayoff": "PASS_VISUAL_REVIEW",
+      "finalOneSecondCaptionFree": "PASS",
+      "factualBoundary597Versus586": "PASS",
+      "voicePresetMetadata": "PASS_EXACT_ID",
+      "perceptualVoiceAB": "REQUIRED_NOT_YET_DOCUMENTED",
+      "overall": "HOLD_FOR_PERCEPTUAL_VOICE_AB"
+    },
+    "spend": {
+      "balanceBefore": 146.59,
+      "images": 3.75,
+      "videos": 100,
+      "music": 5.67,
+      "voiceJobs": 3.6,
+      "total": 113.02,
+      "balanceAfterVerified": 33.57,
+      "newPurchase": 0
+    },
+    "booking": {
+      "status": "NOT_BOOKED",
+      "reason": "Mandatory perceptual A/B against the approved older Herculaneum reference is not documented. Exact voice ID and engine match, but provider booking is prohibited until the listening gate passes.",
+      "deadlineOslo": "2026-12-06T18:00:00+01:00"
+    },
+    "reserve": {
+      "title": "Roman Concrete Could Heal Its Own Cracks",
+      "status": "UNCHANGED_UNPUBLISHED_QA_APPROVED_AVAILABLE"
+    }
   }
 }
