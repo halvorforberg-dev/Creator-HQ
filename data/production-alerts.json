@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T16:35:00+01:00",
+  "updatedAt": "2026-11-30T18:39:51+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -685,7 +685,7 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-30T08:31:36+01:00",
-      "lastCheckedAt": "2026-11-30T16:35:00+01:00",
+      "lastCheckedAt": "2026-11-30T18:39:51+01:00",
       "notificationRevision": 2,
       "source": {
         "type": "authenticated_provider_queue_catalog_and_local_prototype",
@@ -694,14 +694,35 @@
         "brief": "data/whatif-dual-engine-loss-animatic-review-2026-11-30.md",
         "prototypeSha256": "39b3947f36b0870411175b4332f04e686e976a31d2459393ed944353e43795ec",
         "evidence": "Metricool Nov29–Dec7 only PUBLISHED blackout 446638294; no Nov30 or other future row. AI Tuber 54 projects; no matching new plane project; balance 55. Direct global queue not exposed. Actual 38s silent local prototype rendered/decoded; final narrated 1080p not produced.",
-        "latestEvidence": "Fresh Metricool queue through Dec7 confirms only Nov29 PUBLISHED blackout (446638294); no Nov30 booking. Fresh AI Tuber channels and latest catalog show correct connected channel, no aviation final project. Balance 55; API recheck returns no binding generation quote or complete direct publication list. Three licensed source files actually downloaded, hashed and visually sampled; calm daytime cabin candidate available, sunset cabin inconsistent, landing crop not sufficient for clear wheel touchdown. Roman reserve actual SHA/decode verified but belongs to Bizarre, not eligible for What If.",
-        "latestControl": "data/production-control.json#publicationPreflight20261130"
+        "latestEvidence": "Metricool fresh queue through Dec8 only blackout 446638294 PUBLISHED; AI Tuber connected correct channel but no new aviation project, no full direct queue; 55 credits fresh subscription. Pexels 37773542 page HTTP 403; original schematic landing close-up 6s 1080x1920 rendered, full decode PASS, sampled actual frames show wheels contacting runway/rolling; media 50dbc276-6719-49df-b1ea-7872650d3208 upload confirmed, SHA 431f8b5e72b2be924088895d816a2106bb3d3e18d1d6785658455ce8c477ab94. No narration/complete QA. No approved What If reserve.",
+        "latestControl": "data/production-control.json#publicationPostflight20261130"
       },
-      "summary": "30.11 preflight: What If Short remains unbooked; silent prototype only, no verified full narrated export or QA-approved reserve. Concrete source correction: three clips downloaded and checked; calm cabin can serve baseline, but close touchdown and before/after reaction not cleared. No generation due to unavailable binding cost quote against 55 credits.",
-      "action": "Use checked baseline footage and prototype, obtain coherent reaction and clear touchdown, verify exact approved voice and cost before generation; full export AV-QA and direct duplicate clearance before release. Preserve all existing bookings; do not reupload published blackout. Dec2 independent Suez long-form script remains available.",
+      "summary": "30.11 18:35 postflight: What If Short not verified published or booked. Latest matching final narrated project absent in fresh AI Tuber catalog, Metricool contains only published blackout. Actual 6-second silent original landing illustration rendered, inspected and persisted; not approved final or reserve. Exact voice, binding quote (55 credits remain), coherent reaction and full AV-QA/direct queue clearance still outstanding.",
+      "action": "Reuse actual source asset if style and QA pass; obtain exact voice and binding quote and coherent reaction before final assembly; no unchecked release. Independent Dec2 Suez script only, export deadline missed; prioritize completing source plan within budget. No duplicate blackout.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestProgressAt": "2026-11-30T16:35:00+01:00"
+      "latestProgressAt": "2026-11-30T18:39:51+01:00"
+    },
+    {
+      "id": "whatif-suez-production-deadline-2026-12-02",
+      "channel": "What If in 40 Seconds",
+      "category": "production_deadline_blocker",
+      "state": "open",
+      "severity": "blocker",
+      "confirmed": true,
+      "confirmedAt": "2026-11-30T18:39:51+01:00",
+      "notificationRevision": 1,
+      "ownerActionRequired": false,
+      "notificationPolicy": "NO TELEGRAM",
+      "lastCheckedAt": "2026-11-30T18:39:51+01:00",
+      "summary": "Dec2 long-form export deadline (Nov30 18:00) missed; Suez candidate only scripted, no approved MP4 or provider booking; QA/booking deadline Dec1 18:00.",
+      "source": {
+        "type": "authenticated_provider_queue_and_production_control",
+        "control": "data/production-control.json#publicationPostflight20261130",
+        "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
+        "evidence": "Fresh Metricool zero future rows, AI Tuber no new project since Nov27, current balance 55, no approved reserve; script contains source requirements but no final export."
+      },
+      "action": "Secure actual matched licensed moving assets and precise voice/cost quote; complete full AV-QA and direct duplicate clearance before booking. No purchases."
     }
   ]
 }
