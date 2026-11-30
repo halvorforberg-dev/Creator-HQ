@@ -695,10 +695,11 @@
         "prototypeSha256": "39b3947f36b0870411175b4332f04e686e976a31d2459393ed944353e43795ec",
         "evidence": "Metricool Nov29–Dec7 only PUBLISHED blackout 446638294; no Nov30 or other future row. AI Tuber 54 projects; no matching new plane project; balance 55. Direct global queue not exposed. Actual 38s silent local prototype rendered/decoded; final narrated 1080p not produced.",
         "latestEvidence": "Metricool fresh queue through Dec8 only blackout 446638294 PUBLISHED; AI Tuber connected correct channel but no new aviation project, no full direct queue; 55 credits fresh subscription. Pexels 37773542 page HTTP 403; original schematic landing close-up 6s 1080x1920 rendered, full decode PASS, sampled actual frames show wheels contacting runway/rolling; media 50dbc276-6719-49df-b1ea-7872650d3208 upload confirmed, SHA 431f8b5e72b2be924088895d816a2106bb3d3e18d1d6785658455ce8c477ab94. No narration/complete QA. No approved What If reserve.",
-        "latestControl": "data/production-control.json#publicationPostflight20261130"
+        "latestControl": "data/production-control.json#publicationPostflight20261130",
+        "userRecoveryEvidence": "Fresh AI Tuber voice catalog and historical project confirm Brian nPczCjzI2devNBz1zQrb / speed 0.98; exact connected YouTube channel, 55 credits, no aviation project; Metricool scheduled queue empty Nov30–Dec7. API has no binding cost or narration-only/import route. Shorter recovery edit added to brief, no rendered narration or final, no publication."
       },
-      "summary": "30.11 18:35 postflight: What If Short not verified published or booked. Latest matching final narrated project absent in fresh AI Tuber catalog, Metricool contains only published blackout. Actual 6-second silent original landing illustration rendered, inspected and persisted; not approved final or reserve. Exact voice, binding quote (55 credits remain), coherent reaction and full AV-QA/direct queue clearance still outstanding.",
-      "action": "Reuse actual source asset if style and QA pass; obtain exact voice and binding quote and coherent reaction before final assembly; no unchecked release. Independent Dec2 Suez script only, export deadline missed; prioritize completing source plan within budget. No duplicate blackout.",
+      "summary": "User-requested recovery after 18:45: exact voice settings verified, shorter 29–32s paper edit prepared, correct channel connected; no final MP4 or approved reserve. Binding price/narration route and full AV-QA remain blocked; no publication.",
+      "action": "Use shorter recovery edit and exact verified Brian voice settings; secure matching cabin reaction and binding quote, render, full AV QA, clear direct duplicates before publishing. No purchases, no weak substitute.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
       "latestProgressAt": "2026-11-30T18:39:51+01:00"
