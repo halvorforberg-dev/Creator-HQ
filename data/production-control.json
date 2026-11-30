@@ -465,7 +465,8 @@
         "nextTest": "Test drastic high-stakes scenarios versus previous tame science explainers using comparable Shorts retention/engaged views, without claiming causality.",
         "cta": "A short invitation to consider the what-if only if it naturally follows the final insight."
       },
-      "status": "ACTIVE"
+      "status": "ACTIVE",
+      "latestCatastropheQualityGate": "whatIfHappyTimesBadTimesQualityGate20261129"
     }
   },
   "goalSchedule": {
@@ -7596,8 +7597,8 @@
       "lastVerifiedAtOslo": "2026-11-29T18:35:00+01:00",
       "evidence": "Fresh exact reserve analysis readback; current Sunday post published, four future Bizarre bookings preserved, reserve not allocated.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-11-29T18:35:00+01:00",
-      "whatIfEvidence": "Fresh AI Tuber export/queue catalog, Metricool zero rows through Dec7 and vidIQ public latest Gravity Nov26. No exact V4 QA approval or reserve.",
+      "whatIfLastVerifiedAtOslo": "2026-11-30 morning",
+      "whatIfEvidence": "Fresh Nov30 full AI Tuber catalog (54), authenticated Metricool Nov29–Dec7 contains only published blackout; prior existing QA HOLD candidates unchanged; no new approved export or eligible reserve. Direct AI Tuber complete publication queue unavailable.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -10725,8 +10726,8 @@
       "whatIfAiTuber": {
         "credits": 55,
         "monthlyCredits": 10000,
-        "verified": "2026-11-29",
-        "source": "authenticated get_subscription"
+        "verified": "2026-11-30",
+        "source": "fresh authenticated get_subscription"
       },
       "bizarreHiggsfield": {
         "credits": 146.59,
@@ -11047,5 +11048,112 @@
       "action": "Rename the Metricool/TikTok profile display name from BIZZARE PAST to BIZARRE PAST in TikTok profile settings; the connected handle is bizzare.past."
     },
     "evidence": "Authenticated Metricool getBrandSettings and getScheduledPosts for 2026-11-30 through 2026-12-08."
+  },
+  "whatIfHappyTimesBadTimesQualityGate20261129": {
+    "decisionAtOslo": "2026-11-29T20:33:00+01:00",
+    "priority": "MANDATORY for new What If catastrophe films; preserve prior science, script-first, cost, voice, QA, duplicate and booking controls.",
+    "story": "Happy Times → catastrophe visibly happens → Bad Times → escalating concrete consequences → dramatic fact-based payoff. Hook spoken and visible WHAT IF within first two seconds, before any slow baseline setup.",
+    "visuals": "Match the same person, object or location before/after whenever feasible; show physically plausible actions and direct observable consequences, not unrelated stock or narrated-only impact. Landmark where relevant, clearly hypothetical. Music and sound move from safe to intense. Before any paid credit, lock exact camera, action, seconds, voice, source clip, continuity and cost. Final export must actually show every pivotal consequence. Published blackout left unchanged."
+  },
+  "whatIfAgentCheck20261130": {
+    "checkedAtOslo": "2026-11-30 morning",
+    "lookaheadThrough": "2026-12-07T23:59:59+01:00",
+    "latestPublication": {
+      "title": "What If the Entire World Lost Power for 30 Days?",
+      "provider": "Metricool",
+      "postId": 446638294,
+      "uuid": "9222189280555517559",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+      "scheduledFor": "2026-11-29T18:47:00+01:00",
+      "evidence": "Fresh authenticated provider result; exact timestamp not supplied. Prior full subjective QA not established. No rework or upload."
+    },
+    "queue": {
+      "metricoolRows": 1,
+      "futureRows": 0,
+      "providerChannel": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+      "aiTuberChannel": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "apiChannelStatus": "connected",
+      "catalogCount": 54,
+      "latestVideoCreated": "2026-11-27",
+      "autopilot": "Not independently reverified: search API exposes only known publication ID lookup, not full publication list/AutoPilot. Historical paused/draft and OAuth failure not treated as fresh confirmation.",
+      "reserveCount": 0
+    },
+    "credits": {
+      "aiTuber": 55,
+      "plan": "Studio",
+      "monthlyCredits": 10000,
+      "spentGeneration": 0,
+      "quote": "Two narrow API searches yielded no binding script/voice generation estimate; previous actual 31-second stock 42 credits; rough 47–67 for 35–40s, not confirmed. API docs say MP4 export and publishing are free, generation costs credits."
+    },
+    "monday": {
+      "title": "What If Both Engines Failed at 35,000 Feet?",
+      "status": "MOTION_ANIMATIC_RENDERED_NOT_FINAL_NOT_BOOKED",
+      "brief": "data/whatif-dual-engine-loss-animatic-review-2026-11-30.md",
+      "prototype": {
+        "duration": 38,
+        "width": 540,
+        "height": 960,
+        "frames": 570,
+        "sha256": "39b3947f36b0870411175b4332f04e686e976a31d2459393ed944353e43795ec",
+        "audio": "none",
+        "technicalDecode": "PASS",
+        "visualReview": "Six sampled initial states inspected; corrected landing geometry and edge clipping, second render full technical decode. Not final full AV QA; silent schematic, no provider upload."
+      },
+      "remaining": "Real matched cabin before/after and touchdown footage or approved motion reconstruction; exact approved voice, binding credit estimate, final 1080p export full subjective AV QA, complete direct duplicate/queue clearance and booking. Both export/booking deadlines missed."
+    },
+    "wednesday": {
+      "title": "What If the Suez Canal Closed for 30 Days?",
+      "status": "INDEPENDENT_CANDIDATE_SCRIPT_ONLY",
+      "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
+      "remaining": "Source exact licensed action shots, original route graphics, approved voice timing, binding cost; not approved for generation. GPS remains previous HOLD."
+    },
+    "lookahead": [
+      {
+        "date": "2026-11-30",
+        "format": "Short",
+        "exportDeadline": "2026-11-28 18:00",
+        "bookingDeadline": "2026-11-29 18:00",
+        "status": "No booking, silent prototype only"
+      },
+      {
+        "date": "2026-12-02",
+        "format": "16:9",
+        "exportDeadline": "2026-11-30 18:00",
+        "bookingDeadline": "2026-12-01 18:00",
+        "status": "No final export; Suez candidate script"
+      },
+      {
+        "date": "2026-12-04",
+        "format": "Short",
+        "exportDeadline": "2026-12-02 18:00",
+        "bookingDeadline": "2026-12-03 18:00",
+        "status": "Lightning-car editorial brief prior; no binding quote/booking"
+      },
+      {
+        "date": "2026-12-06",
+        "format": "16:9",
+        "exportDeadline": "2026-12-04 18:00",
+        "bookingDeadline": "2026-12-05 18:00",
+        "status": "No approved export/booking"
+      },
+      {
+        "date": "2026-12-07",
+        "format": "Short",
+        "exportDeadline": "2026-12-05 18:00",
+        "bookingDeadline": "2026-12-06 18:00",
+        "status": "No approved export/booking"
+      }
+    ],
+    "analytics": "Prior public views at unequal ages not retention proof; no new paid analytics lookup; no inferred retention.",
+    "compliance": {
+      "newPaidGenerations": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingsChanged": 0,
+      "uploads": 0
+    }
   }
 }
