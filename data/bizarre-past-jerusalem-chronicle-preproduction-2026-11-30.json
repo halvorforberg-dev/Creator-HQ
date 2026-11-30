@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "createdAtOslo": "2026-11-30T08:00:00+01:00",
+  "channel": "Bizarre Past",
+  "targetSlot": "2026-12-07T18:00:00+01:00",
+  "status": "APPROVED_PREPRODUCTION_VIDEO_NOT_YET_PRODUCED",
+  "coordination": "Monday Short only. Wednesday and Sunday agents/scopes untouched. Existing bookings through Dec 6 preserved.",
+  "project": {
+    "provider": "Higgsfield",
+    "projectId": "e7b2bc0d-08c8-4587-9ae3-11dc18748d03",
+    "folderId": "e7b2bc0d-08c8-4587-9ae3-11dc18748d03"
+  },
+  "concept": {
+    "historicalQuestion": "Did Babylon’s own scribes record exactly when Jerusalem was captured?",
+    "answerBeforeOpening": "Babylonian Chronicle BM 21946 says Nebuchadnezzar besieged the 'city of Judah' and seized the city and its king on the second day of Adar in his seventh year, corresponding to 597 BCE. It records the first capture, not Jerusalem’s later 586 BCE destruction.",
+    "viewerLearnsAtEnd": "A small Babylonian chronicle independently records Jerusalem’s 597 BCE capture and its king, while stopping short of the later destruction and of proving every biblical detail.",
+    "topicNovelty": "Distinct from the booked Merer diary, Ketef Hinnom scrolls, Egyptian prosthetic toe and Khufu ship. Uses a physical document and a precise date rather than another pyramid mystery."
+  },
+  "titles": {
+    "options": [
+      "This Tablet Records Jerusalem’s Capture—To the Day",
+      "Babylon Wrote Down Jerusalem’s Defeat"
+    ],
+    "selected": "This Tablet Records Jerusalem’s Capture—To the Day",
+    "firstFrameAlignment": "Macro cuneiform tablet under moving raking light; small DID YOU KNOW…? text during 0–2 seconds, then removed."
+  },
+  "hooks": {
+    "options": [
+      "Did you know a Babylonian tablet records the day Jerusalem was captured?",
+      "Did you know Jerusalem’s conquerors left a clay record of the attack?",
+      "Did you know a 2,600-year-old tablet dates Jerusalem’s defeat to a single day?",
+      "Did you know Babylon wrote down what happened to Jerusalem’s king?"
+    ],
+    "selected": "Did you know a Babylonian tablet records the day Jerusalem was captured?"
+  },
+  "narration": {
+    "text": "Did you know a Babylonian tablet records the day Jerusalem was captured? This clay chronicle, BM 21946, lists King Nebuchadnezzar’s campaigns year by year. In his seventh year, it says he besieged “the city of Judah.” Then comes the shockingly precise detail: on the second day of Adar, he seized the city and its king, installed another ruler, and carried tribute to Babylon. The tablet matches the 597 BCE conquest behind the exile story in Second Kings. But it does not describe Jerusalem’s later destruction. One small tablet preserves Babylon’s own record of Jerusalem’s capture.",
+    "measuredWords": 95,
+    "estimatedSecondsAt150Wpm": 38,
+    "measurementSha256": "ee2d636ad84f92e0991096fbbd836e8a1c712b4a0426a59e9ac639b9d99704bf",
+    "limitSeconds": 40
+  },
+  "voice": {
+    "engine": "elevenlabs_v4_turbo",
+    "preset": "Callum",
+    "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+    "settings": "provider defaults; no stability override; no similarity override; no pitch shift",
+    "approvedReferenceJobId": "8121b809-6be2-4ae9-8bfc-6a2d1596cd22",
+    "approvedReferenceAudioUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261108_162619_8121b809-6be2-4ae9-8bfc-6a2d1596cd22.mp3",
+    "qaGate": "Full final audio must be perceptually compared with the Herculaneum reference for warmth, lightness, conversational rhythm and natural variation before booking."
+  },
+  "scenes": [
+    {
+      "index": 1,
+      "time": "0.0–8.0",
+      "voice": "Did you know a Babylonian tablet records the day Jerusalem was captured? This clay chronicle, BM 21946,",
+      "visualAction": "A gloved conservator slowly sweeps raking light across a small Neo-Babylonian cuneiform tablet reconstruction; grooves emerge from darkness as the camera pushes in.",
+      "camera": "Extreme macro to close-up, slow stable push-in.",
+      "sound": "Soft room tone, faint clay/brush texture; music begins warm and curious.",
+      "text": "0–2s: small DID YOU KNOW…? in top safe zone; then remove. Small corner AI RECONSTRUCTION label remains.",
+      "imagePrompt": "Cinematic photorealistic vertical macro of a museum conservator’s gloved hand beside a small Neo-Babylonian clay cuneiform chronicle on a neutral conservation table, dramatic raking light revealing wedge marks, authentic clay texture, ample upper safe space, no text, no logos, no watermark, clearly a modern museum reconstruction setup, realistic hands.",
+      "motionPrompt": "Single continuous photorealistic documentary shot. Preserve the supplied tablet and hand. A narrow raking light slowly travels across the clay while the conservator gently rotates it a few degrees and the camera makes a slow stable push-in. Wedge-shaped marks catch the light. No added writing, no morphing, no dialogue, no extra fingers, quiet museum ambience."
+    },
+    {
+      "index": 2,
+      "time": "8.0–16.0",
+      "voice": "lists King Nebuchadnezzar’s campaigns year by year. In his seventh year, it says he besieged “the city of Judah.”",
+      "visualAction": "An ancient Babylonian scribe presses a reed stylus into wet clay; the camera tracks along fresh lines while distant marching shadows cross the wall.",
+      "camera": "Over-shoulder close-up, gentle lateral track.",
+      "sound": "Stylus scratches, restrained drum pulse enters.",
+      "text": "Small lower-left: BABYLONIAN CHRONICLE • RECONSTRUCTION, no subtitles over hands/tablet.",
+      "imagePrompt": "Photorealistic vertical historical reconstruction inside a Neo-Babylonian scribal chamber around 600 BCE, close over the shoulder of an adult scribe pressing a reed stylus into a damp clay tablet, authentic linen clothing, oil-lamp light, realistic hands and cuneiform tools, distant soldier shadows on mudbrick wall, no fantasy symbols, no text, no watermark.",
+      "motionPrompt": "Single continuous historical documentary shot. The scribe presses several deliberate cuneiform wedges into damp clay as the camera tracks slowly beside the tablet. Soft marching shadows pass across the mudbrick wall behind him. Keep hands anatomically correct, tablet unchanged, no magic glow, no dialogue, natural stylus scratches and low distant footsteps."
+    },
+    {
+      "index": 3,
+      "time": "16.0–24.0",
+      "voice": "Then comes the shockingly precise detail: on the second day of Adar, he seized the city and its king,",
+      "visualAction": "At Jerusalem’s gate in 597 BCE, defenders lower weapons and the Judean king is escorted out as Babylonian troops enter; no burning or 586 destruction.",
+      "camera": "Low wide shot advancing toward the gate, then slight pan to the escorted king.",
+      "sound": "Gate groan, footsteps, restrained rising percussion.",
+      "text": "Brief small caption: 597 BCE • HISTORICAL RECONSTRUCTION.",
+      "imagePrompt": "Cinematic photorealistic vertical historical reconstruction of Jerusalem’s fortified gate in 597 BCE, Judean defenders lowering spears while disciplined Neo-Babylonian soldiers enter, a richly dressed Judean king being respectfully escorted from the gate, limestone walls intact, no fire, no destroyed temple, realistic ancient Near Eastern clothing and weapons, strong human stakes, no text, no gore, no watermark.",
+      "motionPrompt": "Single continuous photorealistic historical shot. The city gate opens inward; defenders lower their spears; Babylonian soldiers advance in formation while the escorted Judean king steps into view. Camera moves forward and pans slightly to the king. Jerusalem remains intact: no flames, no collapsing buildings, no later 586 destruction, no gore, natural gate and footstep sound."
+    },
+    {
+      "index": 4,
+      "time": "24.0–32.0",
+      "voice": "installed another ruler, and carried tribute to Babylon. The tablet matches the 597 BCE conquest behind the exile story in Second Kings.",
+      "visualAction": "A newly appointed ruler receives a seal while porters carry sealed tribute chests past him toward a Babylon-bound caravan.",
+      "camera": "Medium shot with slow pan from seal exchange to moving tribute.",
+      "sound": "Seal press, wooden chest creak, tense music peaks then settles.",
+      "text": "No headline. Small corner RECONSTRUCTION label only.",
+      "imagePrompt": "Photorealistic vertical historical reconstruction in a Judean palace courtyard in 597 BCE, a Babylonian official handing a seal to a newly appointed local ruler while porters lift sealed tribute chests onto pack animals for a caravan, intact limestone architecture, authentic clothing, realistic faces and hands, no text, no logos, no watermark.",
+      "motionPrompt": "Single continuous documentary shot. The official places a seal into the ruler’s hand; the camera slowly pans as porters lift a sealed chest and the caravan begins moving away. Clear cause and consequence, natural body mechanics, no combat, no dialogue, restrained chest creaks and footsteps."
+    },
+    {
+      "index": 5,
+      "time": "32.0–40.0",
+      "voice": "But it does not describe Jerusalem’s later destruction. One small tablet preserves Babylon’s own record of Jerusalem’s capture.",
+      "visualAction": "Return to the tablet on the conservation table; behind it a subtle timeline separates 597 from 586, then the later destruction fades out while the tablet remains sharply lit.",
+      "camera": "Close-up pull-back to reveal the tablet alone in light.",
+      "sound": "Percussion stops; one quiet clay tap and a resolved low chord.",
+      "text": "Brief small caption: 597 CAPTURE ≠ 586 DESTRUCTION. Final 1s caption-free.",
+      "imagePrompt": "Cinematic photorealistic vertical museum close-up of a small Neo-Babylonian cuneiform tablet reconstruction sharply lit on a dark neutral conservation table, soft out-of-focus projection behind it suggesting two separated historical dates, ample safe margins, no readable generated text, no logos, no watermark, dignified documentary mood.",
+      "motionPrompt": "Single continuous documentary shot. Camera slowly pulls back from the clay tablet. A soft background projection briefly separates two points on a timeline, then the later point fades while the tablet stays sharply illuminated. Do not generate readable text inside the video; overlay dates later in editing. No morphing, no fire, quiet resolved ambience."
+    }
+  ],
+  "sources": [
+    {
+      "title": "British Museum collection: BM 21946 / registration 1896,0409.51",
+      "url": "https://www.britishmuseum.org/collection/object/W_1896-0409-51",
+      "use": "Object identity; catalogue access may return 403 outside browser."
+    },
+    {
+      "title": "D. J. Wiseman, Chronicles of Chaldaean Kings, British Museum, 1956, p.73",
+      "url": "https://jwtruth.org/sources/src-chr-e-wiseman-1956-p73-seventh-year/",
+      "use": "Published transliteration/translation of lines 11–13: seventh year, city of Judah, second day of Adar, king, appointed ruler, tribute."
+    },
+    {
+      "title": "Cambridge University Press, Writing in Exile",
+      "url": "https://doi.org/10.1017/CBO9780511499135.009",
+      "use": "Distinguishes 597 BCE first campaign/deportation from 586 BCE destruction."
+    },
+    {
+      "title": "Livius, Mesopotamian Chronicles",
+      "url": "https://www.livius.org/sources/about/mesopotamian-chronicles/",
+      "use": "ABC 5 identification and warning that web translations are introductory; printed editions govern."
+    }
+  ],
+  "factualLimits": [
+    "Do not show or say Jerusalem or the Temple was destroyed in 597 BCE; the later destruction belongs to 586 BCE.",
+    "Do not claim the tablet proves every event or theological claim in 2 Kings.",
+    "AI-generated tablet and historical scenes are reconstructions, not archival footage or an exact facsimile of BM 21946.",
+    "Avoid invented dialogue, exact emotions or undocumented acts by named individuals."
+  ],
+  "reuseMap": {
+    "existingVideo": "No existing Bizarre footage assigned; recent Egyptian and Jerusalem footage would create geography/period mismatch.",
+    "existingMusic": "Not reused because the available Egyptian-style prosthetic-toe track is culturally mismatched.",
+    "referenceAudio": "Herculaneum voice reference used for A/B QA only, not inserted into the new narration.",
+    "zeroCostOption": "If a rights-cleared BM 21946 or CDLI P555785 image is later verified for channel use, it may replace the reconstructed tablet frame without new video generation; otherwise keep the explicit reconstruction label."
+  },
+  "cost": {
+    "balanceBefore": 146.59,
+    "images": {
+      "count": 5,
+      "model": "gpt_image_2_6",
+      "quality": "low",
+      "resolution": "1k",
+      "creditsEach": 0.75,
+      "creditsTotal": 3.75,
+      "quoteRefExample": "quote:HAbwBd93OFjj1qTE_WjmPg"
+    },
+    "videos": {
+      "count": 5,
+      "model": "magi_2",
+      "durationEachSeconds": 8,
+      "resolution": "1080p",
+      "creditsEach": 20,
+      "creditsTotal": 100,
+      "quoteRefExample": "quote:w2jsYKxXgQ5aF3PCXac1Fw"
+    },
+    "voice": {
+      "credits": 1.8,
+      "quoteRef": "quote:f1-eNut1Iz8NYfmMYTnWFQ"
+    },
+    "music": {
+      "credits": 5.67,
+      "quoteRef": "quote:9SlHJaCNwFKwMrVqfDKzaA"
+    },
+    "plannedTotal": 111.22,
+    "contingency": {
+      "oneVideoRetake": 20,
+      "oneImageRetake": 0.75,
+      "oneVoiceRetake": 1.8,
+      "total": 22.55
+    },
+    "maximumAuthorizedThisPackage": 133.77,
+    "projectedMinimumRemaining": 12.82,
+    "newPurchase": 0
+  },
+  "paperQA": {
+    "hookVisibleAndSpokenBy2s": "PASS",
+    "oneClearQuestion": "PASS",
+    "eachSceneAddsEvidenceOrConsequence": "PASS",
+    "titlePayoffMatched": "PASS",
+    "historicalSourceStrength": "PASS_WITH_LIMITS",
+    "exactLegacyVoiceConfigured": "PASS",
+    "audioVisualMatch": "PASS_ON_PAPER",
+    "duplicateGuard": "PASS against verified queue through Dec 6 and Roman Concrete reserve",
+    "textOverlayPlan": "PASS; brief small overlays only",
+    "budget": "PASS for five shots plus one scene/image/voice contingency within current balance",
+    "generationDecision": "AUTHORIZED_WITHIN_PACKAGE_CAP; inspect every completed scene before spending contingency."
+  }
+}
