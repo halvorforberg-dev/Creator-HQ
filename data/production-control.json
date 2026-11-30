@@ -7594,11 +7594,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-11-29T18:35:00+01:00",
-      "evidence": "Fresh exact reserve analysis readback; current Sunday post published, four future Bizarre bookings preserved, reserve not allocated.",
+      "lastVerifiedAtOslo": "2026-11-30T16:35:00+01:00",
+      "evidence": "Fresh deep-analysis status completed exact asset; downloaded actual reserve SHA matches prior QA, full decode PASS, 1080x1920 37.408s, no allocation or matching queue row; prior documented QA preserved.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-11-30 morning",
-      "whatIfEvidence": "Fresh Nov30 full AI Tuber catalog (54), authenticated Metricool Nov29–Dec7 contains only published blackout; prior existing QA HOLD candidates unchanged; no new approved export or eligible reserve. Direct AI Tuber complete publication queue unavailable.",
+      "whatIfLastVerifiedAtOslo": "2026-11-30T16:35:00+01:00",
+      "whatIfEvidence": "Fresh Metricool through Dec7 only published blackout; fresh AI Tuber latest catalog and channel status, no aviation master; previous held assets not approved; no global direct queue. 55 credits and no binding quote.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -11154,6 +11154,123 @@
       "littleWild": 0,
       "bookingsChanged": 0,
       "uploads": 0
+    }
+  },
+  "publicationPreflight20261130": {
+    "checkedAtOslo": "2026-11-30T16:35:00+01:00",
+    "lookaheadThrough": "2026-12-07T23:59:59+01:00",
+    "bizarre": {
+      "brandId": 7296504,
+      "channelId": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktok": "bizzare.past",
+      "today": {
+        "title": "This 4,500-Year-Old Diary Reveals How Stone Reached the Great Pyramid",
+        "postId": 445221926,
+        "uuid": "-483800662805034080",
+        "time": "18:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "autoPublish": true,
+        "media": "https://static.metricool.com/planner/202611/7296504-file-7050905223074206703.mp4",
+        "priorQa": "data/bizarre-past-merer-final-qa-2026-11-26.json"
+      },
+      "tomorrow": "No planned release or booking",
+      "reserve": {
+        "count": 1,
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "sha256": "f4ab3d4078b21b0244a626996db86227b716945ca4d87ae475ef5e8866c3e691",
+        "evidence": "Fresh deep-analysis status completed exact asset; downloaded actual reserve SHA matches prior QA, full decode PASS, 1080x1920 37.408s, no allocation or matching queue row; prior documented QA preserved.",
+        "consumed": false
+      }
+    },
+    "whatif": {
+      "brandId": 7751348,
+      "channelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+      "aiTuberChannelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "connected": true,
+      "priorPublication": {
+        "postId": 446638294,
+        "status": "PUBLISHED",
+        "url": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+        "note": "Provider confirms only existing blackout row; do not duplicate. Prior full subjective QA not established."
+      },
+      "today": "No verified booking; latest AI Tuber export still original blackout, no matching aviation final",
+      "tomorrow": "No planned release; no Metricool booking",
+      "directQueue": "Fresh API search exposes known-ID status only; complete direct queue not accessible.",
+      "reserveCount": 0,
+      "credits": 55,
+      "correction": {
+        "action": "Downloaded 3 licensed candidates, checked SHA, actual sampled footage and crop. No additional spend. Saved source and disposition for next edit.",
+        "clips": [
+          {
+            "id": "3196426",
+            "source": "https://www.pexels.com/video/woman-sitting-by-the-window-of-an-airplane-3196426/",
+            "sha256": "e11c398d34e5babf9d976a3f017997a84b464a5161037ff27cccaa0de936f5a5",
+            "duration": 8.4,
+            "resolution": "3840x2160",
+            "assessment": "Actual moving calm passenger sits and looks out window, candidate normal baseline only. No concern or engine-out reaction shown; do not fabricate claim about actual event."
+          },
+          {
+            "id": "3736794",
+            "source": "https://www.pexels.com/video/an-airplane-passenger-with-a-window-seat-using-his-cellphone-on-flight-3736794/",
+            "sha256": "693b99395cce2b3dd2937ae5ee67e456f6e94f6bb89b4eb1fc2509d16b0789af",
+            "duration": 15.551667,
+            "resolution": "3840x2160",
+            "assessment": "Actual moving silhouette with phone and window at sunset; reject as matched human continuity with other daytime cabin clip."
+          },
+          {
+            "id": "37773542",
+            "source": "https://www.pexels.com/video/passenger-airplane-touchdown-on-airport-runway-37773542/",
+            "sha256": "5702ee69811b4aa3958df605b888ff2fe5a05ed64d5cf324126f518dd4d1c769",
+            "duration": 29.74,
+            "resolution": "3840x2160",
+            "assessment": "Actual moving rear view commercial jet descending, wheel smoke appears distant later; 4.5–9.5s crop test leaves gear partly outside bottom frame; reject as clear close touchdown payoff unless improved reframing verified. Not 2001 archival footage."
+          }
+        ],
+        "remaining": "Matched before/after reaction or explicit coherent reconstruction; visually clear touchdown; exact approved voice and binding budget quote; final narrated 1080p export, full perceptual AV QA and duplicate clearance. No final or reserve accepted. Dec2 independent long script remains available."
+      }
+    },
+    "lookahead": [
+      {
+        "date": "2026-11-30",
+        "bizarre": "BOOKED_PENDING YouTube/TikTok post 445221926, 18:00",
+        "whatif": "No verified booking; aviation prototype silent; no QA reserve; both deadlines missed"
+      },
+      {
+        "date": "2026-12-01",
+        "bizarre": "No planned release; no booking",
+        "whatif": "No planned release; no booking"
+      },
+      {
+        "date": "2026-12-02",
+        "bizarre": "BOOKED_PENDING both post 444027305, 18:00",
+        "whatif": "Suez long-form script only; export due today 18:00, QA/booking due Dec1 18:00"
+      },
+      {
+        "date": "2026-12-04",
+        "bizarre": "BOOKED_PENDING both post 445210364, 18:00",
+        "whatif": "No verified booking; short export due Dec2, QA/booking Dec3"
+      },
+      {
+        "date": "2026-12-06",
+        "bizarre": "BOOKED_PENDING both post 445256438, 18:00",
+        "whatif": "No verified booking; long export due Dec4, QA/booking Dec5"
+      },
+      {
+        "date": "2026-12-07",
+        "bizarre": "Jerusalem tablet 39.605s master exported; voice A/B HOLD, not booked; Roman reserve retained, deadlines Dec5/6",
+        "whatif": "No verified booking; short export due Dec5, QA/booking Dec6"
+      }
+    ],
+    "compliance": {
+      "generationCredits": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingChanges": 0,
+      "newPublications": 0
     }
   }
 }
