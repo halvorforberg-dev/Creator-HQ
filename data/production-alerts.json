@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T18:59:16+01:00",
+  "updatedAt": "2026-11-30",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -533,7 +533,7 @@
       "action": "Reconnect exact What If channel with necessary authorization if user chooses; avoid repeated reconnect prompts or any unauthorized scope changes. No duplicate upload or bypass of QA.",
       "ownerActionRequired": true,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-11-29T08:38:00+01:00",
+      "lastCheckedAt": "2026-11-30T08:31:36+01:00",
       "userApprovalReceivedForReconnect": true,
       "latestAttempt": {
         "selectedBrand": "What if in 35 seconds",
@@ -544,7 +544,7 @@
         "providerResult": "insufficient_scopes",
         "completedReconnect": false
       },
-      "latestStatus": "Fresh public latest upload Nov26 and Metricool queue empty through Dec7; API connected flag still not sufficient, owner authorization previously rejected, no new reconnect attempted."
+      "latestStatus": "Fresh API connected flag and Metricool only published blackout; complete direct publications and AutoPilot still not exposed. No fresh OAuth attempt; prior scope rejection not assumed resolved."
     },
     {
       "id": "whatif-gps-final-av-qc-2026-11-26",
@@ -676,6 +676,29 @@
       "relatedLinks": [
         "https://www.youtube.com/watch?v=S7HxDG14zVA"
       ]
+    },
+    {
+      "id": "whatif-dual-engine-loss-production-deadline-2026-11-30",
+      "channel": "What If in 40 Seconds",
+      "category": "production_deadline_blocker",
+      "state": "open",
+      "severity": "blocker",
+      "confirmed": true,
+      "confirmedAt": "2026-11-30T08:31:36+01:00",
+      "lastCheckedAt": "2026-11-30T08:31:36+01:00",
+      "notificationRevision": 1,
+      "source": {
+        "type": "authenticated_provider_queue_catalog_and_local_prototype",
+        "brandId": 7751348,
+        "control": "data/production-control.json#whatIfAgentCheck20261130",
+        "brief": "data/whatif-dual-engine-loss-animatic-review-2026-11-30.md",
+        "prototypeSha256": "39b3947f36b0870411175b4332f04e686e976a31d2459393ed944353e43795ec",
+        "evidence": "Metricool Nov29–Dec7 only PUBLISHED blackout 446638294; no Nov30 or other future row. AI Tuber 54 projects; no matching new plane project; balance 55. Direct global queue not exposed. Actual 38s silent local prototype rendered/decoded; final narrated 1080p not produced."
+      },
+      "summary": "Nov30 Short missed both production and booking deadlines. Zero verified eligible What If reserves. Actual zero-credit motion prototype and revised fact-checked script made; no final narrated film. Exact affordable quote, matched real cabin/landing visual evidence, approved narration, full perceptual AV QA and direct queue clearance remain missing.",
+      "action": "Use the existing prototype/shotlock, source matching clips and exact quote before generating; no speculative credit spend or unchecked publication. Next independent long-form script saved for Dec2. No duplicate notifications or reuploads of published blackout.",
+      "ownerActionRequired": false,
+      "notificationPolicy": "NO TELEGRAM"
     }
   ]
 }
