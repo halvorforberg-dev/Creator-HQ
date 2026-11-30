@@ -10921,7 +10921,7 @@
     "scope": "Monday 9:16 Short only; Wednesday/Sunday agents untouched; existing bookings through Dec 6 preserved.",
     "title": "This Tablet Records Jerusalem’s Capture—To the Day",
     "topic": "Babylonian Chronicle BM 21946 and Jerusalem’s 597 BCE capture",
-    "status": "APPROVED_PREPRODUCTION_VIDEO_NOT_YET_PRODUCED_NOT_QA_NOT_BOOKED",
+    "status": "MASTER_EXPORTED_TECHNICAL_AV_QA_PASS_VOICE_AB_REQUIRED_NOT_BOOKED",
     "package": "data/bizarre-past-jerusalem-chronicle-preproduction-2026-11-30.json",
     "higgsfieldProjectId": "e7b2bc0d-08c8-4587-9ae3-11dc18748d03",
     "exactVoice": {
@@ -10952,11 +10952,50 @@
     },
     "reserve": {
       "title": "Roman Concrete Could Heal Its Own Cracks",
-      "status": "unpublished, unallocated, final MP4 and deep-QA PASS",
-      "consumed": false
+      "status": "UNCHANGED_UNPUBLISHED_QA_APPROVED_AVAILABLE"
     },
-    "nextAction": "Generate exactly five starting frames, then five matching 8-second motion shots, exact legacy voice and one music bed within cap. Inspect each output before any contingency. Assemble full MP4 and perform full perceptual AV QA before booking.",
+    "nextAction": "User or audio-capable QA reviewer listens to final master and reference; if voice match passes, schedule both Metricool channels for 2026-12-07 18:00 Europe/Oslo and record post IDs.",
     "userActionRequired": false,
-    "telegramTriggered": false
+    "telegramTriggered": false,
+    "packagePath": "data/bizarre-past-jerusalem-chronicle-preproduction-2026-11-30.json",
+    "projectId": "e7b2bc0d-08c8-4587-9ae3-11dc18748d03",
+    "finalMaster": {
+      "mediaId": "0089bc91-27d8-456b-88d4-4f61d8e33096",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/0089bc91-27d8-456b-88d4-4f61d8e33096.mp4",
+      "durationSeconds": 39.605,
+      "resolution": "1080x1920"
+    },
+    "voice": {
+      "engine": "elevenlabs_v4_turbo",
+      "preset": "Callum",
+      "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+      "exactMetadataMatch": true,
+      "finalJobId": "2c00ba65-baec-496b-bf9a-85f1113264d9",
+      "perceptualAB": "REQUIRED_NOT_YET_DOCUMENTED",
+      "approvedReferenceJobId": "8121b809-6be2-4ae9-8bfc-6a2d1596cd22"
+    },
+    "qa": {
+      "technicalAV": "PASS",
+      "visualStoryAndPayoff": "PASS",
+      "factualBoundary597vs586": "PASS",
+      "voiceAB": "HOLD",
+      "overall": "HOLD_FOR_VOICE_AB"
+    },
+    "spend": {
+      "total": 113.02,
+      "balanceAfterVerified": 33.57,
+      "newPurchase": 0
+    },
+    "deadlines": {
+      "export": "2026-12-05T18:00:00+01:00",
+      "qaAndBooking": "2026-12-06T18:00:00+01:00",
+      "exportDeadlineMet": true,
+      "bookingDeadlineOpen": true
+    },
+    "providerBooking": {
+      "status": "NOT_BOOKED",
+      "providerEvidence": null
+    },
+    "blocker": "One listening decision remains: compare final master narration with the approved older Herculaneum reference. Exact voice ID is verified, but provider booking must wait for a documented perceptual match."
   }
 }
