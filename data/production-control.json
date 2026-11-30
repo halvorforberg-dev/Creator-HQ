@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7847,7 +7847,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-11-29T16:35:00+01:00",
+  "lastUpdatedAt": "2026-11-30T08:00:00+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -10914,5 +10914,49 @@
       "existingBookingsChanged": false,
       "uploads": 0
     }
+  },
+  "bizarrePastDec7Preproduction20261130": {
+    "checkedAt": "2026-11-30T08:00:00+01:00",
+    "targetSlot": "2026-12-07T18:00:00+01:00",
+    "scope": "Monday 9:16 Short only; Wednesday/Sunday agents untouched; existing bookings through Dec 6 preserved.",
+    "title": "This Tablet Records Jerusalem’s Capture—To the Day",
+    "topic": "Babylonian Chronicle BM 21946 and Jerusalem’s 597 BCE capture",
+    "status": "APPROVED_PREPRODUCTION_VIDEO_NOT_YET_PRODUCED_NOT_QA_NOT_BOOKED",
+    "package": "data/bizarre-past-jerusalem-chronicle-preproduction-2026-11-30.json",
+    "higgsfieldProjectId": "e7b2bc0d-08c8-4587-9ae3-11dc18748d03",
+    "exactVoice": {
+      "engine": "elevenlabs_v4_turbo",
+      "preset": "Callum",
+      "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+      "settings": "provider defaults",
+      "pitchShift": false
+    },
+    "narration": {
+      "words": 95,
+      "estimatedSecondsAt150Wpm": 38,
+      "limitSeconds": 40,
+      "measurementSha256": "ee2d636ad84f92e0991096fbbd836e8a1c712b4a0426a59e9ac639b9d99704bf"
+    },
+    "paperQA": "PASS — sourced question/payoff, five locked scenes, exact voice, text-safe plan, duplicate guard and budget preflight.",
+    "cost": {
+      "balanceObserved": 146.59,
+      "plannedCredits": 111.22,
+      "contingencyCredits": 22.55,
+      "maximumAuthorizedThisPackage": 133.77,
+      "newPurchase": 0
+    },
+    "reliability": {
+      "exportDeadline": "2026-12-05T18:00:00+01:00",
+      "qaBookingDeadline": "2026-12-06T18:00:00+01:00",
+      "deadlineMissed": false
+    },
+    "reserve": {
+      "title": "Roman Concrete Could Heal Its Own Cracks",
+      "status": "unpublished, unallocated, final MP4 and deep-QA PASS",
+      "consumed": false
+    },
+    "nextAction": "Generate exactly five starting frames, then five matching 8-second motion shots, exact legacy voice and one music bed within cap. Inspect each output before any contingency. Assemble full MP4 and perform full perceptual AV QA before booking.",
+    "userActionRequired": false,
+    "telegramTriggered": false
   }
 }
