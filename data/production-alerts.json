@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-11-30T16:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -685,20 +685,23 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-30T08:31:36+01:00",
-      "lastCheckedAt": "2026-11-30T08:31:36+01:00",
-      "notificationRevision": 1,
+      "lastCheckedAt": "2026-11-30T16:35:00+01:00",
+      "notificationRevision": 2,
       "source": {
         "type": "authenticated_provider_queue_catalog_and_local_prototype",
         "brandId": 7751348,
         "control": "data/production-control.json#whatIfAgentCheck20261130",
         "brief": "data/whatif-dual-engine-loss-animatic-review-2026-11-30.md",
         "prototypeSha256": "39b3947f36b0870411175b4332f04e686e976a31d2459393ed944353e43795ec",
-        "evidence": "Metricool Nov29–Dec7 only PUBLISHED blackout 446638294; no Nov30 or other future row. AI Tuber 54 projects; no matching new plane project; balance 55. Direct global queue not exposed. Actual 38s silent local prototype rendered/decoded; final narrated 1080p not produced."
+        "evidence": "Metricool Nov29–Dec7 only PUBLISHED blackout 446638294; no Nov30 or other future row. AI Tuber 54 projects; no matching new plane project; balance 55. Direct global queue not exposed. Actual 38s silent local prototype rendered/decoded; final narrated 1080p not produced.",
+        "latestEvidence": "Fresh Metricool queue through Dec7 confirms only Nov29 PUBLISHED blackout (446638294); no Nov30 booking. Fresh AI Tuber channels and latest catalog show correct connected channel, no aviation final project. Balance 55; API recheck returns no binding generation quote or complete direct publication list. Three licensed source files actually downloaded, hashed and visually sampled; calm daytime cabin candidate available, sunset cabin inconsistent, landing crop not sufficient for clear wheel touchdown. Roman reserve actual SHA/decode verified but belongs to Bizarre, not eligible for What If.",
+        "latestControl": "data/production-control.json#publicationPreflight20261130"
       },
-      "summary": "Nov30 Short missed both production and booking deadlines. Zero verified eligible What If reserves. Actual zero-credit motion prototype and revised fact-checked script made; no final narrated film. Exact affordable quote, matched real cabin/landing visual evidence, approved narration, full perceptual AV QA and direct queue clearance remain missing.",
-      "action": "Use the existing prototype/shotlock, source matching clips and exact quote before generating; no speculative credit spend or unchecked publication. Next independent long-form script saved for Dec2. No duplicate notifications or reuploads of published blackout.",
+      "summary": "30.11 preflight: What If Short remains unbooked; silent prototype only, no verified full narrated export or QA-approved reserve. Concrete source correction: three clips downloaded and checked; calm cabin can serve baseline, but close touchdown and before/after reaction not cleared. No generation due to unavailable binding cost quote against 55 credits.",
+      "action": "Use checked baseline footage and prototype, obtain coherent reaction and clear touchdown, verify exact approved voice and cost before generation; full export AV-QA and direct duplicate clearance before release. Preserve all existing bookings; do not reupload published blackout. Dec2 independent Suez long-form script remains available.",
       "ownerActionRequired": false,
-      "notificationPolicy": "NO TELEGRAM"
+      "notificationPolicy": "NO TELEGRAM",
+      "latestProgressAt": "2026-11-30T16:35:00+01:00"
     }
   ]
 }
