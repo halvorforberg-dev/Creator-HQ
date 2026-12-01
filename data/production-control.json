@@ -7594,11 +7594,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-11-30T18:39:51+01:00",
+      "lastVerifiedAtOslo": "2026-12-01T18:35:00+01:00",
       "evidence": "Fresh completed exact media analysis and fresh Metricool queue no allocation; exact downloaded SHA and technical decode verified earlier 16:35 today; documented prior QA remains valid. No new full subjective review claimed.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-01 morning Europe/Oslo",
-      "whatIfEvidence": "Fresh Metricool and AI Tuber catalog/connection/balance, no eligible complete AV-QA-approved export; local Suez silent original study not reserve.",
+      "whatIfLastVerifiedAtOslo": "2026-12-01T18:35:00+01:00",
+      "whatIfEvidence": "Dec2 booking deadline passed; no narrated export or approved What If reserve. No binding quote or narration-only/import endpoint established; actual matched cinematic action and full AV-QA missing; direct global publication queue not exposed.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -11591,6 +11591,78 @@
       "littleWild": 0,
       "bookingsChanged": 0,
       "published": 0
+    }
+  },
+  "publicationPostflight20261201": {
+    "checkedAtOslo": "2026-12-01T18:35:00+01:00",
+    "lookaheadThrough": "2026-12-09T23:59:59+01:00",
+    "today": "No planned release or matching Metricool row for either active channel",
+    "bizarre": {
+      "bookings": [
+        {
+          "date": "2026-12-02",
+          "id": 444027305,
+          "title": "The Ancient Blessing Hidden Inside Two Silver Scrolls"
+        },
+        {
+          "date": "2026-12-04",
+          "id": 445210364,
+          "title": "This 3,000-Year-Old Toe Could Walk"
+        },
+        {
+          "date": "2026-12-06",
+          "id": 445256438,
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?"
+        }
+      ],
+      "bookingEvidence": "Fresh Metricool exact matching three posts, autoPublish true, YouTube/TikTok PENDING 18:00 Europe/Oslo",
+      "reserve": {
+        "count": 1,
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "evidence": "Fresh Higgsfield analysis status completed exact input 59cbf763-c0c2-4031-9e52-86a785ee9cb4, no allocated row, prior documented QA retained; no new subjective QA."
+      },
+      "dec7": "Exported, voice A/B hold; no booking",
+      "dec9": "No booking"
+    },
+    "whatif": {
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "connected": true,
+      "credits": 55,
+      "latestPublication": {
+        "id": "S7HxDG14zVA",
+        "url": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+        "status": "PUBLISHED",
+        "postId": 446638294
+      },
+      "queue": "No upcoming Metricool row; AI Tuber catalog newest Nov27, no Suez or aviation; direct global queue not exposed",
+      "reserveCount": 0,
+      "dec2": "Dec2 booking deadline passed; no narrated export or approved What If reserve. No binding quote or narration-only/import endpoint established; actual matched cinematic action and full AV-QA missing; direct global publication queue not exposed.",
+      "correction": {
+        "filename": "suez-route-motion-study-2026-12-01.mp4",
+        "sha256": "28641463ecc5b6e4c9e5034ed0b0c0235af6f2425750bb8d68c9a63959890aa2",
+        "duration": 12,
+        "resolution": "1920x1080",
+        "audio": "none",
+        "technicalDecode": "PASS",
+        "visualReview": "Decoded frame at 8s inspected; corrected earlier frame clipping, stationary marker at Suez and moving diversion marker south of Africa. Simplified non-navigational map, not cinematic main footage or final QA.",
+        "storage": "Local run artifact only",
+        "generationCredits": 0
+      },
+      "dec4": "No booking or approved export; deadline Dec2 18:00",
+      "dec6": "No booking or approved export",
+      "dec7": "No booking or approved export",
+      "dec9": "No booking or approved export"
+    },
+    "compliance": {
+      "newPurchases": 0,
+      "generationCredits": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingChanges": 0,
+      "publications": 0
     }
   }
 }
