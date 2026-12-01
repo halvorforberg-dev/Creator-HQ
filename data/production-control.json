@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7597,8 +7597,8 @@
       "lastVerifiedAtOslo": "2026-11-30T18:39:51+01:00",
       "evidence": "Fresh completed exact media analysis and fresh Metricool queue no allocation; exact downloaded SHA and technical decode verified earlier 16:35 today; documented prior QA remains valid. No new full subjective review claimed.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-11-30T18:39:51+01:00",
-      "whatIfEvidence": "Fresh provider queue, AI Tuber catalog/channel/subscription; no narrated approved master or verified reserve. New silent touchdown source asset does not qualify.",
+      "whatIfLastVerifiedAtOslo": "2026-12-01 morning Europe/Oslo",
+      "whatIfEvidence": "Fresh Metricool and AI Tuber catalog/connection/balance, no eligible complete AV-QA-approved export; local Suez silent original study not reserve.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -10726,7 +10726,7 @@
       "whatIfAiTuber": {
         "credits": 55,
         "monthlyCredits": 10000,
-        "verified": "2026-11-30",
+        "verified": "2026-12-01",
         "source": "fresh authenticated get_subscription"
       },
       "bizarreHiggsfield": {
@@ -11428,6 +11428,111 @@
       "bookingChanges": 0,
       "newPublications": 0,
       "privateSourceAssetUploads": 1
+    }
+  },
+  "whatIfAgentCheck20261201": {
+    "checkedAtOslo": "2026-12-01 morning Europe/Oslo",
+    "lookaheadThrough": "2026-12-09T23:59:59+01:00",
+    "latestPublication": {
+      "title": "What If the Entire World Lost Power for 30 Days?",
+      "postId": 446638294,
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+      "source": "Fresh authenticated Metricool Nov29-Dec9, no other entries. Do not rework or duplicate."
+    },
+    "queue": {
+      "metricoolRows": 1,
+      "futureRows": 0,
+      "aiTuberChannelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "youtubeChannelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+      "connected": true,
+      "catalogCount": 54,
+      "latestCreation": "2026-11-27",
+      "directPublications": "API search returns lookup by known publication ID only; global direct queue and AutoPilot setting not independently verifiable.",
+      "reserveCount": 0
+    },
+    "credits": {
+      "balance": 55,
+      "plan": "Studio",
+      "source": "fresh authenticated subscription",
+      "paidGenerationThisRun": 0,
+      "quote": "No binding narration-only/import or generation quote found in API search. Prior stock cost 42 credits for 31s, not a reliable cap for this long-form. Do not generate speculatively."
+    },
+    "recovery": {
+      "aviation": {
+        "status": "OVERDUE_NO_NARRATED_FINAL",
+        "source": "Nov30 animatic and touchdown study, no new catalog project; exact Brian voice remains required; no supported voice-only/import route, no complete AV QA or approved substitute."
+      },
+      "suez": {
+        "status": "PARTIAL_VISUAL_PREPRODUCTION_NOT_APPROVED_NOT_BOOKED",
+        "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
+        "study": {
+          "filename": "whatif-suez-motion-study-2026-12-01.mp4",
+          "sha256": "dd27be5a83a990c13c2113757cae5fba11b011b2a7aaef98d179ca29a4a34d9a",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20,
+          "audio": "none",
+          "technicalDecode": "PASS",
+          "sampledActualFrames": "Ship moving then turns and stops following traffic; factory parts buffer empties, press/conveyor stop, same worker reacts. Clearly schematic.",
+          "storage": "Local run artifact only, no provider media ID",
+          "scope": "Original zero-cost motion study, not finished film, not cinematic or full AV-QA."
+        },
+        "factCheck": "IMO March23 grounding, ICS March29 refloating, UNCTAD reroute delays/costs; corrected duration comparison and conditional factory stoppage. Script includes concrete action and before/after continuity.",
+        "remaining": "Actual matched cinematic motion shots, approved exact narration, binding cost estimate, full AV review, direct duplicate clearance and booking."
+      }
+    },
+    "lookahead": [
+      {
+        "date": "2026-11-30",
+        "format": "Short",
+        "status": "Missed; no verified booking or final plane master"
+      },
+      {
+        "date": "2026-12-02",
+        "format": "16:9",
+        "exportDeadline": "2026-11-30 18:00",
+        "bookingDeadline": "2026-12-01 18:00",
+        "status": "Export deadline missed; original Suez study only"
+      },
+      {
+        "date": "2026-12-04",
+        "format": "Short",
+        "exportDeadline": "2026-12-02 18:00",
+        "bookingDeadline": "2026-12-03 18:00",
+        "status": "No provider booking or approved export; prior lightning concept not quote-cleared"
+      },
+      {
+        "date": "2026-12-06",
+        "format": "16:9",
+        "exportDeadline": "2026-12-04 18:00",
+        "bookingDeadline": "2026-12-05 18:00",
+        "status": "No approved export or booking"
+      },
+      {
+        "date": "2026-12-07",
+        "format": "Short",
+        "exportDeadline": "2026-12-05 18:00",
+        "bookingDeadline": "2026-12-06 18:00",
+        "status": "No approved export or booking"
+      },
+      {
+        "date": "2026-12-09",
+        "format": "16:9",
+        "exportDeadline": "2026-12-07 18:00",
+        "bookingDeadline": "2026-12-08 18:00",
+        "status": "No approved export or booking"
+      }
+    ],
+    "analytics": "No fresh comparable authenticated retention/CTR evidence; no invented metrics or paid analytics spend.",
+    "compliance": {
+      "newPaidGeneration": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingsChanged": 0,
+      "providerUploads": 0
     }
   }
 }
