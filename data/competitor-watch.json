@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-01",
   "updatedTimezone": "Europe/Oslo",
   "mission": "Ongoing original, copyright-respecting competitive research for ACTIVE Bizarre Past and What If in 40 Seconds only. Little Wild paused indefinitely since Nov17; historical records retained but no new research. Organic views, retention and qualifying watch time.",
   "cadence": "Weekly two-active-channel research plus active channel agent micro-research; no Telegram.",
@@ -314,307 +314,366 @@
     }
   ],
   "lastResearch": {
-    "id": "weekly-competitor-analysis-2026-11-24",
-    "researchedOn": "2026-11-24",
+    "id": "weekly-competitor-analysis-2026-12-01",
+    "researchedOn": "2026-12-01",
     "evidenceStatus": "PUBLIC_TRACKER_METADATA_AND_AUTHENTICATED_METRICOOL_NO_PLAYBACK",
-    "method": "Read production-control and competitor-watch first; public web tracker searches, no paid vidIQ API; Metricool daily and all-video plus traffic sources. Two active channels only.",
-    "sourceAccounting": "Four competitor cases; rotate toward smaller emerging peers next week; this week's smallest is established 393K, not a new small channel. Snapshot age in calendar days not exact release-window views.",
-    "cost": {
-      "vidiqCreditsSpent": 0,
-      "newAIProductionCreditsSpent": 0,
-      "paidPromotionsStarted": false
-    },
+    "method": "Read canonical GitHub files first, use free public tracker and authoritative source checks; Metricool authenticated evolution, all videos and traffic data. Only active two channels.",
     "sampleVideos": {
       "bizarre": [
         {
-          "channel": "Dan Davis History",
-          "size": "mid-sized niche 393K",
-          "title": "Why Did Stone Age People Start Burying Their Dogs? #archaeology #history",
-          "publishedUTC": "2026-11-19",
-          "snapshotDate": "2026-11-22",
-          "snapshotViewsApprox": 6470,
+          "channel": "Uncharted Mysteries",
+          "subscribers": 312000,
+          "publishedUTC": "2026-11-27",
+          "snapshotDate": "2026-11-30",
           "daysSinceUploadCalendar": 3,
-          "format": null,
-          "duration": null,
-          "youtube": "https://www.youtube.com/watch?v=JM_VoACxxGs",
-          "source": "https://vidiq.com/youtube-stats/channel/@dandavishistory/",
-          "additionalSource": "https://vidiq.com/youtube-stats/channel/@dandavishistory/videos/JM_VoACxxGs/",
-          "observed": "Detail records earlier title about when ancient humans began burying dogs and later why-question. Humanly relatable historical puzzle; title change causal effect unknown.",
-          "unknown": "Actual 0–2s audio/video, shot rhythm, full-motion, narrative beats, ending, thumbnail pixels and audience retention were not independently inspected. Title observations only; no causal inference.",
-          "hypothesis": "Ask a specific question with human stakes and show evidence instead of generic mysterious scenery."
+          "reportedSnapshotAge": "2d 11h",
+          "viewsApprox": 50740,
+          "title": "10,000 Ancient Caves Carved Where No One Could Climb",
+          "duration": "2:09:22 (secondary mirror, not independently played)",
+          "format": "long-form compilation",
+          "source": "https://vidiq.com/youtube-stats/channel/@theunchartedmysteries/",
+          "additionalSource": "https://natokhd.com/video/10000-ancient-caves-carved-where-no-one-could-climb/7M5WqwEBxuM",
+          "youtube": "https://www.youtube.com/watch?v=7M5WqwEBxuM",
+          "observed": "Title combines a number and seemingly inaccessible location; description indicates compilation of 20 topics. Do not adopt unverified impossible-engineering claims or long compilation length.",
+          "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
         },
         {
-          "channel": "Odyssey - Ancient History Documentaries",
-          "size": "established 1.06M",
-          "title": "Archeologists Investigate A 4,000-Year-Old Ancient British Settlement",
-          "publishedUTC": "2026-11-18",
-          "snapshotDate": "2026-11-20",
-          "snapshotViewsApprox": 11310,
-          "daysSinceUploadCalendar": 2,
-          "format": null,
-          "duration": null,
-          "youtube": "https://www.youtube.com/watch?v=2gdADLZPAMQ",
-          "source": "https://vidiq.com/youtube-stats/channel/@odyssey/",
-          "additionalSource": "https://vidiq.com/youtube-stats/channel/@odyssey/videos/2gdADLZPAMQ/",
-          "observed": "Dated archaeological evidence and a concrete investigation are title-visible; older dated snapshot used because the later overview lists a different latest upload.",
-          "unknown": "Actual 0–2s audio/video, shot rhythm, full-motion, narrative beats, ending, thumbnail pixels and audience retention were not independently inspected. Title observations only; no causal inference.",
-          "hypothesis": "Evidence-first reveals can make an ancient mystery feel like an unfolding investigation."
+          "channel": "Absolute History",
+          "subscribers": 3700000,
+          "publishedUTC": "2026-11-26",
+          "snapshotDate": "2026-11-30",
+          "daysSinceUploadCalendar": 4,
+          "views": 14793,
+          "title": "Inside Ermin Way: Silchester’s Walls, Cunetio’s 55,000 Coins & Gloucester’s Buried Wall",
+          "duration": "44:03",
+          "format": "long-form",
+          "source": "https://vidiq.com/youtube-stats/channel/@absolutehistory/videos/",
+          "youtube": "https://www.youtube.com/watch?v=dKgq5fA5ISA",
+          "observed": "Named sites and specific object count promise tangible archaeology; different scale and length from our channel.",
+          "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
         }
       ],
       "whatif": [
         {
-          "channel": "xkcd's What If?",
-          "size": "established 1.38M",
-          "title": "What if we tried to eat the sun?",
-          "publishedUTC": "2026-11-17",
-          "snapshotDate": "2026-11-24",
-          "snapshotViewsApprox": 949501,
-          "daysSinceUploadCalendar": 7,
-          "format": "long-form",
-          "duration": "3:33",
-          "youtube": "https://www.youtube.com/watch?v=Aony69nO5kI",
-          "source": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/",
-          "additionalSource": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/Aony69nO5kI/",
-          "observed": "Concrete impossible action involving a familiar object; tracker detail records earlier title 'How many calories are in the sun?' and later question framing. Detail and list counters differ; use dated list only.",
-          "unknown": "Actual 0–2s audio/video, shot rhythm, full-motion, narrative beats, ending, thumbnail pixels and audience retention were not independently inspected. Title observations only; no causal inference.",
-          "hypothesis": "A concrete action or visually measurable outcome may be easier to understand than an abstract science headline; title change effect unknown."
+          "channel": "What If",
+          "subscribers": 9000000,
+          "publishedUTC": "2026-11-28",
+          "snapshotDate": "2026-11-30",
+          "daysSinceUploadCalendar": 2,
+          "views": 140241,
+          "title": "What If Earth Collided With Mars?",
+          "duration": "2:55",
+          "format": "Short (tracker)",
+          "source": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/",
+          "additionalSource": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/Wls_mDPcW9M/",
+          "youtube": "https://www.youtube.com/watch?v=Wls_mDPcW9M",
+          "observed": "One extreme event with familiar planets, visual stakes obvious from title. Detail page differs (107467); dated list used consistently. No inference on the depicted collision.",
+          "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
         },
         {
-          "channel": "What If (@whatifscienceshow)",
-          "size": "established 9M",
-          "title": "What If We Swapped Our Moon With Other Moons in the Solar System? #Shorts #Moon #SolarSystem #Space",
-          "publishedUTC": "2026-11-21",
-          "snapshotDate": "2026-11-24",
-          "snapshotViewsApprox": 50139,
-          "daysSinceUploadCalendar": 3,
+          "channel": "xkcd's What If?",
+          "subscribers": 1380000,
+          "publishedUTC": "2026-11-24",
+          "snapshotDate": "2026-12-01",
+          "daysSinceUploadCalendar": 7,
+          "views": 601080,
+          "title": "How many bananas would you need to power a house?",
+          "duration": "1:42",
           "format": "Short (tracker)",
-          "duration": "2:53",
-          "youtube": "https://www.youtube.com/watch?v=BHPGOw-QeuM",
-          "source": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/",
-          "observed": "Title promises a change to a familiar object and a comparison. Overlaps our existing Mars/Moon draft; do not make another copy or borrow footage.",
-          "unknown": "Actual 0–2s audio/video, shot rhythm, full-motion, narrative beats, ending, thumbnail pixels and audience retention were not independently inspected. Title observations only; no causal inference.",
-          "hypothesis": "Use familiar landmarks/human-scale objects and a single clearly depicted cause-consequence sequence, not additional loosely connected space scenes."
+          "source": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/",
+          "youtube": "https://www.youtube.com/watch?v=QzZpwCRqYGs",
+          "observed": "Question promises a numerical answer using everyday objects. Do not copy the scenario or art; evidence that extreme catastrophe is not the only accessible framing.",
+          "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
         }
       ]
     },
-    "analyticalLimits": {
-      "first2Seconds": "Not watched",
-      "tempo": "Not inspected",
-      "fullMotion": "Not inspected",
-      "storyAndPayoff": "Not inspected",
-      "thumbnail": "Composition not inspected, title changes recorded only from tracker",
-      "causality": "No causal claim from views or title changes"
-    },
+    "rotationNote": "Smaller relative history peer 312k; established science peers. Also screened Pete Kelly (179k) and Stickstory (3.15k, no new videos in 28 days) but no sufficiently fresh comparable small science examples with verified video detail. Prioritize genuinely emerging channels next week; avoid treating any sample as a causal benchmark.",
     "ownedChannelComparison": {
-      "asOf": "2026-11-24",
-      "source": "Authenticated Metricool YouTube evolution/all videos/traffic source; daily rows fetched 2026-10-27 through 2026-11-23. Video data are returned snapshots, not release age cohorts.",
+      "asOf": "2026-12-01",
+      "source": "Authenticated Metricool YouTube 2026-11-03 through 2026-11-30",
       "bizarre": {
-        "subscribers": 41,
-        "subscriberDate": "2026-11-23",
+        "subscribers": 48,
+        "subscriberDate": "2026-11-30",
         "week": {
+          "from": "20261124",
+          "to": "20261130",
+          "views": 1914,
+          "daysWithViews": 5,
+          "gained": 3,
+          "lost": 0,
+          "grossSubsPer1000": 1.57
+        },
+        "priorWeek": {
+          "from": "20261117",
+          "to": "20261123",
+          "views": 4259,
+          "daysWithViews": 7,
+          "gained": 12,
+          "lost": 2,
+          "grossSubsPer1000": 2.82
+        },
+        "priorMatchedFiveDays": {
+          "from": "20261117",
+          "to": "20261121",
           "views": 2227,
           "daysWithViews": 5,
-          "missing": [
-            "2026-11-22",
-            "2026-11-23"
-          ],
           "gained": 6,
           "lost": 2,
           "grossSubsPer1000": 2.69
         },
-        "priorWeek": {
-          "views": 459,
-          "daysWithViews": 7
-        },
-        "priorComparableFiveDays": {
-          "views": 187,
-          "dates": "Nov10–14"
-        },
         "month": {
-          "views": 4879,
+          "from": "20261103",
+          "to": "20261130",
+          "views": 7018,
           "daysWithViews": 26,
-          "gained": 15,
-          "lost": 3,
-          "grossSubsPer1000": 3.07
+          "gained": 16,
+          "lost": 2,
+          "grossSubsPer1000": 2.28
         },
+        "missingWeekViews": [
+          "2026-11-29",
+          "2026-11-30"
+        ],
         "recentUploads": [
           {
-            "title": "The Lost Ark's Cave: Why No One Could Find the Way Back",
-            "published": "2026-11-20",
-            "views": 1816,
-            "averageViewDurationSeconds": 20
+            "title": "The Lost Ark's Cave",
+            "date": "2026-11-20",
+            "views": 2597,
+            "averageViewDurationSeconds": 20,
+            "id": "l3Bm7AwPFDg"
           },
           {
-            "title": "Why Rival Armies Raced Horses on the Same Island",
-            "published": "2026-11-16",
-            "views": 295,
-            "averageViewDurationSeconds": 7
+            "title": "The Stone That Named Pontius Pilate",
+            "date": "2026-11-23",
+            "views": 1999,
+            "averageViewDurationSeconds": 14,
+            "id": "9dbl4f4jlnw"
+          },
+          {
+            "title": "The Great Pyramid's Hidden Corridor",
+            "date": "2026-11-22",
+            "views": 49,
+            "averageViewDurationSeconds": 34,
+            "id": "JHiBDTVdpSw"
+          },
+          {
+            "title": "Vikings Were in America 471 Years Before Columbus",
+            "date": "2026-11-26",
+            "views": 2,
+            "averageViewDurationSeconds": 177,
+            "id": "aT7X0EkjC6Q"
+          },
+          {
+            "title": "They Found the Pool Named in John",
+            "date": "2026-11-27",
+            "views": 103,
+            "averageViewDurationSeconds": 11,
+            "id": "DRiXTFNvu7I"
+          },
+          {
+            "title": "They Found the Pool Named in John",
+            "date": "2026-11-28",
+            "views": 1,
+            "averageViewDurationSeconds": 21,
+            "id": "y-N6IlVyNtQ"
           }
         ],
         "trafficSourceReported": {
-          "SHORTS": 5879,
-          "ADVERTISING": 9,
-          "YT_SEARCH": 328
+          "SHORTS": 6679,
+          "YT_SEARCH": 324,
+          "ADVERTISING": null
         }
       },
       "whatif": {
         "subscribers": 50,
-        "subscriberDate": "2026-11-22",
+        "subscriberDate": "2026-11-30",
         "week": {
+          "from": "20261124",
+          "to": "20261130",
+          "views": 235,
+          "daysWithViews": 5,
+          "gained": 0,
+          "lost": 0,
+          "grossSubsPer1000": 0
+        },
+        "priorWeek": {
+          "from": "20261117",
+          "to": "20261123",
+          "views": 517,
+          "daysWithViews": 7,
+          "gained": 2,
+          "lost": 1,
+          "grossSubsPer1000": 3.87
+        },
+        "priorMatchedFiveDays": {
+          "from": "20261117",
+          "to": "20261121",
           "views": 415,
           "daysWithViews": 5,
-          "missing": [
-            "2026-11-22",
-            "2026-11-23"
-          ],
           "gained": 2,
           "lost": 1,
           "grossSubsPer1000": 4.82
         },
-        "priorWeek": {
-          "views": 1109,
-          "daysWithViews": 7
-        },
-        "priorComparableFiveDays": {
-          "views": 25,
-          "dates": "Nov10–14"
-        },
         "month": {
-          "views": 6684,
+          "from": "20261103",
+          "to": "20261130",
+          "views": 4973,
           "daysWithViews": 26,
-          "gained": 50,
-          "lost": 7,
-          "grossSubsPer1000": 7.48
+          "gained": 37,
+          "lost": 6,
+          "grossSubsPer1000": 7.44
         },
+        "missingWeekViews": [
+          "2026-11-29",
+          "2026-11-30"
+        ],
         "recentUploads": [
           {
-            "title": "What If Earth's Air Vanished for 60 Seconds?",
-            "published": "2026-11-20",
-            "views": 227,
-            "averageViewDurationSeconds": 13
+            "title": "What If the Entire World Lost Power for 30 Days?",
+            "date": "2026-11-29",
+            "views": 7,
+            "averageViewDurationSeconds": 8,
+            "id": "S7HxDG14zVA"
+          },
+          {
+            "title": "What If Earth's Gravity Doubled for 24 Hours?",
+            "date": "2026-11-26",
+            "views": 9,
+            "averageViewDurationSeconds": 27,
+            "id": "2OldLaPls1Y"
+          },
+          {
+            "title": "What If a 10-Kilometer Asteroid Hit the Pacific?",
+            "date": "2026-11-22",
+            "views": 311,
+            "averageViewDurationSeconds": 17,
+            "id": "-ki5IDO6Nbg"
           },
           {
             "title": "What If a Black Hole Passed Our Solar System?",
-            "published": "2026-11-15",
+            "date": "2026-11-15",
             "views": 1230,
-            "averageViewDurationSeconds": 15
+            "averageViewDurationSeconds": 15,
+            "id": "I887Dlx9kRA"
           },
           {
-            "title": "What If the Sun Went Dark for 7 Days?",
-            "published": "2026-11-18",
-            "views": 9,
-            "averageViewDurationSeconds": 16
+            "title": "What If You Could See Flowers Like a Bee?",
+            "date": "2026-11-08",
+            "views": 39,
+            "averageViewDurationSeconds": 49,
+            "id": "kYiWk0WUrLM"
           }
         ],
         "trafficSourceReported": {
-          "SHORTS": 5427,
-          "ADVERTISING": 723,
-          "YT_SEARCH": 280
+          "SHORTS": 5296,
+          "YT_SEARCH": 262,
+          "ADVERTISING": 723
         }
       },
       "unavailableMetrics": [
-        "true per-upload 24h/7d/28d cohorts",
+        "per-upload 24h/7d/28d cohorts",
         "engaged views",
         "retention curve",
         "viewed vs swiped",
         "longform impressions CTR",
         "qualifying public watch hours",
-        "clean organic attribution"
+        "clean organic vs paid attribution"
       ],
-      "limits": "Traffic-source totals do not reconcile directly with evolution totals; cannot subtract and claim organic views. Channel-wide windows not release cohorts. Recent upload data lag and omit Nov22 asteroid and Nov23 Pilate. Average duration not retention curve; no causality inferred."
+      "limits": "November 29–30 daily views missing, subscriber count Nov30 available. All-video values are provider reported in requested window, not lifetime or age cohorts. Traffic totals do not reconcile with evolution, not safe to subtract advertising. No duration-based retention % unless exact duration known. Same-title Pool entries have different IDs; no mutation or conclusion on duplication; refer to existing publication controls."
     },
     "top3OriginalTestsPerChannel": {
       "whatif": [
         {
           "rank": 1,
-          "title": "What If Earth Had a 12-Hour Day?",
-          "format": "original ordinary public 16:9, roughly 2–4 minutes only as story warrants",
-          "idea": "Set explicit assumption: Earth already rotates twice as fast, not an instantaneous spin-up. Open with familiar city sunrise-to-sunset time-lapse; follow one person through shortened light-dark cycle, moving global atmosphere and a human-scale equator-versus-pole scale comparison. Weather visualizations illustrative, not deterministic. No unsupported guaranteed disaster.",
-          "payoff": "At fixed radius, doubling angular velocity quadruples rotational centrifugal acceleration; apparent weight changes modestly at equator, not weightlessness; Coriolis changes circulation. Verify exact numerical claims before scripting.",
-          "testVariable": "Opening with visible real-world change versus generic space establishing shot; measure comparable longform first 30s and CTR.",
-          "thumbnail": "Original half-day clock above recognizable skyline; 12-HOUR DAY",
+          "title": "What If GPS Stopped Working for 24 Hours?",
+          "format": "16:9 2–4 min as story warrants",
+          "idea": "Clearly assume GPS/GNSS signals unavailable for 24h (specify all GNSS if claiming global loss). Start with normal navigation, show position lost and delivery rerouting, farm guidance stops or switches to manual, aircraft use approved alternate procedures; no inevitable mass crashes. Payoff: positioning AND precise timing underpin infrastructure, but backups limit harm. Use existing licensed motion, original map/clock graphics, one coherent human-scale route; no credit quote yet.",
+          "testVariable": "Visible human-scale disruption vs generic satellite opening",
           "sources": [
-            "https://science.nasa.gov/earth/facts/",
-            "https://pwg.gsfc.nasa.gov/stargaze/Srotfram1.htm",
-            "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-the-coriolis-effect"
+            "https://www.nesdis.noaa.gov/our-environment/space-weather/the-effects-of-space-weather-earth"
           ],
-          "effort": "medium-high AI Tuber, pivotal motion plus original simulation-style graphics; storyboard before credits",
-          "status": "RESEARCH_ONLY_NOT_GENERATED_NOT_BOOKED; check prior library for overlap"
+          "effort": "medium, research and paper edit free; priced motion only after balance and queue allow",
+          "status": "RESEARCH_ONLY; verify catalog overlap and existing aviation/Suez priorities before any generation"
         },
         {
           "rank": 2,
-          "title": "What If Mars Replaced Our Moon Tonight?",
-          "format": "existing 36s Short",
-          "idea": "Only inspect existing export, no regeneration; verify all five planned moving consequence shots and payoff before considering unique booking. Similar external video is not permission to copy.",
+          "title": "What If a Volcano Closed the Skies for a Week?",
+          "format": "16:9 2–4 min",
+          "idea": "Regional ash scenario, happy-to-bad airport sequence, cancelled flights, diverted air traffic and supply delays; ash mechanism and safe diversion payoff, no claim all aircraft crash.",
+          "testVariable": "One clear mechanism shown in motion",
           "sources": [
-            "data/production-control.json",
-            "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/"
+            "https://www.usgs.gov/publications/airborne-volcanic-ash-a-global-threat-aviation",
+            "https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_effects_on_aircraft.html"
           ],
-          "effort": "QC only; no additional credits authorized by this research",
-          "status": "EXISTING_EXPORT_HOLD_QA"
+          "effort": "medium-high, defer to existing aviation draft first",
+          "status": "RESEARCH_ONLY"
         },
         {
           "rank": 3,
-          "title": "What If Humans Had a Third Eyelid?",
-          "format": "ordinary public 16:9 2–4 min if warranted",
-          "idea": "Previously recorded original backup; moving protective membrane comparison and human anatomical remnant, no new generation now.",
+          "title": "What If Earth Had a 12-Hour Day?",
+          "format": "16:9 2–4 min",
+          "idea": "Retain prior candidate; steady faster rotation assumption, day/night and equatorial scale demonstration, no speculative destruction claims.",
+          "testVariable": "Concrete visible time change",
           "sources": [
-            "https://pubmed.ncbi.nlm.nih.gov/15255295/"
+            "https://science.nasa.gov/earth/facts/",
+            "https://pwg.gsfc.nasa.gov/stargaze/Srotfram1.htm"
           ],
-          "effort": "medium",
+          "effort": "medium-high",
           "status": "PRIOR_RESEARCH_ONLY"
         }
       ],
       "bizarre": [
         {
           "rank": 1,
-          "title": "They Opened Jesus' Tomb – What Did They Find?",
-          "format": "existing Sunday 29 Nov editorial brief; 2–3 min",
-          "idea": "Use existing brief, not new duplicate; open on the moving marble slab, build each discovery toward material evidence of fourth-century tradition, distinguish tradition from proof of burial or resurrection. Exact approved lighter Callum voice.",
-          "testVariable": "Evidence revealed in first frame versus generic historical scenery; compare first 30s in similar 16:9 releases.",
+          "title": "The Clay Cylinder That Told Babylon's Side of the Story",
+          "format": "16:9 2–3 min",
+          "idea": "Did you know… open on turning clay cylinder, cuneiform, Babylon 539 BCE, restoration and return of deported groups. Payoff: royal inscription offers historical context for biblical return, but does not name Jews or Jerusalem; royal self-presentation not neutral chronicle. Restrained subtitles and approved Callum voice.",
+          "testVariable": "Concrete biblical-era artifact in first frame, evidence vs claim in ending",
           "sources": [
-            "data/production-control.json",
-            "https://www.nationalgeographic.com/culture/article/jesus-tomb-opened-church-holy-sepulchre"
+            "https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder"
           ],
-          "effort": "medium-high Higgsfield; preserve approved plan",
-          "status": "EXISTING_EDITORIAL_BRIEF_NOT_BOOKED"
+          "effort": "medium; reuse approved ancient-city assets where rights permit; new artifact action essential",
+          "status": "RESEARCH_ONLY; check backlog, no replacement of Dec2/4/6 confirmed bookings"
         },
         {
           "rank": 2,
-          "title": "Did You Know Scientists Unwrapped a Pharaoh Without Touching His Bandages?",
-          "format": "new original 16:9 2–3 min or as story warrants",
-          "idea": "Open on a wrapped royal mummy moving into scanner, reveal virtual layers and 30 amulets/jewelry items; conclude with evidence that later ancient embalmers repaired damage, not a claim to know cause of death. Label reconstructed CT visuals and avoid graphic injury.",
-          "payoff": "CT revealed details and evidence of ancient repairs without physically unwrapping Amenhotep I; no cause of death established.",
-          "testVariable": "Physical reveal as first frame versus abstract mystery opening.",
-          "thumbnail": "Original mask next to a stylized CT slice, no borrowed image; UNWRAPPED?",
+          "title": "Why Did Romans Make This 12-Sided Object?",
+          "format": "35–40s Short",
+          "idea": "Dig reveal, rotating copper-alloy dodecahedron, holes and craftsmanship, demonstrate plausible hypotheses without claiming any solved; honest payoff is lack of conclusive purpose.",
+          "testVariable": "Close-up object first vs generic historical setup",
           "sources": [
-            "https://doi.org/10.3389/FMED.2021.778498",
-            "https://www.frontiersin.org/news/2021/12/28/frontiers-medicine-pharaoh-amenhotep-mummy-digitally-unwrapped"
+            "https://www.newark-sherwooddc.gov.uk/news/2025/mysterious-roman-dodecahedron-returns-national-civil-war-centre",
+            "https://www.lincolnshire.gov.uk/news/article/1853/mysterious-roman-dodecahedron-found-in-norton-disney-to-go-on-display-in-lincolnshire-for-the-first-time"
           ],
-          "effort": "medium-high original Higgsfield motion and factual review",
-          "status": "RESEARCH_ONLY_NOT_GENERATED_NOT_BOOKED; check library for overlap"
+          "effort": "low-medium, one key motion object plus brief dig/museum context",
+          "status": "RESEARCH_ONLY"
         },
         {
           "rank": 3,
-          "title": "Did You Know a Roman Cup Could Change Color?",
-          "format": "prior 16:9 2–4min candidate",
-          "idea": "Previously researched visible green-to-red change; distinguish optical materials evidence from conjecture about Roman knowledge.",
+          "title": "Did You Know Scientists Unwrapped a Pharaoh Without Touching His Bandages?",
+          "format": "16:9 2–3 min",
+          "idea": "Retain prior candidate; CT evidence of ancient repairs and amulets, no claim cause of death.",
+          "testVariable": "Visible evidence reveal",
           "sources": [
-            "https://www.theguardian.com/science/2026/oct/25/scientists-rediscover-ancient-roman-colour-changing-glass"
+            "https://doi.org/10.3389/FMED.2021.778498"
           ],
           "effort": "medium-high",
           "status": "PRIOR_RESEARCH_ONLY"
         }
       ]
     },
-    "prioritizedWhatIf": "New candidate is a research proposal only; Mars existing export on HOLD, asteroid already published no reupload. Follow Nov22 show-don't-tell disaster rules and actual final audio/video QC. No schedule changes.",
-    "measurementPlan": "Repeat at 24h/7d/28d per release when real YouTube Studio data accessible; test one creative variable, use matched format and age. Track engaged views, stayed-to-watch, first 30s retention, CTR and qualified hours. Monthly assess repeat/improve/stop, only organic growth, no paid boost. No viral guarantees.",
-    "policyPreserved": "Only Bizarre Past and What If active. Little Wild paused, no analysis. No Telegram. No posts, comments, bookings, production, ads or credit purchases. 18:00 Oslo remains. Existing canonical production-control rules preserved.",
-    "summary": [
-      "Bizarre Ark video 1816 reported views; concrete evidence-first test",
-      "What If Air 227 and Black Hole 1230 snapshot; visual cause-and-effect test",
-      "Five reported days each, no complete cohort or causal conclusions"
-    ]
+    "findings": [
+      "Bizarre Past: Ark and Pilate are strongest recent reported videos; 48 subscribers vs 41 last report. Biblical artifacts are a useful hypothesis; not all related uploads succeed.",
+      "What If: 50 subscribers unchanged; blackout 7 views and 8s average viewing, tiny sample. Dramatic headline alone insufficient; test actual visible consequence early and deliver causal story. Do not infer retention curve.",
+      "On comparable first five weekdays Nov24–28 vs Nov17–21 both channels have fewer views. No proof of algorithm changes; preserve quality and test one variable."
+    ],
+    "measurementPlan": "Use equal-format and age-specific 24h/7d/28d data if available; record engaged views, viewed-vs-swiped, first 30s, CTR, subscriber conversion and qualified watch time. Current data channel-period only. Test single first-frame variable; record actual production cost and repeat/improve/stop.",
+    "policyPreserved": "No Telegram; no Little Wild analysis or action; no paid promotion or purchases; no generation, bookings, posts or comments. Existing confirmed queue and 18:00 Oslo unchanged. Script-first before any spend; latest canonical What If balance 55 and Bizarre 146.59 dated Nov29; no new quote claimed. Research does not reorder existing work.",
+    "cost": {
+      "vidiqCreditsSpent": 0,
+      "newAIProductionCreditsSpent": 0,
+      "paidPromotionsStarted": false
+    }
   },
   "weeklyResearchOutput": {
     "requirements": [
@@ -2212,33 +2271,392 @@
       "prioritizedWhatIf": "New candidate is a research proposal only; Mars existing export on HOLD, asteroid already published no reupload. Follow Nov22 show-don't-tell disaster rules and actual final audio/video QC. No schedule changes.",
       "measurementPlan": "Repeat at 24h/7d/28d per release when real YouTube Studio data accessible; test one creative variable, use matched format and age. Track engaged views, stayed-to-watch, first 30s retention, CTR and qualified hours. Monthly assess repeat/improve/stop, only organic growth, no paid boost. No viral guarantees.",
       "policyPreserved": "Only Bizarre Past and What If active. Little Wild paused, no analysis. No Telegram. No posts, comments, bookings, production, ads or credit purchases. 18:00 Oslo remains. Existing canonical production-control rules preserved."
+    },
+    {
+      "id": "weekly-competitor-analysis-2026-12-01",
+      "researchedOn": "2026-12-01",
+      "evidenceStatus": "PUBLIC_TRACKER_METADATA_AND_AUTHENTICATED_METRICOOL_NO_PLAYBACK",
+      "method": "Read canonical GitHub files first, use free public tracker and authoritative source checks; Metricool authenticated evolution, all videos and traffic data. Only active two channels.",
+      "sampleVideos": {
+        "bizarre": [
+          {
+            "channel": "Uncharted Mysteries",
+            "subscribers": 312000,
+            "publishedUTC": "2026-11-27",
+            "snapshotDate": "2026-11-30",
+            "daysSinceUploadCalendar": 3,
+            "reportedSnapshotAge": "2d 11h",
+            "viewsApprox": 50740,
+            "title": "10,000 Ancient Caves Carved Where No One Could Climb",
+            "duration": "2:09:22 (secondary mirror, not independently played)",
+            "format": "long-form compilation",
+            "source": "https://vidiq.com/youtube-stats/channel/@theunchartedmysteries/",
+            "additionalSource": "https://natokhd.com/video/10000-ancient-caves-carved-where-no-one-could-climb/7M5WqwEBxuM",
+            "youtube": "https://www.youtube.com/watch?v=7M5WqwEBxuM",
+            "observed": "Title combines a number and seemingly inaccessible location; description indicates compilation of 20 topics. Do not adopt unverified impossible-engineering claims or long compilation length.",
+            "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
+          },
+          {
+            "channel": "Absolute History",
+            "subscribers": 3700000,
+            "publishedUTC": "2026-11-26",
+            "snapshotDate": "2026-11-30",
+            "daysSinceUploadCalendar": 4,
+            "views": 14793,
+            "title": "Inside Ermin Way: Silchester’s Walls, Cunetio’s 55,000 Coins & Gloucester’s Buried Wall",
+            "duration": "44:03",
+            "format": "long-form",
+            "source": "https://vidiq.com/youtube-stats/channel/@absolutehistory/videos/",
+            "youtube": "https://www.youtube.com/watch?v=dKgq5fA5ISA",
+            "observed": "Named sites and specific object count promise tangible archaeology; different scale and length from our channel.",
+            "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
+          }
+        ],
+        "whatif": [
+          {
+            "channel": "What If",
+            "subscribers": 9000000,
+            "publishedUTC": "2026-11-28",
+            "snapshotDate": "2026-11-30",
+            "daysSinceUploadCalendar": 2,
+            "views": 140241,
+            "title": "What If Earth Collided With Mars?",
+            "duration": "2:55",
+            "format": "Short (tracker)",
+            "source": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/",
+            "additionalSource": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/Wls_mDPcW9M/",
+            "youtube": "https://www.youtube.com/watch?v=Wls_mDPcW9M",
+            "observed": "One extreme event with familiar planets, visual stakes obvious from title. Detail page differs (107467); dated list used consistently. No inference on the depicted collision.",
+            "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
+          },
+          {
+            "channel": "xkcd's What If?",
+            "subscribers": 1380000,
+            "publishedUTC": "2026-11-24",
+            "snapshotDate": "2026-12-01",
+            "daysSinceUploadCalendar": 7,
+            "views": 601080,
+            "title": "How many bananas would you need to power a house?",
+            "duration": "1:42",
+            "format": "Short (tracker)",
+            "source": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/",
+            "youtube": "https://www.youtube.com/watch?v=QzZpwCRqYGs",
+            "observed": "Question promises a numerical answer using everyday objects. Do not copy the scenario or art; evidence that extreme catastrophe is not the only accessible framing.",
+            "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
+          }
+        ]
+      },
+      "rotationNote": "Smaller relative history peer 312k; established science peers. Also screened Pete Kelly (179k) and Stickstory (3.15k, no new videos in 28 days) but no sufficiently fresh comparable small science examples with verified video detail. Prioritize genuinely emerging channels next week; avoid treating any sample as a causal benchmark.",
+      "ownedChannelComparison": {
+        "asOf": "2026-12-01",
+        "source": "Authenticated Metricool YouTube 2026-11-03 through 2026-11-30",
+        "bizarre": {
+          "subscribers": 48,
+          "subscriberDate": "2026-11-30",
+          "week": {
+            "from": "20261124",
+            "to": "20261130",
+            "views": 1914,
+            "daysWithViews": 5,
+            "gained": 3,
+            "lost": 0,
+            "grossSubsPer1000": 1.57
+          },
+          "priorWeek": {
+            "from": "20261117",
+            "to": "20261123",
+            "views": 4259,
+            "daysWithViews": 7,
+            "gained": 12,
+            "lost": 2,
+            "grossSubsPer1000": 2.82
+          },
+          "priorMatchedFiveDays": {
+            "from": "20261117",
+            "to": "20261121",
+            "views": 2227,
+            "daysWithViews": 5,
+            "gained": 6,
+            "lost": 2,
+            "grossSubsPer1000": 2.69
+          },
+          "month": {
+            "from": "20261103",
+            "to": "20261130",
+            "views": 7018,
+            "daysWithViews": 26,
+            "gained": 16,
+            "lost": 2,
+            "grossSubsPer1000": 2.28
+          },
+          "missingWeekViews": [
+            "2026-11-29",
+            "2026-11-30"
+          ],
+          "recentUploads": [
+            {
+              "title": "The Lost Ark's Cave",
+              "date": "2026-11-20",
+              "views": 2597,
+              "averageViewDurationSeconds": 20,
+              "id": "l3Bm7AwPFDg"
+            },
+            {
+              "title": "The Stone That Named Pontius Pilate",
+              "date": "2026-11-23",
+              "views": 1999,
+              "averageViewDurationSeconds": 14,
+              "id": "9dbl4f4jlnw"
+            },
+            {
+              "title": "The Great Pyramid's Hidden Corridor",
+              "date": "2026-11-22",
+              "views": 49,
+              "averageViewDurationSeconds": 34,
+              "id": "JHiBDTVdpSw"
+            },
+            {
+              "title": "Vikings Were in America 471 Years Before Columbus",
+              "date": "2026-11-26",
+              "views": 2,
+              "averageViewDurationSeconds": 177,
+              "id": "aT7X0EkjC6Q"
+            },
+            {
+              "title": "They Found the Pool Named in John",
+              "date": "2026-11-27",
+              "views": 103,
+              "averageViewDurationSeconds": 11,
+              "id": "DRiXTFNvu7I"
+            },
+            {
+              "title": "They Found the Pool Named in John",
+              "date": "2026-11-28",
+              "views": 1,
+              "averageViewDurationSeconds": 21,
+              "id": "y-N6IlVyNtQ"
+            }
+          ],
+          "trafficSourceReported": {
+            "SHORTS": 6679,
+            "YT_SEARCH": 324,
+            "ADVERTISING": null
+          }
+        },
+        "whatif": {
+          "subscribers": 50,
+          "subscriberDate": "2026-11-30",
+          "week": {
+            "from": "20261124",
+            "to": "20261130",
+            "views": 235,
+            "daysWithViews": 5,
+            "gained": 0,
+            "lost": 0,
+            "grossSubsPer1000": 0
+          },
+          "priorWeek": {
+            "from": "20261117",
+            "to": "20261123",
+            "views": 517,
+            "daysWithViews": 7,
+            "gained": 2,
+            "lost": 1,
+            "grossSubsPer1000": 3.87
+          },
+          "priorMatchedFiveDays": {
+            "from": "20261117",
+            "to": "20261121",
+            "views": 415,
+            "daysWithViews": 5,
+            "gained": 2,
+            "lost": 1,
+            "grossSubsPer1000": 4.82
+          },
+          "month": {
+            "from": "20261103",
+            "to": "20261130",
+            "views": 4973,
+            "daysWithViews": 26,
+            "gained": 37,
+            "lost": 6,
+            "grossSubsPer1000": 7.44
+          },
+          "missingWeekViews": [
+            "2026-11-29",
+            "2026-11-30"
+          ],
+          "recentUploads": [
+            {
+              "title": "What If the Entire World Lost Power for 30 Days?",
+              "date": "2026-11-29",
+              "views": 7,
+              "averageViewDurationSeconds": 8,
+              "id": "S7HxDG14zVA"
+            },
+            {
+              "title": "What If Earth's Gravity Doubled for 24 Hours?",
+              "date": "2026-11-26",
+              "views": 9,
+              "averageViewDurationSeconds": 27,
+              "id": "2OldLaPls1Y"
+            },
+            {
+              "title": "What If a 10-Kilometer Asteroid Hit the Pacific?",
+              "date": "2026-11-22",
+              "views": 311,
+              "averageViewDurationSeconds": 17,
+              "id": "-ki5IDO6Nbg"
+            },
+            {
+              "title": "What If a Black Hole Passed Our Solar System?",
+              "date": "2026-11-15",
+              "views": 1230,
+              "averageViewDurationSeconds": 15,
+              "id": "I887Dlx9kRA"
+            },
+            {
+              "title": "What If You Could See Flowers Like a Bee?",
+              "date": "2026-11-08",
+              "views": 39,
+              "averageViewDurationSeconds": 49,
+              "id": "kYiWk0WUrLM"
+            }
+          ],
+          "trafficSourceReported": {
+            "SHORTS": 5296,
+            "YT_SEARCH": 262,
+            "ADVERTISING": 723
+          }
+        },
+        "unavailableMetrics": [
+          "per-upload 24h/7d/28d cohorts",
+          "engaged views",
+          "retention curve",
+          "viewed vs swiped",
+          "longform impressions CTR",
+          "qualifying public watch hours",
+          "clean organic vs paid attribution"
+        ],
+        "limits": "November 29–30 daily views missing, subscriber count Nov30 available. All-video values are provider reported in requested window, not lifetime or age cohorts. Traffic totals do not reconcile with evolution, not safe to subtract advertising. No duration-based retention % unless exact duration known. Same-title Pool entries have different IDs; no mutation or conclusion on duplication; refer to existing publication controls."
+      },
+      "top3OriginalTestsPerChannel": {
+        "whatif": [
+          {
+            "rank": 1,
+            "title": "What If GPS Stopped Working for 24 Hours?",
+            "format": "16:9 2–4 min as story warrants",
+            "idea": "Clearly assume GPS/GNSS signals unavailable for 24h (specify all GNSS if claiming global loss). Start with normal navigation, show position lost and delivery rerouting, farm guidance stops or switches to manual, aircraft use approved alternate procedures; no inevitable mass crashes. Payoff: positioning AND precise timing underpin infrastructure, but backups limit harm. Use existing licensed motion, original map/clock graphics, one coherent human-scale route; no credit quote yet.",
+            "testVariable": "Visible human-scale disruption vs generic satellite opening",
+            "sources": [
+              "https://www.nesdis.noaa.gov/our-environment/space-weather/the-effects-of-space-weather-earth"
+            ],
+            "effort": "medium, research and paper edit free; priced motion only after balance and queue allow",
+            "status": "RESEARCH_ONLY; verify catalog overlap and existing aviation/Suez priorities before any generation"
+          },
+          {
+            "rank": 2,
+            "title": "What If a Volcano Closed the Skies for a Week?",
+            "format": "16:9 2–4 min",
+            "idea": "Regional ash scenario, happy-to-bad airport sequence, cancelled flights, diverted air traffic and supply delays; ash mechanism and safe diversion payoff, no claim all aircraft crash.",
+            "testVariable": "One clear mechanism shown in motion",
+            "sources": [
+              "https://www.usgs.gov/publications/airborne-volcanic-ash-a-global-threat-aviation",
+              "https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_effects_on_aircraft.html"
+            ],
+            "effort": "medium-high, defer to existing aviation draft first",
+            "status": "RESEARCH_ONLY"
+          },
+          {
+            "rank": 3,
+            "title": "What If Earth Had a 12-Hour Day?",
+            "format": "16:9 2–4 min",
+            "idea": "Retain prior candidate; steady faster rotation assumption, day/night and equatorial scale demonstration, no speculative destruction claims.",
+            "testVariable": "Concrete visible time change",
+            "sources": [
+              "https://science.nasa.gov/earth/facts/",
+              "https://pwg.gsfc.nasa.gov/stargaze/Srotfram1.htm"
+            ],
+            "effort": "medium-high",
+            "status": "PRIOR_RESEARCH_ONLY"
+          }
+        ],
+        "bizarre": [
+          {
+            "rank": 1,
+            "title": "The Clay Cylinder That Told Babylon's Side of the Story",
+            "format": "16:9 2–3 min",
+            "idea": "Did you know… open on turning clay cylinder, cuneiform, Babylon 539 BCE, restoration and return of deported groups. Payoff: royal inscription offers historical context for biblical return, but does not name Jews or Jerusalem; royal self-presentation not neutral chronicle. Restrained subtitles and approved Callum voice.",
+            "testVariable": "Concrete biblical-era artifact in first frame, evidence vs claim in ending",
+            "sources": [
+              "https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder"
+            ],
+            "effort": "medium; reuse approved ancient-city assets where rights permit; new artifact action essential",
+            "status": "RESEARCH_ONLY; check backlog, no replacement of Dec2/4/6 confirmed bookings"
+          },
+          {
+            "rank": 2,
+            "title": "Why Did Romans Make This 12-Sided Object?",
+            "format": "35–40s Short",
+            "idea": "Dig reveal, rotating copper-alloy dodecahedron, holes and craftsmanship, demonstrate plausible hypotheses without claiming any solved; honest payoff is lack of conclusive purpose.",
+            "testVariable": "Close-up object first vs generic historical setup",
+            "sources": [
+              "https://www.newark-sherwooddc.gov.uk/news/2025/mysterious-roman-dodecahedron-returns-national-civil-war-centre",
+              "https://www.lincolnshire.gov.uk/news/article/1853/mysterious-roman-dodecahedron-found-in-norton-disney-to-go-on-display-in-lincolnshire-for-the-first-time"
+            ],
+            "effort": "low-medium, one key motion object plus brief dig/museum context",
+            "status": "RESEARCH_ONLY"
+          },
+          {
+            "rank": 3,
+            "title": "Did You Know Scientists Unwrapped a Pharaoh Without Touching His Bandages?",
+            "format": "16:9 2–3 min",
+            "idea": "Retain prior candidate; CT evidence of ancient repairs and amulets, no claim cause of death.",
+            "testVariable": "Visible evidence reveal",
+            "sources": [
+              "https://doi.org/10.3389/FMED.2021.778498"
+            ],
+            "effort": "medium-high",
+            "status": "PRIOR_RESEARCH_ONLY"
+          }
+        ]
+      },
+      "findings": [
+        "Bizarre Past: Ark and Pilate are strongest recent reported videos; 48 subscribers vs 41 last report. Biblical artifacts are a useful hypothesis; not all related uploads succeed.",
+        "What If: 50 subscribers unchanged; blackout 7 views and 8s average viewing, tiny sample. Dramatic headline alone insufficient; test actual visible consequence early and deliver causal story. Do not infer retention curve.",
+        "On comparable first five weekdays Nov24–28 vs Nov17–21 both channels have fewer views. No proof of algorithm changes; preserve quality and test one variable."
+      ],
+      "measurementPlan": "Use equal-format and age-specific 24h/7d/28d data if available; record engaged views, viewed-vs-swiped, first 30s, CTR, subscriber conversion and qualified watch time. Current data channel-period only. Test single first-frame variable; record actual production cost and repeat/improve/stop.",
+      "policyPreserved": "No Telegram; no Little Wild analysis or action; no paid promotion or purchases; no generation, bookings, posts or comments. Existing confirmed queue and 18:00 Oslo unchanged. Script-first before any spend; latest canonical What If balance 55 and Bizarre 146.59 dated Nov29; no new quote claimed. Research does not reorder existing work.",
+      "cost": {
+        "vidiqCreditsSpent": 0,
+        "newAIProductionCreditsSpent": 0,
+        "paidPromotionsStarted": false
+      }
     }
   ],
   "latestRecommendations": {
     "bizarre": {
-      "dated": "2026-11-24",
-      "insight": "Own Ark story strong relative to recent snapshots; keep Jesus Sunday brief and evidence-first reveal.",
-      "action": "They Opened Jesus' Tomb – What Did They Find?",
-      "format": "existing Sunday 29 Nov editorial brief; 2–3 min",
+      "dated": "2026-12-01",
+      "insight": "Bizarre Past: Ark and Pilate are strongest recent reported videos; 48 subscribers vs 41 last report. Biblical artifacts are a useful hypothesis; not all related uploads succeed.",
+      "action": "The Clay Cylinder That Told Babylon's Side of the Story",
+      "format": "16:9 2–3 min",
       "sourceLinks": [
-        "data/production-control.json",
-        "https://www.nationalgeographic.com/culture/article/jesus-tomb-opened-church-holy-sepulchre"
+        "https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder"
       ],
-      "status": "EXISTING_EDITORIAL_BRIEF_NOT_BOOKED",
-      "competitorRunId": "weekly-competitor-analysis-2026-11-24"
+      "status": "RESEARCH_ONLY; check backlog, no replacement of Dec2/4/6 confirmed bookings",
+      "competitorRunId": "weekly-competitor-analysis-2026-12-01"
     },
     "whatif": {
-      "dated": "2026-11-24",
-      "insight": "Concrete familiar-object consequences worth testing; no competitor playback; own recent longform sparse.",
-      "action": "What If Earth Had a 12-Hour Day?",
-      "format": "original ordinary public 16:9, roughly 2–4 minutes only as story warrants",
+      "dated": "2026-12-01",
+      "insight": "What If: 50 subscribers unchanged; blackout 7 views and 8s average viewing, tiny sample. Dramatic headline alone insufficient; test actual visible consequence early and deliver causal story. Do not infer retention curve.",
+      "action": "What If GPS Stopped Working for 24 Hours?",
+      "format": "16:9 2–4 min as story warrants",
       "sourceLinks": [
-        "https://science.nasa.gov/earth/facts/",
-        "https://pwg.gsfc.nasa.gov/stargaze/Srotfram1.htm",
-        "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/what-the-coriolis-effect"
+        "https://www.nesdis.noaa.gov/our-environment/space-weather/the-effects-of-space-weather-earth"
       ],
-      "status": "RESEARCH_ONLY_NOT_GENERATED_NOT_BOOKED; check prior library for overlap",
-      "competitorRunId": "weekly-competitor-analysis-2026-11-24"
+      "status": "RESEARCH_ONLY; verify catalog overlap and existing aviation/Suez priorities before any generation",
+      "competitorRunId": "weekly-competitor-analysis-2026-12-01"
     },
     "wild": {
       "dated": "2026-11-17",
@@ -2450,7 +2868,7 @@
     "releaseStatus": "NOT_GENERATED_NOT_BOOKED",
     "ownFreshAnalytics": "No retention or paid/organic breakdown available. Only 250 subscribers / 7,386 views / 17 public videos from free connected vidIQ on Nov9."
   },
-  "latestWeeklyResearchId": "weekly-competitor-analysis-2026-11-24",
+  "latestWeeklyResearchId": "weekly-competitor-analysis-2026-12-01",
   "bizarreResearchNote20261110Agent": {
     "checkedAt": "2026-11-10T16:08:43Z",
     "previousWeeklyResearch": "2026-11-10 weekly competitor analysis exists; not rerun or charged vidIQ for this concept",
@@ -3389,5 +3807,33 @@
       "status": "proposed",
       "sourceRun": "weekly-competitor-analysis-2026-11-24"
     }
-  ]
+  ],
+  "currentActionableHypotheses20261201": {
+    "date": "2026-12-01",
+    "whatif": {
+      "rank": 1,
+      "title": "What If GPS Stopped Working for 24 Hours?",
+      "format": "16:9 2–4 min as story warrants",
+      "idea": "Clearly assume GPS/GNSS signals unavailable for 24h (specify all GNSS if claiming global loss). Start with normal navigation, show position lost and delivery rerouting, farm guidance stops or switches to manual, aircraft use approved alternate procedures; no inevitable mass crashes. Payoff: positioning AND precise timing underpin infrastructure, but backups limit harm. Use existing licensed motion, original map/clock graphics, one coherent human-scale route; no credit quote yet.",
+      "testVariable": "Visible human-scale disruption vs generic satellite opening",
+      "sources": [
+        "https://www.nesdis.noaa.gov/our-environment/space-weather/the-effects-of-space-weather-earth"
+      ],
+      "effort": "medium, research and paper edit free; priced motion only after balance and queue allow",
+      "status": "RESEARCH_ONLY; verify catalog overlap and existing aviation/Suez priorities before any generation"
+    },
+    "bizarre": {
+      "rank": 1,
+      "title": "The Clay Cylinder That Told Babylon's Side of the Story",
+      "format": "16:9 2–3 min",
+      "idea": "Did you know… open on turning clay cylinder, cuneiform, Babylon 539 BCE, restoration and return of deported groups. Payoff: royal inscription offers historical context for biblical return, but does not name Jews or Jerusalem; royal self-presentation not neutral chronicle. Restrained subtitles and approved Callum voice.",
+      "testVariable": "Concrete biblical-era artifact in first frame, evidence vs claim in ending",
+      "sources": [
+        "https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder"
+      ],
+      "effort": "medium; reuse approved ancient-city assets where rights permit; new artifact action essential",
+      "status": "RESEARCH_ONLY; check backlog, no replacement of Dec2/4/6 confirmed bookings"
+    },
+    "measurement": "Use equal-format and age-specific 24h/7d/28d data if available; record engaged views, viewed-vs-swiped, first 30s, CTR, subscriber conversion and qualified watch time. Current data channel-period only. Test single first-frame variable; record actual production cost and repeat/improve/stop."
+  }
 }
