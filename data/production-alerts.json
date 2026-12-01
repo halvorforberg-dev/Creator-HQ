@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T18:39:51+01:00",
+  "updatedAt": "2026-12-01T08:32:51+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -685,7 +685,7 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-30T08:31:36+01:00",
-      "lastCheckedAt": "2026-11-30T18:39:51+01:00",
+      "lastCheckedAt": "2026-12-01T08:32:51+01:00",
       "notificationRevision": 2,
       "source": {
         "type": "authenticated_provider_queue_catalog_and_local_prototype",
@@ -694,12 +694,12 @@
         "brief": "data/whatif-dual-engine-loss-animatic-review-2026-11-30.md",
         "prototypeSha256": "39b3947f36b0870411175b4332f04e686e976a31d2459393ed944353e43795ec",
         "evidence": "Metricool Nov29–Dec7 only PUBLISHED blackout 446638294; no Nov30 or other future row. AI Tuber 54 projects; no matching new plane project; balance 55. Direct global queue not exposed. Actual 38s silent local prototype rendered/decoded; final narrated 1080p not produced.",
-        "latestEvidence": "Metricool fresh queue through Dec8 only blackout 446638294 PUBLISHED; AI Tuber connected correct channel but no new aviation project, no full direct queue; 55 credits fresh subscription. Pexels 37773542 page HTTP 403; original schematic landing close-up 6s 1080x1920 rendered, full decode PASS, sampled actual frames show wheels contacting runway/rolling; media 50dbc276-6719-49df-b1ea-7872650d3208 upload confirmed, SHA 431f8b5e72b2be924088895d816a2106bb3d3e18d1d6785658455ce8c477ab94. No narration/complete QA. No approved What If reserve.",
+        "latestEvidence": "Dec1 fresh Metricool Nov29–Dec9 only previous blackout PUBLISHED, AI Tuber 54 videos unchanged, balance 55; no new plane final or approved reserve. API has no narration-only/asset timeline import or binding cost quote, no global queue. Existing silent source not full QA; continued independently with Suez motion study.",
         "latestControl": "data/production-control.json#publicationPostflight20261130",
         "userRecoveryEvidence": "Fresh AI Tuber voice catalog and historical project confirm Brian nPczCjzI2devNBz1zQrb / speed 0.98; exact connected YouTube channel, 55 credits, no aviation project; Metricool scheduled queue empty Nov30–Dec7. API has no binding cost or narration-only/import route. Shorter recovery edit added to brief, no rendered narration or final, no publication."
       },
       "summary": "User-requested recovery after 18:45: exact voice settings verified, shorter 29–32s paper edit prepared, correct channel connected; no final MP4 or approved reserve. Binding price/narration route and full AV-QA remain blocked; no publication.",
-      "action": "Use shorter recovery edit and exact verified Brian voice settings; secure matching cabin reaction and binding quote, render, full AV QA, clear direct duplicates before publishing. No purchases, no weak substitute.",
+      "action": "Retain exact approved Brian voice; secure matched cabin motion and binding voice/production cost or supported existing-asset workflow; full final AV QA and duplicate clearance required. No speculative paid generation.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
       "latestProgressAt": "2026-11-30T18:39:51+01:00"
@@ -715,15 +715,17 @@
       "notificationRevision": 1,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-11-30T18:39:51+01:00",
-      "summary": "Dec2 long-form export deadline (Nov30 18:00) missed; Suez candidate only scripted, no approved MP4 or provider booking; QA/booking deadline Dec1 18:00.",
+      "lastCheckedAt": "2026-12-01T08:32:51+01:00",
+      "summary": "Dec2 export deadline missed; new original silent schematic demonstrates two key consequences at no credit cost. Still missing matched cinematic motion, approved narration, binding cost and full AV-QA, no approved reserve or booking; booking deadline Dec1 18:00.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
-        "control": "data/production-control.json#publicationPostflight20261130",
+        "control": "data/production-control.json#whatIfAgentCheck20261201",
         "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
-        "evidence": "Fresh Metricool zero future rows, AI Tuber no new project since Nov27, current balance 55, no approved reserve; script contains source requirements but no final export."
+        "evidence": "Fresh Metricool zero future rows, AI Tuber no new project since Nov27, current balance 55, no approved reserve; script contains source requirements but no final export.",
+        "latestEvidence": "Dec1 original 20s silent 1920x1080 motion study: actual sampled frames show sideways ship stops passage then factory parts deplete and press/conveyor stop. Full technical decode PASS; no audio or cinematic final; SHA dd27be5a83a990c13c2113757cae5fba11b011b2a7aaef98d179ca29a4a34d9a. Fresh balance 55, no future Metricool rows, AI Tuber catalog unchanged."
       },
-      "action": "Secure actual matched licensed moving assets and precise voice/cost quote; complete full AV-QA and direct duplicate clearance before booking. No purchases."
+      "action": "Use the study as a concrete shot reference; source matched licensed or original cinematic shots, verify voice and price, complete AV QA and direct duplicate clearance before booking. No purchases.",
+      "latestProgressAt": "2026-12-01T08:32:51+01:00"
     }
   ]
 }
