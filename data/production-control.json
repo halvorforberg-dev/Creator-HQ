@@ -11534,5 +11534,63 @@
       "bookingsChanged": 0,
       "providerUploads": 0
     }
+  },
+  "publicationPreflight20261201": {
+    "checkedAtOslo": "2026-12-01T16:30:12+01:00",
+    "lookaheadThrough": "2026-12-09T23:59:59+01:00",
+    "today": "No regular release planned for either active channel; no scheduled Metricool row",
+    "bizarre": {
+      "brandId": 7296504,
+      "bookings": [
+        {
+          "date": "2026-12-02",
+          "id": 444027305,
+          "title": "The Ancient Blessing Hidden Inside Two Silver Scrolls"
+        },
+        {
+          "date": "2026-12-04",
+          "id": 445210364,
+          "title": "This 3,000-Year-Old Toe Could Walk"
+        },
+        {
+          "date": "2026-12-06",
+          "id": 445256438,
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?"
+        }
+      ],
+      "bookingEvidence": "Fresh authenticated Metricool all three rows autoPublish true, both YouTube/TikTok PENDING at 18:00",
+      "reserve": {
+        "count": 1,
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "evidence": "Fresh Higgsfield analysis completed exact media input; no allocated queue row; prior documented QA, not new subjective QA."
+      },
+      "dec7": "Jerusalem 39.605s exported, voice perceptual A/B not documented; not booked; deadlines Dec5/6 open",
+      "dec9": "No scheduled row; production status unverified; export due Dec7, booking due Dec8"
+    },
+    "whatif": {
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "connected": true,
+      "credits": 55,
+      "metricoolQueueRows": 0,
+      "directQueue": "Full queue not exposed by provider, only status for known publication ID",
+      "reserveCount": 0,
+      "aviation": "No narrated final or approved reserve; no new catalog project",
+      "dec2": "No approved final/booking. Deadline Dec1 18:00. Source search added licensed Suez normal transit and two factory baseline candidate links; actual media fetch failed (DNS); no scene QA. Missing cinematic matched motion, voice generation/import quote, full AV QA and direct duplicate clearance.",
+      "dec4": "No booking or approved export; export due Dec2 18:00",
+      "dec6": "No booking or approved export; export due Dec4 18:00",
+      "dec7": "No booking or approved export; export due Dec5 18:00",
+      "dec9": "No booking or approved export; export due Dec7 18:00"
+    },
+    "compliance": {
+      "generationCredits": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingsChanged": 0,
+      "published": 0
+    }
   }
 }
