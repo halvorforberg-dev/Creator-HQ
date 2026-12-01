@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T16:30:12+01:00",
+  "updatedAt": "2026-12-01T18:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -712,11 +712,11 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-30T18:39:51+01:00",
-      "notificationRevision": 1,
+      "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-01T16:30:12+01:00",
-      "summary": "Dec2 What If long-form not booked before Dec1 18:00 deadline at 16:30 check. No approved final or reserve. Fresh source work found CC BY Suez transit and two free factory baseline candidates, but actual video fetch failed DNS; no cinematic stop/reaction footage approval. Narration/cost quote/full QA/direct queue verification missing.",
+      "lastCheckedAt": "2026-12-01T18:35:00+01:00",
+      "summary": "Dec2 booking deadline passed; no narrated export or approved What If reserve. No binding quote or narration-only/import endpoint established; actual matched cinematic action and full AV-QA missing; direct global publication queue not exposed.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
@@ -736,9 +736,25 @@
           "dec6": "No booking or approved export; export due Dec4 18:00",
           "dec7": "No booking or approved export; export due Dec5 18:00",
           "dec9": "No booking or approved export; export due Dec7 18:00"
+        },
+        "postflightEvidence": {
+          "study": {
+            "filename": "suez-route-motion-study-2026-12-01.mp4",
+            "sha256": "28641463ecc5b6e4c9e5034ed0b0c0235af6f2425750bb8d68c9a63959890aa2",
+            "duration": 12,
+            "resolution": "1920x1080",
+            "audio": "none",
+            "technicalDecode": "PASS",
+            "visualReview": "Decoded frame at 8s inspected; corrected earlier frame clipping, stationary marker at Suez and moving diversion marker south of Africa. Simplified non-navigational map, not cinematic main footage or final QA.",
+            "storage": "Local run artifact only",
+            "generationCredits": 0
+          },
+          "metricoolFutureRows": 0,
+          "aiTuberCredits": 55,
+          "correctChannelConnected": true
         }
       },
-      "action": "Retain original silent study for reconstruction reference; retrieve and visually inspect licensed clips, match same running-to-stopped scene, secure exact voice and binding quote, finish narrated MP4 and full AV QA; no speculative paid generation or unchecked publication.",
+      "action": "Use original route study as an illustrative secondary beat only; source primary moving action, exact narration and binding cost, full AV-QA and direct duplicate clearance before publishing.",
       "latestProgressAt": "2026-12-01T08:32:51+01:00"
     }
   ]
