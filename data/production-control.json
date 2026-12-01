@@ -11664,5 +11664,42 @@
       "bookingChanges": 0,
       "publications": 0
     }
+  },
+  "userRecovery20261201": {
+    "checkedAtOslo": "2026-12-01 after 18:36",
+    "lookaheadThrough": "2026-12-09",
+    "bizarre": {
+      "verifiedBookings": [
+        444027305,
+        445210364,
+        445256438
+      ],
+      "time": "18:00 Europe/Oslo",
+      "providers": "YouTube and TikTok PENDING autoPublish true",
+      "reserve": {
+        "count": 1,
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "status": "completed; prior QA retained, no new subjective QA"
+      }
+    },
+    "whatIf": {
+      "credits": 55,
+      "connectedChannel": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "metricoolScheduledRows": 0,
+      "reserveCount": 0,
+      "sourceRecovery": "Independent recovery after 18:36 Oslo: official NOAA/NESDIS April 2 2021 historical satellite-video source confirms more than 400 vessels backed up on both sides. Source https://www.nesdis.noaa.gov/news/earth-orbit-cargo-ship-backup-seen-space ; Commons public-domain metadata https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm ; direct source https://www.nesdis.noaa.gov/s3/2021-07/This_Week_In_Weather_Suez_4K_final.mp4 . Attempted download returned DNS failure; no media inspected or imported, candidate only. Use exclusively in historical 71–86s sequence after inspection, retain date/NOAA attribution; actual satellite observations not a prediction, not evidence of a hypothetical 30-day shutdown. Do not use as cinematic grounding or factory-stop scene. Additional public-domain US Navy Suez transit footage is military, not equivalent to matching civilian container-ship shots; rejected as primary narrative substitute. Fresh catalog and schedule show no aviation/Suez project or Metricool booking, channel connected; 55 credits. No binding cost, no full final or reserve. Previous browser evidence dated Nov26 showed Dec3 refill, not freshly confirmed by subscription API; do not assume refill until actual balance increases. Preserve existing bookings; at next run recheck actual balance, price and source access before generation. No new generation or publication.",
+      "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
+      "status": "NO_FINAL_NO_BOOKING"
+    },
+    "compliance": {
+      "newGeneration": 0,
+      "newPurchases": 0,
+      "bookingChanges": 0,
+      "publications": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "ads": 0
+    }
   }
 }
