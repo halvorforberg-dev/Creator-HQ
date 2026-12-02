@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-02T18:38:25+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7594,11 +7594,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-12-02T16:34:00+01:00",
+      "lastVerifiedAtOslo": "2026-12-02T18:38:25+01:00",
       "evidence": "Exact media analysis freshly completed; no matching allocation in queue; prior documented QA retained, no new subjective QA",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-02T16:34:00+01:00",
-      "whatIfEvidence": "Metricool Nov29-Dec10 only published blackout; fresh AI Tuber list latest project Nov27; no matching Suez/aviation/lightning. Complete global direct queue not exposed; channel connected not proof of full posting permission. No approved reserve; 55 credits.",
+      "whatIfLastVerifiedAtOslo": "2026-12-02T18:38:25+01:00",
+      "whatIfEvidence": "Fresh Metricool Nov29–Dec10 only prior blackout PUBLISHED; 54 AI Tuber projects, no Suez, aviation or lightning match, correct channel connected; global direct publications list not exposed. No QA reserve. Two partial source assets only.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -11903,6 +11903,134 @@
       "littleWild": 0,
       "bookingChanges": 0,
       "newPublications": 0
+    }
+  },
+  "publicationPostflight20261202": {
+    "checkedAtOslo": "2026-12-02T18:38:25+01:00",
+    "lookaheadThrough": "2026-12-10T23:59:59+01:00",
+    "bizarre": {
+      "today": {
+        "id": 444027305,
+        "uuid": "-6247129281501248812",
+        "title": "The Ancient Blessing Hidden Inside Two Silver Scrolls",
+        "scheduledFor": "2026-12-02T18:00:00+01:00",
+        "status": "PUBLISHED_PROVIDER_CONFIRMED",
+        "youtube": {
+          "status": "PUBLISHED",
+          "id": "Qrwa4CYxcco",
+          "url": "https://www.youtube.com/watch?v=Qrwa4CYxcco"
+        },
+        "tiktok": {
+          "status": "PUBLISHED",
+          "id": "7714755451308543254",
+          "url": "https://www.tiktok.com/@bizzare.past/video/7714755451308543254"
+        },
+        "evidence": "Fresh Metricool exact ID, UUID and matching booked media; both PUBLISHED and publicUrl returned; actual publication timestamp not provided; no independent playback claimed."
+      },
+      "tomorrow": "No planned release or matching scheduled row",
+      "future": [
+        {
+          "date": "2026-12-04",
+          "id": 445210364,
+          "status": "Both PENDING autoPublish true"
+        },
+        {
+          "date": "2026-12-06",
+          "id": 445256438,
+          "status": "Both PENDING autoPublish true"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "Jerusalem exported, prior voice perceptual A/B pending, unbooked"
+        },
+        {
+          "date": "2026-12-09",
+          "status": "No booking"
+        }
+      ],
+      "reserve": {
+        "count": 1,
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "evidence": "Fresh exact analysis completed; no matching queue allocation; earlier QA remains, no new subjective QA."
+      }
+    },
+    "whatIf": {
+      "today": {
+        "title": "What If the Suez Canal Closed for 30 Days?",
+        "status": "MISSED_NO_VERIFIED_PUBLICATION",
+        "evidence": "Fresh Metricool Nov29–Dec10 only prior blackout PUBLISHED; 54 AI Tuber projects, no Suez, aviation or lightning match, correct channel connected; global direct publications list not exposed."
+      },
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "credits": 55,
+      "reserveCount": 0,
+      "latestPublished": {
+        "id": "S7HxDG14zVA",
+        "url": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+        "status": "PUBLISHED"
+      },
+      "tomorrow": "No planned release or matching Metricool row; direct queue not exposed",
+      "future": [
+        {
+          "date": "2026-12-04",
+          "status": "Export deadline Dec2 18:00 missed; lightning script only, core A+B+C indicative 89 credits before narration/other costs; booking deadline Dec3 18:00"
+        },
+        {
+          "date": "2026-12-06",
+          "status": "No approved export or booking; export due Dec4"
+        },
+        {
+          "date": "2026-12-07",
+          "status": "No approved export or booking; export due Dec5"
+        },
+        {
+          "date": "2026-12-09",
+          "status": "No approved export or booking; export due Dec7"
+        }
+      ],
+      "correction": {
+        "status": "TWO_SOURCE_ASSETS_DOWNLOADED_INSPECTED_TRANSCODED_PERSISTED_NOT_FINAL",
+        "creditsSpent": 0,
+        "assets": [
+          {
+            "role": "factory running baseline only",
+            "source": "https://www.pexels.com/video/efficient-assembly-line-in-modern-factory-32386620/",
+            "sourceAuthor": "Usman AbdulrasheedGambo",
+            "originalSha256": "7ff131ea283c10c4ddb51d387c4bc7eddf85476db063f23a92b565560233d975",
+            "mediaId": "c0f3e61f-bcc5-405b-ba2c-6aaa4ac4fb89",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/c0f3e61f-bcc5-405b-ba2c-6aaa4ac4fb89.mp4",
+            "sha256": "e4c5629aadf17cbe4f56ae9917fc058161f766917c5cb1b11c7d25e426b0f91b",
+            "duration": 8.2,
+            "resolution": "1920x1080",
+            "visualEvidence": "Actual decoded 2s and 6s frames inspected: same running assembly line, boxes change position. Baseline only, no factory stop or worker reaction demonstrated. Do not fake stop by freezing footage."
+          },
+          {
+            "role": "historical queue insert, optional 71–86s beat",
+            "source": "https://www.nesdis.noaa.gov/news/earth-orbit-cargo-ship-backup-seen-space",
+            "licenseEvidence": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm",
+            "originalSha256": "62dd22ef3d4e9e7a41a95a07817c7036f139747f0dd22c90916ba257943c5202",
+            "mediaId": "3550aef7-88ee-4f1e-9d68-fbc9eb940ee7",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/3550aef7-88ee-4f1e-9d68-fbc9eb940ee7.mp4",
+            "sha256": "0d50d861ef132e8d218a9e7d5ea13e464f752a8997d0bc7b07343b4e2b734afc",
+            "duration": 10,
+            "resolution": "1920x1080",
+            "visualEvidence": "Decoded original at 20,24,28,32,42,48,52,58s; 20–30s chosen, visible satellite comparison and original text about over 400 ships backed up; logos retained, original audio removed, date/attribution required. Not actual moving cinematic blockage or hypothetical forecast."
+          }
+        ],
+        "technical": "Both original downloads succeeded in hosted media sandbox; both 1080p transcodes full decode with no reported errors, SHA recorded, HTTP 200 upload and media_confirm uploaded. Sampled original frames inspected; edited excerpt not perceptually audited with narration. Source media only; neither qualifies as a final or reserve.",
+        "remaining": "Matched cinematic canal closure, same factory stoppage and consequence/callback, exact Brian narration and binding full cost, final full perceptual AV-QA, complete direct duplicate clearance. 55 credits, no confirmed refill."
+      }
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingChanges": 0,
+      "newPublications": 0,
+      "privateSourceUploads": 2
     }
   }
 }
