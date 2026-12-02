@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T18:38:25+01:00",
+  "updatedAt": "2026-12-02T22:30:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -12031,6 +12031,27 @@
       "bookingChanges": 0,
       "newPublications": 0,
       "privateSourceUploads": 2
+    }
+  },
+  "jarvisGrowthMandate20261202": {
+    "date": "2026-12-02",
+    "userMandate": "Primary goal is profitable YouTube growth. Daily analyze popular relevant videos, compare to our own data and update HQ when an actionable insight is found.",
+    "source": "data/competitor-watch.json.jarvisGrowthMandate20261202",
+    "mandatoryBeforeProduction": "Read latest competitor-watch.json, score original concept by audience demand, honest visual hook/payoff, expected production cost and fit to organic subscriber growth/long-form watch hours. Use dated evidence; do not treat competitor popularity or title-only observations as causality. Test one change per release and measure 24h/7d/28d within comparable own format and age. All current QA, queue, 18:00, budgets, active channels and approved production tools remain unchanged.",
+    "daily": "JARVIS daily supervisor researches at noon and verifies/report at 19:00 Europe/Oslo. Existing weekly deep dive and channel agents remain; use source-linked free research and update competitor-watch only for material new insights. Never duplicate production or posts.",
+    "monetization": {
+      "primaryGoal": "Full ad revenue eligibility: 1,000 subs plus 4,000 qualified public watch hours in 12 months OR 10 million qualified Shorts views in 90 days (per official YouTube Help checked Dec2; verify in Studio, review still required).",
+      "sources": [
+        "https://support.google.com/youtube/answer/72851",
+        "https://support.google.com/youtube/answer/1311392"
+      ],
+      "editorial": "Prioritize Shorts for discovery and original ordinary 16:9 long form for qualified watch time; exclude Shorts feed watch time from 4000h. Track per-channel separately, no sums across channels. Keep every film original, substantive, fact-checked and distinct; avoid templated mass-produced videos, reused third-party footage/scripts, fake engagement or paid promotion. No guarantee of revenue.",
+      "cost": "Track credits per release and credits per 1000 organic engaged views where available. Reduce unit costs by storyboarding, licensed assets, reuse own assets appropriately, no extra purchases."
+    },
+    "channelActions": {
+      "bizarre": "Prioritize the already proposed Cyrus Cylinder story and Roman dodecahedron when next unique slot permits; opening close shot of actual artifact (or accurately labeled reconstruction), one surprising evidence-based question; reveal precise answer, distinguish primary evidence from legend. Keep old voice and minimal captions.",
+      "whatif": "Prioritize the recovery queue; after that test a low-cost concrete scale-comparison or ordinary object with extraordinary physical consequence rather than requiring many costly disaster shots. For GPS concept emphasize everyday puzzled person and visible navigational disruption, backup systems and one clear payoff; avoid tactical details. For catastrophe preserve happy-to-bad sequence and concrete visible consequences. No new generation without quote.",
+      "measurement": "Record next 6 unique releases (3 each): source link, premise/hook mechanism, paid versus organic where available, full production credits, same-format 24h/7d/28d engaged views and subscriber conversion per 1000, long-form CTR and average watch duration, official qualified watch hours; compare to matched-age own median. Test one packaging variable; scale only when repeated improvement, not one lucky upload. Record missing as unknown."
     }
   }
 }
