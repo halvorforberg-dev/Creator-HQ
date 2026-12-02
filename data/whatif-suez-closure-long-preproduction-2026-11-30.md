@@ -43,3 +43,23 @@ Independent recovery after 18:36 Oslo: official NOAA/NESDIS April 2 2021 histori
 
 ## 2026-12-02 morning recovery — provider tariff verification
 Fresh authenticated Studio balance 55 (10,000 per cycle; no renewal date returned), catalog 54 unchanged, correct channel connected; Metricool Nov29–Dec10 only published Nov29 blackout, zero future rows. NOAA historical MP4 URL could not be opened/downloaded in current run; no new source asset cleared. GET /clip-models now confirms Kling 3 Standard 1080p minimum 3 seconds at 9 credits/sec =27 per clip. Two minimum shots alone 54, leaving 1 before remaining action, continuity, narration and assembly. Kling 2.6 Pro 5s 1080p at 7/s =35; Veo 3.1 Lite 4s at 8/s =32. These are individual shot tariffs, NOT a binding full-film quote. No narration-only or timeline import endpoint found. Suez export and booking deadlines missed, no QA-approved reserve. No speculative generation. Independent Friday lightning script/desk review advanced in data/whatif-lightning-car-short-shotlock-2026-12-02.md (not production-approved). No new spend or booking changes.
+
+## 2026-12-02 preflight recovery
+{
+  "asset": "suez-historical-queue-2026-12-02.mp4",
+  "sha256": "ecb83ff456540db28096528dca78f80e6fd8baf4d5f3b28741603822566c6cdd",
+  "durationSeconds": 7,
+  "resolution": "1920x1080",
+  "bytes": 80087,
+  "audio": "none",
+  "technicalDecode": "PASS",
+  "actualFrameReview": "Decoded at 3s: readable exact date, counts and attribution; bars compare simultaneous quantities, not a time series. Original graphic, no satellite media embedded.",
+  "source": "https://commons.wikimedia.org/wiki/File:Ships_waiting_to_transit_through_the_Suez_Canal_anchored_off_its_southern_entrance_(new_image).jpg",
+  "sourceFact": "27 Mar 2021: SCA reported 321 waiting at both entrances; Sentinel-1 comparison documented 140 at southern entrance, as reported by Copernicus. Not an extrapolation to hypothetical 30 days.",
+  "revisedNarration": "On March twenty-seventh, four days after the grounding, the canal authority reported three hundred and twenty-one ships waiting. Satellite imagery showed a hundred and forty at the southern entrance alone.",
+  "scope": "Optional historical evidence insert only, not a full film, not final AV-QA and not a substitute for required moving action.",
+  "storage": "Local artifact only; no provider upload",
+  "generationCredits": 0,
+  "sourceDownload": "NOAA Wikimedia 720p transcode attempted; DNS resolution failed. Actual preview image inspected, not full source video."
+}
+Revised historical line supplements the actual 2021 section only. Replace the vague 'Hundreds of ships waited' with the precise dated comparison; retain original distinction between six-day grounding and hypothetical 30 days. No final film or provider booking.
