@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T18:35:00+01:00",
+  "updatedAt": "2026-12-02",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -715,8 +715,8 @@
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-01T18:35:00+01:00",
-      "summary": "Dec2 booking deadline passed; no narrated export or approved What If reserve. No binding quote or narration-only/import endpoint established; actual matched cinematic action and full AV-QA missing; direct global publication queue not exposed.",
+      "lastCheckedAt": "2026-12-02T08:35:01+01:00",
+      "summary": "Dec2 long film missed export/booking deadlines; no approved reserve, no final matched motion or narration. 55 credits; provider price for two minimum 1080p clips alone 54, no total quote. Dec4 lightning short desk QA complete; core motion estimate 89+ credits, not generated.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
@@ -753,10 +753,102 @@
           "aiTuberCredits": 55,
           "correctChannelConnected": true
         },
-        "userRecoveryEvidence": "Independent recovery after 18:36 Oslo: official NOAA/NESDIS April 2 2021 historical satellite-video source confirms more than 400 vessels backed up on both sides. Source https://www.nesdis.noaa.gov/news/earth-orbit-cargo-ship-backup-seen-space ; Commons public-domain metadata https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm ; direct source https://www.nesdis.noaa.gov/s3/2021-07/This_Week_In_Weather_Suez_4K_final.mp4 . Attempted download returned DNS failure; no media inspected or imported, candidate only. Use exclusively in historical 71–86s sequence after inspection, retain date/NOAA attribution; actual satellite observations not a prediction, not evidence of a hypothetical 30-day shutdown. Do not use as cinematic grounding or factory-stop scene. Additional public-domain US Navy Suez transit footage is military, not equivalent to matching civilian container-ship shots; rejected as primary narrative substitute. Fresh catalog and schedule show no aviation/Suez project or Metricool booking, channel connected; 55 credits. No binding cost, no full final or reserve. Previous browser evidence dated Nov26 showed Dec3 refill, not freshly confirmed by subscription API; do not assume refill until actual balance increases. Preserve existing bookings; at next run recheck actual balance, price and source access before generation. No new generation or publication."
+        "userRecoveryEvidence": "Independent recovery after 18:36 Oslo: official NOAA/NESDIS April 2 2021 historical satellite-video source confirms more than 400 vessels backed up on both sides. Source https://www.nesdis.noaa.gov/news/earth-orbit-cargo-ship-backup-seen-space ; Commons public-domain metadata https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm ; direct source https://www.nesdis.noaa.gov/s3/2021-07/This_Week_In_Weather_Suez_4K_final.mp4 . Attempted download returned DNS failure; no media inspected or imported, candidate only. Use exclusively in historical 71–86s sequence after inspection, retain date/NOAA attribution; actual satellite observations not a prediction, not evidence of a hypothetical 30-day shutdown. Do not use as cinematic grounding or factory-stop scene. Additional public-domain US Navy Suez transit footage is military, not equivalent to matching civilian container-ship shots; rejected as primary narrative substitute. Fresh catalog and schedule show no aviation/Suez project or Metricool booking, channel connected; 55 credits. No binding cost, no full final or reserve. Previous browser evidence dated Nov26 showed Dec3 refill, not freshly confirmed by subscription API; do not assume refill until actual balance increases. Preserve existing bookings; at next run recheck actual balance, price and source access before generation. No new generation or publication.",
+        "dec2MorningEvidence": {
+          "checkedAtOslo": "2026-12-02T08:35:01+01:00",
+          "lookaheadThrough": "2026-12-10T23:59:59+01:00",
+          "latestPublication": {
+            "title": "What If the Entire World Lost Power for 30 Days?",
+            "date": "2026-11-29",
+            "status": "PUBLISHED",
+            "postId": 446638294,
+            "url": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+            "source": "fresh authenticated Metricool Nov29-Dec10"
+          },
+          "queue": {
+            "metricoolFutureRows": 0,
+            "aiTuberCatalogCount": 54,
+            "latestProjectCreated": "2026-11-27",
+            "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+            "youtubeChannelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+            "connected": true,
+            "directPublications": "API only supports known publication ID; global queue and fresh AutoPilot setting unverified",
+            "reserveCount": 0
+          },
+          "credits": {
+            "balance": 55,
+            "plan": "Studio active",
+            "monthlyCredits": 10000,
+            "renewalDate": "not returned; prior Dec3 indication unconfirmed",
+            "generationSpent": 0,
+            "source": "fresh authenticated GET /subscription and GET /clip-models",
+            "tariffs": "Kling 3 Standard 1080p 3s minimum x9 = 27; Kling 2.6 Pro 1080p 5s x7 =35; Veo 3.1 Lite 1080p 4s x8 =32; two 3s Kling 3 Standard shots 54 leaves 1; not a whole-film quote"
+          },
+          "recovery": {
+            "suez": {
+              "status": "NO_FINAL_NO_BOOKING",
+              "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
+              "action": "Rechecked source and priced motion: NOAA historical video open failed and container download rejected, so no source media inspected. Two essential short 1080p shots alone 54 credits, leaving 1 before other required motion, matching voice, assembly/export. No supported narration-only/timeline import or binding whole-film quote found. Prior original silent motion studies remain illustrative only. No speculative spending.",
+              "deadline": "export Nov30 18:00 and booking Dec1 18:00 both missed"
+            },
+            "lightning": {
+              "status": "SCRIPT_AND_DESK_QA_DONE_ASSETS_AND_QUOTE_OPEN",
+              "brief": "data/whatif-lightning-car-short-shotlock-2026-12-02.md",
+              "commit": "65f3cebb5f4e70874728eaa29e9518a130f7b2ef",
+              "action": "Completed exact English narration, four hook options, timed six-beat camera/action/audio plan with same car/driver, NWS fact/safety review, source inventory and motion model tariff comparison. Required core A+B+C indicative 89 credits before other costs; balance short 34. Not approved preproduction/final AV, no assets or booking."
+            }
+          },
+          "lookahead": [
+            {
+              "date": "2026-12-02",
+              "format": "16:9",
+              "exportDeadline": "2026-11-30 18:00",
+              "bookingDeadline": "2026-12-01 18:00",
+              "status": "No final Suez or booking; overdue"
+            },
+            {
+              "date": "2026-12-04",
+              "format": "Short",
+              "exportDeadline": "2026-12-02 18:00",
+              "bookingDeadline": "2026-12-03 18:00",
+              "status": "Lightning script/desk QA; no final or booking"
+            },
+            {
+              "date": "2026-12-06",
+              "format": "16:9",
+              "exportDeadline": "2026-12-04 18:00",
+              "bookingDeadline": "2026-12-05 18:00",
+              "status": "No approved export or booking"
+            },
+            {
+              "date": "2026-12-07",
+              "format": "Short",
+              "exportDeadline": "2026-12-05 18:00",
+              "bookingDeadline": "2026-12-06 18:00",
+              "status": "No approved export or booking"
+            },
+            {
+              "date": "2026-12-09",
+              "format": "16:9",
+              "exportDeadline": "2026-12-07 18:00",
+              "bookingDeadline": "2026-12-08 18:00",
+              "status": "No approved export or booking"
+            }
+          ],
+          "analytics": "No fresh comparable authenticated retention/CTR; no paid analytics or invented findings",
+          "compliance": {
+            "newGeneration": 0,
+            "purchases": 0,
+            "ads": 0,
+            "telegram": 0,
+            "littleWild": 0,
+            "bookingsChanged": 0,
+            "publications": 0
+          }
+        }
       },
-      "action": "Recheck actual credit refill rather than assuming date; inspect official NOAA historical source when accessible, source cinematic action and quote, approved voice, full AV QA and duplicate clearance before release. No speculative spending.",
-      "latestProgressAt": "2026-12-01T08:32:51+01:00"
+      "action": "Recheck actual available balance and whole-film pricing; preserve 55 credits until exact asset/voice plan can be completed, then render only priced essential shots and actual full AV QA. No duplicate release or speculative generation.",
+      "latestProgressAt": "2026-12-02T08:35:01+01:00"
     }
   ]
 }
