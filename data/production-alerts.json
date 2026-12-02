@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T16:34:00+01:00",
+  "updatedAt": "2026-12-02T18:38:25+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -712,11 +712,11 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-30T18:39:51+01:00",
-      "notificationRevision": 2,
+      "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-02T16:34:00+01:00",
-      "summary": "Dec2 preflight: no verified Suez booking or final, no approved What If reserve; 55 credits. Created and checked 7s original historical evidence insert with documented Mar27 2021 waiting ship counts; no matched cinematic action, narration, all-in quote or full QA. Dec4 lightning estimate 89+ credits before narration, no export.",
+      "lastCheckedAt": "2026-12-02T18:38:25+01:00",
+      "summary": "Dec2 postflight: planned Suez film missed; no final or verified provider publication. Two previously inaccessible sources recovered, actual frames reviewed and 1080p source clips persisted (running factory and NOAA historical queue). Remaining: matched stop/closure/callback, exact narration, total quote, AV QA and direct queue clearance. 55 credits; no reserve.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
@@ -862,10 +862,67 @@
           "storage": "Local artifact only; no provider upload",
           "generationCredits": 0,
           "sourceDownload": "NOAA Wikimedia 720p transcode attempted; DNS resolution failed. Actual preview image inspected, not full source video."
+        },
+        "postflightDec2": {
+          "control": "data/production-control.json#publicationPostflight20261202",
+          "evidence": "Fresh Metricool Nov29–Dec10 only prior blackout PUBLISHED; 54 AI Tuber projects, no Suez, aviation or lightning match, correct channel connected; global direct publications list not exposed.",
+          "correction": {
+            "status": "TWO_SOURCE_ASSETS_DOWNLOADED_INSPECTED_TRANSCODED_PERSISTED_NOT_FINAL",
+            "creditsSpent": 0,
+            "assets": [
+              {
+                "role": "factory running baseline only",
+                "source": "https://www.pexels.com/video/efficient-assembly-line-in-modern-factory-32386620/",
+                "sourceAuthor": "Usman AbdulrasheedGambo",
+                "originalSha256": "7ff131ea283c10c4ddb51d387c4bc7eddf85476db063f23a92b565560233d975",
+                "mediaId": "c0f3e61f-bcc5-405b-ba2c-6aaa4ac4fb89",
+                "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/c0f3e61f-bcc5-405b-ba2c-6aaa4ac4fb89.mp4",
+                "sha256": "e4c5629aadf17cbe4f56ae9917fc058161f766917c5cb1b11c7d25e426b0f91b",
+                "duration": 8.2,
+                "resolution": "1920x1080",
+                "visualEvidence": "Actual decoded 2s and 6s frames inspected: same running assembly line, boxes change position. Baseline only, no factory stop or worker reaction demonstrated. Do not fake stop by freezing footage."
+              },
+              {
+                "role": "historical queue insert, optional 71–86s beat",
+                "source": "https://www.nesdis.noaa.gov/news/earth-orbit-cargo-ship-backup-seen-space",
+                "licenseEvidence": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm",
+                "originalSha256": "62dd22ef3d4e9e7a41a95a07817c7036f139747f0dd22c90916ba257943c5202",
+                "mediaId": "3550aef7-88ee-4f1e-9d68-fbc9eb940ee7",
+                "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/3550aef7-88ee-4f1e-9d68-fbc9eb940ee7.mp4",
+                "sha256": "0d50d861ef132e8d218a9e7d5ea13e464f752a8997d0bc7b07343b4e2b734afc",
+                "duration": 10,
+                "resolution": "1920x1080",
+                "visualEvidence": "Decoded original at 20,24,28,32,42,48,52,58s; 20–30s chosen, visible satellite comparison and original text about over 400 ships backed up; logos retained, original audio removed, date/attribution required. Not actual moving cinematic blockage or hypothetical forecast."
+              }
+            ],
+            "technical": "Both original downloads succeeded in hosted media sandbox; both 1080p transcodes full decode with no reported errors, SHA recorded, HTTP 200 upload and media_confirm uploaded. Sampled original frames inspected; edited excerpt not perceptually audited with narration. Source media only; neither qualifies as a final or reserve.",
+            "remaining": "Matched cinematic canal closure, same factory stoppage and consequence/callback, exact Brian narration and binding full cost, final full perceptual AV-QA, complete direct duplicate clearance. 55 credits, no confirmed refill."
+          }
         }
       },
-      "action": "Retain new historical insert as optional supporting evidence, not primary action; recheck credit balance, source footage and exact voice/quote; complete and QA actual film before booking. Do not duplicate blackout or release unchecked material.",
-      "latestProgressAt": "2026-12-02T08:35:01+01:00"
+      "action": "Use verified source clips only for their specified beats; secure missing physical action, narration and full quote, then full AV-QA and duplicate clearance; no unapproved release.",
+      "latestProgressAt": "2026-12-02T18:38:25+01:00"
+    },
+    {
+      "id": "whatif-lightning-export-deadline-2026-12-04",
+      "channel": "What If in 40 Seconds",
+      "category": "production_deadline_blocker",
+      "state": "open",
+      "severity": "blocker",
+      "confirmed": true,
+      "confirmedAt": "2026-12-02T18:38:25+01:00",
+      "lastCheckedAt": "2026-12-02T18:38:25+01:00",
+      "notificationRevision": 1,
+      "ownerActionRequired": false,
+      "notificationPolicy": "NO TELEGRAM",
+      "summary": "Dec4 Short 48h export deadline passed; script and desk review only, no export or verified booking; 89 indicative credits for three core clips before narration vs 55 available.",
+      "source": {
+        "type": "authenticated_provider_queue_catalog_and_cost_tariffs",
+        "control": "data/production-control.json#publicationPostflight20261202",
+        "brief": "data/whatif-lightning-car-short-shotlock-2026-12-02.md",
+        "evidence": "Fresh Metricool Nov29–Dec10 only prior blackout PUBLISHED; 54 AI Tuber projects, no Suez, aviation or lightning match, correct channel connected; global direct publications list not exposed."
+      },
+      "action": "Recheck balance and exact cost before generation, secure matched footage and exact voice; booking deadline Dec3 18:00; no speculative spending."
     }
   ]
 }
