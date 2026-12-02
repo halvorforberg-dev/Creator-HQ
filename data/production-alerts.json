@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-02T16:34:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -715,14 +715,14 @@
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-02T08:35:01+01:00",
-      "summary": "Dec2 long film missed export/booking deadlines; no approved reserve, no final matched motion or narration. 55 credits; provider price for two minimum 1080p clips alone 54, no total quote. Dec4 lightning short desk QA complete; core motion estimate 89+ credits, not generated.",
+      "lastCheckedAt": "2026-12-02T16:34:00+01:00",
+      "summary": "Dec2 preflight: no verified Suez booking or final, no approved What If reserve; 55 credits. Created and checked 7s original historical evidence insert with documented Mar27 2021 waiting ship counts; no matched cinematic action, narration, all-in quote or full QA. Dec4 lightning estimate 89+ credits before narration, no export.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
         "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
         "evidence": "Fresh Metricool zero future rows, AI Tuber no new project since Nov27, current balance 55, no approved reserve; script contains source requirements but no final export.",
-        "latestEvidence": "Dec1 original 20s silent 1920x1080 motion study: actual sampled frames show sideways ship stops passage then factory parts deplete and press/conveyor stop. Full technical decode PASS; no audio or cinematic final; SHA dd27be5a83a990c13c2113757cae5fba11b011b2a7aaef98d179ca29a4a34d9a. Fresh balance 55, no future Metricool rows, AI Tuber catalog unchanged.",
+        "latestEvidence": "Metricool Nov29-Dec10 only published blackout; fresh AI Tuber list latest project Nov27; no matching Suez/aviation/lightning. Complete global direct queue not exposed; channel connected not proof of full posting permission.",
         "afternoonEvidence": {
           "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
           "connected": true,
@@ -845,9 +845,26 @@
             "bookingsChanged": 0,
             "publications": 0
           }
+        },
+        "correction": {
+          "asset": "suez-historical-queue-2026-12-02.mp4",
+          "sha256": "ecb83ff456540db28096528dca78f80e6fd8baf4d5f3b28741603822566c6cdd",
+          "durationSeconds": 7,
+          "resolution": "1920x1080",
+          "bytes": 80087,
+          "audio": "none",
+          "technicalDecode": "PASS",
+          "actualFrameReview": "Decoded at 3s: readable exact date, counts and attribution; bars compare simultaneous quantities, not a time series. Original graphic, no satellite media embedded.",
+          "source": "https://commons.wikimedia.org/wiki/File:Ships_waiting_to_transit_through_the_Suez_Canal_anchored_off_its_southern_entrance_(new_image).jpg",
+          "sourceFact": "27 Mar 2021: SCA reported 321 waiting at both entrances; Sentinel-1 comparison documented 140 at southern entrance, as reported by Copernicus. Not an extrapolation to hypothetical 30 days.",
+          "revisedNarration": "On March twenty-seventh, four days after the grounding, the canal authority reported three hundred and twenty-one ships waiting. Satellite imagery showed a hundred and forty at the southern entrance alone.",
+          "scope": "Optional historical evidence insert only, not a full film, not final AV-QA and not a substitute for required moving action.",
+          "storage": "Local artifact only; no provider upload",
+          "generationCredits": 0,
+          "sourceDownload": "NOAA Wikimedia 720p transcode attempted; DNS resolution failed. Actual preview image inspected, not full source video."
         }
       },
-      "action": "Recheck actual available balance and whole-film pricing; preserve 55 credits until exact asset/voice plan can be completed, then render only priced essential shots and actual full AV QA. No duplicate release or speculative generation.",
+      "action": "Retain new historical insert as optional supporting evidence, not primary action; recheck credit balance, source footage and exact voice/quote; complete and QA actual film before booking. Do not duplicate blackout or release unchecked material.",
       "latestProgressAt": "2026-12-02T08:35:01+01:00"
     }
   ]
