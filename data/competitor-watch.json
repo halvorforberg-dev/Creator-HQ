@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02T22:30:00+01:00",
   "updatedTimezone": "Europe/Oslo",
   "mission": "Ongoing original, copyright-respecting competitive research for ACTIVE Bizarre Past and What If in 40 Seconds only. Little Wild paused indefinitely since Nov17; historical records retained but no new research. Organic views, retention and qualifying watch time.",
   "cadence": "Weekly two-active-channel research plus active channel agent micro-research; no Telegram.",
@@ -3835,5 +3835,93 @@
       "status": "RESEARCH_ONLY; check backlog, no replacement of Dec2/4/6 confirmed bookings"
     },
     "measurement": "Use equal-format and age-specific 24h/7d/28d data if available; record engaged views, viewed-vs-swiped, first 30s, CTR, subscriber conversion and qualified watch time. Current data channel-period only. Test single first-frame variable; record actual production cost and repeat/improve/stop."
+  },
+  "jarvisGrowthMandate20261202": {
+    "date": "2026-12-02",
+    "ownerMandate": "Halvor: earn money on YouTube; analyze popular relevant videos and apply transferable findings in Creator HQ continuously.",
+    "evidence": "Public vidIQ tracker listings retrieved Dec 2; previous Dec1 authenticated Metricool comparison. No competitive playback, thumbnail inspection, same-age baseline or verified retention; counts vary by provider snapshot, not proof of why videos succeed.",
+    "examples": [
+      {
+        "channel": "xkcd's What If?",
+        "title": "What if you dropped a bowling ball in the Mariana Trench?",
+        "published": "2026-12-01",
+        "views": 236828,
+        "source": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/",
+        "observation": "Familiar object against an extraordinary scale; title-only. Can inspire cheaper well-defined visual experiments without copying."
+      },
+      {
+        "channel": "xkcd's What If?",
+        "title": "How many bananas would you need to power a house?",
+        "published": "2026-11-24",
+        "views": 612447,
+        "source": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/",
+        "observation": "Numerical answer and familiar object can work without cinematic catastrophe."
+      },
+      {
+        "channel": "What If",
+        "title": "What If Earth Collided With Mars?",
+        "published": "2026-11-28",
+        "views": 228659,
+        "source": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/",
+        "observation": "Recognizable contrasting objects make extreme premise instantly clear; not a directive to replicate."
+      },
+      {
+        "channel": "What If",
+        "title": "What If We Swapped Our Moon With Other Moons in the Solar System?",
+        "published": "2026-11-21",
+        "views": 318123,
+        "source": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/",
+        "observation": "Single visual comparison mechanism, obvious question, candidate for cost-efficient science storytelling."
+      },
+      {
+        "channel": "Uncharted Mysteries",
+        "title": "The GREATEST Archaeological Discoveries of 2026",
+        "published": "2026-11-25",
+        "views": 126410,
+        "snapshot": "2026-11-27",
+        "reportedOutlierScore": 3.11,
+        "source": "https://vidiq.com/youtube-stats/channel/@theunchartedmysteries/videos/3LEQpHRC3xI/",
+        "observation": "Timely evidence-first discoveries; tracker-relative score not matched-age independent baseline. Avoid copying compilation."
+      },
+      {
+        "channel": "Absolute History",
+        "title": "Even More Crazy Facts About British Kings & Queens!",
+        "published": "2026-10-08",
+        "views": 1633413,
+        "source": "https://vidiq.com/youtube-stats/channel/@absolutehistory/videos/",
+        "observation": "65-second history curiosity format achieved large lifetime count; age and channel size limit comparison."
+      }
+    ],
+    "ownEvidence": {
+      "asOf": "2026-12-01",
+      "source": "Existing lastResearch authenticated Metricool snapshot",
+      "bizarre": {
+        "subscribers": 48,
+        "arkViews": 2597,
+        "pilateViews": 1999
+      },
+      "whatif": {
+        "subscribers": 50,
+        "blackHoleViews": 1230,
+        "blackoutViews": 7,
+        "blackoutAverageViewSeconds": 8
+      },
+      "limitations": "Not age-matched or clean organic-only; blackout small sample; use as hypothesis not causal finding."
+    },
+    "actions": {
+      "bizarre": "Prioritize the already proposed Cyrus Cylinder story and Roman dodecahedron when next unique slot permits; opening close shot of actual artifact (or accurately labeled reconstruction), one surprising evidence-based question; reveal precise answer, distinguish primary evidence from legend. Keep old voice and minimal captions.",
+      "whatif": "Prioritize the recovery queue; after that test a low-cost concrete scale-comparison or ordinary object with extraordinary physical consequence rather than requiring many costly disaster shots. For GPS concept emphasize everyday puzzled person and visible navigational disruption, backup systems and one clear payoff; avoid tactical details. For catastrophe preserve happy-to-bad sequence and concrete visible consequences. No new generation without quote.",
+      "measurement": "Record next 6 unique releases (3 each): source link, premise/hook mechanism, paid versus organic where available, full production credits, same-format 24h/7d/28d engaged views and subscriber conversion per 1000, long-form CTR and average watch duration, official qualified watch hours; compare to matched-age own median. Test one packaging variable; scale only when repeated improvement, not one lucky upload. Record missing as unknown."
+    },
+    "monetization": {
+      "primaryGoal": "Full ad revenue eligibility: 1,000 subs plus 4,000 qualified public watch hours in 12 months OR 10 million qualified Shorts views in 90 days (per official YouTube Help checked Dec2; verify in Studio, review still required).",
+      "sources": [
+        "https://support.google.com/youtube/answer/72851",
+        "https://support.google.com/youtube/answer/1311392"
+      ],
+      "editorial": "Prioritize Shorts for discovery and original ordinary 16:9 long form for qualified watch time; exclude Shorts feed watch time from 4000h. Track per-channel separately, no sums across channels. Keep every film original, substantive, fact-checked and distinct; avoid templated mass-produced videos, reused third-party footage/scripts, fake engagement or paid promotion. No guarantee of revenue.",
+      "cost": "Track credits per release and credits per 1000 organic engaged views where available. Reduce unit costs by storyboarding, licensed assets, reuse own assets appropriately, no extra purchases."
+    },
+    "state": "Research and strategy only, no generation, bookings, edits to already published videos, purchases, or ads."
   }
 }
