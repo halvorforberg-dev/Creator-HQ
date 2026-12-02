@@ -63,3 +63,37 @@ Fresh authenticated Studio balance 55 (10,000 per cycle; no renewal date returne
   "sourceDownload": "NOAA Wikimedia 720p transcode attempted; DNS resolution failed. Actual preview image inspected, not full source video."
 }
 Revised historical line supplements the actual 2021 section only. Replace the vague 'Hundreds of ships waited' with the precise dated comparison; retain original distinction between six-day grounding and hypothetical 30 days. No final film or provider booking.
+
+## Dec 2 evening — actual source recovery
+{
+  "status": "TWO_SOURCE_ASSETS_DOWNLOADED_INSPECTED_TRANSCODED_PERSISTED_NOT_FINAL",
+  "creditsSpent": 0,
+  "assets": [
+    {
+      "role": "factory running baseline only",
+      "source": "https://www.pexels.com/video/efficient-assembly-line-in-modern-factory-32386620/",
+      "sourceAuthor": "Usman AbdulrasheedGambo",
+      "originalSha256": "7ff131ea283c10c4ddb51d387c4bc7eddf85476db063f23a92b565560233d975",
+      "mediaId": "c0f3e61f-bcc5-405b-ba2c-6aaa4ac4fb89",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/c0f3e61f-bcc5-405b-ba2c-6aaa4ac4fb89.mp4",
+      "sha256": "e4c5629aadf17cbe4f56ae9917fc058161f766917c5cb1b11c7d25e426b0f91b",
+      "duration": 8.2,
+      "resolution": "1920x1080",
+      "visualEvidence": "Actual decoded 2s and 6s frames inspected: same running assembly line, boxes change position. Baseline only, no factory stop or worker reaction demonstrated. Do not fake stop by freezing footage."
+    },
+    {
+      "role": "historical queue insert, optional 71–86s beat",
+      "source": "https://www.nesdis.noaa.gov/news/earth-orbit-cargo-ship-backup-seen-space",
+      "licenseEvidence": "https://commons.wikimedia.org/wiki/File:Earth_from_Orbit-_Cargo_Ship_Backup_Seen_from_Space_(NESDIS_2021-04-02).webm",
+      "originalSha256": "62dd22ef3d4e9e7a41a95a07817c7036f139747f0dd22c90916ba257943c5202",
+      "mediaId": "3550aef7-88ee-4f1e-9d68-fbc9eb940ee7",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/3550aef7-88ee-4f1e-9d68-fbc9eb940ee7.mp4",
+      "sha256": "0d50d861ef132e8d218a9e7d5ea13e464f752a8997d0bc7b07343b4e2b734afc",
+      "duration": 10,
+      "resolution": "1920x1080",
+      "visualEvidence": "Decoded original at 20,24,28,32,42,48,52,58s; 20–30s chosen, visible satellite comparison and original text about over 400 ships backed up; logos retained, original audio removed, date/attribution required. Not actual moving cinematic blockage or hypothetical forecast."
+    }
+  ],
+  "technical": "Both original downloads succeeded in hosted media sandbox; both 1080p transcodes full decode with no reported errors, SHA recorded, HTTP 200 upload and media_confirm uploaded. Sampled original frames inspected; edited excerpt not perceptually audited with narration. Source media only; neither qualifies as a final or reserve.",
+  "remaining": "Matched cinematic canal closure, same factory stoppage and consequence/callback, exact Brian narration and binding full cost, final full perceptual AV-QA, complete direct duplicate clearance. 55 credits, no confirmed refill."
+}
