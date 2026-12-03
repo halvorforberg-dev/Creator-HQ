@@ -12539,7 +12539,7 @@
     "compliance": "No new charges or credit spend in evening check."
   },
   "jarvisLightningProduction20261203": {
-    "status": "EXPORT_PENDING",
+    "status": "FINAL_SCENE_REPAIR_PROCESSING",
     "userApprovedLimit": 500,
     "startingBalance": 5055,
     "chargedAtSubmit": 273,
@@ -12554,6 +12554,16 @@
     "balanceAfterGeneration": 4729,
     "remainingAuthorizedCredits": 174,
     "exportId": "e19e1495-7c19-493e-99e4-7f5b6ebfc50f",
-    "exportResolution": "1080p"
+    "exportResolution": "1080p",
+    "firstExportSha256": "e73ea12b5f4fb060f4bbbade45d998aa6e9d773c3f6471c27a854a4b14de9380",
+    "firstQA": "31s 1080x1920 h264/aac full decode; 2fps storyboard reviewed actual footage. Dramatic opening roof bolt at 1.5s, actual dash blackout, exterior electrical visualization, consistent vehicle/driver overall, small captions. First frame of ending shows outdoors driver with distant lightning, violates safe post-storm depiction; regenerate final shot only. Audio technical -3.27 peak, -20 RMS; perceptual audio unavailable. Do not publish original export.",
+    "editorProject": "ee3f4c9c-9f03-43ae-b7e8-74fe7e81983b",
+    "repair": {
+      "target": "last scene only",
+      "quotedDebit": 56,
+      "status": "making new clip",
+      "prompt": "Entirely AFTER thunderstorm, 30 minutes after last thunder, no lightning throughout, clear sun, same damaged silver hatchback and driver, reveal scorch marks and unharmed driver."
+    },
+    "remainingAfterQuotedRepair": 118
   }
 }
