@@ -12539,7 +12539,7 @@
     "compliance": "No new charges or credit spend in evening check."
   },
   "jarvisLightningProduction20261203": {
-    "status": "PROCESSING",
+    "status": "EXPORT_PENDING",
     "userApprovedLimit": 500,
     "startingBalance": 5055,
     "chargedAtSubmit": 273,
@@ -12548,6 +12548,12 @@
     "title": "What If Lightning Hit Your Car?",
     "format": "9:16 full-motion AI video, Good tier, Cinematic, Brian voice, bottom captions",
     "plannedDate": "2026-12-04T18:00:00+01:00",
-    "note": "Root JARVIS owns this job; no duplicate generation. Must inspect final full audio/video; check direct queue and book only after QA. No additional purchases. 227 remaining maximum credit budget, actual final debit to verify."
+    "note": "Root JARVIS owns this job; no duplicate generation. Must inspect final full audio/video; check direct queue and book only after QA. No additional purchases. 227 remaining maximum credit budget, actual final debit to verify.",
+    "durationSeconds": 31,
+    "actualDebit": 326,
+    "balanceAfterGeneration": 4729,
+    "remainingAuthorizedCredits": 174,
+    "exportId": "e19e1495-7c19-493e-99e4-7f5b6ebfc50f",
+    "exportResolution": "1080p"
   }
 }
