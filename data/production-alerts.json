@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-03T18:38:27+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -935,11 +935,11 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-02T18:38:25+01:00",
-      "lastCheckedAt": "2026-12-03T16:30:50+01:00",
-      "notificationRevision": 1,
+      "lastCheckedAt": "2026-12-03T18:38:27+01:00",
+      "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec3 afternoon: Dec4 export deadline missed, booking deadline today 18:00 at risk. Narrower two-shot alternative removes optional tire damage and preserves strike/dashboard consequence, indicative 54 credits before other costs; live 55, no refill. No final, approved reserve or booking; no speculative spend.",
+      "summary": "Dec3 18:38: Dec4 booking deadline missed; no final or provider booking. AI Tuber Pro active 5055 credits, +5000 confirmed. Dashboard editor docs confirm individual clip/voice generation and upload/edit with displayed cost, but accessible API lacks binding quote/timeline/voice-only route. Restored full 1080p plan with indicative 500-credit cap, no speculative spend. Remaining: binding quote, actual matched motion and narration, full AV QA, direct duplicate clearance.",
       "source": {
         "type": "authenticated_provider_queue_catalog_and_cost_tariffs",
         "control": "data/production-control.json#publicationPostflight20261202",
@@ -985,9 +985,12 @@
           "brief": "data/whatif-lightning-car-short-shotlock-2026-12-02.md",
           "correction": "two-shot paper edit; source screening rejected mismatched/risky footage; no new actual source media",
           "remaining": "binding quote, matched motion, exact narration, full AV and direct queue clearance"
-        }
+        },
+        "latestControl": "data/production-control.json#publicationPostflight20261203",
+        "latestEvidence": "Fresh authenticated subscription Pro 5055, full 54 project catalog, one old standalone blackout clip, no upcoming Metricool row; provider docs confirm dashboard editor capabilities not exposed in connector.",
+        "editorDocs": "https://help.aituber.app/en/article/how-the-video-editor-works-z5ejp9/"
       },
-      "action": "Recheck balance and total quote, produce only complete matched motion/narration, verify AV and duplicate guard; preserve schedule and no new purchases.",
+      "action": "Use exact on-screen estimate and documented editor route if available; staged shot QA before additional generation. Retain next long-form work independently; no weaker stock, no duplicates or purchases.",
       "latestProgressAt": "2026-12-03"
     }
   ]
