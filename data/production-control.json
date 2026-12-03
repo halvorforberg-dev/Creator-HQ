@@ -12169,5 +12169,115 @@
       "bookingsChanged": 0,
       "newPublications": 0
     }
+  },
+  "bizarrePastSundayProduction20261203": {
+    "status": "BOOKED_PROVIDER_VERIFIED",
+    "scope": "Bizarre Past Sunday film only; kept separate from Monday/Wednesday/Friday production",
+    "runAt": "2026-12-03T09:05:00+01:00",
+    "lookahead": {
+      "from": "2026-12-03",
+      "through": "2026-12-14",
+      "days": 12,
+      "provider": "Metricool brand 7296504",
+      "earliestUnfinishedSundayBeforeRun": "2026-12-13T18:00:00+01:00"
+    },
+    "protectedExistingBooking": {
+      "publicationDate": "2026-12-06T18:00:00+01:00",
+      "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+      "metricoolPostId": 445256438,
+      "metricoolUuid": "3396284480668780621",
+      "providers": [
+        {
+          "network": "youtube",
+          "status": "PENDING"
+        },
+        {
+          "network": "tiktok",
+          "status": "PENDING"
+        }
+      ],
+      "action": "Preserved unchanged"
+    },
+    "bookedFilm": {
+      "title": "Vikings Were in America 471 Years Before Columbus — The Proof in the Wood",
+      "format": "16:9 ordinary public video",
+      "durationSeconds": 177.625,
+      "resolution": "1920x1080",
+      "finalMediaId": "15870f3f-ee3f-4889-bb40-590844214cc7",
+      "libraryFileId": "libfile_fde3_f-8cc66ca5f588819194e5ac21d7166a88_a051186db4148191abb75d7b8656c8bb",
+      "sha256": "2b405488f8f88c81b21e75c6e895bda38426b149dde6667379d0bb45fc23b075",
+      "exportDeadline": "PASS; finished master existed more than 48 hours before publication",
+      "exactApprovedVoice": {
+        "name": "Callum",
+        "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+        "matchGate": "PASS in strict full-film audio review; warm, light, conversational delivery; no artificial pitch lowering"
+      },
+      "qa": {
+        "result": "PASS",
+        "completedOn": "2026-12-03",
+        "deepAnalysisId": "75e57008-1acd-434c-9bf9-de2648e90d82",
+        "verified": [
+          "Spoken and visible Did you know… within 0–2 seconds over dynamic axe action",
+          "Complete warm narration, clean soundtrack and balanced mix",
+          "Moving visuals match narration without freezes, morph defects or mismatched locations",
+          "Historical claims and boundaries match documented sources",
+          "Sagas are distinguished from empirical evidence",
+          "Final AD 1021 payoff is clear and complete",
+          "AI reconstructions are labeled"
+        ],
+        "viewerTakeaway": "Radiocarbon dating of tree rings pinned Norse woodcutting at L’Anse aux Meadows to AD 1021—471 years before Columbus."
+      },
+      "duplicateCheck": "PASS; Metricool 2026-12-03 through 2026-12-14 contained no matching title or Dec 13 booking before creation",
+      "providerBooking": {
+        "provider": "Metricool",
+        "brandId": "7296504",
+        "postId": 452148602,
+        "uuid": "-1836041730485042893",
+        "publicationDate": "2026-12-13T18:00:00",
+        "timezone": "Europe/Oslo",
+        "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5935279935761000884.mp4",
+        "providers": [
+          {
+            "network": "youtube",
+            "status": "PENDING",
+            "detailedStatus": "Pending"
+          },
+          {
+            "network": "tiktok",
+            "status": "PENDING",
+            "detailedStatus": "Pending"
+          }
+        ],
+        "youtubeType": "video",
+        "youtubePrivacy": "public",
+        "madeForKids": false,
+        "aiGeneratedContent": true,
+        "tiktokPrivacy": "PUBLIC_TO_EVERYONE",
+        "tiktokAigc": true,
+        "verifiedByReadback": true
+      }
+    },
+    "creditControl": {
+      "higgsfieldBalanceReadAfterQa": 30.89,
+      "subscriptionPlan": "ultra",
+      "newGenerationSpendThisBooking": 0,
+      "reusedExistingFinishedMaster": true,
+      "purchase": false
+    },
+    "reserveCheck": {
+      "reserveTitle": "Roman Concrete Could Heal Its Own Cracks",
+      "status": "EXISTING_UNPUBLISHED_QA_APPROVED_RESERVE",
+      "allocation": "Unallocated Bizarre Past Short reserve; not consumed by Sunday booking",
+      "limitation": "Reserve is a 37.407-second 9:16 Short, not a substitute for a Sunday long-form slot."
+    },
+    "noAction": [
+      "No new generation",
+      "No purchase",
+      "No advertising",
+      "No Telegram",
+      "No Little Wild",
+      "No existing booking changed"
+    ],
+    "userActionRequired": false
   }
 }
