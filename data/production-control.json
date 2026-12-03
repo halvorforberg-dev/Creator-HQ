@@ -12539,7 +12539,7 @@
     "compliance": "No new charges or credit spend in evening check."
   },
   "jarvisLightningProduction20261203": {
-    "status": "REVISED_EXPORT_PENDING",
+    "status": "QA_PASS_REVISED_EXPORT_READY_TO_BOOK",
     "userApprovedLimit": 500,
     "startingBalance": 5055,
     "chargedAtSubmit": 273,
@@ -12566,6 +12566,13 @@
     },
     "remainingAfterQuotedRepair": 118,
     "revisedExportId": "c55e829c-20d4-4c7f-bd4f-a26f01f28fb7",
-    "actualDebitTotal": 382
+    "actualDebitTotal": 382,
+    "revisedSha256": "2530aab5cf084d2dff57de54a1ce31018c98e011bf754395e04e44d047ad73b6",
+    "revisedQA": {
+      "visual": "Actual 2fps contact sheet inspected across all 31s, full decode; immediate visible roof strike around 1.5s, actual dashboard blackout, exterior electrical visualization, anxious driver and same silver hatchback; corrected clear-sky damaged-car payoff, no lightning outdoors. Bottom captions small.",
+      "audio": "Actual complete revised MP4 mix transcribed using local faster-whisper tiny.en: every sentence matches exact narration including hook and final metal/not rubber payoff; ASR from 0 to 30.6s. Integrated -17.1 LUFS, true peak -3.3 dBFS, no extended silence. Brian selected in creation form; audio perceptual listening unavailable directly, but decoded full audio transcribed and measured.",
+      "disclosure": "AI-generated hypothetical dramatization, NWS links and explicit wait 30 min after last thunder in description; AITuber form/API does not expose YouTube altered-content flag; check native YouTube post metadata after upload if possible.",
+      "queue": "AITuber all channels/all status 0 up next; only What If Autopilot paused, My Videos only. Metricool no scheduled rows; direct channel confirmed @whatifin35seconds."
+    }
   }
 }
