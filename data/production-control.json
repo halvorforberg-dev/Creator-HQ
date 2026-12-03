@@ -247,6 +247,10 @@
       "priorCompletedBatch": "Keep the three Nov19 exports; do not regenerate or delete. New thematic direction governs next new subjects.",
       "factualPolicy": "Distinctly attribute biblical narratives and traditions. No claims that archaeology proves miracles, that the Ark has been found, or that a void contains treasure.",
       "activeBatch": "data/bizarre-past-sacred-batch-2026-11-19.json"
+    },
+    "aiTuberBillingHold20261203": {
+      "status": "HOLD_NEW_PRO_CREDITS_PENDING_BILLING_REVERSAL",
+      "userDecision": "Halvor corrected accidental downgrade: keep Studio for one more month, not Pro now. Pro active 5055 credits verified. No further subscription charge or new paid generation until reversal/refund arrangement confirmed. Preserve existing videos; continue free script and asset preparation. Do not use disputed newly credited balance."
     }
   },
   "channels": {
@@ -12500,5 +12504,34 @@
       "bookingChanges": 0,
       "publications": 0
     }
+  },
+  "jarvisEveningOversight20261203": {
+    "checkedAtOslo": "2026-12-03 evening",
+    "today": "No planned release; no matching provider row",
+    "bizarre": {
+      "credits": 30.89,
+      "bookings": [
+        {
+          "date": "2026-12-04",
+          "id": 445210364,
+          "title": "This 3,000-Year-Old Toe Could Walk"
+        },
+        {
+          "date": "2026-12-06",
+          "id": 445256438,
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?"
+        }
+      ],
+      "status": "Both pending YouTube and TikTok at 18:00; Dec7 voice comparison pending; Dec9 unbooked; Dec13 duplicate held as draft"
+    },
+    "whatIf": {
+      "credits": 5055,
+      "plan": "Pro active; disputed downgrade",
+      "newGeneration": "HOLD",
+      "futureMetricoolRows": 0,
+      "latestPublished": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+      "next": "Lighting short source insert only; no final. Continue no-spend work."
+    },
+    "compliance": "No new charges or credit spend in evening check."
   }
 }
