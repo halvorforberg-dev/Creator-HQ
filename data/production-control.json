@@ -7594,11 +7594,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-12-02T18:38:25+01:00",
-      "evidence": "Exact media analysis freshly completed; no matching allocation in queue; prior documented QA retained, no new subjective QA",
+      "lastVerifiedAtOslo": "2026-12-03T16:30:50+01:00",
+      "evidence": "Fresh analysis status completed exact reserve media, no queue allocation; prior documented QA retained; no new subjective review",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-03 morning",
-      "whatIfEvidence": "Fresh Metricool Nov29–Dec11 only prior blackout published, 54 AI Tuber projects, no Suez, aviation or lightning project; original source insert not final; two old drafts wrong voice and generic ending. No independently verified QA reserve. Direct publication list not exposed.",
+      "whatIfLastVerifiedAtOslo": "2026-12-03T16:30:50+01:00",
+      "whatIfEvidence": "Fresh provider queue, AI Tuber catalog and balance 55; no new final or eligible reserve. Prior candidates fail or lack QA.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -12366,5 +12366,63 @@
     ],
     "cost": "No production spend, purchases or advertising; no generation or duplicate upload.",
     "next": "Continue separate agents on Jerusalem voice QA, fresh Dec13 concept and lightning matched motion; use existing Roman reserve only if earliest short slot cannot be filled with approved master. Compare 24h and 7d same-format analytics; no fabricated data."
+  },
+  "publicationPreflight20261203": {
+    "checkedAtOslo": "2026-12-03T16:30:50+01:00",
+    "lookaheadThrough": "2026-12-13T23:59:59+01:00",
+    "today": "No planned release; no matching scheduled post",
+    "bizarre": {
+      "credits": 30.89,
+      "bookings": [
+        {
+          "date": "2026-12-04",
+          "id": 445210364,
+          "title": "This 3,000-Year-Old Toe Could Walk",
+          "providers": "YouTube and TikTok PENDING autoPublish true"
+        },
+        {
+          "date": "2026-12-06",
+          "id": 445256438,
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+          "providers": "YouTube and TikTok PENDING autoPublish true"
+        }
+      ],
+      "reserve": {
+        "count": 1,
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "status": "Fresh analysis completed exact media; no queue allocation; previous QA retained"
+      },
+      "dec7": "Jerusalem exported, exact metadata and single-film full deep AV analysis cc316346-2e96-4215-913c-06eb7c897e28 PASS, but perceptual comparison to exact older reference still not documented; not booked. Deadline Dec6 18:00.",
+      "dec9": "No booking",
+      "dec11": "No booking",
+      "dec13": "Duplicate Viking film draft 452364124 autoPublish false verified; prior publication 443297043 both published, do not reactivate"
+    },
+    "whatIf": {
+      "credits": 55,
+      "refill": "not reflected, renewal date absent",
+      "connectedChannel": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "metricoolFutureRows": 0,
+      "latestProject": "2026-11-27",
+      "latestPublished": "https://www.youtube.com/watch?v=S7HxDG14zVA",
+      "reserveCount": 0,
+      "directQueue": "not exposed globally",
+      "dec4": "Export overdue, booking deadline Dec3 18:00; no final, no booking",
+      "dec6": "No final or booking; export deadline Dec4",
+      "dec7": "No final or booking",
+      "dec9": "No final or booking",
+      "dec11": "No final or booking",
+      "correction": "Two-shot alternative documented in lightning brief with 54 indicative credits vs 89 core clips, not binding total. Source screening no suitable matching strike footage; no paid generation. Keep Suez long-form candidate for independent recovery only if approved."
+    },
+    "compliance": {
+      "newGeneration": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingChanges": 0,
+      "publications": 0
+    }
   }
 }
