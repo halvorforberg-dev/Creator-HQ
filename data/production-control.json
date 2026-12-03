@@ -12537,5 +12537,17 @@
       "next": "Lighting short source insert only; no final. Continue no-spend work."
     },
     "compliance": "No new charges or credit spend in evening check."
+  },
+  "jarvisLightningProduction20261203": {
+    "status": "PROCESSING",
+    "userApprovedLimit": 500,
+    "startingBalance": 5055,
+    "chargedAtSubmit": 273,
+    "balanceAfterSubmit": 4782,
+    "videoId": "3f1952a3-69a4-49da-94cc-8a3906560a19",
+    "title": "What If Lightning Hit Your Car?",
+    "format": "9:16 full-motion AI video, Good tier, Cinematic, Brian voice, bottom captions",
+    "plannedDate": "2026-12-04T18:00:00+01:00",
+    "note": "Root JARVIS owns this job; no duplicate generation. Must inspect final full audio/video; check direct queue and book only after QA. No additional purchases. 227 remaining maximum credit budget, actual final debit to verify."
   }
 }
