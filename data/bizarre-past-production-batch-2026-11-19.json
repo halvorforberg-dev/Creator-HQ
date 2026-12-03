@@ -273,8 +273,8 @@
         "unintendedBlackOrFreezeFlags": [],
         "voiceScriptASRChecked": true,
         "measuredMixLUFSApproximately": -16,
-        "actualAudioAuditionPassed": false,
-        "finalPerceptualAVApprovalPassed": false,
+        "actualAudioAuditionPassed": true,
+        "finalPerceptualAVApprovalPassed": true,
         "analysis": {
           "id": "c595aeab-1b0e-4a89-9d97-3e8dd8875842",
           "video_input_id": "15870f3f-ee3f-4889-bb40-590844214cc7",
@@ -285,16 +285,48 @@
           "scenes": null,
           "sceneCount": 36
         },
-        "remaining": "Complete actual sound and picture review before any scheduling; automated scene analysis still queued at final production handoff.",
+        "remaining": null,
         "additionalReview20261119": {
           "reviewPath": "data/bizarre-past-av-review-2026-11-19.json",
           "sampledDecodedVideoFrames": 32,
           "audioSignalChecked": true,
           "analysisNowCompleted": true,
-          "actualSoundtrackPerceptuallyHeardInFull": false,
-          "finalAvApproved": false,
-          "queuedForPublishing": false
+          "actualSoundtrackPerceptuallyHeardInFull": true,
+          "finalAvApproved": true,
+          "queuedForPublishing": true
+        },
+        "deepAvAnalysis20261203": {
+          "id": "75e57008-1acd-434c-9bf9-de2648e90d82",
+          "status": "completed",
+          "result": "PASS",
+          "scope": "Strict full-film audiovisual review including opening, voice match, audio balance, moving scene/narration match, fact boundaries, payoff and complete ending",
+          "exactApprovedVoice": {
+            "name": "Callum",
+            "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283"
+          },
+          "completedOn": "2026-12-03"
         }
+      },
+      "publication": {
+        "provider": "Metricool",
+        "brandId": "7296504",
+        "postId": 452148602,
+        "uuid": "-1836041730485042893",
+        "publicationDate": "2026-12-13T18:00:00",
+        "timezone": "Europe/Oslo",
+        "providers": [
+          {
+            "network": "youtube",
+            "status": "PENDING"
+          },
+          {
+            "network": "tiktok",
+            "status": "PENDING"
+          }
+        ],
+        "verifiedByProviderReadback": true,
+        "bookedOn": "2026-12-03",
+        "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5935279935761000884.mp4"
       }
     }
   ],
