@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T22:30:00+01:00",
+  "updatedAt": "2026-12-03",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7597,8 +7597,8 @@
       "lastVerifiedAtOslo": "2026-12-02T18:38:25+01:00",
       "evidence": "Exact media analysis freshly completed; no matching allocation in queue; prior documented QA retained, no new subjective QA",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-02T18:38:25+01:00",
-      "whatIfEvidence": "Fresh Metricool Nov29–Dec10 only prior blackout PUBLISHED; 54 AI Tuber projects, no Suez, aviation or lightning match, correct channel connected; global direct publications list not exposed. No QA reserve. Two partial source assets only.",
+      "whatIfLastVerifiedAtOslo": "2026-12-03 morning",
+      "whatIfEvidence": "Fresh Metricool Nov29–Dec11 only prior blackout published, 54 AI Tuber projects, no Suez, aviation or lightning project; original source insert not final; two old drafts wrong voice and generic ending. No independently verified QA reserve. Direct publication list not exposed.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -10726,8 +10726,8 @@
       "whatIfAiTuber": {
         "credits": 55,
         "monthlyCredits": 10000,
-        "verified": "2026-12-02",
-        "source": "authenticated get_subscription"
+        "verified": "2026-12-03",
+        "source": "authenticated get_subscription; no refill reflected"
       },
       "bizarreHiggsfield": {
         "credits": 146.59,
@@ -12052,6 +12052,122 @@
       "bizarre": "Prioritize the already proposed Cyrus Cylinder story and Roman dodecahedron when next unique slot permits; opening close shot of actual artifact (or accurately labeled reconstruction), one surprising evidence-based question; reveal precise answer, distinguish primary evidence from legend. Keep old voice and minimal captions.",
       "whatif": "Prioritize the recovery queue; after that test a low-cost concrete scale-comparison or ordinary object with extraordinary physical consequence rather than requiring many costly disaster shots. For GPS concept emphasize everyday puzzled person and visible navigational disruption, backup systems and one clear payoff; avoid tactical details. For catastrophe preserve happy-to-bad sequence and concrete visible consequences. No new generation without quote.",
       "measurement": "Record next 6 unique releases (3 each): source link, premise/hook mechanism, paid versus organic where available, full production credits, same-format 24h/7d/28d engaged views and subscriber conversion per 1000, long-form CTR and average watch duration, official qualified watch hours; compare to matched-age own median. Test one packaging variable; scale only when repeated improvement, not one lucky upload. Record missing as unknown."
+    }
+  },
+  "whatIfAgentCheck20261203": {
+    "checkedAtOslo": "2026-12-03 morning",
+    "lookaheadThrough": "2026-12-11T23:59:59+01:00",
+    "latestPublication": {
+      "date": "2026-11-29",
+      "title": "What If the Entire World Lost Power for 30 Days?",
+      "provider": "Metricool",
+      "postId": 446638294,
+      "status": "PUBLISHED",
+      "url": "https://www.youtube.com/watch?v=S7HxDG14zVA"
+    },
+    "queue": {
+      "metricoolFutureRows": 0,
+      "aiTuberCatalogCount": 54,
+      "latestProjectCreated": "2026-11-27",
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "connected": true,
+      "directPublications": "Only known publication IDs supported; full queue and live AutoPilot not exposed",
+      "verifiedReserveCount": 0
+    },
+    "credits": {
+      "balance": 55,
+      "monthlyCredits": 10000,
+      "plan": "Studio active",
+      "refill": "Not reflected in live balance; renewal date absent",
+      "spent": 0,
+      "source": "authenticated subscription and clip-models"
+    },
+    "suez": {
+      "status": "MISSED_NO_FINAL",
+      "action": "Checked fresh queue and catalog; revisited actual Suez historical grounding video availability: news/Suez Canal Authority clips require rights clearance and not interchangeable with hypothetical same-scene action. Existing Dec2 persisted factory baseline and NOAA queue assets are useful but not final. No licensed matched closure/stoppage/callback footage secured. Keep prior assets and brief; no speculative spend.",
+      "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md"
+    },
+    "lightning": {
+      "status": "SOURCE_INSERT_RENDERED_NOT_FINAL",
+      "brief": "data/whatif-lightning-car-short-shotlock-2026-12-02.md",
+      "asset": {
+        "file": "whatif-lightning-metal-shell-source-2026-12-03.mp4",
+        "sha256": "14aca42e0282c6d01e1da5c1a72c6ad0014e2f2ae2bfd5a564ff9b53cfdc5c43",
+        "bytes": 816390,
+        "durationSeconds": 8,
+        "resolution": "1080x1920",
+        "fps": 24,
+        "audio": "none",
+        "technicalDecode": "PASS",
+        "sampledFrameReview": "Strike and current path inspected; moved strike heading below action to avoid masking bolt; current visualization is illustrative, slowed and hypothetical; no full perceptual AV QA",
+        "storage": "Local conversation artifact only; not imported or uploaded to AI Tuber",
+        "purpose": "Original animated explanatory cutaway supporting exterior shell mechanism and occupant-protection payoff. Not substitute for required realistic matched strike, interior shutdown or aftermath."
+      },
+      "science": "NWS https://www.weather.gov/safety/lightning-cars confirms possible electronics/tires damage and protection by enclosed metal shell; no guarantee.",
+      "voice": {
+        "id": "nPczCjzI2devNBz1zQrb",
+        "name": "Brian",
+        "catalogConfirmed": true,
+        "narrationRendered": false
+      },
+      "cost": {
+        "prior1080pCoreClips": 89,
+        "alternative720p": "Veo 3.1 Lite 4s x 5 credits =20 per clip; two core shots 40, three 60 before voice, refs and aftermath. Two-shot option would need verified matching material, exact narration/assembly quote and editorial approval; no silent downgrade.",
+        "allInQuote": "Not exposed by API",
+        "spend": 0
+      },
+      "remaining": "Matched primary strike, same driver/dashboard shutdown and possible tire damage/aftermath, exact Brian narration, full assembly and binding total quote, full AV QA and direct duplicate clearance. Free animation is not final. Booking deadline Dec3 18:00."
+    },
+    "reserveReview": {
+      "count": 0,
+      "existingDrafts": "48-hour day and Antarctic melt: retrieved source records, both voice ID CwhRBWXzGAHq8TQ4Fs17 (not approved Brian), generic CTA, not exported or QA-approved. Existing standalone clip is blackout repair, not an independent reserve. Do not export/publish weak or duplicate drafts solely to fill slot."
+    },
+    "lookahead": [
+      {
+        "date": "2026-12-04",
+        "format": "Short",
+        "exportDeadline": "2026-12-02 18:00",
+        "bookingDeadline": "2026-12-03 18:00",
+        "status": "Overdue export, lightning source insert only; no verified booking"
+      },
+      {
+        "date": "2026-12-06",
+        "format": "16:9",
+        "exportDeadline": "2026-12-04 18:00",
+        "bookingDeadline": "2026-12-05 18:00",
+        "status": "No verified final or booking"
+      },
+      {
+        "date": "2026-12-07",
+        "format": "Short",
+        "exportDeadline": "2026-12-05 18:00",
+        "bookingDeadline": "2026-12-06 18:00",
+        "status": "No verified final or booking"
+      },
+      {
+        "date": "2026-12-09",
+        "format": "16:9",
+        "exportDeadline": "2026-12-07 18:00",
+        "bookingDeadline": "2026-12-08 18:00",
+        "status": "No verified final or booking"
+      },
+      {
+        "date": "2026-12-11",
+        "format": "Short",
+        "exportDeadline": "2026-12-09 18:00",
+        "bookingDeadline": "2026-12-10 18:00",
+        "status": "No verified final or booking"
+      }
+    ],
+    "analytics": "No fresh comparable retention/CTR verified; no fabricated metrics.",
+    "compliance": {
+      "newGenerationCredits": 0,
+      "creditsPurchased": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingsChanged": 0,
+      "newPublications": 0
     }
   }
 }
