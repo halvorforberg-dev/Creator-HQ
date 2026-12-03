@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T18:38:25+01:00",
+  "updatedAt": "2026-12-03",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -715,7 +715,7 @@
       "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-02T18:38:25+01:00",
+      "lastCheckedAt": "2026-12-03",
       "summary": "Dec2 postflight: planned Suez film missed; no final or verified provider publication. Two previously inaccessible sources recovered, actual frames reviewed and 1080p source clips persisted (running factory and NOAA historical queue). Remaining: matched stop/closure/callback, exact narration, total quote, AV QA and direct queue clearance. 55 credits; no reserve.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
@@ -898,6 +898,30 @@
             "technical": "Both original downloads succeeded in hosted media sandbox; both 1080p transcodes full decode with no reported errors, SHA recorded, HTTP 200 upload and media_confirm uploaded. Sampled original frames inspected; edited excerpt not perceptually audited with narration. Source media only; neither qualifies as a final or reserve.",
             "remaining": "Matched cinematic canal closure, same factory stoppage and consequence/callback, exact Brian narration and binding full cost, final full perceptual AV-QA, complete direct duplicate clearance. 55 credits, no confirmed refill."
           }
+        },
+        "dec3MorningEvidence": {
+          "queue": {
+            "metricoolFutureRows": 0,
+            "aiTuberCatalogCount": 54,
+            "latestProjectCreated": "2026-11-27",
+            "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+            "connected": true,
+            "directPublications": "Only known publication IDs supported; full queue and live AutoPilot not exposed",
+            "verifiedReserveCount": 0
+          },
+          "credits": {
+            "balance": 55,
+            "monthlyCredits": 10000,
+            "plan": "Studio active",
+            "refill": "Not reflected in live balance; renewal date absent",
+            "spent": 0,
+            "source": "authenticated subscription and clip-models"
+          },
+          "recovery": {
+            "status": "MISSED_NO_FINAL",
+            "action": "Checked fresh queue and catalog; revisited actual Suez historical grounding video availability: news/Suez Canal Authority clips require rights clearance and not interchangeable with hypothetical same-scene action. Existing Dec2 persisted factory baseline and NOAA queue assets are useful but not final. No licensed matched closure/stoppage/callback footage secured. Keep prior assets and brief; no speculative spend.",
+            "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md"
+          }
         }
       },
       "action": "Use verified source clips only for their specified beats; secure missing physical action, narration and full quote, then full AV-QA and duplicate clearance; no unapproved release.",
@@ -911,18 +935,50 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-02T18:38:25+01:00",
-      "lastCheckedAt": "2026-12-02T18:38:25+01:00",
+      "lastCheckedAt": "2026-12-03",
       "notificationRevision": 1,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec4 Short 48h export deadline passed; script and desk review only, no export or verified booking; 89 indicative credits for three core clips before narration vs 55 available.",
+      "summary": "Dec4 export deadline remains missed; new original 8s 1080p explanatory cutaway rendered and decoded; no final/booking. Balance remains 55; exact total and primary motion, approved narration, full AV QA and direct duplicate clearance remain open.",
       "source": {
         "type": "authenticated_provider_queue_catalog_and_cost_tariffs",
         "control": "data/production-control.json#publicationPostflight20261202",
         "brief": "data/whatif-lightning-car-short-shotlock-2026-12-02.md",
-        "evidence": "Fresh Metricool Nov29–Dec10 only prior blackout PUBLISHED; 54 AI Tuber projects, no Suez, aviation or lightning match, correct channel connected; global direct publications list not exposed."
+        "evidence": "Fresh Metricool Nov29–Dec10 only prior blackout PUBLISHED; 54 AI Tuber projects, no Suez, aviation or lightning match, correct channel connected; global direct publications list not exposed.",
+        "dec3MorningEvidence": {
+          "status": "SOURCE_INSERT_RENDERED_NOT_FINAL",
+          "brief": "data/whatif-lightning-car-short-shotlock-2026-12-02.md",
+          "asset": {
+            "file": "whatif-lightning-metal-shell-source-2026-12-03.mp4",
+            "sha256": "14aca42e0282c6d01e1da5c1a72c6ad0014e2f2ae2bfd5a564ff9b53cfdc5c43",
+            "bytes": 816390,
+            "durationSeconds": 8,
+            "resolution": "1080x1920",
+            "fps": 24,
+            "audio": "none",
+            "technicalDecode": "PASS",
+            "sampledFrameReview": "Strike and current path inspected; moved strike heading below action to avoid masking bolt; current visualization is illustrative, slowed and hypothetical; no full perceptual AV QA",
+            "storage": "Local conversation artifact only; not imported or uploaded to AI Tuber",
+            "purpose": "Original animated explanatory cutaway supporting exterior shell mechanism and occupant-protection payoff. Not substitute for required realistic matched strike, interior shutdown or aftermath."
+          },
+          "science": "NWS https://www.weather.gov/safety/lightning-cars confirms possible electronics/tires damage and protection by enclosed metal shell; no guarantee.",
+          "voice": {
+            "id": "nPczCjzI2devNBz1zQrb",
+            "name": "Brian",
+            "catalogConfirmed": true,
+            "narrationRendered": false
+          },
+          "cost": {
+            "prior1080pCoreClips": 89,
+            "alternative720p": "Veo 3.1 Lite 4s x 5 credits =20 per clip; two core shots 40, three 60 before voice, refs and aftermath. Two-shot option would need verified matching material, exact narration/assembly quote and editorial approval; no silent downgrade.",
+            "allInQuote": "Not exposed by API",
+            "spend": 0
+          },
+          "remaining": "Matched primary strike, same driver/dashboard shutdown and possible tire damage/aftermath, exact Brian narration, full assembly and binding total quote, full AV QA and direct duplicate clearance. Free animation is not final. Booking deadline Dec3 18:00."
+        }
       },
-      "action": "Recheck balance and exact cost before generation, secure matched footage and exact voice; booking deadline Dec3 18:00; no speculative spending."
+      "action": "Recheck balance and exact cost before generation, secure matched footage and exact voice; booking deadline Dec3 18:00; no speculative spending.",
+      "latestProgressAt": "2026-12-03"
     }
   ]
 }
