@@ -250,7 +250,11 @@
     },
     "aiTuberBillingHold20261203": {
       "status": "HOLD_NEW_PRO_CREDITS_PENDING_BILLING_REVERSAL",
-      "userDecision": "Halvor corrected accidental downgrade: keep Studio for one more month, not Pro now. Pro active 5055 credits verified. No further subscription charge or new paid generation until reversal/refund arrangement confirmed. Preserve existing videos; continue free script and asset preparation. Do not use disputed newly credited balance."
+      "userDecision": "Halvor corrected accidental downgrade: keep Studio for one more month, not Pro now. Pro active 5055 credits verified. No further subscription charge or new paid generation until reversal/refund arrangement confirmed. Preserve existing videos; continue free script and asset preparation. Do not use disputed newly credited balance.",
+      "exception": {
+        "approvedByHalvor": "2026-12-03 19:06 Europe/Oslo",
+        "scope": "Only Dec4 What If Lightning Hit Your Car, up to 500 existing credits inclusive, no new charges; acknowledged potential refund effect. Dramatic throughout. Do not authorize other production."
+      }
     }
   },
   "channels": {
@@ -12527,7 +12531,7 @@
     "whatIf": {
       "credits": 5055,
       "plan": "Pro active; disputed downgrade",
-      "newGeneration": "HOLD",
+      "newGeneration": "Single exception up to 500 existing credits for Dec4 lightning short; root producing; no overlapping generation. All other generation remains on hold.",
       "futureMetricoolRows": 0,
       "latestPublished": "https://www.youtube.com/watch?v=S7HxDG14zVA",
       "next": "Lighting short source insert only; no final. Continue no-spend work."
