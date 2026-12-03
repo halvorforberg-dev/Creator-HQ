@@ -12171,7 +12171,7 @@
     }
   },
   "bizarrePastSundayProduction20261203": {
-    "status": "BOOKED_PROVIDER_VERIFIED",
+    "status": "DUPLICATE_DETECTED_MOVED_TO_DRAFT",
     "scope": "Bizarre Past Sunday film only; kept separate from Monday/Wednesday/Friday production",
     "runAt": "2026-12-03T09:05:00+01:00",
     "lookahead": {
@@ -12239,13 +12239,11 @@
         "providers": [
           {
             "network": "youtube",
-            "status": "PENDING",
-            "detailedStatus": "Pending"
+            "status": "DRAFT_NOT_BOOKED"
           },
           {
             "network": "tiktok",
-            "status": "PENDING",
-            "detailedStatus": "Pending"
+            "status": "DRAFT_NOT_BOOKED"
           }
         ],
         "youtubeType": "video",
@@ -12254,7 +12252,9 @@
         "aiGeneratedContent": true,
         "tiktokPrivacy": "PUBLIC_TO_EVERYONE",
         "tiktokAigc": true,
-        "verifiedByReadback": true
+        "verifiedByReadback": true,
+        "status": "DRAFT_DO_NOT_PUBLISH",
+        "currentDraftId": 452364124
       }
     },
     "creditControl": {
@@ -12278,6 +12278,93 @@
       "No Little Wild",
       "No existing booking changed"
     ],
-    "userActionRequired": false
+    "userActionRequired": false,
+    "duplicateCorrection": {
+      "status": "RESOLVED_FUTURE_DUPLICATE_DRAFTED",
+      "priorPublished": {
+        "postId": 443297043,
+        "date": "2026-11-26",
+        "youtube": "https://www.youtube.com/watch?v=aT7X0EkjC6Q",
+        "tiktok": "https://www.tiktok.com/@bizzare.past/video/7712528998215011606"
+      },
+      "duplicateOriginalId": 452148602,
+      "newDraftId": 452364124,
+      "uuid": "-1836041730485042893",
+      "evidence": "Identical title, subject, payoff, duration 177.625s, previously published on both channels; master hashes differ but same editorial film. Dec13 draft=true and autoPublish=false verified by fresh planner read; original publication unchanged. Do not reactivate draft.",
+      "rule": "Every future booking check historical published records and public URLs across entire existing catalog as well as future queue; title, topic, duration, media hashes and semantic similarity. Do not treat recoded master as a new episode."
+    }
+  },
+  "jarvisNoonOversight20261203": {
+    "checkedAtOslo": "2026-12-03T12:05:00+01:00",
+    "lookaheadThrough": "2026-12-13",
+    "bizarre": {
+      "credits": 30.89,
+      "confirmed": [
+        {
+          "date": "2026-12-04",
+          "id": 445210364
+        },
+        {
+          "date": "2026-12-06",
+          "id": 445256438
+        }
+      ],
+      "dec7": "Jerusalem master voice A/B pending; reserve Roman concrete remains available",
+      "dec9": "Unbooked",
+      "dec13": "Unbooked; duplicate moved to draft"
+    },
+    "duplicateGuard": {
+      "status": "RESOLVED_FUTURE_DUPLICATE_DRAFTED",
+      "priorPublished": {
+        "postId": 443297043,
+        "date": "2026-11-26",
+        "youtube": "https://www.youtube.com/watch?v=aT7X0EkjC6Q",
+        "tiktok": "https://www.tiktok.com/@bizzare.past/video/7712528998215011606"
+      },
+      "duplicateOriginalId": 452148602,
+      "newDraftId": 452364124,
+      "uuid": "-1836041730485042893",
+      "evidence": "Identical title, subject, payoff, duration 177.625s, previously published on both channels; master hashes differ but same editorial film. Dec13 draft=true and autoPublish=false verified by fresh planner read; original publication unchanged. Do not reactivate draft.",
+      "rule": "Every future booking check historical published records and public URLs across entire existing catalog as well as future queue; title, topic, duration, media hashes and semantic similarity. Do not treat recoded master as a new episode."
+    },
+    "whatIf": {
+      "credits": 55,
+      "monthlyCredits": 10000,
+      "renewalDate": "not returned",
+      "confirmedFutureBookings": 0,
+      "latestProject": "2026-11-27",
+      "nextShort": "Lightning source insert only; approved narrative/visuals and binding total quote not yet verified; preserve ongoing agent work",
+      "lookahead": [
+        "Dec4 Short: no final/booking",
+        "Dec6 long: no final/booking",
+        "Dec7 Short: no final/booking",
+        "Dec9 long: no final/booking"
+      ]
+    },
+    "competitorLearning": [
+      {
+        "url": "https://www.youtube.com/watch?v=u_39GJGO9N4",
+        "title": "How might you survive a lightning strike?",
+        "searchSnapshotViews": 4029624,
+        "lesson": "Visible demonstration with a clear mechanism and survival surprise; do not copy video or imply live trend. Use original illustrative footage and cautious scientifically accurate payoff."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ZbjnT8yR3yY",
+        "searchSnapshotViews": 25207,
+        "lesson": "Specific car premise connects abstract science to everyday stakes."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=arSWDUrS9xY",
+        "searchSnapshotViews": 756695,
+        "lesson": "Concrete surprising ancient material benefit; reserve subject relevant. Do not copy unsupported superiority claims."
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=YB0YGWR-O2k",
+        "searchSnapshotViews": 4678,
+        "lesson": "Long-form distinction: mechanism, limits and future relevance. Views are differently aged crawled counts, not proof of causal retention."
+      }
+    ],
+    "cost": "No production spend, purchases or advertising; no generation or duplicate upload.",
+    "next": "Continue separate agents on Jerusalem voice QA, fresh Dec13 concept and lightning matched motion; use existing Roman reserve only if earliest short slot cannot be filled with approved master. Compare 24h and 7d same-format analytics; no fabricated data."
   }
 }
