@@ -12539,7 +12539,7 @@
     "compliance": "No new charges or credit spend in evening check."
   },
   "jarvisLightningProduction20261203": {
-    "status": "QA_PASS_REVISED_EXPORT_READY_TO_BOOK",
+    "status": "SCHEDULED_CONFIRMED",
     "userApprovedLimit": 500,
     "startingBalance": 5055,
     "chargedAtSubmit": 273,
@@ -12573,6 +12573,13 @@
       "audio": "Actual complete revised MP4 mix transcribed using local faster-whisper tiny.en: every sentence matches exact narration including hook and final metal/not rubber payoff; ASR from 0 to 30.6s. Integrated -17.1 LUFS, true peak -3.3 dBFS, no extended silence. Brian selected in creation form; audio perceptual listening unavailable directly, but decoded full audio transcribed and measured.",
       "disclosure": "AI-generated hypothetical dramatization, NWS links and explicit wait 30 min after last thunder in description; AITuber form/API does not expose YouTube altered-content flag; check native YouTube post metadata after upload if possible.",
       "queue": "AITuber all channels/all status 0 up next; only What If Autopilot paused, My Videos only. Metricool no scheduled rows; direct channel confirmed @whatifin35seconds."
-    }
+    },
+    "publicationId": "42751288-125f-4a70-bc19-44e375a30ae7",
+    "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+    "scheduledAt": "2026-12-04T17:00:00.000Z",
+    "publicationStatus": "scheduled",
+    "finalSpendCredits": 382,
+    "remainingBalance": 4673,
+    "notes": "Exact corrected export c55e829c-20d4-4c7f-bd4f-a26f01f28fb7 booked, no other video. No further generation authorized. Check publication ID before/after 18:00 Europe/Oslo and apply native YouTube altered-content label if available after upload; description already explicitly disclosed. No duplicate; do not rebook unless failed and no platform video exists."
   }
 }
