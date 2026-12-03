@@ -935,11 +935,11 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-02T18:38:25+01:00",
-      "lastCheckedAt": "2026-12-03",
+      "lastCheckedAt": "2026-12-03T16:30:50+01:00",
       "notificationRevision": 1,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec4 export deadline remains missed; new original 8s 1080p explanatory cutaway rendered and decoded; no final/booking. Balance remains 55; exact total and primary motion, approved narration, full AV QA and direct duplicate clearance remain open.",
+      "summary": "Dec3 afternoon: Dec4 export deadline missed, booking deadline today 18:00 at risk. Narrower two-shot alternative removes optional tire damage and preserves strike/dashboard consequence, indicative 54 credits before other costs; live 55, no refill. No final, approved reserve or booking; no speculative spend.",
       "source": {
         "type": "authenticated_provider_queue_catalog_and_cost_tariffs",
         "control": "data/production-control.json#publicationPostflight20261202",
@@ -975,9 +975,19 @@
             "spend": 0
           },
           "remaining": "Matched primary strike, same driver/dashboard shutdown and possible tire damage/aftermath, exact Brian narration, full assembly and binding total quote, full AV QA and direct duplicate clearance. Free animation is not final. Booking deadline Dec3 18:00."
+        },
+        "dec3AfternoonEvidence": {
+          "balance": 55,
+          "correctChannelConnected": true,
+          "latestCatalog": "Nov27",
+          "metricoolFutureRows": 0,
+          "reserve": 0,
+          "brief": "data/whatif-lightning-car-short-shotlock-2026-12-02.md",
+          "correction": "two-shot paper edit; source screening rejected mismatched/risky footage; no new actual source media",
+          "remaining": "binding quote, matched motion, exact narration, full AV and direct queue clearance"
         }
       },
-      "action": "Recheck balance and exact cost before generation, secure matched footage and exact voice; booking deadline Dec3 18:00; no speculative spending.",
+      "action": "Recheck balance and total quote, produce only complete matched motion/narration, verify AV and duplicate guard; preserve schedule and no new purchases.",
       "latestProgressAt": "2026-12-03"
     }
   ]
