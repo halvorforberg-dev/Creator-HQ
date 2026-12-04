@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T18:38:27+01:00",
+  "updatedAt": "2026-12-04",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -715,8 +715,8 @@
       "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-03",
-      "summary": "Dec2 postflight: planned Suez film missed; no final or verified provider publication. Two previously inaccessible sources recovered, actual frames reviewed and 1080p source clips persisted (running factory and NOAA historical queue). Remaining: matched stop/closure/callback, exact narration, total quote, AV QA and direct queue clearance. 55 credits; no reserve.",
+      "lastCheckedAt": "2026-12-04T08:30:14+01:00",
+      "summary": "Dec4: Suez remains unproduced after Dec2 missed release. Proposed recovery Sunday Dec6; exact 112s paper shot lock and tariffs 668 credits + 140 retake provision, 4673 balance. Binding full quote and editor route/continuity sources, narration, AV QA and direct duplicate clearance unresolved; no speculative spend.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
@@ -922,24 +922,38 @@
             "action": "Checked fresh queue and catalog; revisited actual Suez historical grounding video availability: news/Suez Canal Authority clips require rights clearance and not interchangeable with hypothetical same-scene action. Existing Dec2 persisted factory baseline and NOAA queue assets are useful but not final. No licensed matched closure/stoppage/callback footage secured. Keep prior assets and brief; no speculative spend.",
             "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md"
           }
+        },
+        "dec4MorningEvidence": {
+          "status": "SHOTLOCK_AND_COMPONENT_PRICE_READY_NOT_FINAL_NOT_BOOKED",
+          "candidateSlot": "2026-12-06T18:00:00+01:00",
+          "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
+          "durationTargetSeconds": 112,
+          "updated": "Revised exact English script, 4 hooks, 12 timed beats, continuity and conditional factory effect, two existing/free insert segments; IMO and UNCTAD reverified.",
+          "cost": {
+            "motionCredits": 668,
+            "retakeProvision": 140,
+            "componentSubtotal": 808,
+            "allInQuote": "Not available; narration/reference/assembly/export quote and exact editor route not verified. No authorization for speculative spend."
+          },
+          "remaining": "Binding full price and dashboard/editor capability, current full direct queue clearance, matching source frames and actual rendered motion, Brian voice and full perceptual QA."
         }
       },
       "action": "Use verified source clips only for their specified beats; secure missing physical action, narration and full quote, then full AV-QA and duplicate clearance; no unapproved release.",
-      "latestProgressAt": "2026-12-02T18:38:25+01:00"
+      "latestProgressAt": "2026-12-04T08:30:14+01:00"
     },
     {
       "id": "whatif-lightning-export-deadline-2026-12-04",
       "channel": "What If in 40 Seconds",
       "category": "production_deadline_blocker",
-      "state": "open",
+      "state": "resolved",
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-02T18:38:25+01:00",
-      "lastCheckedAt": "2026-12-03T18:38:27+01:00",
+      "lastCheckedAt": "2026-12-04T08:30:14+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec3 18:38: Dec4 booking deadline missed; no final or provider booking. AI Tuber Pro active 5055 credits, +5000 confirmed. Dashboard editor docs confirm individual clip/voice generation and upload/edit with displayed cost, but accessible API lacks binding quote/timeline/voice-only route. Restored full 1080p plan with indicative 500-credit cap, no speculative spend. Remaining: binding quote, actual matched motion and narration, full AV QA, direct duplicate clearance.",
+      "summary": "Dec4 authenticated AITuber publication 42751288-125f-4a70-bc19-44e375a30ae7 confirms scheduled today 18:00 Oslo; corrected export completed. Deadline was missed by 33 minutes for booking (and export late); booking blocker resolved, publication not live yet. JARVIS visual sampling + full ASR and metrics documented; direct perceptual audio QA not available, current fetch failed DNS; not independent full AV pass. Existing booking preserved.",
       "source": {
         "type": "authenticated_provider_queue_catalog_and_cost_tariffs",
         "control": "data/production-control.json#publicationPostflight20261202",
@@ -988,10 +1002,25 @@
         },
         "latestControl": "data/production-control.json#publicationPostflight20261203",
         "latestEvidence": "Fresh authenticated subscription Pro 5055, full 54 project catalog, one old standalone blackout clip, no upcoming Metricool row; provider docs confirm dashboard editor capabilities not exposed in connector.",
-        "editorDocs": "https://help.aituber.app/en/article/how-the-video-editor-works-z5ejp9/"
+        "editorDocs": "https://help.aituber.app/en/article/how-the-video-editor-works-z5ejp9/",
+        "dec4MorningEvidence": {
+          "title": "What If Lightning Hit Your Car?",
+          "videoId": "3f1952a3-69a4-49da-94cc-8a3906560a19",
+          "exportId": "c55e829c-20d4-4c7f-bd4f-a26f01f28fb7",
+          "publicationId": "42751288-125f-4a70-bc19-44e375a30ae7",
+          "status": "scheduled",
+          "scheduledAt": "2026-12-04T17:00:00.000Z",
+          "platformVideoUrl": null,
+          "exportStatus": "completed",
+          "actualPreviousRunSpend": 382,
+          "deadline": "Late export and booking (created 18:33 Oslo Dec3); preserved existing booking, no duplicate.",
+          "qa": "JARVIS revised visual samples, full decode, full narration ASR, audio metrics, selected Brian voice; perceptual audio unavailable per root record. Not independently full AV-QA certified. Tried direct MP4 fetch this run; DNS blocked. Do not alter existing booking; flag limitation.",
+          "aiDisclosure": "Provider docs say YouTube posts always labelled AI generated; description explicitly discloses simulation, native post metadata not yet available."
+        }
       },
       "action": "Use exact on-screen estimate and documented editor route if available; staged shot QA before additional generation. Retain next long-form work independently; no weaker stock, no duplicates or purchases.",
-      "latestProgressAt": "2026-12-03"
+      "latestProgressAt": "2026-12-03",
+      "resolvedAt": "2026-12-04T08:30:14+01:00"
     }
   ]
 }
