@@ -1,8 +1,17 @@
 {
-  "updatedAt": "2026-12-03T09:12:46.001Z",
+  "updatedAt": "2026-12-04T16:06:20.678Z",
   "source": "AITuber API read-only",
   "mappingStatus": "Channel mapping pending verification",
   "items": [
+    {
+      "id": "3f1952a3-69a4-49da-94cc-8a3906560a19",
+      "title": "What If Lightning Hit Your Car?",
+      "status": "completed",
+      "createdAt": "2026-12-03T18:08:04.116Z",
+      "scheduledAt": null,
+      "channelName": null,
+      "channelId": null
+    },
     {
       "id": "74b3bc0d-1e52-42f2-86a8-5c94e623023d",
       "title": "What if every power grid on Earth went dark for",
@@ -440,15 +449,6 @@
       "title": "What If Every Bee Disappeared?",
       "status": "completed",
       "createdAt": "2026-10-22T16:00:59.678Z",
-      "scheduledAt": null,
-      "channelName": null,
-      "channelId": null
-    },
-    {
-      "id": "c274f728-001d-4c15-bdd4-77ff6b81802b",
-      "title": "The Upside-Down Backpack",
-      "status": "completed",
-      "createdAt": "2026-10-21T14:01:23.054Z",
       "scheduledAt": null,
       "channelName": null,
       "channelId": null
