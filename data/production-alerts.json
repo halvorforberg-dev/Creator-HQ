@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-04T16:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -715,14 +715,14 @@
       "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-04T08:30:14+01:00",
-      "summary": "Dec4: Suez remains unproduced after Dec2 missed release. Proposed recovery Sunday Dec6; exact 112s paper shot lock and tariffs 668 credits + 140 retake provision, 4673 balance. Binding full quote and editor route/continuity sources, narration, AV QA and direct duplicate clearance unresolved; no speculative spend.",
+      "lastCheckedAt": "2026-12-04T16:35:00+01:00",
+      "summary": "Dec4 16:35: Sunday recovery Suez still not produced or booked, export cutoff today 18:00. Fresh balance 4673, billing hold, no all-in quote or completed master. Exact 10s route insert retimed and verified technically; main scenes and narration missing.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
         "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
         "evidence": "Fresh Metricool zero future rows, AI Tuber no new project since Nov27, current balance 55, no approved reserve; script contains source requirements but no final export.",
-        "latestEvidence": "Metricool Nov29-Dec10 only published blackout; fresh AI Tuber list latest project Nov27; no matching Suez/aviation/lightning. Complete global direct queue not exposed; channel connected not proof of full posting permission.",
+        "latestEvidence": "Fresh preflight: corrected lightning export link returned but local CDN DNS fails; cannot independently certify full perceptual audiovisual QA. Existing scheduled publication preserved as explicitly required, do not rebook. Suez earliest upcoming unfinished 16:9 slot Dec6; deadline Dec4 18:00 imminent. No completed Suez catalog project or booking. Existing 4673 credits, Pro active; root billing hold prohibits new generation except already completed lightning exception. Component subtotal 808 is not an all-in quote. Retimed exact existing route insert to 10s, matching shot lock 26–36s. Correct historical narration at 66–76s to 'A shorter blockage happened in March twenty twenty-one. The Ever Given ran aground. Hundreds of ships backed up before the canal reopened.' This avoids suggesting the historic closure lasted 30 days or that the hypothetical factory case was documented. Remaining binding full quote, billing authorization, direct duplicate clearance, continuity shots, voice, assembly and actual full AV-QA. No additional generation or bookings.",
         "afternoonEvidence": {
           "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
           "connected": true,
@@ -936,9 +936,10 @@
             "allInQuote": "Not available; narration/reference/assembly/export quote and exact editor route not verified. No authorization for speculative spend."
           },
           "remaining": "Binding full price and dashboard/editor capability, current full direct queue clearance, matching source frames and actual rendered motion, Brian voice and full perceptual QA."
-        }
+        },
+        "latestControl": "data/production-control.json#publicationPreflight20261204"
       },
-      "action": "Use verified source clips only for their specified beats; secure missing physical action, narration and full quote, then full AV-QA and duplicate clearance; no unapproved release.",
+      "action": "Retain 10s insert and corrected historical narration; no spend while billing hold applies; verify complete quote, direct queue, matched cinematic action, approved voice and full final AV-QA.",
       "latestProgressAt": "2026-12-04T08:30:14+01:00"
     },
     {
@@ -949,7 +950,7 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-02T18:38:25+01:00",
-      "lastCheckedAt": "2026-12-04T08:30:14+01:00",
+      "lastCheckedAt": "2026-12-04T16:35:00+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
@@ -1001,7 +1002,7 @@
           "remaining": "binding quote, matched motion, exact narration, full AV and direct queue clearance"
         },
         "latestControl": "data/production-control.json#publicationPostflight20261203",
-        "latestEvidence": "Fresh authenticated subscription Pro 5055, full 54 project catalog, one old standalone blackout clip, no upcoming Metricool row; provider docs confirm dashboard editor capabilities not exposed in connector.",
+        "latestEvidence": "Fresh known publication ID scheduled 17:00 UTC, correct channel, completed export; no platform URL yet. Exact download URL returned but DNS failed; full independent perceptual QA remains unverified. Preserve existing booking.",
         "editorDocs": "https://help.aituber.app/en/article/how-the-video-editor-works-z5ejp9/",
         "dec4MorningEvidence": {
           "title": "What If Lightning Hit Your Car?",
