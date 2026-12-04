@@ -145,3 +145,12 @@ Fresh preflight: corrected lightning export link returned but local CDN DNS fail
   "visual": "Actual source frame and actual revised final frame inspected; labels visible, stationary Suez marker and moving Cape detour, illustrative simplified map. Retimed 12s original to exact 10s at 1.2x, no audio. Local artifact only, no provider import, not a cinematic core scene or final QA."
 }
 Reproduce with ffmpeg setpts=PTS/1.2,fps=24, 10s duration, H264 CRF18, yuv420p; original preserved.
+
+## Dec 4 evening — timing repair, no-spend preproduction
+Export deadline for Dec 6 has passed. On the 112-second shot lock, paper timing check found 156 wpm at 36–46, 162 at 56–66 and 180 at 106–112; this would compress visual action and final payoff. Replace only these spoken passages plus the opening and historical line as below. The revised hook's first four words fit a 2-second window at 120 wpm; timing must still be measured in the real Brian recording. Preserve 16:9, 112s target and existing shot durations, no new generation. Final six-second scene ends on the same moving worker beside visibly stopped machinery, with a short quiet visual hold rather than a rushed explanatory line. The historical insert is distinctly 2021, not the fictional 30-day closure. 
+- 0–6s: "What if Suez shut? Imagine the canal blocked for thirty days." (14→11 words, target 110 wpm).
+- 36–46s: "Waiting costs time. Sailing farther burns more fuel. Meanwhile, the factory has only so many spare parts." (26→17 words, target 102 wpm).
+- 56–66s: "Without spare stock or a substitute, one missing part can stop the whole line. Watch: the worker moves. The belt doesn't." (27→21 words, target 126 wpm).
+- 66–76s: "In March twenty twenty-one, the Ever Given ran aground. Hundreds of ships backed up before the canal reopened." (22→18 words, target 108 wpm).
+- 106–112s: "The canal is open. The factory is still waiting." (18→9 words, target 90 wpm).
+The exact previously inspected NOAA historical insert and 10s route insert remain optional supporting segments; do not claim they replace core cinematic action. The prior factory footage shows a running line only. Core closure, shutdown and callback still require matched motion. This is a paper timing repair, not narration, final master or QA. Fresh AI Tuber balance 4673, Pro active; explicit billing hold remains for further generation. No binding all-in quote or current full direct queue. Component estimate remains 808 incl retake provision, not a binding quote. No spend or booking.
