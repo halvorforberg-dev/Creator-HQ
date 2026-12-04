@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-12-03T18:38:27+01:00",
-      "evidence": "Fresh completed analysis exact Roman Concrete media 59cbf763-c0c2-4031-9e52-86a785ee9cb4; Nov1-Dec13 Metricool history no matching allocated row, prior QA retained; no new subjective QA.",
+      "lastVerifiedAtOslo": "2026-12-04T16:35:00+01:00",
+      "evidence": "Fresh completed exact media analysis; Metricool history Nov1-Dec13 30 rows no matching Roman Concrete title; prior documented QA retained, no new subjective review.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-04T08:30:14+01:00",
-      "whatIfEvidence": "Latest catalog 55 includes only one new lightning master, allocated to today; previously rejected drafts not cleared, no unallocated full QA-approved master verified.",
+      "whatIfLastVerifiedAtOslo": "2026-12-04T16:35:00+01:00",
+      "whatIfEvidence": "Latest catalog only new lightning master allocated today; earlier QA-held candidates not eligible; no new approved reserve.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -12829,5 +12829,84 @@
     ],
     "next": "Keep 18:00 existing bookings intact; no additional generation or purchases. Continue existing detailed Suez and Galloway preproduction agents; for Bizarre prioritize clear close-up artifact action, no large overlay, reference voice A/B before Dec7 booking. Confirm actual platform releases in evening.",
     "compliance": "Zero generation, purchases, ads, duplicate publishing or changes to existing booking."
+  },
+  "publicationPreflight20261204": {
+    "checkedAtOslo": "2026-12-04T16:35:00+01:00",
+    "lookaheadThrough": "2026-12-13T23:59:59+01:00",
+    "bizarre": {
+      "today": {
+        "id": 445210364,
+        "title": "This 3,000-Year-Old Toe Could Walk",
+        "autoPublish": true,
+        "providers": "YouTube and TikTok PENDING",
+        "time": "18:00 Europe/Oslo"
+      },
+      "tomorrow": "No planned slot or matching Metricool row",
+      "next": {
+        "id": 445256438,
+        "date": "2026-12-06",
+        "providers": "YouTube and TikTok PENDING",
+        "autoPublish": true
+      },
+      "reserve": {
+        "count": 1,
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "evidence": "Fresh completed exact media analysis; Metricool history Nov1-Dec13 30 rows no matching Roman Concrete title; prior documented QA retained, no new subjective review."
+      },
+      "dec7": "Jerusalem voice A/B pending; reserve available if needed",
+      "dec9": "No booking",
+      "dec11": "No booking",
+      "dec13": "Duplicate Viking draft 452364124 inactive; replacement Galloway preproduction only."
+    },
+    "whatIf": {
+      "today": {
+        "id": "42751288-125f-4a70-bc19-44e375a30ae7",
+        "title": "What If Lightning Hit Your Car?",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-04T17:00:00.000Z",
+        "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+        "channelConnected": true,
+        "platformVideoUrl": null,
+        "exportId": "c55e829c-20d4-4c7f-bd4f-a26f01f28fb7",
+        "exportStatus": "completed",
+        "qa": "Earlier actual revised visual samples, complete ASR and technical decode documented; direct listening not verified, fresh exact CDN fetch DNS failed. Preserve existing booking."
+      },
+      "tomorrow": "No planned release; Metricool no upcoming rows; full direct queue not exposed",
+      "reserveCount": 0,
+      "credits": 4673,
+      "plan": "Pro",
+      "suez": {
+        "status": "NO_FINAL_NOT_BOOKED",
+        "exportDeadline": "2026-12-04T18:00:00+01:00",
+        "bookingDeadline": "2026-12-05T18:00:00+01:00",
+        "correction": {
+          "filename": "suez-route-insert-10s-2026-12-04.mp4",
+          "sourceSha256": "28641463ecc5b6e4c9e5034ed0b0c0235af6f2425750bb8d68c9a63959890aa2",
+          "sha256": "84c89e2c2df39230f246a13679a72e07dd3580a75935751b945b8ac1b137522b",
+          "durationSeconds": 10,
+          "width": 1920,
+          "height": 1080,
+          "frames": 240,
+          "bytes": 158389,
+          "technicalDecode": "PASS",
+          "visual": "Actual source frame and actual revised final frame inspected; labels visible, stationary Suez marker and moving Cape detour, illustrative simplified map. Retimed 12s original to exact 10s at 1.2x, no audio. Local artifact only, no provider import, not a cinematic core scene or final QA."
+        },
+        "remaining": "Fresh preflight: corrected lightning export link returned but local CDN DNS fails; cannot independently certify full perceptual audiovisual QA. Existing scheduled publication preserved as explicitly required, do not rebook. Suez earliest upcoming unfinished 16:9 slot Dec6; deadline Dec4 18:00 imminent. No completed Suez catalog project or booking. Existing 4673 credits, Pro active; root billing hold prohibits new generation except already completed lightning exception. Component subtotal 808 is not an all-in quote. Retimed exact existing route insert to 10s, matching shot lock 26–36s. Correct historical narration at 66–76s to 'A shorter blockage happened in March twenty twenty-one. The Ever Given ran aground. Hundreds of ships backed up before the canal reopened.' This avoids suggesting the historic closure lasted 30 days or that the hypothetical factory case was documented. Remaining binding full quote, billing authorization, direct duplicate clearance, continuity shots, voice, assembly and actual full AV-QA. No additional generation or bookings."
+      },
+      "dec7": "No aviation final",
+      "dec9": "No booking",
+      "dec11": "No booking",
+      "dec13": "No verified booking"
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "purchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingChanges": 0,
+      "newPublications": 0
+    }
   }
 }
