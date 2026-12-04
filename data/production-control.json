@@ -12754,5 +12754,33 @@
       "No existing booking changed"
     ],
     "userActionRequired": false
+  },
+  "whatIfLightningPreflight20261204": {
+    "checkedAtOslo": "2026-12-04T11:47:00+01:00",
+    "title": "What If Lightning Hit Your Car?",
+    "videoId": "3f1952a3-69a4-49da-94cc-8a3906560a19",
+    "exportId": "c55e829c-20d4-4c7f-bd4f-a26f01f28fb7",
+    "source": "Fresh authenticated AI Tuber GET /publications/{id}, get_video, download_video, list_channels; Metricool schedule list 2026-12-03 through 2026-12-09; checked existing enabled Creator HQ release automation.",
+    "publicationId": "42751288-125f-4a70-bc19-44e375a30ae7",
+    "publicationStatus": "scheduled",
+    "scheduledAtUtc": "2026-12-04T17:00:00.000Z",
+    "scheduledAtOslo": "2026-12-04T18:00:00+01:00",
+    "published": false,
+    "platformVideoUrl": null,
+    "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+    "channelHandle": "@whatifin35seconds",
+    "channelConnectionStatus": "connected",
+    "providerVideoStatus": "completed",
+    "providerExportStatus": "completed",
+    "media": "1080x1920 H264 export 31 sec per provider; exact export id confirmed, same as existing booking",
+    "introSource": "Provider script word-alignments WHAT at 0 sec, IF at 0.24s, spoken hook ends near 1.96s; source confirms not necessarily final actual audio audition.",
+    "originalVoiceId": "nPczCjzI2devNBz1zQrb",
+    "claims": "YouTube description discloses hypothetical AI simulation, metal-shell protection not tire rubber, not guaranteed. References NWS lightning safety.",
+    "duplicateCheck": "Metricool no posts 3-9 Dec. AI Tuber complete account publication queue unavailable, so cannot guarantee no unknown AutoPilot overlap; existing provider booking is unique known ID.",
+    "fullAvQa": "NOT_INDEPENDENTLY_VERIFIED_THIS_RUN: previous scene samples, source ASR, decode and audio metrics exist, but direct continuous full soundtrack listening unverified. Direct authenticated CDN download URL returned; model container DNS resolution failed; alternate web open inaccessible.",
+    "action": "Preserve existing scheduled booking, don't double-publish or regenerate; existing Creator HQ publiseringskontroll automation scheduled 16:35 and 18:35. Confirm provider published+live URL in postflight. Do not say published ahead of provider.",
+    "noNewCredits": true,
+    "noTelegram": true,
+    "noLittleWild": true
   }
 }
