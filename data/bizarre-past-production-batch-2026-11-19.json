@@ -310,23 +310,20 @@
       "publication": {
         "provider": "Metricool",
         "brandId": "7296504",
-        "postId": 452148602,
+        "currentDraftId": 452364124,
+        "originalScheduledPostId": 452148602,
         "uuid": "-1836041730485042893",
         "publicationDate": "2026-12-13T18:00:00",
         "timezone": "Europe/Oslo",
-        "providers": [
-          {
-            "network": "youtube",
-            "status": "PENDING"
-          },
-          {
-            "network": "tiktok",
-            "status": "PENDING"
-          }
-        ],
-        "verifiedByProviderReadback": true,
-        "bookedOn": "2026-12-03",
-        "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5935279935761000884.mp4"
+        "status": "DRAFT_NOT_BOOKED_DO_NOT_PUBLISH",
+        "draft": true,
+        "autoPublish": false,
+        "duplicateOf": {
+          "publishedDate": "2026-11-26",
+          "youtube": "https://www.youtube.com/watch?v=aT7X0EkjC6Q",
+          "tiktok": "https://www.tiktok.com/@bizzare.past/video/7712528998215011606"
+        },
+        "verifiedByProviderReadbackAt": "2026-12-04T09:00:00+01:00"
       }
     }
   ],
