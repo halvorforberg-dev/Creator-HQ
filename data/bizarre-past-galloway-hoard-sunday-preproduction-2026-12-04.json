@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "createdAtOslo": "2026-12-04T09:00:00+01:00",
+  "channel": "Bizarre Past",
+  "scope": "Sunday long-form only; separate from Monday/Wednesday/Friday production",
+  "targetSlot": "2026-12-13T18:00:00+01:00",
+  "status": "APPROVED_PREPRODUCTION_VIDEO_NOT_PRODUCED_BUDGET_BLOCKED",
+  "coordination": {
+    "existingDec6Booking": "Preserve Metricool post 445256438 / uuid 3396284480668780621 unchanged.",
+    "dec13Duplicate": "Vikings 1021 duplicate remains draft=true, autoPublish=false, Metricool draft id 452364124. Do not reactivate.",
+    "activeGenerationJobs": 0
+  },
+  "concept": {
+    "historicalQuestion": "What was hidden inside the Galloway Hoard’s wrapped vessel, and what can those objects tell us about who owned the treasure?",
+    "answerWrittenBeforeOpening": "X-rays and conservation revealed 27 carefully wrapped objects, with materials and connections spanning Britain, Ireland, West Asia and possibly Byzantium. Anglo-Saxon runes and Christian objects point toward mixed ownership and perhaps a religious community, but the owner and reason for burial remain unproven.",
+    "viewerPayoff": "The viewer discovers that the hoard was not a simple pile of Viking loot but a curated world of objects, names, fabrics and beliefs—while the identity of its owner remains genuinely unknown.",
+    "novelty": "No matching Galloway Hoard title/topic found in the verified Bizarre Past queue through 2026-12-14. Distinct from the already-published Vikings-in-America film."
+  },
+  "titles": {
+    "options": [
+      "They X-Rayed a Viking Hoard—What Was Hidden Inside?",
+      "The Viking Hoard Had a Treasure Inside Its Treasure"
+    ],
+    "selected": "They X-Rayed a Viking Hoard—What Was Hidden Inside?",
+    "rationale": "The selected title creates one concrete question, promises a visible scientific process and is answered by the 27-object vessel reveal.",
+    "thumbnail": "CC0 silver vessel close-up plus an X-ray cutaway silhouette; three words: INSIDE THE HOARD. No fake treasure-chest imagery.",
+    "firstFrameAlignment": "The same real vessel appears under a moving scan line while spoken and written Did you know… begins."
+  },
+  "hooks": {
+    "options": [
+      "Did you know a Viking-age treasure was hiding another treasure inside it?",
+      "Did you know X-rays revealed twenty-seven objects inside a buried Viking-age vessel?",
+      "Did you know a Scottish Viking-age hoard contained objects from as far away as Asia?",
+      "Did you know Anglo-Saxon names were carved inside a so-called Viking hoard?",
+      "Did you know the richest Viking-age hoard in Britain was buried in four separate parcels?"
+    ],
+    "selected": "Did you know a Viking-age treasure was hiding another treasure inside it?",
+    "selectedReason": "Shortest truthful setup; immediately establishes the nested-treasure mystery and matches the first visual."
+  },
+  "priorAndCompetitorComparison": {
+    "ownChannel": "Viking subjects have been promising, but the 1021 North America film is already published and must not be repeated. This topic uses a different question, evidence set and payoff.",
+    "competitors": [
+      {
+        "title": "Treasures of the Viking Age - The Galloway Hoard",
+        "channel": "Australian National Maritime Museum",
+        "published": "2026-05-22",
+        "observedViews": 810034,
+        "observedLikes": 9,
+        "interpretation": "High reach but engagement metadata appears anomalous; treat only as evidence of broad interest, not a quality benchmark."
+      },
+      {
+        "title": "Treasures of the Viking Age: The Galloway Hoard Documentary",
+        "channel": "South Australian Museum",
+        "published": "2025-06-25",
+        "observedViews": 7560,
+        "observedLikes": 105,
+        "interpretation": "Broad museum documentary; leaves room for a concise mystery-led story centered on the vessel, X-rays and named owners."
+      }
+    ],
+    "contentGap": "A four-minute evidence-led mystery that opens on the vessel, visualizes the layered burial and X-ray reveal, and ends with exactly what the objects prove—and do not prove."
+  },
+  "narration": {
+    "language": "English",
+    "wordCount": 494,
+    "targetNaturalDurationSeconds": 268,
+    "delivery": "Warm, bright, curious Callum; conversational variation; no artificial pitch lowering.",
+    "script": "Did you know a Viking-age treasure was hiding another treasure inside it?\n\nIn 2014, metal detectorists searching a field in southwest Scotland found a silver arm-ring. Then came ingots, jewelry, and a rare silver cross. Archaeologists had uncovered what is now called the Galloway Hoard, buried around the year nine hundred.\n\nBut the first silver was only the top layer.\n\nBelow it, the hoard split into three carefully arranged groups. One leather bag held silver ingots and arm-rings. A cluster of four decorated rings concealed a tiny wooden box with three gold objects. Beside them sat a lidded vessel, wrapped in cloth and green with corrosion.\n\nThat vessel was too fragile to simply open.\n\nConservators used X-rays and CT scans to look through the wrappings. The images revealed a container packed almost to the brim. Inside were twenty-seven objects, many individually wrapped in textile or leather.\n\nThis was not a random pile of stolen metal.\n\nThere were beads, pendants, brooches, bracelets, and an elaborate belt fitting. Some pieces had travelled astonishing distances before reaching Scotland.\n\nThe vessel itself carried the first major surprise. Researchers once expected it to come from continental Europe. But its animals and religious symbols pointed much farther east, toward West Asia. Wool wrapped around it dated from roughly six-eighty to seven-eighty—possibly more than a century old when the hoard was buried.\n\nThen they examined one of the smallest bundles.\n\nBeneath linen, fine leather, and precious silk was a carved rock-crystal jar held in a delicate gold mount. More than a thousand X-ray images were combined into a three-dimensional model before the fragile wrapping was disturbed. An inscription connected the object with a bishop named Hyguald.\n\nThe silk may have come from Byzantium or Asia. The crystal object, the eastern vessel, and objects from Ireland and Anglo-Saxon England turned one Scottish hole into a map of the Viking-age world.\n\nBut the names made the mystery even stranger.\n\nSeveral silver arm-rings carried Anglo-Saxon runes, not the Scandinavian writing many people expect in a Viking hoard. One nearby fragment reads Ecgbreht—the name Egbert. Another inscription may refer to property belonging to a community, possibly a religious one.\n\nThat interpretation fits the Christian cross and the bishop’s jar. But it is still an interpretation, not a solved case.\n\nSo who buried the Galloway Hoard?\n\nWe do not know. It may have been hidden for safety during a violent and unstable period. It may have belonged to several people, or to a religious community. The upper parcel may even have been meant to distract anyone who found the first layer—but that idea cannot be proven.\n\nWhat the evidence does show is more surprising than a chest of Viking loot.\n\nInside one buried vessel were objects, names, fabrics, and beliefs gathered across centuries and thousands of kilometres. The hoard was not simply treasure from one culture. It was a tiny world, carefully packed, wrapped, and hidden.\n\nThe container was opened. The owner’s identity is still buried."
+  },
+  "voice": {
+    "provider": "Higgsfield elevenlabs_v4_turbo",
+    "preset": "Callum",
+    "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+    "pitchShift": false,
+    "metadataMatch": "PASS",
+    "perceptualQaRequiredAfterGeneration": true,
+    "userListeningRequired": false,
+    "assistantDecisionGate": true
+  },
+  "scenes": [
+    {
+      "n": 1,
+      "time": "00:00-00:07",
+      "voice": "Did you know a Viking-age treasure was hiding another treasure inside it?",
+      "visual": "Actual silver vessel fills frame; animated X-ray scan line crosses the surface and briefly reveals nested silhouettes.",
+      "action": "Scan line sweeps; lid outline separates; camera pushes toward the opening.",
+      "sound": "Single detector chirp, low metallic pulse, then curious music begins.",
+      "text": "DID YOU KNOW…? (0.0–2.0s only)",
+      "source": "CC0 vessel photo from Wikimedia Commons; link in sources.",
+      "prompt": "If paid shot later becomes necessary: macro documentary reconstruction of a corroded silver-gilt lidded vessel under controlled museum light, slow push-in, subtle scan glow, no invented readable symbols, 16:9.",
+      "costClass": "ZERO_COST_MOTION_GRAPHIC_FIRST"
+    },
+    {
+      "n": 2,
+      "time": "00:07-00:25",
+      "voice": "In 2014, metal detectorists searching a field in southwest Scotland found a silver arm-ring. Then came ingots, jewelry, and a rare silver cross. Archaeologists had uncovered what is now called the Galloway Hoard, buried around the year nine hundred.",
+      "visual": "Scottish field reconstruction; detector coil moves over soil, arm-ring appears, then a map pin lands at Balmaghie.",
+      "action": "Detector sweeps, kneeling finder brushes soil, map line locks to southwest Scotland.",
+      "sound": "Wind, detector tone, soil brush, restrained rise.",
+      "text": "GALLOWAY • 2014",
+      "source": "Historical facts: National Museums Scotland. Visual requires owned reconstruction or one paid Higgsfield shot.",
+      "prompt": "Cinematic documentary reconstruction in a ploughed southwest Scotland field, 2014 metal detectorist discovers a silver arm-ring while an archaeologist approaches; practical clothing, controlled hands, no treasure chest, realistic overcast light, slow tracking camera, 16:9.",
+      "costClass": "PAID_ESSENTIAL_IF_ZERO_COST_REUSE_FAILS"
+    },
+    {
+      "n": 3,
+      "time": "00:25-00:40",
+      "voice": "But the first silver was only the top layer.",
+      "visual": "Cutaway diagram of the burial pit: upper parcel glows, then camera descends below it.",
+      "action": "Soil cross-section separates into layers; upper silver parcel lifts away.",
+      "sound": "Music drops; deep earth thump.",
+      "text": "ONLY THE TOP LAYER",
+      "source": "Self-created diagram based on NMS four-parcel description.",
+      "prompt": "No generation planned; accurate motion graphic.",
+      "costClass": "ZERO_COST"
+    },
+    {
+      "n": 4,
+      "time": "00:40-01:03",
+      "voice": "Below it, the hoard split into three carefully arranged groups. One leather bag held silver ingots and arm-rings. A cluster of four decorated rings concealed a tiny wooden box with three gold objects. Beside them sat a lidded vessel, wrapped in cloth and green with corrosion.",
+      "visual": "Three lower parcels appear one by one using licensed object photography: leather-bag silhouette, bound rings with gold-box reveal, wrapped vessel.",
+      "action": "Each parcel slides into its documented position; gold box opens only as an illustrative diagram.",
+      "sound": "Three distinct soft impacts; gold reveal chime.",
+      "text": "THREE LOWER PARCELS",
+      "source": "NMS descriptions; Commons CC images; gold-box opening must be labeled diagram.",
+      "prompt": "If paid: top-down controlled archaeological reconstruction of four distinct Galloway Hoard parcels in soil, no fantasy chest, no text, documentary realism, slow overhead descent.",
+      "costClass": "ZERO_COST_MOTION_GRAPHIC_FIRST"
+    },
+    {
+      "n": 5,
+      "time": "01:03-01:17",
+      "voice": "That vessel was too fragile to simply open.",
+      "visual": "Fragile textile fibers and green corrosion enlarge; gloved hands stop before contact.",
+      "action": "Camera moves from corroded surface to hovering glove; red no-contact cue appears briefly.",
+      "sound": "Music thins; cloth fiber creak; breath pause.",
+      "text": "TOO FRAGILE TO OPEN",
+      "source": "NMS conservation description; actual image only with verified license.",
+      "prompt": "Museum conservation macro, corroded silver vessel wrapped in ancient textile, gloved hands stop before touching, shallow focus, no damage, 16:9.",
+      "costClass": "PAID_OPTIONAL"
+    },
+    {
+      "n": 6,
+      "time": "01:17-01:38",
+      "voice": "Conservators used X-rays and CT scans to look through the wrappings. The images revealed a container packed almost to the brim. Inside were twenty-seven objects, many individually wrapped in textile or leather.",
+      "visual": "Schematic CT scanner rotates around vessel; translucent layers reveal 27 numbered shapes.",
+      "action": "Scanner orbit, vessel turns translucent, objects illuminate sequentially to 27.",
+      "sound": "Scanner hum, rhythmic ticks ending on 27.",
+      "text": "27 OBJECTS",
+      "source": "NMS confirms CT/X-radiography and 27 contents; self-created schematic, not claimed as actual scan.",
+      "prompt": "No paid generation planned; precise motion graphic clearly labeled SCHEMATIC.",
+      "costClass": "ZERO_COST"
+    },
+    {
+      "n": 7,
+      "time": "01:38-01:54",
+      "voice": "This was not a random pile of stolen metal. There were beads, pendants, brooches, bracelets, and an elaborate belt fitting. Some pieces had travelled astonishing distances before reaching Scotland.",
+      "visual": "Licensed artifact cutouts assemble into an orderly grid; travel lines begin extending outward.",
+      "action": "Objects snap into curated groups; map pulls back.",
+      "sound": "Small object clicks; pulse gains motion.",
+      "text": "CURATED • WRAPPED • CARRIED",
+      "source": "Commons licensed artifact photos and NMS catalog.",
+      "prompt": "No generation planned; object photography motion design.",
+      "costClass": "ZERO_COST"
+    },
+    {
+      "n": 8,
+      "time": "01:54-02:18",
+      "voice": "The vessel itself carried the first major surprise. Researchers once expected it to come from continental Europe. But its animals and religious symbols pointed much farther east, toward West Asia. Wool wrapped around it dated from roughly six-eighty to seven-eighty—possibly more than a century old when the hoard was buried.",
+      "visual": "Europe map assumption fades; highlighted route shifts east; vessel decoration details appear; timeline advances from 680–780 to around 900.",
+      "action": "Map route redraws; timeline gap opens visibly.",
+      "sound": "Route whoosh; clock ticks; soft reveal hit.",
+      "text": "WEST ASIA → SCOTLAND",
+      "source": "NMS 2024 research release; NMS 2021 textile dating.",
+      "prompt": "Animated historical map with approximate route explicitly labeled ORIGIN, NOT KNOWN JOURNEY; no invented exact path.",
+      "costClass": "ZERO_COST"
+    },
+    {
+      "n": 9,
+      "time": "02:18-02:42",
+      "voice": "Then they examined one of the smallest bundles. Beneath linen, fine leather, and precious silk was a carved rock-crystal jar held in a delicate gold mount. More than a thousand X-ray images were combined into a three-dimensional model before the fragile wrapping was disturbed. An inscription connected the object with a bishop named Hyguald.",
+      "visual": "Layered bundle unwraps as labeled diagram; actual CC photo of rock crystal jar rotates in parallax; 1,000 scan frames form a 3D silhouette.",
+      "action": "Linen, leather, silk layers peel apart; jar catches light; scan slices assemble.",
+      "sound": "Fabric movement, crystal ping, scan clicks.",
+      "text": "1,000+ X-RAYS",
+      "source": "NMS rock crystal investigation; Commons image license must be recorded.",
+      "prompt": "If paid: museum macro of gold-mounted carved rock crystal jar emerging from linen and silk layers, controlled conservation setting, no fictional inscription, 16:9.",
+      "costClass": "ZERO_COST_MOTION_GRAPHIC_FIRST"
+    },
+    {
+      "n": 10,
+      "time": "02:42-02:59",
+      "voice": "The silk may have come from Byzantium or Asia. The crystal object, the eastern vessel, and objects from Ireland and Anglo-Saxon England turned one Scottish hole into a map of the Viking-age world.",
+      "visual": "Map lines connect Scotland, Ireland, England, Byzantium/Asia; objects travel only as abstract icons, not claimed exact routes.",
+      "action": "Lines converge on Galloway; camera pulls back to a network.",
+      "sound": "Layered strings open; subtle travel rhythm.",
+      "text": "A WORLD IN ONE HOLE",
+      "source": "NMS geographic provenance; paths labeled CONNECTIONS, NOT ROUTES.",
+      "prompt": "No generation planned; map motion graphic.",
+      "costClass": "ZERO_COST"
+    },
+    {
+      "n": 11,
+      "time": "02:59-03:22",
+      "voice": "But the names made the mystery even stranger. Several silver arm-rings carried Anglo-Saxon runes, not the Scandinavian writing many people expect in a Viking hoard. One nearby fragment reads Ecgbreht—the name Egbert. Another inscription may refer to property belonging to a community, possibly a religious one.",
+      "visual": "Actual runic arm-ring photo; runes trace in light; ECGBREHT appears as a transcription, then COMMUNITY? with question mark.",
+      "action": "Camera tracks along inscription; transcription builds rune by rune.",
+      "sound": "Scratch of engraving, music narrows.",
+      "text": "ECGBREHT • OLD ENGLISH",
+      "source": "NMS runic research; Commons/NMS licensed image only.",
+      "prompt": "If paid: extreme macro of early medieval silver arm-ring with shallow incised runes, raking light reveals grooves, no invented letters, slow lateral camera, 16:9.",
+      "costClass": "ZERO_COST_MOTION_GRAPHIC_FIRST"
+    },
+    {
+      "n": 12,
+      "time": "03:22-03:40",
+      "voice": "That interpretation fits the Christian cross and the bishop’s jar. But it is still an interpretation, not a solved case.",
+      "visual": "Cross, bishop’s jar, and community inscription align; a bold line separates EVIDENCE from INTERPRETATION.",
+      "action": "Evidence cards lock left; hypothesis remains right with question mark.",
+      "sound": "Music resolves briefly, then withholds final chord.",
+      "text": "EVIDENCE ≠ PROOF OF OWNER",
+      "source": "NMS. Monastic-community reading presented as interpretation only.",
+      "prompt": "No generation planned; evidence board motion graphic.",
+      "costClass": "ZERO_COST"
+    },
+    {
+      "n": 13,
+      "time": "03:40-04:00",
+      "voice": "So who buried the Galloway Hoard? We do not know. It may have been hidden for safety during a violent and unstable period. It may have belonged to several people, or to a religious community. The upper parcel may even have been meant to distract anyone who found the first layer—but that idea cannot be proven.",
+      "visual": "Three hypotheses appear and are tested against the same objects; none receives a checkmark.",
+      "action": "Safety, shared ownership, decoy possibilities light up, then all settle under UNKNOWN.",
+      "sound": "Three low pulses; silence on UNKNOWN.",
+      "text": "WHO BURIED IT? UNKNOWN",
+      "source": "NMS explicitly says owner and reason remain uncertain.",
+      "prompt": "No generation planned; avoid dramatizing an unproven raid as fact.",
+      "costClass": "ZERO_COST"
+    },
+    {
+      "n": 14,
+      "time": "04:00-04:20",
+      "voice": "What the evidence does show is more surprising than a chest of Viking loot. Inside one buried vessel were objects, names, fabrics, and beliefs gathered across centuries and thousands of kilometres. The hoard was not simply treasure from one culture. It was a tiny world, carefully packed, wrapped, and hidden.",
+      "visual": "All object groups and map connections fold into the vessel; the vessel becomes the center of a glowing network.",
+      "action": "Objects converge; lid closes; network remains visible around it.",
+      "sound": "Warm payoff swell; one clean metallic tone.",
+      "text": "A TINY WORLD, HIDDEN",
+      "source": "Synthesis grounded in documented provenance and materials.",
+      "prompt": "If paid: symbolic but documentary-safe closing shot of vessel centered among subtle map lines and artifact silhouettes, no fantasy glow or false markings, 16:9.",
+      "costClass": "ZERO_COST_MOTION_GRAPHIC_FIRST"
+    },
+    {
+      "n": 15,
+      "time": "04:20-04:28",
+      "voice": "The container was opened. The owner’s identity is still buried.",
+      "visual": "Actual vessel remains in light; background falls dark; final title question returns.",
+      "action": "Slow pull back; no loop.",
+      "sound": "Complete restrained cadence.",
+      "text": "THE OWNER IS STILL UNKNOWN",
+      "source": "Evidence boundary.",
+      "prompt": "No generation planned.",
+      "costClass": "ZERO_COST"
+    }
+  ],
+  "factualSources": [
+    {
+      "title": "What is the Galloway Hoard?",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/what-is-the-galloway-hoard",
+      "supports": "Discovery, location, burial around AD 900, international object origins."
+    },
+    {
+      "title": "A treasure in its own right: The Galloway Hoard vessel",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/conserving-the-galloway-hoard-vessel",
+      "supports": "27 objects, textiles, CT/X-radiography, vessel conservation."
+    },
+    {
+      "title": "Investigating the Galloway Hoard rock crystal jar",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/investigating-the-galloway-hoard-rock-crystal-jar",
+      "supports": "Rock crystal bundle, silk, X-rays, Bishop Hyguald, evidence limits."
+    },
+    {
+      "title": "A runic revelation: Who owned the Galloway hoard?",
+      "publisher": "National Museums Scotland",
+      "url": "https://www.nms.ac.uk/discover-catalogue/a-runic-revelation-who-owned-the-galloway-hoard",
+      "supports": "Ecgbreht, Anglo-Saxon runes, community/monastic interpretation and uncertainty."
+    },
+    {
+      "title": "Distant origin of star object from the Galloway Hoard revealed",
+      "publisher": "National Museums Scotland",
+      "url": "https://media.nms.ac.uk/news/origin-of-star-object-from-the-galloway-hoard-revealed-ahead-of-its-loan-to-the-british-museum",
+      "supports": "West Asian vessel origin and continuing uncertainty over who buried the hoard."
+    }
+  ],
+  "rightsAndZeroCostAssets": {
+    "allowedOnlyAfterLicenseRecord": true,
+    "candidates": [
+      {
+        "asset": "Silver vessel photograph",
+        "url": "https://commons.wikimedia.org/wiki/File:The_Silver_Vessel_which_contained_the_Galloway_Hoard.jpg",
+        "license": "CC0 1.0",
+        "use": "Hook, scan-line reveal, payoff."
+      },
+      {
+        "asset": "Galloway Hoard object selection",
+        "url": "https://commons.wikimedia.org/wiki/File:NMSGallowayHoard4_PF1034117_674x900_96dpi.jpg",
+        "license": "CC BY-SA 4.0",
+        "use": "Layer/object montage with attribution and share-alike compliance."
+      },
+      {
+        "asset": "Galloway Hoard museum view",
+        "url": "https://commons.wikimedia.org/wiki/File:Galloway_Hoard_(cropped).jpg",
+        "license": "CC BY 2.0",
+        "use": "Context shot with attribution."
+      },
+      {
+        "asset": "Commons Galloway Hoard category",
+        "url": "https://commons.wikimedia.org/wiki/Category:Galloway_Hoard",
+        "license": "Per-file verification required",
+        "use": "Rock crystal jar, arm-rings, brooches; verify each file license before download."
+      }
+    ],
+    "motionRule": "No static slideshow. Every licensed still must be transformed into a meaningful evidence action: layered depth movement, scan-line reveal, object isolation, map connection, rune tracing or parcel reconstruction. Generic zoom alone fails.",
+    "reuseRule": "Do not reuse published masters with burned-in captions or narration. Existing owned raw Higgsfield B-roll may be reused only if its subject is generic, visually truthful, clean of old text/audio and documented by source job ID.",
+    "aiLabel": "All reconstructions clearly labeled AI RECONSTRUCTION; schematics labeled SCHEMATIC."
+  },
+  "paperQa": {
+    "oneQuestion": "PASS",
+    "answerBeforeOpening": "PASS",
+    "fiveHooks": "PASS",
+    "titleFirstFramePayoffAlignment": "PASS",
+    "everySceneAddsNewEvidenceOrTwist": "PASS",
+    "repetitionsRemoved": "PASS",
+    "sourceVsInterpretationBoundary": "PASS",
+    "visibleFinalPayoff": "PASS",
+    "exactLegacyVoiceConfigured": "PASS",
+    "visualFeasibility": "CONDITIONAL; zero-cost motion design must be prototyped before voice or paid video spend.",
+    "result": "APPROVED_PREPRODUCTION_ONLY"
+  },
+  "priceAndCreditControl": {
+    "balanceVerifiedAtOslo": "2026-12-04T09:00:00+01:00",
+    "higgsfieldCredits": 30.89,
+    "activeJobs": 0,
+    "bindingQuotes": [
+      {
+        "item": "Full 494-word Callum narration",
+        "credits": 9.3,
+        "quoteRef": "quote:rppY8gAzZQfGbp-Nxt6o_w",
+        "submitted": false
+      },
+      {
+        "item": "One 8-second 1080p Magi-2 reconstruction shot",
+        "credits": 20,
+        "quoteRef": "quote:Pk6dZZB0TV90orSjSqlIDg",
+        "submitted": false
+      }
+    ],
+    "minimumPaidAttempt": {
+      "voice": 9.3,
+      "oneVideoShot": 20,
+      "total": 29.3,
+      "remaining": 1.59,
+      "qualityAssessment": "FAIL: only eight seconds of new motion is insufficient for a 4:28 film and leaves no retake margin."
+    },
+    "qualityBaselineEstimate": {
+      "newVideoShots": 4,
+      "videoCredits": 80,
+      "voiceCredits": 9.3,
+      "musicCredits": 0,
+      "totalCredits": 89.3,
+      "shortfallCredits": 58.41,
+      "note": "Four paid shots is already a minimal hybrid; 10–12 paid shots would cost 209.3–249.3 credits plus any retakes."
+    },
+    "musicPlan": "Reuse an owned, already-generated neutral Viking/investigative instrumental only after confirming it has no old voice or edit baked in; zero generation credits.",
+    "purchases": 0,
+    "ads": 0,
+    "telegram": 0,
+    "littleWild": 0,
+    "authorization": "NO GENERATION. Budget and paper visual feasibility gate do not pass."
+  },
+  "deadlines": {
+    "export48h": "2026-12-11T18:00:00+01:00",
+    "qaAndBooking": "2026-12-12T18:00:00+01:00",
+    "currentState": "PREPRODUCTION_ON_TIME; no export, QA pass or booking claim."
+  },
+  "nextActions": [
+    "Build a zero-credit licensed-asset inventory with per-file license and attribution.",
+    "Create a silent no-credit animatic proving all 15 beats have meaningful motion, not a slideshow.",
+    "Reject the concept or revise the shot plan if the animatic cannot show the vessel, four parcels, CT reveal, jar and runes clearly.",
+    "Only after the animatic passes, re-read balance and decide whether the 9.3-credit Callum narration and any single essential paid reconstruction can be afforded.",
+    "Render full MP4, perform end-to-end AV QA and run historical duplicate check before any provider booking."
+  ],
+  "blocker": {
+    "concrete": "No unique finished 16:9 Sunday master exists for 2026-12-13. Current 30.89 credits cannot cover the minimum 89.3-credit hybrid quality baseline; spending 29.3 on voice plus one shot would leave 1.59 credits and an under-visualized film.",
+    "userActionRequired": false,
+    "reasonNoUserAction": "No purchase is permitted or requested. Valuable zero-cost preproduction and animatic work can continue before the 48-hour export deadline."
+  }
+}
