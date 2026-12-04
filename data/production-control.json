@@ -12782,5 +12782,52 @@
     "noNewCredits": true,
     "noTelegram": true,
     "noLittleWild": true
+  },
+  "jarvisNoonOversight20261204": {
+    "checkedAtOslo": "2026-12-04 12:00 Europe/Oslo",
+    "bizarre": {
+      "subscriberCount": 48,
+      "lifetimeViews": 15007,
+      "credits": 30.89,
+      "confirmedBookings": [
+        {
+          "id": 445210364,
+          "date": "2026-12-04 18:00",
+          "title": "This 3,000-Year-Old Toe Could Walk"
+        },
+        {
+          "id": 445256438,
+          "date": "2026-12-06 18:00",
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?"
+        }
+      ],
+      "duplicateDraft": 452364124,
+      "lookahead": "Dec7 Jerusalem voice A/B pending; Roman Concrete reserve for earliest short only if needed; Dec9/11 no booking; Dec13 Galloway replacement preproduction only, no unique final."
+    },
+    "whatIf": {
+      "publicationId": "42751288-125f-4a70-bc19-44e375a30ae7",
+      "scheduledAt": "2026-12-04T17:00:00.000Z",
+      "status": "scheduled",
+      "credits": 4673,
+      "plan": "Pro",
+      "metricoolFutureRows": 0,
+      "lookahead": "Dec6 Suez shotlock and component pricing ready, no final; Dec7 aviation candidate; Dec9/11 no booking. No overlapping jobs; billing hold remains, no further credits authorized."
+    },
+    "competitorLearning": [
+      {
+        "source": "https://www.youtube.com/watch?v=o25BhqVZwv0",
+        "title": "What Happened to Earth’s Rings?",
+        "indexedViews": 101309,
+        "lesson": "Recognizable ordinary object/place transformed into strange visual; lead with contrast, then mechanism and evidence. Do not copy premise or footage."
+      },
+      {
+        "source": "https://www.youtube.com/watch?v=WH4g1ptJ-70",
+        "title": "What if the Earth rotated 90 degrees?",
+        "indexedViews": 3174074,
+        "lesson": "Simple consistent visual model makes complex consequences understandable; use one recurring ship/factory in Suez candidate and maps only when they clarify narrative. Older example, no causal retention claim."
+      }
+    ],
+    "next": "Keep 18:00 existing bookings intact; no additional generation or purchases. Continue existing detailed Suez and Galloway preproduction agents; for Bizarre prioritize clear close-up artifact action, no large overlay, reference voice A/B before Dec7 booking. Confirm actual platform releases in evening.",
+    "compliance": "Zero generation, purchases, ads, duplicate publishing or changes to existing booking."
   }
 }
