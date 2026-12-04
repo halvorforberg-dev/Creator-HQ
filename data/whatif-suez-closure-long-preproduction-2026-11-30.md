@@ -128,3 +128,20 @@ Continuity: fictional blue-hulled container ship with one amber container; fixed
 ### Cost and source gate
 Current GET /clip-models tariffs: Kling 2.6 Pro 1080p 5/10s at 7 credits/sec; Kling 3 Standard 1080p 3–15s at 9 credits/sec. The ten new motion shots above are eight 10s and two 6s: 80×7 + 12×9 = 668 credits, based on published provider tariff, not binding full quote. Two 10s existing/free supporting segments = 0 generation credits; existing baseline is optional, not enough for matched stop. A possible two-shot retake provision is 140 credits; motion subtotal incl provision 808. Reference-image creation, exact Brian narration, edit/assembly/export, any additional insert and taxes/credit semantics not fully priced by connector. Previous 31s lightning actual debit 382 (incl 56 one-shot repair); extrapolation is not a quote. Proposed cap for complete Suez job: no commitment until dashboard estimate and reuse/edit route confirmed; never spend merely because balance now covers component costs. If exact references cannot maintain ship/factory continuity, reject before render. Generate and inspect key closure and factory action first only after all-in quote and authorization gate. No new paid spend in this run.
 Desk pass 1: causal chain with one container, no repeated global doom, visual callback. Pass 2: IMO (https://www.imo.org/en/mediacentre/pages/whatsnew-1599.aspx) confirms 23 Mar grounding and subsequent reopening; UNCTAD (https://unctad.org/news/suez-and-panama-canal-disruptions-threaten-global-trade-and-development) confirms detours add delay/fuel/cost and port congestion. Conditional factory effect, no universal numerical forecast. Paper timing provisional until actual Brian speech is rendered. Current connector exposes standalone clip tariffs but not binding full quote, timeline import/edit/voice-only or direct full publication list. Status: SHOTLOCK_AND_COMPONENT_PRICE_READY, NOT APPROVED_PREPRODUCTION, NO FINAL MP4, NO FULL AV-QA, NO BOOKING. 
+
+## Dec 4 16:35 preflight correction
+Fresh preflight: corrected lightning export link returned but local CDN DNS fails; cannot independently certify full perceptual audiovisual QA. Existing scheduled publication preserved as explicitly required, do not rebook. Suez earliest upcoming unfinished 16:9 slot Dec6; deadline Dec4 18:00 imminent. No completed Suez catalog project or booking. Existing 4673 credits, Pro active; root billing hold prohibits new generation except already completed lightning exception. Component subtotal 808 is not an all-in quote. Retimed exact existing route insert to 10s, matching shot lock 26–36s. Correct historical narration at 66–76s to 'A shorter blockage happened in March twenty twenty-one. The Ever Given ran aground. Hundreds of ships backed up before the canal reopened.' This avoids suggesting the historic closure lasted 30 days or that the hypothetical factory case was documented. Remaining binding full quote, billing authorization, direct duplicate clearance, continuity shots, voice, assembly and actual full AV-QA. No additional generation or bookings.
+
+{
+  "filename": "suez-route-insert-10s-2026-12-04.mp4",
+  "sourceSha256": "28641463ecc5b6e4c9e5034ed0b0c0235af6f2425750bb8d68c9a63959890aa2",
+  "sha256": "84c89e2c2df39230f246a13679a72e07dd3580a75935751b945b8ac1b137522b",
+  "durationSeconds": 10,
+  "width": 1920,
+  "height": 1080,
+  "frames": 240,
+  "bytes": 158389,
+  "technicalDecode": "PASS",
+  "visual": "Actual source frame and actual revised final frame inspected; labels visible, stationary Suez marker and moving Cape detour, illustrative simplified map. Retimed 12s original to exact 10s at 1.2x, no audio. Local artifact only, no provider import, not a cinematic core scene or final QA."
+}
+Reproduce with ffmpeg setpts=PTS/1.2,fps=24, 10s duration, H264 CRF18, yuv420p; original preserved.
