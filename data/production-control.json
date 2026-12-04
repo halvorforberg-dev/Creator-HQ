@@ -12676,5 +12676,83 @@
       "existingBookingsChanged": 0,
       "newPublications": 0
     }
+  },
+  "bizarrePastSundayProduction20261204": {
+    "status": "DEC6_PROVIDER_VERIFIED_DEC13_PREPRODUCTION_ONLY",
+    "runAtOslo": "2026-12-04T09:00:00+01:00",
+    "lookahead": {
+      "from": "2026-12-04",
+      "through": "2026-12-15",
+      "days": 12
+    },
+    "dec6": {
+      "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+      "metricoolPostId": 445256438,
+      "uuid": "3396284480668780621",
+      "publicationDate": "2026-12-06T18:00:00",
+      "timezone": "Europe/Oslo",
+      "autoPublish": true,
+      "draft": false,
+      "providers": [
+        {
+          "network": "youtube",
+          "status": "PENDING"
+        },
+        {
+          "network": "tiktok",
+          "status": "PENDING"
+        }
+      ],
+      "deadlineState": "ON TIME; provider readback verified, existing booking preserved."
+    },
+    "dec13": {
+      "activeBooking": false,
+      "duplicateDraft": {
+        "title": "Vikings Were in America 471 Years Before Columbus — The Proof in the Wood",
+        "metricoolDraftId": 452364124,
+        "uuid": "-1836041730485042893",
+        "draft": true,
+        "autoPublish": false,
+        "action": "Keep inactive; already published 2026-11-26."
+      },
+      "earliestUnfinishedSlot": "2026-12-13T18:00:00+01:00",
+      "replacementPreproduction": "data/bizarre-past-galloway-hoard-sunday-preproduction-2026-12-04.json",
+      "status": "APPROVED_PREPRODUCTION_VIDEO_NOT_PRODUCED_BUDGET_BLOCKED",
+      "exportDeadline": "2026-12-11T18:00:00+01:00",
+      "qaBookingDeadline": "2026-12-12T18:00:00+01:00"
+    },
+    "credits": {
+      "higgsfield": 30.89,
+      "plan": "ultra",
+      "activeJobs": 0,
+      "newSpend": 0,
+      "newPurchase": 0
+    },
+    "reserve": {
+      "title": "Roman Concrete Could Heal Its Own Cracks",
+      "status": "UNPUBLISHED_QA_APPROVED_UNALLOCATED",
+      "format": "9:16 Short",
+      "usableForSunday": false,
+      "note": "Counts as Bizarre channel reserve but cannot silently replace a Sunday long-form slot."
+    },
+    "exactVoice": {
+      "name": "Callum",
+      "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+      "pitchShift": false
+    },
+    "blocker": {
+      "concrete": "No unique finished 16:9 Sunday master exists for 2026-12-13. Current 30.89 credits cannot cover the minimum 89.3-credit hybrid quality baseline; spending 29.3 on voice plus one shot would leave 1.59 credits and an under-visualized film.",
+      "userActionRequired": false,
+      "reasonNoUserAction": "No purchase is permitted or requested. Valuable zero-cost preproduction and animatic work can continue before the 48-hour export deadline."
+    },
+    "noAction": [
+      "No generation",
+      "No credit purchase",
+      "No ads",
+      "No Telegram",
+      "No Little Wild",
+      "No existing booking changed"
+    ],
+    "userActionRequired": false
   }
 }
