@@ -716,13 +716,13 @@
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
       "lastCheckedAt": "2026-12-04T16:35:00+01:00",
-      "summary": "Dec4 16:35: Sunday recovery Suez still not produced or booked, export cutoff today 18:00. Fresh balance 4673, billing hold, no all-in quote or completed master. Exact 10s route insert retimed and verified technically; main scenes and narration missing.",
+      "summary": "Dec4 evening: Dec6 Suez export deadline passed, no final or verified booking, no eligible reserve. Shortened five narration beats for less rushed timing; existing source assets retained, no new render. 4673 credits but billing hold on further generation, no binding full quote, core motion, voice and AV-QA still missing.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
         "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
         "evidence": "Fresh Metricool zero future rows, AI Tuber no new project since Nov27, current balance 55, no approved reserve; script contains source requirements but no final export.",
-        "latestEvidence": "Fresh preflight: corrected lightning export link returned but local CDN DNS fails; cannot independently certify full perceptual audiovisual QA. Existing scheduled publication preserved as explicitly required, do not rebook. Suez earliest upcoming unfinished 16:9 slot Dec6; deadline Dec4 18:00 imminent. No completed Suez catalog project or booking. Existing 4673 credits, Pro active; root billing hold prohibits new generation except already completed lightning exception. Component subtotal 808 is not an all-in quote. Retimed exact existing route insert to 10s, matching shot lock 26–36s. Correct historical narration at 66–76s to 'A shorter blockage happened in March twenty twenty-one. The Ever Given ran aground. Hundreds of ships backed up before the canal reopened.' This avoids suggesting the historic closure lasted 30 days or that the hypothetical factory case was documented. Remaining binding full quote, billing authorization, direct duplicate clearance, continuity shots, voice, assembly and actual full AV-QA. No additional generation or bookings.",
+        "latestEvidence": "Fresh Metricool no What If rows Dec4–13; latest AI Tuber catalog lightning only, balance 4673; timing edits documented in Suez brief.",
         "afternoonEvidence": {
           "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
           "connected": true,
@@ -937,9 +937,9 @@
           },
           "remaining": "Binding full price and dashboard/editor capability, current full direct queue clearance, matching source frames and actual rendered motion, Brian voice and full perceptual QA."
         },
-        "latestControl": "data/production-control.json#publicationPreflight20261204"
+        "latestControl": "data/production-control.json#publicationPostflight20261204"
       },
-      "action": "Retain 10s insert and corrected historical narration; no spend while billing hold applies; verify complete quote, direct queue, matched cinematic action, approved voice and full final AV-QA.",
+      "action": "Preserve 112s format and revised timing; no generation under billing hold; booking cutoff Dec5 18:00, full quote, direct duplicate clearance and complete final AV QA required.",
       "latestProgressAt": "2026-12-04T08:30:14+01:00"
     },
     {
@@ -954,7 +954,7 @@
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec4 authenticated AITuber publication 42751288-125f-4a70-bc19-44e375a30ae7 confirms scheduled today 18:00 Oslo; corrected export completed. Deadline was missed by 33 minutes for booking (and export late); booking blocker resolved, publication not live yet. JARVIS visual sampling + full ASR and metrics documented; direct perceptual audio QA not available, current fetch failed DNS; not independent full AV pass. Existing booking preserved.",
+      "summary": "Dec4 evening: exact AI Tuber publication confirmed published to correct What If channel, platform ID F2XrzKZGrbk, published 18:00:58 Oslo. Earlier export/booking deadlines missed; no full independent perceptual audio QA. Publication confirmed by provider; independent URL open unavailable.",
       "source": {
         "type": "authenticated_provider_queue_catalog_and_cost_tariffs",
         "control": "data/production-control.json#publicationPostflight20261202",
@@ -1019,9 +1019,17 @@
           "aiDisclosure": "Provider docs say YouTube posts always labelled AI generated; description explicitly discloses simulation, native post metadata not yet available."
         }
       },
-      "action": "Use exact on-screen estimate and documented editor route if available; staged shot QA before additional generation. Retain next long-form work independently; no weaker stock, no duplicates or purchases.",
+      "action": "No retry or duplicate. Preserve published video; retain full AV-QA gate for next releases.",
       "latestProgressAt": "2026-12-03",
-      "resolvedAt": "2026-12-04T08:30:14+01:00"
+      "resolvedAt": "2026-12-04T08:30:14+01:00",
+      "resolution": {
+        "status": "published",
+        "publicationId": "42751288-125f-4a70-bc19-44e375a30ae7",
+        "platformVideoId": "F2XrzKZGrbk",
+        "publicUrl": "https://www.youtube.com/watch?v=F2XrzKZGrbk",
+        "publishedAt": "2026-12-04T17:00:58.389Z",
+        "fullIndependentAvQa": false
+      }
     }
   ]
 }
