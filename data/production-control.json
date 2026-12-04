@@ -12908,5 +12908,120 @@
       "bookingChanges": 0,
       "newPublications": 0
     }
+  },
+  "publicationPostflight20261204": {
+    "checkedAtOslo": "2026-12-04 evening",
+    "lookaheadThrough": "2026-12-13T23:59:59+01:00",
+    "bizarre": {
+      "today": {
+        "id": 445210364,
+        "title": "This 3,000-Year-Old Toe Could Walk",
+        "status": "PUBLISHED_PROVIDER_CONFIRMED",
+        "youtube": {
+          "id": "lGaLBLlhKEE",
+          "url": "https://www.youtube.com/shorts/lGaLBLlhKEE"
+        },
+        "tiktok": {
+          "id": "7715495394402192662",
+          "url": "https://www.tiktok.com/@bizzare.past/video/7715495394402192662"
+        }
+      },
+      "tomorrow": "No planned slot or matching Metricool row",
+      "next": {
+        "id": 445256438,
+        "date": "2026-12-06",
+        "status": "Both PENDING, autoPublish true"
+      },
+      "reserve": {
+        "count": 1,
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "evidence": "Fresh analysis completed exact media, 30 historical/planned Metricool rows Nov1-Dec13 no Roman Concrete title. Prior documented QA retained."
+      },
+      "dec7": "Jerusalem voice comparison pending; existing Roman Short reserve unallocated; do not spend or silently swap long-form.",
+      "dec9": "No booking",
+      "dec11": "No booking",
+      "dec13": "Inactive duplicate draft 452364124, replacement preproduction only"
+    },
+    "whatIf": {
+      "today": {
+        "publicationId": "42751288-125f-4a70-bc19-44e375a30ae7",
+        "videoId": "3f1952a3-69a4-49da-94cc-8a3906560a19",
+        "title": "What If Lightning Hit Your Car?",
+        "status": "published",
+        "platformVideoId": "F2XrzKZGrbk",
+        "url": "https://www.youtube.com/watch?v=F2XrzKZGrbk",
+        "publishedAt": "2026-12-04T17:00:58.389Z",
+        "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+        "exportId": "c55e829c-20d4-4c7f-bd4f-a26f01f28fb7",
+        "qa": "Prior revised actual visual sampling, complete ASR and technical decode documented; no full independent perceptual soundtrack verification. No new release action."
+      },
+      "credits": 4673,
+      "plan": "Pro",
+      "tomorrow": "No planned slot or matching Metricool row; AI Tuber full direct queue unavailable",
+      "reserveCount": 0,
+      "dec6": {
+        "status": "EXPORT_DEADLINE_MISSED_NO_FINAL_NO_BOOKING",
+        "bookingDeadline": "2026-12-05T18:00:00+01:00",
+        "correction": "Suez narration paper timing shortened in five beats; visual/action timing preserved; no new narration or render",
+        "timingRepair": [
+          {
+            "range": "0–6",
+            "old": 14,
+            "text": "What if Suez shut? Imagine the canal blocked for thirty days.",
+            "seconds": 6,
+            "words": 11,
+            "wpm": 110
+          },
+          {
+            "range": "36–46",
+            "old": 26,
+            "text": "Waiting costs time. Sailing farther burns more fuel. Meanwhile, the factory has only so many spare parts.",
+            "seconds": 10,
+            "words": 17,
+            "wpm": 102
+          },
+          {
+            "range": "56–66",
+            "old": 27,
+            "text": "Without spare stock or a substitute, one missing part can stop the whole line. Watch: the worker moves. The belt doesn't.",
+            "seconds": 10,
+            "words": 21,
+            "wpm": 126
+          },
+          {
+            "range": "66–76",
+            "old": 22,
+            "text": "In March twenty twenty-one, the Ever Given ran aground. Hundreds of ships backed up before the canal reopened.",
+            "seconds": 10,
+            "words": 18,
+            "wpm": 108
+          },
+          {
+            "range": "106–112",
+            "old": 18,
+            "text": "The canal is open. The factory is still waiting.",
+            "seconds": 6,
+            "words": 9,
+            "wpm": 90
+          }
+        ],
+        "remaining": "Billing hold, binding all-in quote, matched action, exact voice, complete AV QA and direct duplicate clearance"
+      },
+      "dec7": "Aviation script only; no final",
+      "dec9": "No booking",
+      "dec11": "No booking",
+      "dec13": "No verified booking"
+    },
+    "publicLinkCheck": "Provider exact platform IDs and public URLs confirmed; independent web opens of all three URLs were inaccessible, not independent playback proof. No duplicate retry.",
+    "compliance": {
+      "newGenerationCredits": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingChanges": 0,
+      "newPublicationsByThisRun": 0
+    }
   }
 }
