@@ -7601,14 +7601,14 @@
     "reserve": {
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
-      "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-12-05T16:35:00+01:00",
-      "evidence": "Fresh authenticated analysis completed with exact media ID; downloaded exact reserve from media CDN, hash matches Nov27 QA, complete FFmpeg decode PASS, 1080x1920 37.408s audio/video, 43,807,780 bytes. Metricool 30 historical/planned rows Nov1–Dec13 no matching reserve title. Prior QA report retained, not a newly certified subjective audio review.",
+      "currentVerifiedCount": 0,
+      "lastVerifiedAtOslo": "2026-12-05T18:39:00+01:00",
+      "evidence": "Previously approved exact Roman master; completed analysis and prior same-day hash/full decode verified, no matches in 65 Metricool rows Oct1-Dec13. Allocated to Dec7 Short with actual confirmed booking 455621837. Not an unallocated reserve anymore.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-05T16:35:00+01:00",
-      "whatIfEvidence": "Fresh provider catalog latest lightning already published; zero future Metricool rows; no new eligible approved master, no direct global queue.",
+      "whatIfLastVerifiedAtOslo": "2026-12-05T18:39:00+01:00",
+      "whatIfEvidence": "Fresh latest provider catalog, direct Lightning publication receipt and empty Metricool future queue. No new Suez/aviation final or verified QA-approved reserve; global direct queue inaccessible.",
       "verifiedByChannel": {
-        "bizarre": 1,
+        "bizarre": 0,
         "whatif": 0
       },
       "allActiveChannelsMeetMinimum": false
@@ -13322,6 +13322,82 @@
       "bookingChanges": 0,
       "publications": 0,
       "privateSupportingUploads": 1
+    }
+  },
+  "publicationPostflight20261205": {
+    "checkedAtOslo": "2026-12-05T18:39:00+01:00",
+    "lookaheadThrough": "2026-12-13T23:59:59+01:00",
+    "today": "No planned Saturday releases; no matching Metricool rows. What If direct global queue unavailable; no claimed exhaustive absence.",
+    "bizarre": {
+      "tomorrow": {
+        "id": 445256438,
+        "date": "2026-12-06T18:00:00+01:00",
+        "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+        "status": "YouTube and TikTok PENDING, autoPublish true, draft false",
+        "unchanged": true
+      },
+      "dec7": {
+        "status": "QA_APPROVED_RESERVE_ALLOCATED_PROVIDER_BOOKED",
+        "booking": {
+          "id": 455621837,
+          "uuid": "2490405650095882396",
+          "date": "2026-12-07T18:00:00+01:00",
+          "title": "Roman Concrete Could Heal Its Own Cracks",
+          "format": "9:16 Short",
+          "brandId": 7296504,
+          "providers": [
+            {
+              "network": "youtube",
+              "status": "PENDING"
+            },
+            {
+              "network": "tiktok",
+              "status": "PENDING"
+            }
+          ],
+          "autoPublish": true,
+          "draft": false,
+          "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-7233047623156831703.mp4",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=2490405650095882396",
+          "verification": "Successful create followed by fresh provider queue readback. No independent hash of Metricool's ingested copy."
+        },
+        "reason": "Jerusalem voice perceptual A/B gate still undocumented; checkpoint Dec5 18:00 passed. Existing plan authorizes same-format reserve substitution after duplicate check. Preserve Jerusalem export, do not book additionally for Dec7.",
+        "sourceQA": "data/bizarre-past-roman-concrete-reserve-qc-2026-11-27.json",
+        "duplicateCheck": "65 historical/planned Metricool rows Oct1-Dec13: no matching Roman-concrete subject or title; Dec7 empty before create; exact Bizarre brand/channel verified. Historical records are provider scope, not exhaustive outside provider."
+      },
+      "reserveCount": 0,
+      "dec9": "No booking",
+      "dec11": "No booking",
+      "dec13": "No active booking; inactive Viking duplicate draft preserved; Galloway paper preparation only"
+    },
+    "whatIf": {
+      "plan": "Pro active",
+      "credits": 4673,
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "connected": true,
+      "latestPublication": {
+        "id": "42751288-125f-4a70-bc19-44e375a30ae7",
+        "status": "published",
+        "url": "https://www.youtube.com/watch?v=F2XrzKZGrbk"
+      },
+      "metricoolUpcomingRows": 0,
+      "directGlobalQueue": "Not exposed",
+      "reserveCount": 0,
+      "dec6": "Export and QA/booking deadlines missed; no final. Prior compact Suez paper plan 633 component estimate; previously stored labeled NOAA insert only. Billing hold, complete quote, actual cinematic shots, approved Brian narration and full AV QA missing. No eligible reserve or safe booking.",
+      "dec7": "Aviation export deadline passed; paper only. Dec6 18:00 booking deadline remains.",
+      "dec9": "No verified booking",
+      "dec11": "No verified booking",
+      "dec13": "No verified booking"
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "existingBookingChanges": 0,
+      "newBookings": 1,
+      "publications": 0
     }
   }
 }
