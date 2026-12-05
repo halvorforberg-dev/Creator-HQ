@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "createdAtOslo": "2026-12-05T09:00:00+01:00",
+  "channel": "Bizarre Past",
+  "targetSlot": "2026-12-13T18:00:00+01:00",
+  "productionPackage": "data/bizarre-past-galloway-hoard-sunday-preproduction-2026-12-04.json",
+  "status": "RIGHTS_INVENTORY_COMPLETE_MOTION_BOARD_COMPLETE_ANIMATIC_MEDIA_NOT_RENDERED_VIDEO_NOT_PRODUCED",
+  "purpose": "Zero-credit rights and motion-feasibility gate before any paid narration or video generation.",
+  "providerReadback": {
+    "metricool": {
+      "dec6": {
+        "postId": 445256438,
+        "uuid": "3396284480668780621",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "draft": false,
+        "autoPublish": true
+      },
+      "dec13": {
+        "activeBooking": false,
+        "inactiveDuplicateDraftId": 452364124,
+        "inactiveDuplicateUuid": "-1836041730485042893"
+      }
+    },
+    "higgsfield": {
+      "credits": 30.89,
+      "plan": "ultra",
+      "activeJobs": 0,
+      "checkedAtOslo": "2026-12-05T09:00:00+01:00",
+      "newSpend": 0
+    }
+  },
+  "licensePolicy": {
+    "noUnverifiedAssets": true,
+    "cc0": "Attribution optional, but include recommended credits for traceability.",
+    "ccBy": "Credit creator, source URL and license; state crop/animation changes.",
+    "ccBySa": "Credit creator, source URL and license; state crop/animation changes; distribute the adapted visual contribution under the same or compatible license.",
+    "finalCreditsRequired": true,
+    "filePageSnapshotRule": "Recheck the file page immediately before final export in case metadata or license changes.",
+    "noStaticSlideshow": "Every still requires evidence-driven object isolation, layered movement, scan, tracing, map connection or parcel reconstruction. Generic zoom alone fails."
+  },
+  "assets": [
+    {
+      "id": "A1",
+      "name": "The silver vessel which contained the Galloway Hoard",
+      "creator": "CWWrites; image taken on behalf of the Australian Early Medieval Association",
+      "filePage": "https://commons.wikimedia.org/wiki/File:The_Silver_Vessel_which_contained_the_Galloway_Hoard.jpg",
+      "dimensions": "3072x4080",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "recommendedCredit": "The Silver Vessel which contained the Galloway Hoard — CWWrites / Wikimedia Commons, CC0 1.0",
+      "uses": [
+        1,
+        4,
+        5,
+        6,
+        8,
+        14,
+        15
+      ],
+      "motion": "Mask the vessel from background; 2.5D depth push, moving X-ray scan line, outline lid separation, controlled detail pans, network lines converging into the vessel. Never use a generic zoom as the only movement."
+    },
+    {
+      "id": "A2",
+      "name": "Galloway Hoard rock crystal jar",
+      "creator": "CWWrites; image taken on behalf of the Australian Early Medieval Association",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Galloway_Hoard_rock_crystal_jar.jpg",
+      "dimensions": "3072x4080",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "recommendedCredit": "Galloway Hoard rock crystal jar — CWWrites / Wikimedia Commons, CC0 1.0",
+      "uses": [
+        9,
+        10,
+        12,
+        14
+      ],
+      "motion": "Isolate jar and gold mount; layered linen/leather/silk masks peel away; scan slices assemble into a 3D silhouette; parallax rotation limited to a truthful photographic reveal."
+    },
+    {
+      "id": "A3",
+      "name": "Detail of snake- or dragon-headed silver bracelets",
+      "creator": "CWWrites; image taken on behalf of the Australian Early Medieval Association",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Detail_of_the_snake-_or_dragon-headed_silver_bracelets_from_the_Galloway_Hoard.jpg",
+      "dimensions": "3072x4080",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "recommendedCredit": "Galloway Hoard bracelets detail — CWWrites / Wikimedia Commons, CC0 1.0",
+      "uses": [
+        4,
+        7,
+        11,
+        13,
+        14
+      ],
+      "motion": "Object isolation, raking-light sweep, rune/mark tracing only where the photographed mark is actually visible; no invented letters."
+    },
+    {
+      "id": "A4",
+      "name": "Cross-shaped silver brooch from the Galloway Hoard",
+      "creator": "CWWrites; image taken on behalf of the Australian Early Medieval Association",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Cross-shaped_Silver_brooch_from_the_Galloway_Hoard.jpg",
+      "dimensions": "3072x4080",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "recommendedCredit": "Cross-shaped silver brooch — CWWrites / Wikimedia Commons, CC0 1.0",
+      "uses": [
+        2,
+        7,
+        12,
+        14
+      ],
+      "motion": "Mask and place as an evidence card; controlled depth shift; connect to the bishop's jar and inscription without implying ownership proof."
+    },
+    {
+      "id": "A5",
+      "name": "A silver clasp from the Galloway Hoard",
+      "creator": "CWWrites; image taken on behalf of the Australian Early Medieval Association",
+      "filePage": "https://commons.wikimedia.org/wiki/File:A_silver_clasp_from_the_Galloway_Hoard.jpg",
+      "dimensions": "3072x4080",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attributionRequired": false,
+      "recommendedCredit": "Silver clasp from the Galloway Hoard — CWWrites / Wikimedia Commons, CC0 1.0",
+      "uses": [
+        7,
+        10,
+        14
+      ],
+      "motion": "Mask the clasp; place into ordered object grid, then move as an abstract evidence icon along a clearly labelled connection line."
+    },
+    {
+      "id": "A6",
+      "name": "Selection of objects from the Viking-age Galloway Hoard",
+      "creator": "National Museums Scotland",
+      "filePage": "https://commons.wikimedia.org/wiki/File:NMSGallowayHoard4_PF1034117_674x900_96dpi.jpg",
+      "dimensions": "674x900",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attributionRequired": true,
+      "shareAlikeRequiredForAdaptation": true,
+      "recommendedCredit": "Selection of objects from the Galloway Hoard © National Museums Scotland, CC BY-SA 4.0; cropped and animated.",
+      "uses": [
+        4,
+        7,
+        10,
+        14
+      ],
+      "motion": "Use only at native-quality-safe scale; separate visible objects into masks for parcel assembly. Any adapted derivative must carry CC BY-SA 4.0 attribution/share-alike notice."
+    },
+    {
+      "id": "A7",
+      "name": "Galloway Hoard museum view (cropped)",
+      "creator": "John Lord",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Galloway_Hoard_(cropped).jpg",
+      "dimensions": "2306x1538",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "attributionRequired": true,
+      "recommendedCredit": "Galloway Hoard museum view — John Lord, CC BY 2.0; cropped/animated.",
+      "uses": [
+        7,
+        15
+      ],
+      "motion": "Very brief context shot with foreground/background separation and a lateral parallax move; not used as evidence for details invisible in the photo."
+    },
+    {
+      "id": "A8",
+      "name": "Metal detecting in a ploughed field",
+      "creator": "Gerry Lewis",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Metal_detecting_in_ploughed_field_-_geograph.org.uk_-_339164.jpg",
+      "dimensions": "original resolution documented on file page",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "attributionRequired": true,
+      "shareAlikeRequiredForAdaptation": true,
+      "recommendedCredit": "Metal detecting in a ploughed field — Gerry Lewis / geograph.org.uk, CC BY-SA 2.0; cropped/animated.",
+      "uses": [
+        2
+      ],
+      "motion": "Use as contextual UK field imagery only, not as the 2014 Galloway discovery. Animate a detector-coil path and crossfade to the actual arm-ring/object evidence; on-screen label: CONTEXT IMAGE."
+    }
+  ],
+  "selfCreatedZeroCostElements": [
+    {
+      "id": "MAP1",
+      "name": "Southwest Scotland locator",
+      "label": "SCHEMATIC",
+      "basis": "Open geographic data/simple vector outline; no exact find coordinates shown."
+    },
+    {
+      "id": "DIAGRAM1",
+      "name": "Burial-layer cutaway",
+      "label": "SCHEMATIC",
+      "basis": "NMS parcel description."
+    },
+    {
+      "id": "DIAGRAM2",
+      "name": "Four-parcel layout",
+      "label": "ILLUSTRATIVE DIAGRAM",
+      "basis": "NMS parcel description; not presented as an excavation photograph."
+    },
+    {
+      "id": "CT1",
+      "name": "27-object CT reveal",
+      "label": "SCHEMATIC",
+      "basis": "NMS confirms X-radiography/CT and 27 contents; not an actual scan."
+    },
+    {
+      "id": "MAP2",
+      "name": "Origin comparison map",
+      "label": "ORIGIN, NOT KNOWN JOURNEY",
+      "basis": "NMS West Asian vessel research."
+    },
+    {
+      "id": "TIMELINE1",
+      "name": "680–780 wrapping to c.900 burial timeline",
+      "label": "DATE RANGES",
+      "basis": "NMS textile dating and burial estimate."
+    },
+    {
+      "id": "LAYERS1",
+      "name": "Linen/leather/silk bundle layers",
+      "label": "ILLUSTRATIVE DIAGRAM",
+      "basis": "NMS rock-crystal investigation."
+    },
+    {
+      "id": "CT2",
+      "name": "1,000+ X-ray slice assembly",
+      "label": "SCHEMATIC",
+      "basis": "NMS rock-crystal investigation."
+    },
+    {
+      "id": "MAP3",
+      "name": "Cultural connections map",
+      "label": "CONNECTIONS, NOT ROUTES",
+      "basis": "NMS provenance statements."
+    },
+    {
+      "id": "RUNE1",
+      "name": "Runic transcription overlay",
+      "label": "DOCUMENTED TRANSCRIPTION",
+      "basis": "NMS runic research; requires exact runic artifact image before final render."
+    },
+    {
+      "id": "EVIDENCE1",
+      "name": "Evidence versus interpretation board",
+      "label": "EVIDENCE / INTERPRETATION",
+      "basis": "NMS explicit uncertainty."
+    },
+    {
+      "id": "HYPOTHESES1",
+      "name": "Three-owner hypotheses board",
+      "label": "UNPROVEN HYPOTHESES",
+      "basis": "NMS uncertainty."
+    },
+    {
+      "id": "MAP4",
+      "name": "Object network payoff",
+      "label": "DOCUMENTED CONNECTIONS",
+      "basis": "Synthesis of documented origins/materials."
+    },
+    {
+      "id": "MACRO1",
+      "name": "No-contact conservation cue",
+      "label": "SCHEMATIC",
+      "basis": "NMS conservation description."
+    }
+  ],
+  "beatCoverage": [
+    {
+      "scene": 1,
+      "time": "00:00-00:07",
+      "assets": [
+        "A1"
+      ],
+      "motionProof": "Scan line traverses vessel; lid outline lifts 4%; nested silhouettes pulse once; camera pushes in.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 2,
+      "time": "00:07-00:25",
+      "assets": [
+        "A8",
+        "A4",
+        "MAP1"
+      ],
+      "motionProof": "Context field splits into foreground/background; detector path sweeps; discovery fact transitions to real hoard object and southwest-Scotland map pin.",
+      "gate": "CONDITIONAL_CONTEXT_LABEL_REQUIRED"
+    },
+    {
+      "scene": 3,
+      "time": "00:25-00:40",
+      "assets": [
+        "DIAGRAM1"
+      ],
+      "motionProof": "Burial cross-section descends below upper parcel; upper group lifts out and dims.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 4,
+      "time": "00:40-01:03",
+      "assets": [
+        "A1",
+        "A3",
+        "A6",
+        "DIAGRAM2"
+      ],
+      "motionProof": "Three lower parcels move into documented positions; gold-box reveal marked ILLUSTRATIVE DIAGRAM.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 5,
+      "time": "01:03-01:17",
+      "assets": [
+        "A1",
+        "MACRO1"
+      ],
+      "motionProof": "Surface detail tracks toward textile/corrosion; gloved-hand silhouette stops before contact; no fake touching.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 6,
+      "time": "01:17-01:38",
+      "assets": [
+        "A1",
+        "CT1"
+      ],
+      "motionProof": "Schematic scanner orbits; vessel turns translucent; exactly 27 shapes illuminate sequentially; SCHEMATIC stays visible.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 7,
+      "time": "01:38-01:54",
+      "assets": [
+        "A3",
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "motionProof": "Artifact masks snap into curated grid; groups replace random scatter; map begins pulling back.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 8,
+      "time": "01:54-02:18",
+      "assets": [
+        "A1",
+        "MAP2",
+        "TIMELINE1"
+      ],
+      "motionProof": "Assumed continental origin fades; WEST ASIA origin appears without a fake travel route; 680–780 timeline opens toward c.900 burial.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 9,
+      "time": "02:18-02:42",
+      "assets": [
+        "A2",
+        "LAYERS1",
+        "CT2"
+      ],
+      "motionProof": "Linen/leather/silk diagram layers peel away; jar appears; 1,000 scan slices assemble into silhouette.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 10,
+      "time": "02:42-02:59",
+      "assets": [
+        "A2",
+        "A5",
+        "MAP3"
+      ],
+      "motionProof": "Connection lines—not claimed routes—join Scotland, Ireland, England and Byzantium/Asia; objects converge on Galloway.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 11,
+      "time": "02:59-03:22",
+      "assets": [
+        "A3",
+        "RUNE1"
+      ],
+      "motionProof": "Camera tracks photographed ring detail; only documented transcription ECGBREHT builds rune-by-rune; COMMUNITY? remains a hypothesis.",
+      "gate": "CONDITIONAL_EXACT_RUNE_IMAGE_REQUIRED"
+    },
+    {
+      "scene": 12,
+      "time": "03:22-03:40",
+      "assets": [
+        "A2",
+        "A4",
+        "EVIDENCE1"
+      ],
+      "motionProof": "Cross, jar and inscription lock under EVIDENCE; community ownership stays under INTERPRETATION with a question mark.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 13,
+      "time": "03:40-04:00",
+      "assets": [
+        "A1",
+        "HYPOTHESES1"
+      ],
+      "motionProof": "Safety, shared ownership and decoy options illuminate one at a time; all settle under UNKNOWN with no checkmark.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 14,
+      "time": "04:00-04:20",
+      "assets": [
+        "A1",
+        "A2",
+        "A3",
+        "A4",
+        "A5",
+        "A6",
+        "MAP4"
+      ],
+      "motionProof": "Objects, names, fabrics and connections fold into the vessel; lid closes; network remains visible around it.",
+      "gate": "PASS_DESIGN"
+    },
+    {
+      "scene": 15,
+      "time": "04:20-04:28",
+      "assets": [
+        "A1",
+        "A7"
+      ],
+      "motionProof": "Vessel remains lit while museum/background falls dark; slow pullback; final question resolves without looping.",
+      "gate": "PASS_DESIGN"
+    }
+  ],
+  "deskAnimaticGate": {
+    "beatsPlanned": 15,
+    "beatsWithPurposefulMotion": 15,
+    "genericZoomOnlyBeats": 0,
+    "unresolvedEssentialItems": [
+      "Scene 11 needs a licensed image that clearly shows the documented runes; A3 may not be sufficient. Do not invent letters.",
+      "Scene 2 uses contextual UK field photography, not the actual Galloway discovery; it must be labelled CONTEXT IMAGE and paired with real object evidence.",
+      "Original media files still need downloading, checksum logging, masking and timeline assembly before a silent MP4 animatic can be truthfully marked rendered."
+    ],
+    "paperMotionFeasibility": "PASS_CONDITIONAL",
+    "renderedSilentAnimatic": "NOT_RENDERED",
+    "videoProduced": false,
+    "avQaPass": false,
+    "booking": false
+  },
+  "creditDecision": {
+    "newSpend": 0,
+    "generationAuthorized": false,
+    "reason": "30.89 credits cannot cover the documented 89.3-credit minimum hybrid baseline. Asset and motion work remains useful and free.",
+    "exactApprovedVoice": {
+      "name": "Callum",
+      "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+      "pitchShift": false
+    },
+    "voiceGeneration": "HOLD_UNTIL_RENDERED_SILENT_ANIMATIC_PASSES_AND_BALANCE_IS_RECHECKED"
+  },
+  "nextActions": [
+    "Download original files from each verified Commons file page and record checksum/local filename.",
+    "Locate a licensed exact runic-arm-ring photograph that visibly supports the documented transcription; if unavailable, revise Scene 11 to use NMS textual evidence without showing invented runes.",
+    "Assemble the 15-beat silent timeline using the motion rules above; export a no-audio MP4 and inspect every beat for meaningful movement and factual labels.",
+    "Only after silent animatic pass: re-read Higgsfield balance, re-quote Callum narration and decide whether any single essential paid reconstruction is defensible.",
+    "Final film still requires complete audio, full MP4 AV-QA, duplicate check and verified Metricool booking by 2026-12-12 18:00 Europe/Oslo."
+  ],
+  "deadlines": {
+    "export": "2026-12-11T18:00:00+01:00",
+    "qaAndBooking": "2026-12-12T18:00:00+01:00"
+  },
+  "hardLimits": [
+    "No credit purchase",
+    "No paid generation in this run",
+    "No ads",
+    "No Telegram",
+    "No Little Wild",
+    "No existing booking changes"
+  ]
+}
