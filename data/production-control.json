@@ -13194,5 +13194,41 @@
       "No existing booking changed"
     ],
     "userActionRequired": false
+  },
+  "jarvisNoonOversight20261205": {
+    "checkedAtOslo": "2026-12-05 12:00 Europe/Oslo",
+    "bizarre": {
+      "subscriberCount": 64,
+      "lifetimeViews": 15031,
+      "credits": 30.89,
+      "confirmedBooking": {
+        "id": 445256438,
+        "date": "2026-12-06 18:00",
+        "providers": "YouTube/TikTok PENDING, autoPublish true"
+      },
+      "duplicateDraft": 452364124,
+      "lookahead": "Dec7 Jerusalem exported, prior voice A/B not documented; at Dec5 18:00 export checkpoint retain exact QA-approved Roman Concrete Short reserve if needed for Dec7, after fresh duplicate and media check. No Dec9/11 booking. Dec13 Galloway rights/motion board completed by Sunday agent; no final, 89.3-credit baseline exceeds balance."
+    },
+    "whatIf": {
+      "plan": "Pro active",
+      "credits": 4673,
+      "metricoolFutureRows": 0,
+      "latestProject": "What If Lightning Hit Your Car?",
+      "lookahead": "Dec6 Suez compact paper alternate 633 component credits (175 fewer than prior 808), no complete quote/master/booking; Dec7 aviation paper only, Dec9/11/13 no verified bookings. Correct channel previously verified. Global direct queue not exposed; billing hold continues; no additional generation."
+    },
+    "competitorLearning": [
+      {
+        "source": "https://www.youtube.com/channel/UCscI4NOggNSN-Si5QgErNCw",
+        "title": "Ancient Architects — Diary of Merer (64K, 4d) and Malta cart ruts (265K, 3w), indexed channel snapshot",
+        "lesson": "Specific physical evidence and a question about its meaning can draw interest. For Galloway, open with a memorable object then show proven evidence versus possible interpretation; do not copy their editorial claim. Not retention proof."
+      },
+      {
+        "source": "https://www.youtube.com/channel/UC6IxnFzHofFJ5X2PycSMsww",
+        "title": "xkcd What If — simple familiar-object contrasts, channel snapshot",
+        "lesson": "Toaster versus freezer indexed 1.5M and bowling ball in Mariana Trench 2.5M. One recognizable object and a clear visual mechanism can beat a montage; preserve Suez compact coherent factory and ship continuity. Do not copy topic or infer causal retention."
+      }
+    ],
+    "next": "No planned Saturday release. Keep Sunday Bizarre booking. Dec7 short fallback at checkpoint if Jerusalem A/B remains unresolved; continue existing zero-cost Suez/Galloway preproduction, no overlap with agents. Evening report one daily status.",
+    "compliance": "Zero generation, purchases, ads, posting or booking changes."
   }
 }
