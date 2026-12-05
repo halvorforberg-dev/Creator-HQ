@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 1,
-      "lastVerifiedAtOslo": "2026-12-04T16:35:00+01:00",
-      "evidence": "Fresh completed exact media analysis; Metricool history Nov1-Dec13 30 rows no matching Roman Concrete title; prior documented QA retained, no new subjective review.",
+      "lastVerifiedAtOslo": "2026-12-05T16:35:00+01:00",
+      "evidence": "Fresh authenticated analysis completed with exact media ID; downloaded exact reserve from media CDN, hash matches Nov27 QA, complete FFmpeg decode PASS, 1080x1920 37.408s audio/video, 43,807,780 bytes. Metricool 30 historical/planned rows Nov1–Dec13 no matching reserve title. Prior QA report retained, not a newly certified subjective audio review.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-05T08:32:28+01:00",
-      "whatIfEvidence": "55-project catalog unchanged, only new lightning master confirmed published; prior rejected drafts still not cleared; no eligible unpublished full-AV-approved candidate verified.",
+      "whatIfLastVerifiedAtOslo": "2026-12-05T16:35:00+01:00",
+      "whatIfEvidence": "Fresh provider catalog latest lightning already published; zero future Metricool rows; no new eligible approved master, no direct global queue.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -13230,5 +13230,98 @@
     ],
     "next": "No planned Saturday release. Keep Sunday Bizarre booking. Dec7 short fallback at checkpoint if Jerusalem A/B remains unresolved; continue existing zero-cost Suez/Galloway preproduction, no overlap with agents. Evening report one daily status.",
     "compliance": "Zero generation, purchases, ads, posting or booking changes."
+  },
+  "publicationPreflight20261205": {
+    "checkedAtOslo": "2026-12-05T16:35:00+01:00",
+    "lookaheadThrough": "2026-12-13T23:59:59+01:00",
+    "today": "No planned release or matching Metricool row; no posting.",
+    "bizarre": {
+      "tomorrow": {
+        "id": 445256438,
+        "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+        "date": "2026-12-06T18:00:00+01:00",
+        "status": "YouTube and TikTok PENDING",
+        "autoPublish": true,
+        "draft": false
+      },
+      "reserve": {
+        "count": 1,
+        "mediaId": "59cbf763-c0c2-4031-9e52-86a785ee9cb4",
+        "analysisId": "dfe85f36-6b37-4dc0-a0d0-7e5161623531",
+        "sha256": "f4ab3d4078b21b0244a626996db86227b716945ca4d87ae475ef5e8866c3e691",
+        "evidence": "Fresh authenticated analysis completed with exact media ID; downloaded exact reserve from media CDN, hash matches Nov27 QA, complete FFmpeg decode PASS, 1080x1920 37.408s audio/video, 43,807,780 bytes. Metricool 30 historical/planned rows Nov1–Dec13 no matching reserve title. Prior QA report retained, not a newly certified subjective audio review.",
+        "allocation": "Unallocated; Short only. Retain for Dec7 if Jerusalem voice A/B remains unresolved at checkpoint; cannot silently substitute for Sunday 16:9."
+      },
+      "dec7": "Jerusalem exact master exported, perceptual voice A/B remains unresolved; no booking yet. Roman reserve confirmed available for same-format fallback at checkpoint.",
+      "dec9": "No booking",
+      "dec11": "No booking",
+      "dec13": {
+        "inactiveVikingDraft": 452364124,
+        "replacement": "Galloway preproduction only, prior topic overlap corrected",
+        "overlap": {
+          "date": "2026-11-02",
+          "youtube": "https://www.youtube.com/shorts/qyc-mi3hbGA",
+          "tiktok": "https://www.tiktok.com/@bizzare.past/video/7703620669128396054",
+          "metricoolPostIds": [
+            394468668,
+            394468693
+          ],
+          "title": "The Treasure Hidden for 1,100 Years 💰 | Galloway Hoard",
+          "finding": "Provider history confirms earlier published short on same hoard, contradicting claim of no previous matching topic. Dec13 proposed 16:9 long-form X-ray/vessel focus is not automatically a duplicate of the Short; require substantial original new evidence, footage, script and payoff; do not recycle the generic burial/discovery hook or earlier footage. Keep inactive Viking duplicate draft unchanged. No generation or booking."
+        }
+      }
+    },
+    "whatIf": {
+      "credits": 4673,
+      "plan": "Pro active",
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "connected": true,
+      "metricoolUpcomingRows": 0,
+      "latestPublication": {
+        "id": "42751288-125f-4a70-bc19-44e375a30ae7",
+        "status": "published",
+        "url": "https://www.youtube.com/watch?v=F2XrzKZGrbk",
+        "publishedAt": "2026-12-04T17:00:58.389Z"
+      },
+      "directGlobalQueue": "Not exposed; no claim of full clearance",
+      "reserveCount": 0,
+      "dec6": {
+        "status": "EXPORT_DEADLINE_MISSED_NO_FINAL_NO_BOOKING",
+        "bookingDeadline": "2026-12-05T18:00:00+01:00",
+        "compactComponentEstimate": 633,
+        "correction": {
+          "role": "A2 compact 51–61s, supporting historical footage only",
+          "sourceMediaId": "3550aef7-88ee-4f1e-9d68-fbc9eb940ee7",
+          "sourceSha256": "0d50d861ef132e8d218a9e7d5ea13e464f752a8997d0bc7b07343b4e2b734afc",
+          "mediaId": "2e07273d-b84d-45ea-bfa0-d59c5f2ff372",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/2e07273d-b84d-45ea-bfa0-d59c5f2ff372.mp4",
+          "sha256": "a4328ced1ffd0cca9044ef36fc0b58b3ae290a4a71187464e52abf8bd0843ba2",
+          "durationSeconds": 10,
+          "width": 1920,
+          "height": 1080,
+          "frames": 240,
+          "bytes": 663800,
+          "technicalDecode": "PASS",
+          "upload": "HTTP 200, media_confirm uploaded",
+          "edit": "Scale entire original to 1728x972, pad to 1920x1080, place HISTORICAL SATELLITE OBSERVATIONS | MARCH 2021 and Source - NOAA / NESDIS in added bottom margin, not over the original footage. No audio. Actual original hash reverified, full output decoded; fresh rendered images not returned by inspection tool, no new perceptual QA claimed. Inspect final captions and full AV in master. No provider project import or public release.",
+          "generationCredits": 0
+        },
+        "remaining": "Billing hold (single prior lightning exception), no all-in quote, core matched motion and Brian narration missing, final full AV QA and direct duplicate clearance."
+      },
+      "dec7": "Aviation paper only; no final",
+      "dec9": "No verified booking",
+      "dec11": "No verified booking",
+      "dec13": "No verified booking"
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "bookingChanges": 0,
+      "publications": 0,
+      "privateSupportingUploads": 1
+    }
   }
 }
