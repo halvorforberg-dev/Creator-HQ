@@ -13399,5 +13399,52 @@
       "newBookings": 1,
       "publications": 0
     }
+  },
+  "jarvisEveningOversight20261205": {
+    "checkedAtOslo": "2026-12-05 19:00 Europe/Oslo",
+    "today": "No planned Saturday release; no Metricool rows matching today, direct AI Tuber global queue not exposed.",
+    "bizarre": {
+      "providerCounts": {
+        "vidiq": {
+          "subscriberCount": 76,
+          "lifetimeViews": 30336,
+          "videoCount": 37
+        },
+        "metricool": {
+          "subscribers": 49,
+          "day": "2026-12-05",
+          "priorDay": 48
+        }
+      },
+      "discrepancy": "Same channel ID, provider values differ; public page unavailable; no independent Studio verification, no claim of gain or doubling.",
+      "credits": 30.89,
+      "bookings": [
+        {
+          "id": 445256438,
+          "date": "2026-12-06 18:00",
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?"
+        },
+        {
+          "id": 455621837,
+          "date": "2026-12-07 18:00",
+          "title": "Roman Concrete Could Heal Its Own Cracks",
+          "note": "QA reserve allocated by postflight agent; fresh readback both networks PENDING autoPublish true, no duplicate Jerusalem booking."
+        }
+      ],
+      "lookahead": "Dec9/11 unbooked; Dec13 inactive 452364124 duplicate preserved; Galloway preproduction needs fresh distinct X-ray/vessel narrative given Nov2 topic."
+    },
+    "whatIf": {
+      "subscribersMetricool": 51,
+      "priorDay": 50,
+      "credits": 4673,
+      "plan": "Pro active",
+      "latestPublished": "https://www.youtube.com/watch?v=F2XrzKZGrbk",
+      "dec6": "No verified booking or complete master; billing hold, Suez paper 633 component credits, missing core clips/narration/full QA; no approved reserve.",
+      "dec7": "Aviation paper only.",
+      "dec9_11_13": "No verified booking",
+      "directQueue": "Not exposed globally."
+    },
+    "analytics": "Recent partial reports favor Pool Named in John variants (756 and 1074 views); compare same-age and format before claiming cause; day-views feed incomplete.",
+    "compliance": "Zero new generation, purchases, ads or changes by this run. Existing agent's Monday reserve booking verified."
   }
 }
