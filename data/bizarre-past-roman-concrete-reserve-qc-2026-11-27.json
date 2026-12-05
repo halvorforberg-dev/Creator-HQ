@@ -1,8 +1,12 @@
 {
   "schemaVersion": "1.0",
   "channel": "Bizarre Past",
-  "assetRole": "unallocated_reserve",
-  "allocation": null,
+  "assetRole": "allocated_reserve",
+  "allocation": {
+    "slot": "2026-12-07T18:00:00+01:00",
+    "reason": "Same-format fallback for Jerusalem voice A/B HOLD",
+    "allocatedAt": "2026-12-05T18:39:00+01:00"
+  },
   "titleSelected": "Roman Concrete Could Heal Its Own Cracks",
   "titleAlternate": "The 'Mistakes' That Made Roman Concrete Stronger",
   "createdAt": "2026-11-27T09:20:00+01:00",
@@ -92,7 +96,29 @@
       "result": "PASS — provider transcript begins with the exact Did you know hook and describes matching crack, hot-mixing, dissolution/recrystallization, crystal bridging, and controlled comparison scenes."
     }
   },
-  "decision": "QA_PASS_RESERVE_UNALLOCATED",
-  "booking": null,
+  "decision": "QA_PASS_RESERVE_ALLOCATED_PROVIDER_BOOKED",
+  "booking": {
+    "id": 455621837,
+    "uuid": "2490405650095882396",
+    "date": "2026-12-07T18:00:00+01:00",
+    "title": "Roman Concrete Could Heal Its Own Cracks",
+    "format": "9:16 Short",
+    "brandId": 7296504,
+    "providers": [
+      {
+        "network": "youtube",
+        "status": "PENDING"
+      },
+      {
+        "network": "tiktok",
+        "status": "PENDING"
+      }
+    ],
+    "autoPublish": true,
+    "draft": false,
+    "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-7233047623156831703.mp4",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=2490405650095882396",
+    "verification": "Successful create followed by fresh provider queue readback. No independent hash of Metricool's ingested copy."
+  },
   "userActionRequired": false
 }
