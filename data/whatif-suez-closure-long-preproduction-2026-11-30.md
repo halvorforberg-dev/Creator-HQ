@@ -179,3 +179,22 @@ The 112s master plan remains archived and intact. This alternate ordinary 16:9 c
 **Cost (fresh GET /clip-models Dec5):** two 6s KLING_3_STANDARD x 9 =108; one 5s and five 10s KLING_2_6_PRO x7 =385; 493 credits for 67 new 1080p motion seconds plus 20s existing/supporting material; optional two 10s retakes =140, component estimate 633. Against previous 668 motion +140 =808, reduction 175 credits (21.7% of component subtotal with provision). No cost charged; component estimate only, not a binding all-in quote. Exact Brian voice, reference frames, editor/import, soundtrack and render feasibility and actual reuse still need confirmation. Existing NOAA clip is previously persisted; original 10s map is local only, must recreate/import without assuming upload; optional previously inspected factory footage not used in matched sequence. S4 can supply both halves only if actual rendered clip shows an uninterrupted credible stop, stable framing, worker remains moving. If necessary reject cost-saving alternative rather than omit core event.
 **Factual review:** IMO https://www.imo.org/en/mediacentre/pages/whatsnew-1599.aspx ; UNCTAD https://unctad.org/news/suez-and-panama-canal-disruptions-threaten-global-trade-and-development ; NOAA https://www.nesdis.noaa.gov/news/earth-orbit-cargo-ship-backup-seen-space . Grounding in 2021 is historical, hypothetical 30 days separately disclosed, detours and delays plausible, factory effect conditional on lack of stock or alternatives. No unsupported precise timeline/casualties, no copied competitor footage. 
 **Desk QA:** revised for repetition, matched before/after, physical stop, actual vessel queue, distinct reopening versus delivery payoff. Mandatory render acceptance: S1 actual blocking, S3 real deceleration, S4 same continuous running→stop and person moving, S6 resumed forward movement, S8 visible stopped machine. Source/price/production gate NOT passed. Existing billing hold (Dec3 exception was lightning only; Dec4 noon reiterated no further credits), no direct full publication queue, no binding complete quote. No paid clip/voice generation, export, booking, or full AV QA. 4673 live credits. Earliest Dec6 export deadline missed; booking deadline Dec5 18:00. Preserve existing bookings and historical 112s packet. 
+
+## Dec 5 preflight — source asset correction, no generation
+{
+  "role": "A2 compact 51–61s, supporting historical footage only",
+  "sourceMediaId": "3550aef7-88ee-4f1e-9d68-fbc9eb940ee7",
+  "sourceSha256": "0d50d861ef132e8d218a9e7d5ea13e464f752a8997d0bc7b07343b4e2b734afc",
+  "mediaId": "2e07273d-b84d-45ea-bfa0-d59c5f2ff372",
+  "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/2e07273d-b84d-45ea-bfa0-d59c5f2ff372.mp4",
+  "sha256": "a4328ced1ffd0cca9044ef36fc0b58b3ae290a4a71187464e52abf8bd0843ba2",
+  "durationSeconds": 10,
+  "width": 1920,
+  "height": 1080,
+  "frames": 240,
+  "bytes": 663800,
+  "technicalDecode": "PASS",
+  "upload": "HTTP 200, media_confirm uploaded",
+  "edit": "Scale entire original to 1728x972, pad to 1920x1080, place HISTORICAL SATELLITE OBSERVATIONS | MARCH 2021 and Source - NOAA / NESDIS in added bottom margin, not over the original footage. No audio. Actual original hash reverified, full output decoded; fresh rendered images not returned by inspection tool, no new perceptual QA claimed. Inspect final captions and full AV in master. No provider project import or public release.",
+  "generationCredits": 0
+}
