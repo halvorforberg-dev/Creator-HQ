@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-05T18:39:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -685,7 +685,7 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-11-30T08:31:36+01:00",
-      "lastCheckedAt": "2026-12-05T08:32:28+01:00",
+      "lastCheckedAt": "2026-12-05T18:39:00+01:00",
       "notificationRevision": 2,
       "source": {
         "type": "authenticated_provider_queue_catalog_and_local_prototype",
@@ -694,11 +694,11 @@
         "brief": "data/whatif-dual-engine-loss-animatic-review-2026-11-30.md",
         "prototypeSha256": "39b3947f36b0870411175b4332f04e686e976a31d2459393ed944353e43795ec",
         "evidence": "Metricool Nov29–Dec7 only PUBLISHED blackout 446638294; no Nov30 or other future row. AI Tuber 54 projects; no matching new plane project; balance 55. Direct global queue not exposed. Actual 38s silent local prototype rendered/decoded; final narrated 1080p not produced.",
-        "latestEvidence": "Dec5 fresh unchanged 55-project catalog, no aviation project; no future Metricool booking or approved reserve, 4673 credits but further-generation billing hold. Earliest Dec7 export deadline today at 18:00. Existing paper recovery remains; no duplicate alert.",
+        "latestEvidence": "Dec7 export deadline Dec5 18:00 passed; catalog still no aviation project, no future Metricool row or approved reserve; 4673 credits, generation billing hold remains.",
         "latestControl": "data/production-control.json#publicationPostflight20261130",
         "userRecoveryEvidence": "Fresh AI Tuber voice catalog and historical project confirm Brian nPczCjzI2devNBz1zQrb / speed 0.98; exact connected YouTube channel, 55 credits, no aviation project; Metricool scheduled queue empty Nov30–Dec7. API has no binding cost or narration-only/import route. Shorter recovery edit added to brief, no rendered narration or final, no publication."
       },
-      "summary": "User-requested recovery after 18:45: exact voice settings verified, shorter 29–32s paper edit prepared, correct channel connected; no final MP4 or approved reserve. Binding price/narration route and full AV-QA remain blocked; no publication.",
+      "summary": "Dec7 Short export deadline missed; prior 29–32s paper edit and prototype only, no final or reserve. Billing hold, matched visuals, approved narration, all-in cost and AV QA remain.",
       "action": "Retain exact approved Brian voice; secure matched cabin motion and binding voice/production cost or supported existing-asset workflow; full final AV QA and duplicate clearance required. No speculative paid generation.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
@@ -715,14 +715,14 @@
       "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-05T16:35:00+01:00",
-      "summary": "Dec5 preflight: Dec6 export deadline missed; still no final or booking, no reserve. Actual previously persisted NOAA source re-downloaded hash-matched, 10s labeled historical excerpt re-rendered, full decode passed and uploaded privately. No new credits. Billing hold and incomplete core shots, voice and AV QA remain; booking deadline today 18:00.",
+      "lastCheckedAt": "2026-12-05T18:39:00+01:00",
+      "summary": "Dec6 QA/booking deadline passed Dec5 18:00. Fresh AI Tuber catalog and Metricool queue show no verified Suez final or booking; no What If reserve. Billing hold, complete quote, core cinematic shots, Brian voice, final AV QA and direct duplicate clearance remain. 4673 credits available, not authorization to bypass hold.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
         "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
         "evidence": "Fresh Metricool zero future rows, AI Tuber no new project since Nov27, current balance 55, no approved reserve; script contains source requirements but no final export.",
-        "latestEvidence": "Authenticated AI Tuber 55 projects, 4673 credits, correct channel connected; fresh publication status confirms Dec4 lightning published 18:00:58 Oslo. Metricool scheduled rows Dec5–13 zero; direct global queue not exposed. Compact Suez alternative documented in brief commit 712d79e6682dbef8c807c65d23478cd96e087a7e; no paid work. No new alert or notification revision.",
+        "latestEvidence": "Dec5 evening authenticated AI Tuber Pro 4673, catalog latest Lightning, exact channel connected; direct Lightning receipt published Dec4; zero Metricool rows Dec5–13, full direct queue unavailable.",
         "afternoonEvidence": {
           "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
           "connected": true,
@@ -1047,6 +1047,27 @@
         "publishedAt": "2026-12-04T17:00:58.389Z",
         "fullIndependentAvQa": false
       }
+    },
+    {
+      "id": "bizarre-reserve-allocated-2026-12-05",
+      "channel": "Bizarre Past",
+      "category": "production_deadline_blocker",
+      "state": "open",
+      "severity": "warning",
+      "confirmed": true,
+      "confirmedAt": "2026-12-05T18:39:00+01:00",
+      "lastCheckedAt": "2026-12-05T18:39:00+01:00",
+      "notificationRevision": 1,
+      "source": {
+        "type": "authenticated_metricool_booking_and_prior_qa",
+        "bookingId": 455621837,
+        "qaReport": "data/bizarre-past-roman-concrete-reserve-qc-2026-11-27.json",
+        "control": "data/production-control.json#publicationPostflight20261205"
+      },
+      "summary": "Approved Roman concrete Short booked for Dec7 fallback; Bizarre has zero remaining unallocated approved reserves. Jerusalem exported but voice A/B still unresolved.",
+      "action": "Replenish reserve only with verified full QA within budget; do not double-book Dec7 or reactivate Viking draft.",
+      "ownerActionRequired": false,
+      "notificationPolicy": "NO TELEGRAM"
     }
   ]
 }
