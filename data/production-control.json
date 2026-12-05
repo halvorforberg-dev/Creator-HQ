@@ -7856,7 +7856,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-11-30T18:39:51+01:00",
+  "lastUpdatedAt": "2026-12-05T09:00:00+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -13110,5 +13110,89 @@
       "existingBookingsChanged": 0,
       "newPublicationsByThisRun": 0
     }
+  },
+  "bizarrePastSundayProduction20261205": {
+    "status": "DEC6_PROVIDER_VERIFIED_DEC13_RIGHTS_AND_MOTION_BOARD_COMPLETE_VIDEO_NOT_PRODUCED",
+    "runAtOslo": "2026-12-05T09:00:00+01:00",
+    "lookahead": {
+      "from": "2026-12-05",
+      "through": "2026-12-15",
+      "days": 11
+    },
+    "dec6": {
+      "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+      "metricoolPostId": 445256438,
+      "uuid": "3396284480668780621",
+      "publicationDate": "2026-12-06T18:00:00",
+      "timezone": "Europe/Oslo",
+      "draft": false,
+      "autoPublish": true,
+      "providers": [
+        {
+          "network": "youtube",
+          "status": "PENDING"
+        },
+        {
+          "network": "tiktok",
+          "status": "PENDING"
+        }
+      ],
+      "verifiedAtOslo": "2026-12-05T09:00:00+01:00",
+      "action": "Preserved; no changes."
+    },
+    "dec13": {
+      "earliestUnfinishedSlot": "2026-12-13T18:00:00+01:00",
+      "activeBooking": false,
+      "inactiveDuplicateDraft": {
+        "metricoolDraftId": 452364124,
+        "uuid": "-1836041730485042893",
+        "draft": true,
+        "autoPublish": false,
+        "action": "Keep inactive; already published 2026-11-26."
+      },
+      "productionPackage": "data/bizarre-past-galloway-hoard-sunday-preproduction-2026-12-04.json",
+      "assetMotionManifest": "data/bizarre-past-galloway-hoard-asset-animatic-plan-2026-12-05.json",
+      "status": "ASSET_RIGHTS_LOCKED_MOTION_BOARD_COMPLETE_RENDERED_ANIMATIC_NOT_DONE_VIDEO_NOT_PRODUCED",
+      "exportDeadline": "2026-12-11T18:00:00+01:00",
+      "qaBookingDeadline": "2026-12-12T18:00:00+01:00"
+    },
+    "credits": {
+      "higgsfield": 30.89,
+      "plan": "ultra",
+      "activeJobs": 0,
+      "newSpend": 0,
+      "newPurchase": 0
+    },
+    "reserve": {
+      "title": "Roman Concrete Could Heal Its Own Cracks",
+      "status": "UNPUBLISHED_QA_APPROVED_UNALLOCATED",
+      "format": "9:16 Short",
+      "usableForSunday": false
+    },
+    "exactVoice": {
+      "name": "Callum",
+      "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+      "pitchShift": false
+    },
+    "completedThisRun": [
+      "Fresh Metricool provider readback for Dec6 and Dec13.",
+      "Fresh Higgsfield balance and all-state recent-job check; no active jobs.",
+      "Eight-source asset inventory with creator, license, attribution and scene use.",
+      "Fifteen-beat purposeful-motion board; zero generic-zoom-only beats."
+    ],
+    "blocker": {
+      "concrete": "No unique finished 16:9 Sunday master exists for Dec13. Original licensed files still need download/checksum/masking and a rendered silent animatic; Scene 11 needs an exact visible runic source. Current 30.89 credits remain below the 89.3-credit minimum hybrid baseline.",
+      "userActionRequired": false,
+      "reasonNoUserAction": "No purchase is permitted or requested. Zero-cost animatic assembly can continue before the export deadline."
+    },
+    "noAction": [
+      "No generation",
+      "No credit purchase",
+      "No ads",
+      "No Telegram",
+      "No Little Wild",
+      "No existing booking changed"
+    ],
+    "userActionRequired": false
   }
 }
