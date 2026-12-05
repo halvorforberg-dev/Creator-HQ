@@ -14,7 +14,7 @@
     "historicalQuestion": "What was hidden inside the Galloway Hoard’s wrapped vessel, and what can those objects tell us about who owned the treasure?",
     "answerWrittenBeforeOpening": "X-rays and conservation revealed 27 carefully wrapped objects, with materials and connections spanning Britain, Ireland, West Asia and possibly Byzantium. Anglo-Saxon runes and Christian objects point toward mixed ownership and perhaps a religious community, but the owner and reason for burial remain unproven.",
     "viewerPayoff": "The viewer discovers that the hoard was not a simple pile of Viking loot but a curated world of objects, names, fabrics and beliefs—while the identity of its owner remains genuinely unknown.",
-    "novelty": "No matching Galloway Hoard title/topic found in the verified Bizarre Past queue through 2026-12-14. Distinct from the already-published Vikings-in-America film."
+    "novelty": "Prior same-topic Short was published Nov 2 on YouTube and TikTok. Proposed Dec13 long-form is a distinct candidate about X-rays, the 27 wrapped objects, bishop's jar and inscriptions; only proceed if substantially original relative to that Short, not a reupload or expanded generic retelling."
   },
   "titles": {
     "options": [
@@ -57,7 +57,18 @@
         "interpretation": "Broad museum documentary; leaves room for a concise mystery-led story centered on the vessel, X-rays and named owners."
       }
     ],
-    "contentGap": "A four-minute evidence-led mystery that opens on the vessel, visualizes the layered burial and X-ray reveal, and ends with exactly what the objects prove—and do not prove."
+    "contentGap": "A four-minute evidence-led mystery that opens on the vessel, visualizes the layered burial and X-ray reveal, and ends with exactly what the objects prove—and do not prove.",
+    "ownPublishedGalloway": {
+      "date": "2026-11-02",
+      "youtube": "https://www.youtube.com/shorts/qyc-mi3hbGA",
+      "tiktok": "https://www.tiktok.com/@bizzare.past/video/7703620669128396054",
+      "metricoolPostIds": [
+        394468668,
+        394468693
+      ],
+      "title": "The Treasure Hidden for 1,100 Years 💰 | Galloway Hoard",
+      "finding": "Provider history confirms earlier published short on same hoard, contradicting claim of no previous matching topic. Dec13 proposed 16:9 long-form X-ray/vessel focus is not automatically a duplicate of the Short; require substantial original new evidence, footage, script and payoff; do not recycle the generic burial/discovery hook or earlier footage. Keep inactive Viking duplicate draft unchanged. No generation or booking."
+    }
   },
   "narration": {
     "language": "English",
@@ -411,5 +422,16 @@
       "newSpend": 0
     },
     "qualityBoundary": "This update is preproduction evidence only. No MP4 exists, AV QA has not passed, and no Dec13 active provider booking exists."
+  },
+  "duplicatePreflight20261205": {
+    "date": "2026-11-02",
+    "youtube": "https://www.youtube.com/shorts/qyc-mi3hbGA",
+    "tiktok": "https://www.tiktok.com/@bizzare.past/video/7703620669128396054",
+    "metricoolPostIds": [
+      394468668,
+      394468693
+    ],
+    "title": "The Treasure Hidden for 1,100 Years 💰 | Galloway Hoard",
+    "finding": "Provider history confirms earlier published short on same hoard, contradicting claim of no previous matching topic. Dec13 proposed 16:9 long-form X-ray/vessel focus is not automatically a duplicate of the Short; require substantial original new evidence, footage, script and payoff; do not recycle the generic burial/discovery hook or earlier footage. Keep inactive Viking duplicate draft unchanged. No generation or booking."
   }
 }
