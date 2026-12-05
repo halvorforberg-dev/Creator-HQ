@@ -715,8 +715,8 @@
       "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-05T08:32:28+01:00",
-      "summary": "Dec5: Dec6 Suez export deadline missed; no completed master or verified booking; no approved reserve. Prepared compact 87s alternate with matched factory running-to-stop continuity and exact 1080p component pricing: 493 motion + 140 retake provision = 633 credits (175 less than prior component subtotal). No binding all-in quote, existing further-generation billing hold, reference/assembly/voice route and full AV QA still unresolved. Booking deadline today 18:00.",
+      "lastCheckedAt": "2026-12-05T16:35:00+01:00",
+      "summary": "Dec5 preflight: Dec6 export deadline missed; still no final or booking, no reserve. Actual previously persisted NOAA source re-downloaded hash-matched, 10s labeled historical excerpt re-rendered, full decode passed and uploaded privately. No new credits. Billing hold and incomplete core shots, voice and AV QA remain; booking deadline today 18:00.",
       "source": {
         "type": "authenticated_provider_queue_and_production_control",
         "control": "data/production-control.json#whatIfAgentCheck20261201",
@@ -937,9 +937,26 @@
           },
           "remaining": "Binding full price and dashboard/editor capability, current full direct queue clearance, matching source frames and actual rendered motion, Brian voice and full perceptual QA."
         },
-        "latestControl": "data/production-control.json#whatIfAgentCheck20261205"
+        "latestControl": "data/production-control.json#whatIfAgentCheck20261205",
+        "dec5Preflight": {
+          "role": "A2 compact 51–61s, supporting historical footage only",
+          "sourceMediaId": "3550aef7-88ee-4f1e-9d68-fbc9eb940ee7",
+          "sourceSha256": "0d50d861ef132e8d218a9e7d5ea13e464f752a8997d0bc7b07343b4e2b734afc",
+          "mediaId": "2e07273d-b84d-45ea-bfa0-d59c5f2ff372",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/2e07273d-b84d-45ea-bfa0-d59c5f2ff372.mp4",
+          "sha256": "a4328ced1ffd0cca9044ef36fc0b58b3ae290a4a71187464e52abf8bd0843ba2",
+          "durationSeconds": 10,
+          "width": 1920,
+          "height": 1080,
+          "frames": 240,
+          "bytes": 663800,
+          "technicalDecode": "PASS",
+          "upload": "HTTP 200, media_confirm uploaded",
+          "edit": "Scale entire original to 1728x972, pad to 1920x1080, place HISTORICAL SATELLITE OBSERVATIONS | MARCH 2021 and Source - NOAA / NESDIS in added bottom margin, not over the original footage. No audio. Actual original hash reverified, full output decoded; fresh rendered images not returned by inspection tool, no new perceptual QA claimed. Inspect final captions and full AV in master. No provider project import or public release.",
+          "generationCredits": 0
+        }
       },
-      "action": "Preserve billing hold; secure all-in price, exact matching action, Brian narration and assembly/AV QA before any new generation/booking. Retain previous 112s cut and new 87s alternative; no speculative spend.",
+      "action": "Use labeled persisted A2 only after final visual verification; secure billing clearance and all-in quote, matched scenes, exact voice, full AV QA and direct duplicate clearance before booking. No speculative spend.",
       "latestProgressAt": "2026-12-04T08:30:14+01:00"
     },
     {
