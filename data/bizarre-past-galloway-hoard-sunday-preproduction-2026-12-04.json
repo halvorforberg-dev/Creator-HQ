@@ -4,7 +4,7 @@
   "channel": "Bizarre Past",
   "scope": "Sunday long-form only; separate from Monday/Wednesday/Friday production",
   "targetSlot": "2026-12-13T18:00:00+01:00",
-  "status": "APPROVED_PREPRODUCTION_VIDEO_NOT_PRODUCED_BUDGET_BLOCKED",
+  "status": "APPROVED_PREPRODUCTION_ASSET_RIGHTS_LOCKED_MOTION_BOARD_COMPLETE_VIDEO_NOT_PRODUCED_BUDGET_BLOCKED",
   "coordination": {
     "existingDec6Booking": "Preserve Metricool post 445256438 / uuid 3396284480668780621 unchanged.",
     "dec13Duplicate": "Vikings 1021 duplicate remains draft=true, autoPublish=false, Metricool draft id 452364124. Do not reactivate.",
@@ -336,7 +336,7 @@
     "result": "APPROVED_PREPRODUCTION_ONLY"
   },
   "priceAndCreditControl": {
-    "balanceVerifiedAtOslo": "2026-12-04T09:00:00+01:00",
+    "balanceVerifiedAtOslo": "2026-12-05T09:00:00+01:00",
     "higgsfieldCredits": 30.89,
     "activeJobs": 0,
     "bindingQuotes": [
@@ -382,15 +382,34 @@
     "currentState": "PREPRODUCTION_ON_TIME; no export, QA pass or booking claim."
   },
   "nextActions": [
-    "Build a zero-credit licensed-asset inventory with per-file license and attribution.",
-    "Create a silent no-credit animatic proving all 15 beats have meaningful motion, not a slideshow.",
-    "Reject the concept or revise the shot plan if the animatic cannot show the vessel, four parcels, CT reveal, jar and runes clearly.",
-    "Only after the animatic passes, re-read balance and decide whether the 9.3-credit Callum narration and any single essential paid reconstruction can be afforded.",
+    "Download originals for the eight verified assets and record checksums/local filenames.",
+    "Resolve Scene 11 with an exact licensed runic-arm-ring image or revise it without invented runes.",
+    "Render and inspect a silent no-credit 15-beat animatic from the locked motion board.",
+    "Only after animatic pass, re-read balance and re-quote exact Callum narration before any spend.",
     "Render full MP4, perform end-to-end AV QA and run historical duplicate check before any provider booking."
   ],
   "blocker": {
     "concrete": "No unique finished 16:9 Sunday master exists for 2026-12-13. Current 30.89 credits cannot cover the minimum 89.3-credit hybrid quality baseline; spending 29.3 on voice plus one shot would leave 1.59 credits and an under-visualized film.",
     "userActionRequired": false,
     "reasonNoUserAction": "No purchase is permitted or requested. Valuable zero-cost preproduction and animatic work can continue before the 48-hour export deadline."
+  },
+  "assetAndAnimaticPlanning20261205": {
+    "checkedAtOslo": "2026-12-05T09:00:00+01:00",
+    "manifest": "data/bizarre-past-galloway-hoard-asset-animatic-plan-2026-12-05.json",
+    "rightsInventory": "COMPLETE_FOR_8_CANDIDATE_ASSETS; final file-page recheck required before export",
+    "motionBoard": "15_OF_15_BEATS_HAVE_PURPOSEFUL_MOTION_DESIGN",
+    "renderedSilentAnimatic": "NOT_RENDERED",
+    "blockers": [
+      "Original media files still need download/checksum/masking/timeline assembly.",
+      "Exact licensed runic image must visibly support the documented transcription; invented runes prohibited.",
+      "30.89 credits cannot fund the 89.3-credit minimum hybrid baseline."
+    ],
+    "higgsfield": {
+      "credits": 30.89,
+      "plan": "ultra",
+      "activeJobs": 0,
+      "newSpend": 0
+    },
+    "qualityBoundary": "This update is preproduction evidence only. No MP4 exists, AV QA has not passed, and no Dec13 active provider booking exists."
   }
 }
