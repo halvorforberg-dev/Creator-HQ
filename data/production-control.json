@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7605,8 +7605,8 @@
       "lastVerifiedAtOslo": "2026-12-04T16:35:00+01:00",
       "evidence": "Fresh completed exact media analysis; Metricool history Nov1-Dec13 30 rows no matching Roman Concrete title; prior documented QA retained, no new subjective review.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-04T16:35:00+01:00",
-      "whatIfEvidence": "Latest catalog only new lightning master allocated today; earlier QA-held candidates not eligible; no new approved reserve.",
+      "whatIfLastVerifiedAtOslo": "2026-12-05T08:32:28+01:00",
+      "whatIfEvidence": "55-project catalog unchanged, only new lightning master confirmed published; prior rejected drafts still not cleared; no eligible unpublished full-AV-approved candidate verified.",
       "verifiedByChannel": {
         "bizarre": 1,
         "whatif": 0
@@ -10735,7 +10735,7 @@
         "credits": 4673,
         "monthlyCredits": 5000,
         "plan": "Pro",
-        "verified": "2026-12-04T08:30:14+01:00",
+        "verified": "2026-12-05T08:32:28+01:00",
         "source": "authenticated get_subscription"
       },
       "bizarreHiggsfield": {
@@ -13021,6 +13021,93 @@
       "telegram": 0,
       "littleWild": 0,
       "bookingChanges": 0,
+      "newPublicationsByThisRun": 0
+    }
+  },
+  "whatIfAgentCheck20261205": {
+    "checkedAtOslo": "2026-12-05T08:32:28+01:00",
+    "lookaheadThrough": "2026-12-13T23:59:59+01:00",
+    "latestPublication": {
+      "title": "What If Lightning Hit Your Car?",
+      "provider": "AI Tuber",
+      "publicationId": "42751288-125f-4a70-bc19-44e375a30ae7",
+      "videoId": "3f1952a3-69a4-49da-94cc-8a3906560a19",
+      "status": "published",
+      "platformVideoId": "F2XrzKZGrbk",
+      "url": "https://www.youtube.com/watch?v=F2XrzKZGrbk",
+      "publishedAtOslo": "2026-12-04T18:00:58.389+01:00",
+      "evidence": "Fresh authenticated publication status; no independent full audio QA or public playback claimed."
+    },
+    "provider": {
+      "plan": "Pro",
+      "status": "active",
+      "credits": 4673,
+      "monthlyCredits": 5000,
+      "catalogCount": 55,
+      "correctChannelConnected": true,
+      "metricoolScheduledRowsDec5Through13": 0,
+      "fullDirectQueueAndAutoPilot": "Not exposed by provider connector; no fresh global queue or AutoPilot status claim."
+    },
+    "suez": {
+      "status": "EXPORT_DEADLINE_MISSED_COMPACT_ALTERNATE_PAPER_LOCK_ONLY",
+      "slot": "2026-12-06T18:00:00+01:00",
+      "exportDeadline": "2026-12-04T18:00:00+01:00",
+      "qaBookingDeadline": "2026-12-05T18:00:00+01:00",
+      "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
+      "briefCommit": "712d79e6682dbef8c807c65d23478cd96e087a7e",
+      "action": "Created optional 87s ordinary 16:9 alternate, exact 11 timed beats, 4 hooks, narration, camera/action/sound, visual continuity and motion acceptance. Split a single continuous factory running→stop clip into two disjoint 5s clips for identical person and scene; removed standalone alternate-port/redundant explanation; preserve prior 112s plan. Two previous source inserts, one persisted NOAA and one locally rendered route insert not provider-imported. Not produced.",
+      "cost": {
+        "motionCredits": 493,
+        "retakeProvision": 140,
+        "componentSubtotal": 633,
+        "previousSubtotal": 808,
+        "estimatedComponentReduction": 175,
+        "allInQuote": "not exposed; voice/ref frames/editor/import/assembly not fully priced",
+        "basis": "fresh authenticated GET /clip-models (Kling 3 Standard 9/s 1080p, Kling 2.6 Pro 7/s 1080p)"
+      },
+      "blockers": "Billing hold on further generation remains per Dec3 one-time lightning exception and Dec4 noon/preflight/postflight. No binding complete quote or full direct publication queue. No matched final rendered action or final full AV-QA; no approved reserve. No speculative generation."
+    },
+    "lookahead": [
+      {
+        "date": "2026-12-06",
+        "format": "16:9",
+        "status": "Suez compact paper alternative, no master or verified booking; export deadline missed, QA/booking deadline today 18:00"
+      },
+      {
+        "date": "2026-12-07",
+        "format": "Short",
+        "status": "Aviation prior paper edit, no new project or verified booking; export deadline today 18:00, booking deadline Dec6 18:00"
+      },
+      {
+        "date": "2026-12-09",
+        "format": "16:9",
+        "status": "No verified booking; export Dec7, booking Dec8 18:00"
+      },
+      {
+        "date": "2026-12-11",
+        "format": "Short",
+        "status": "No verified booking; export Dec9, booking Dec10 18:00"
+      },
+      {
+        "date": "2026-12-13",
+        "format": "16:9",
+        "status": "No verified booking; export Dec11, booking Dec12 18:00"
+      }
+    ],
+    "reserve": {
+      "count": 0,
+      "evidence": "55-project catalog unchanged, only new lightning master confirmed published; prior rejected drafts still not cleared; no eligible unpublished full-AV-approved candidate verified."
+    },
+    "analytics": {
+      "source": "Fresh authenticated Metricool YTVP metrics Nov23–Dec5 08:32; lightning not yet returned, not zero. Blackout 11 views, 10 seconds avg view, gravity 11 views, 23 seconds avg; cumulative, different ages and formats, do not infer causality. Prior competitor-watch Dec2 reviewed. Test visible coherent before/after human-scale change, compare same-age retention when available."
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "creditPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "existingBookingsChanged": 0,
       "newPublicationsByThisRun": 0
     }
   }
