@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T18:39:00+01:00",
+  "updatedAt": "2026-12-06T18:39:05+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -785,7 +785,7 @@
       "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "lastCheckedAt": "2026-12-06T16:35:39+01:00",
+      "lastCheckedAt": "2026-12-06T18:39:05+01:00",
       "summary": "Earlier Dec2 deadline failure preserved historically; recovery Dec6: completed exported Suez master, prior exact full-file vidIQ QA PASS, fresh AI Tuber publication scheduled at Dec6 18:00 Oslo. Not published yet.",
       "source": {
         "0": "A",
@@ -924,11 +924,15 @@
         "133": "d",
         "134": ".",
         "recoveryBooking": "b61f685b-2082-4721-8404-79220a73e21b",
-        "control": "data/production-control.json#publicationPreflight20261206"
+        "control": "data/production-control.json#publicationPreflight20261206",
+        "publicationId": "b61f685b-2082-4721-8404-79220a73e21b",
+        "platformVideoId": "yKKK0t3wy_c",
+        "publicUrl": "https://www.youtube.com/watch?v=yKKK0t3wy_c"
       },
       "action": "Preserve existing booking; verify provider and actual public ID at postflight. No duplication.",
       "latestProgressAt": "2026-12-04T08:30:14+01:00",
-      "resolvedAt": "2026-12-06T16:35:39+01:00"
+      "resolvedAt": "2026-12-06T18:39:05+01:00",
+      "resolution": "Dec2 missed historical slot not retroactively on time; Suez recovered and actually published Dec6 18:01:04 on correct channel https://www.youtube.com/watch?v=yKKK0t3wy_c"
     },
     {
       "id": "whatif-lightning-export-deadline-2026-12-04",
@@ -1027,7 +1031,7 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-05T18:39:00+01:00",
-      "lastCheckedAt": "2026-12-06T16:35:39+01:00",
+      "lastCheckedAt": "2026-12-06T18:39:05+01:00",
       "notificationRevision": 1,
       "source": {
         "type": "authenticated_metricool_booking_and_prior_qa",
@@ -1049,15 +1053,46 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T16:35:39+01:00",
-      "lastCheckedAt": "2026-12-06T16:35:39+01:00",
+      "lastCheckedAt": "2026-12-06T18:39:05+01:00",
       "notificationRevision": 1,
       "source": {
         "type": "authenticated_metricool_and_higgsfield",
         "paperEdit": "data/bizarre-past-sock-long-dec9-paper-edit-2026-12-06.md",
-        "control": "data/production-control.json#publicationPreflight20261206"
+        "control": "data/production-control.json#publicationPreflight20261206",
+        "motionStudy": {
+          "filename": "bizarre-sock-dye-motion-study-2026-12-06.mp4",
+          "sha256": "ed561eb62c5b7e5f73d57ceebbb06a698cd13c41b084eb442f7212e37eb3a841",
+          "durationSeconds": 12,
+          "resolution": "1920x1080",
+          "fps": 24,
+          "audio": false,
+          "decode": "PASS",
+          "visualInspection": "Decoded 8-second frame inspected: labeled indigo, weld, madder and illustrative green/purple result; source credit and non-measured hue disclaimer visible. Actual motion study, not a filmed artifact or final AV pass.",
+          "storage": "Local run artifact only; not provider uploaded",
+          "credits": 0
+        }
       },
-      "summary": "Dec9 long-form has no confirmed booking or final master; export due Dec7 18:00 Oslo. 30.89 Higgsfield credits, no approved long-form reserve. New artifact-led paper edit prepared; full cost and footage/voice/final QA missing.",
-      "action": "Prioritize verified affordable licensed motion and exact voice, cost before generation; no new purchase or format swap. Preserve Dec6/7 bookings and inactive Viking draft.",
+      "summary": "Dec9 long-form export due Dec7 18:00. No active booking or final master. Actual 12s silent original dye animation and fact/figure review completed; actual PNG downloads DNS failed. 30.89 credits, exact approved voice, all-in cost and full AV still missing.",
+      "action": "Obtain actual source figures with rights verification, use original educational insert only as supplement, confirm matching voice and all-in cost, then final AV and duplicate checks. Preserve existing bookings; no format swap or purchase.",
+      "ownerActionRequired": false,
+      "notificationPolicy": "NO TELEGRAM"
+    },
+    {
+      "id": "whatif-reserve-and-dec11-risk-2026-12-06",
+      "channel": "What If",
+      "category": "production_deadline_risk",
+      "state": "open",
+      "severity": "warning",
+      "confirmed": true,
+      "confirmedAt": "2026-12-06T18:39:05+01:00",
+      "lastCheckedAt": "2026-12-06T18:39:05+01:00",
+      "notificationRevision": 1,
+      "source": {
+        "type": "authenticated AI Tuber and Metricool",
+        "control": "data/production-control.json#publicationPostflight20261206"
+      },
+      "summary": "No verified unallocated QA-approved reserve. Dec11 elevator Short is paper edit only; 1385 credits, all-in quote absent, final motion and AV QA missing.",
+      "action": "Preserve Dec7 and Dec9 bookings; prioritize priced and distinct Dec11 production and reserve within remaining existing credits. No duplicate upload or credit purchase.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM"
     }
