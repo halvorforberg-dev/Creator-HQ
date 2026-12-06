@@ -13551,7 +13551,7 @@
     "slot": "2026-12-06T18:00:00+01:00 OVERDUE EXPORT/QA, target only",
     "videoId": "03dea95c-2b39-445a-9704-89bfdf57ae65",
     "title": "What If the Suez Canal Closed for 30 Days?",
-    "stage": "COMPLETED_162S_1080P_EXPORT_PROCESSING_NO_QA_NO_BOOKING",
+    "stage": "PROVIDER_CONFIRMED_SCHEDULED_QA_PASS_NOT_YET_PUBLISHED",
     "generationMediaType": "video",
     "videoQuality": "good",
     "format": "16:9",
@@ -13571,7 +13571,35 @@
     "status": "PROCESSING_NO_EXPORT_NO_QA_NO_BOOKING",
     "creditsObservedAfterSubmit": 3160,
     "actualLength": 162,
-    "exportId": "2921935a-f018-4c2d-9d29-ad2945e4cfce"
+    "exportId": "2921935a-f018-4c2d-9d29-ad2945e4cfce",
+    "actualDurationSeconds": 161.792,
+    "provider": {
+      "service": "AI Tuber",
+      "publicationId": "b61f685b-2082-4721-8404-79220a73e21b",
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "title": "What If the Suez Canal Closed for 30 Days?",
+      "status": "scheduled",
+      "scheduledAtOslo": "2026-12-06T18:00:00+01:00",
+      "confirmedBy": "Authenticated GET /publications/{publicationId} 2026-12-06",
+      "liveUrl": null,
+      "published": false
+    },
+    "finalAvQc": {
+      "status": "PASS_FROM_FULL_VIDIQ_FILE_WATCH",
+      "analysisJobId": "job_ccca29b9-db04-4415-aaad-08c8c8715ddb",
+      "uploadId": "e545d544-b025-4bd6-8f35-ca30bd35e55d",
+      "providerVideoStatus": "completed",
+      "exportStatus": "completed",
+      "fullPictureSound": "Independent vidIQ full-file AI scene-by-scene watch report; no defects reported, note report not an on-site human real-time subjective audition",
+      "sourceName": "vidIQ video_watch",
+      "sourceMedia": "Original AI Tuber exact export MP4 server-side imported into vidIQ (not source storyboard)",
+      "result": "Physical required motion, narrated story, ending, audio, text and fact-grounded payoff PASS"
+    },
+    "cautions": [
+      "No confirmed public URL until after release",
+      "Full AI Tuber global publications list and AutoPilot UI not available through connector; prior documented paused and targeted Metricool queue checked unique"
+    ],
+    "safety": "Do not regenerate/double-book; preserve current booking. Existing daily 16:35/18:35 release agent pre/postflight."
   },
   "whatIfDualEngineOriginalProduction20261206": {
     "originalBrief": "data/whatif-dual-engine-short-locked-2026-12-06.md",
@@ -13628,9 +13656,37 @@
     "creditsObservedAfterSubmit": 1752,
     "observedDelta": 1114,
     "fullBillingBreakdownUnavailable": true,
-    "stage": "COMPLETED_113S_1080P_EXPORT_PROCESSING_NO_QA_NO_BOOKING",
+    "stage": "PROVIDER_CONFIRMED_SCHEDULED_QA_PASS_NOT_YET_PUBLISHED",
     "actualLength": 113,
-    "exportId": "72578f88-0c1d-4740-823f-a1ce721ce2e8"
+    "exportId": "72578f88-0c1d-4740-823f-a1ce721ce2e8",
+    "actualDurationSeconds": 112.47,
+    "provider": {
+      "service": "AI Tuber",
+      "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+      "status": "scheduled",
+      "scheduledAtOslo": "2026-12-09T18:00:00+01:00",
+      "confirmedBy": "Authenticated GET /publications/{publicationId} 2026-12-06",
+      "liveUrl": null,
+      "published": false
+    },
+    "finalAvQc": {
+      "status": "PASS_FROM_FULL_VIDIQ_FILE_WATCH",
+      "analysisJobId": "job_d7a7cf39-5602-497b-9e2a-102781459db1",
+      "uploadId": "c7a59823-a88b-4c2d-9479-28442914e7c7",
+      "providerVideoStatus": "completed",
+      "exportStatus": "completed",
+      "fullPictureSound": "Independent vidIQ full-file AI scene-by-scene watch report; no defects reported, note report not an on-site human real-time subjective audition",
+      "sourceName": "vidIQ video_watch",
+      "sourceMedia": "Original AI Tuber exact export MP4 server-side imported into vidIQ (not source storyboard)",
+      "result": "Physical required motion, narrated story, ending, audio, text and fact-grounded payoff PASS"
+    },
+    "cautions": [
+      "No confirmed public URL until after release",
+      "Full AI Tuber global publications list and AutoPilot UI not available through connector; prior documented paused and targeted Metricool queue checked unique"
+    ],
+    "safety": "Do not regenerate/double-book; preserve current booking. Existing daily 16:35/18:35 release agent pre/postflight."
   },
   "whatIfProductionRecovery20261206": {
     "source": "User 2026-12-06 requested proactive creation and publishing for planned What If films, and growth beyond 45k-view Bizarre Past Toe Short; authorized use of EXISTING AITuber credits, not new purchases.",
@@ -13651,6 +13707,19 @@
     "latestAvailableCredits": 1385,
     "lastObserved": "2026-12-06 morning Europe/Oslo",
     "currentStatus": "3 new videos generated, aviation repaired and QA passed + provider scheduled Dec7 18, Suez and refrigeration awaiting complete 1080p export/full AV QA, no independent reserve",
-    "confirmPublicationLater": true
+    "confirmPublicationLater": true,
+    "stage": "THREE_QA_PASS_3_PROVIDERSCHEDULED_PENDING",
+    "latestProviderStatuses": {
+      "suez": "scheduled b61f685b-2082-4721-8404-79220a73e21b Dec6 18:00",
+      "aviation": "Metricool PENDING 456147853 Dec7 18:00",
+      "refrigeration": "scheduled d0925166-87e2-4d05-ad1d-d67d8c165b3f Dec9 18:00"
+    },
+    "latestCreditsRead": 1385,
+    "latestReadDate": "2026-12-06",
+    "reserveApproved": 0,
+    "creditPurchases": 0,
+    "telegram": 0,
+    "autoPilotFreshUiUnverified": true,
+    "followUp": "At 18:35 on each respective date verify real provider live URL; if failed, reconcile before alternate upload. Prepare distinct Dec11 Short and Dec13 long only after free research, priced credits and full AV gates."
   }
 }
