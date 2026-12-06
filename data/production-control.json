@@ -13864,5 +13864,139 @@
       "No Little Wild",
       "No existing booking changes"
     ]
+  },
+  "jarvisNoonOversight20261206": {
+    "checkedAtOslo": "2026-12-06T12:00:00+01:00",
+    "lookaheadThrough": "2026-12-14",
+    "source": "Fresh authenticated Metricool, AI Tuber publication receipts, subscription and Higgsfield balances, vidIQ zero-credit channel snapshot; reconciled agent's Dec6 completed work.",
+    "providerVerified": {
+      "bizarre": [
+        {
+          "date": "2026-12-06",
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+          "id": 445256438,
+          "status": "PENDING YouTube+TikTok, autoPublish true"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "Roman Concrete Could Heal Its Own Cracks",
+          "id": 455621837,
+          "status": "PENDING YouTube+TikTok, autoPublish true"
+        }
+      ],
+      "whatIf": [
+        {
+          "date": "2026-12-06",
+          "title": "What If the Suez Canal Closed for 30 Days?",
+          "id": "b61f685b-2082-4721-8404-79220a73e21b",
+          "status": "scheduled AI Tuber"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "What If Both Engines Failed at 35,000 Feet?",
+          "id": 456147853,
+          "status": "Metricool PENDING autoPublish true; original AI Tuber must not be parallel-published"
+        },
+        {
+          "date": "2026-12-09",
+          "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+          "id": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+          "status": "scheduled AI Tuber"
+        }
+      ],
+      "allTimeOslo": "18:00",
+      "noOtherActiveBookings": "Bizarre Dec9/11/13 and What If Dec11/13/14 not verified booked; inactive Dec13 Viking draft preserved. No unallocated QA-passed reserve verified.",
+      "qa": "New What If bookings based on channel agent's full-file vidIQ QA; exact current provider receipts confirmed, not independent playback today. Do not regenerate."
+    },
+    "balances": {
+      "higgsfield": 30.89,
+      "aiTuber": 1385,
+      "aiTuberPlan": "Pro active",
+      "newPurchases": 0,
+      "jarvisNoonSpend": 0
+    },
+    "analytics": {
+      "vidiqBizarre": {
+        "subscribers": 83,
+        "lifetimeViews": 52011,
+        "videos": 37
+      },
+      "toeBenchmark": "Creator reports 45k; channel agent reported 45,560 in morning, not independently Studio-verified noon. Compare engaged views/stayed to watch, 24/72h and subscriber conversion; no guarantee.",
+      "studioVerification": "Pending; separate provider discrepancy explicitly noted."
+    },
+    "userFeedback": {
+      "captions": "Bizarre: one or two short discreet lines only; keep artifacts, faces and action unobstructed, opening Did you know text temporary. Never alter a winning published video reflexively.",
+      "benchmark": "Try to exceed 45,000 organically; do not buy ads or credits or duplicate the successful toe film."
+    },
+    "competitorObservation": {
+      "source": "Public YouTube search snapshots, not matched-age analytics",
+      "examples": [
+        {
+          "title": "It Sat in a Museum Drawer for 100 Years… Then Scientists Looked Closer",
+          "url": "https://www.youtube.com/watch?v=xdboHTfX7iY",
+          "published": "2026-10-26",
+          "viewsObserved": 88031,
+          "snapshot": "web index, crawled roughly two weeks earlier"
+        },
+        {
+          "title": "The 5,300-Year-Old Egyptian Tool Nobody Noticed",
+          "url": "https://www.youtube.com/watch?v=1mHIiRgzW4Q",
+          "published": "2026-11-10",
+          "viewsObserved": 2518,
+          "snapshot": "web index, crawled roughly two weeks earlier"
+        }
+      ],
+      "hypothesis": "Small recognizable object + real scientific reveal, no copying scripts and no causal conclusion; original toe success makes adjacent material culture worth testing."
+    },
+    "bizarreCandidate": {
+      "title": "This 1,700-Year-Old Sock Hid a Colour Secret",
+      "status": "EDITORIAL_ONLY_NOT_BOOKED_NOT_GENERATED",
+      "slot": "Candidate for earliest genuinely open Bizarre slot after prior Jerusalem/Galloway/reserve review",
+      "dupCheck": "No match in current production-control text; verify full published/private library before production.",
+      "sources": [
+        "https://doi.org/10.1371/journal.pone.0204699",
+        "https://doi.org/10.1371/journal.pone.0204699.g001",
+        "https://doi.org/10.1371/journal.pone.0204699.g008"
+      ],
+      "rights": "Article CC BY with author/source credit. Verify figure-specific credits before asset reuse; no independent museum-site image licence assumed.",
+      "approvedVoice": "Callum, no pitch shift; actual audition before spend.",
+      "hooks": [
+        "Did you know a child’s sock survived almost seventeen centuries?",
+        "Did you know scientists can map the hidden dyes of an ancient sock?",
+        "Did you know Roman-era Egyptians made a sock with a separate big toe?",
+        "Did you know these stripes reveal an ancient dye-maker’s skill?"
+      ],
+      "spokenScript": "Did you know a child’s sock survived almost seventeen centuries? This one comes from Roman-era Egypt. Look at the split: the big toe had its own pocket, perfect for a sandal strap. Someone looped coloured wool together with a single needle. But scientists found more than stripes. Under different wavelengths of light, the green and purple bands revealed where indigo was hiding in the dye mixtures. That strange image maps the dye, not the original colours. One tiny sock preserves a surprisingly sophisticated craft.",
+      "estimatedRuntime": "84 words, 33.6s at 150 wpm; exact voice timed performance still needed.",
+      "shots": [
+        {
+          "time": "0-5s",
+          "visual": "Real Fig1A sock immediately visible, gentle push and small date label",
+          "sound": "soft textile rustle; warm voice begins at frame 0"
+        },
+        {
+          "time": "5-12s",
+          "visual": "Split-toe close-up then marked illustrative sandal silhouette; distinguish reconstruction",
+          "sound": "subtle sole movement sound"
+        },
+        {
+          "time": "12-17s",
+          "visual": "Macro wool loops; original explanatory needle-loop illustration, no invented ancient person",
+          "sound": "quiet thread pull"
+        },
+        {
+          "time": "17-26s",
+          "visual": "Match dissolve same specimen to Fig8C mapped indigo; precise green/purple band callout; no morphing historical evidence",
+          "sound": "musical reveal accent"
+        },
+        {
+          "time": "26-34s",
+          "visual": "Label scientific dye map not true colours; back to actual sock, satisfying full view",
+          "sound": "clean ending with voice complete"
+        }
+      ],
+      "qa": "Preserve real object, timeline third–fourth century CE, not Pharaonic; false-colour/band map clearly labelled; check source citations, rights, full AV, 1080x1920, no overlapping captions. Free motion edit first, actual budget quote before credits. No generation or booking this run."
+    },
+    "next": "Verify both today's releases at 19 Oslo; preserve all 5 confirmed bookings, no parallel publishing. Bizarre 30.89 credits vs Galloway minimum 89.3 means prioritize free edit/rights and next-script planning; What If next editorial elevator paper only; underlying agent handles generation. No additional user spend requested."
   }
 }
