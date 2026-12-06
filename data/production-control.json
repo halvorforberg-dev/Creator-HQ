@@ -14252,5 +14252,135 @@
       "bookingChanges": 0,
       "newPublications": 0
     }
+  },
+  "jarvisEveningOversight20261206": {
+    "checkedAtOslo": "2026-12-06 around 19:00",
+    "source": "Authenticated YouTube Studio both dashboards, direct AI Tuber publication receipts, Higgsfield and AI Tuber balances, HQ postflight 18:39 authenticated Metricool records",
+    "today": {
+      "checkedAtOslo": "2026-12-06T18:39:05+01:00",
+      "lookaheadThrough": "2026-12-14T23:59:59+01:00",
+      "bizarre": {
+        "today": {
+          "postId": 445256438,
+          "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+          "youtube": {
+            "status": "PUBLISHED",
+            "id": "RlPDwbNq-Yc",
+            "url": "https://www.youtube.com/watch?v=RlPDwbNq-Yc"
+          },
+          "tiktok": {
+            "status": "PUBLISHED",
+            "id": "7716237681851698454",
+            "url": "https://www.tiktok.com/@bizzare.past/video/7716237681851698454"
+          },
+          "source": "Fresh authenticated Metricool matching exact post ID and source media; planned 18:00, actual exact publication timestamp not supplied."
+        },
+        "tomorrow": {
+          "postId": 455621837,
+          "title": "Roman Concrete Could Heal Its Own Cracks",
+          "status": "PENDING YouTube+TikTok, autoPublish true, draft false",
+          "time": "2026-12-07T18:00:00+01:00"
+        },
+        "dec9": {
+          "status": "NOT_BOOKED; paper edit and silent study only",
+          "exportDeadline": "2026-12-07T18:00:00+01:00",
+          "sourceNote": "PLOS ONE article https://doi.org/10.1371/journal.pone.0204699 verified article-level CC BY with attribution, figure captions: Fig1A actual EA53913; Fig4A/B actual visible and UVL views, S3/S6 orange stripes pink; Fig8C grayscale MBR white indicates indigo; eight sock micro-samples, twelve labeled areas; green S12 blue/yellow mixture and purple S2/S5 red/blue supported by complementary analytical results. Do not claim every green stripe identical recipe; distinguish over-dyeing and differently dyed yarns, no precise recipe or measured hue. Direct PNG requests for Figs 1,3,4,8 failed DNS, no asset files or image-specific reuse clearance obtained. Original 12s silent explanatory yarn animation generated locally; optional insert at 91–110s, not authentic artifact imagery or final finished master.",
+          "motion": {
+            "filename": "bizarre-sock-dye-motion-study-2026-12-06.mp4",
+            "sha256": "ed561eb62c5b7e5f73d57ceebbb06a698cd13c41b084eb442f7212e37eb3a841",
+            "durationSeconds": 12,
+            "resolution": "1920x1080",
+            "fps": 24,
+            "audio": false,
+            "decode": "PASS",
+            "visualInspection": "Decoded 8-second frame inspected: labeled indigo, weld, madder and illustrative green/purple result; source credit and non-measured hue disclaimer visible. Actual motion study, not a filmed artifact or final AV pass.",
+            "storage": "Local run artifact only; not provider uploaded",
+            "credits": 0
+          },
+          "blockers": "Authentic source figures not downloaded, exact voice match, complete priced production and final AV QA missing; 30.89 Higgsfield credits."
+        },
+        "dec11": "Not booked; Jerusalem voice mismatch holds.",
+        "dec13": "No active booking; inactive Viking duplicate draft 452364124 preserved; Galloway silent study only, documented minimum 89.3 > balance 30.89.",
+        "reserveCount": 0
+      },
+      "whatIf": {
+        "today": {
+          "publicationId": "b61f685b-2082-4721-8404-79220a73e21b",
+          "videoId": "03dea95c-2b39-445a-9704-89bfdf57ae65",
+          "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+          "title": "What If the Suez Canal Closed for 30 Days?",
+          "status": "published",
+          "platformVideoId": "yKKK0t3wy_c",
+          "url": "https://www.youtube.com/watch?v=yKKK0t3wy_c",
+          "publishedAt": "2026-12-06T18:01:04.344+01:00",
+          "source": "Fresh authenticated AI Tuber exact publication GET, no error; prior full-file vidIQ PASS, not a new subjective audit."
+        },
+        "tomorrow": {
+          "postId": 456147853,
+          "title": "What If Both Engines Failed at 35,000 Feet?",
+          "status": "PENDING YouTube, autoPublish true, draft false",
+          "service": "Metricool",
+          "time": "2026-12-07T18:00:00+01:00",
+          "note": "Do not parallel publish original AI Tuber video."
+        },
+        "dec9": {
+          "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+          "status": "scheduled",
+          "time": "2026-12-09T18:00:00+01:00",
+          "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+          "videoId": "7753f63e-2fc7-485d-91d9-fc9571d3373b"
+        },
+        "dec11": "Elevator paper edit only; export due Dec9.",
+        "dec13": "No verified booking or finished master.",
+        "dec14": "No verified booking or finished master.",
+        "reserveCount": 0,
+        "channelConnected": true,
+        "credits": 1385
+      },
+      "publicLinkVerification": "Independent open attempts on all three public URLs returned inaccessible; provider PUBLISHED statuses and IDs confirmed, not independent playback.",
+      "reserveEvidence": "Fresh Metricool full date window and AI Tuber latest 12 catalog: Suez published, aircraft and refrigeration allocated, prior candidates QA-held or published; no unallocated approved What If master. Roman allocated tomorrow, Jerusalem mismatch, Viking duplicate, Galloway and sock not finished; zero verified Bizarre reserves.",
+      "balances": {
+        "aiTuber": 1385,
+        "higgsfield": 30.89,
+        "source": "Fresh authenticated Pro/Ultra balances"
+      },
+      "compliance": {
+        "newGenerationCredits": 0,
+        "creditPurchases": 0,
+        "ads": 0,
+        "telegram": 0,
+        "littleWild": 0,
+        "newBookings": 0,
+        "bookingChanges": 0,
+        "newPublications": 0
+      }
+    },
+    "studio": {
+      "bizarre": {
+        "subscribers": 89,
+        "toeViews48hRounded": 55100,
+        "toeLikesDashboard": 469,
+        "latestVideoViews": 7,
+        "latestVideoAge": "50 minutes",
+        "ranking": "1 of 8",
+        "periodViews28dRounded": 55500,
+        "periodWatchHours28d": 275
+      },
+      "whatIf": {
+        "subscribers": 51,
+        "latestSuezViews": 2,
+        "latestVideoAge": "55 minutes",
+        "ranking": "3 of 7",
+        "lightningViews48h": 266,
+        "periodViews28dRounded": 2300,
+        "periodWatchHours28d": 10.2
+      }
+    },
+    "comments": {
+      "bizarre": "Two current external comments responded to directly in Studio earlier today; confirmed visible replies. No new external unanswered shown at evening dashboard.",
+      "whatIf": "No new external unanswered shown."
+    },
+    "next": "Preserve Dec7 both channel bookings, Dec9 What If. Bizarre Dec9/11/13 and What If Dec11/13 not booked; work on remaining approved slots within existing credits; no purchases, ads or duplicates.",
+    "userUpdate": "Sent after publication verification in private chat."
   }
 }
