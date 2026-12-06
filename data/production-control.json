@@ -13720,6 +13720,34 @@
     "creditPurchases": 0,
     "telegram": 0,
     "autoPilotFreshUiUnverified": true,
-    "followUp": "At 18:35 on each respective date verify real provider live URL; if failed, reconcile before alternate upload. Prepare distinct Dec11 Short and Dec13 long only after free research, priced credits and full AV gates."
+    "followUp": "At 18:35 on each respective date verify real provider live URL; if failed, reconcile before alternate upload. Prepare distinct Dec11 Short and Dec13 long only after free research, priced credits and full AV gates.",
+    "nextDec11Short": "What If Every Elevator Cable Snapped? documentary-style short, script/shotlist only, no generation or booking",
+    "declaration": "No assurance any post gets 45,000 views; Bizarre Past Toe 45,560 public views by Dec6 is a separate channel; its observable-reveal structure is a creative hypothesis, not proven transfer to What If.",
+    "suezPublicationId": "b61f685b-2082-4721-8404-79220a73e21b",
+    "refrigerationPublicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+    "aircraftMetricoolPostId": 456147853,
+    "scheduledAt": [
+      "2026-12-06T18:00:00+01:00",
+      "2026-12-07T18:00:00+01:00",
+      "2026-12-09T18:00:00+01:00"
+    ],
+    "reconfirmProviderAfterActualRelease": true
+  },
+  "whatIfNextShortEditorial20261206": {
+    "createdAt": "2026-12-06",
+    "slot": "2026-12-11T18:00:00+01:00",
+    "workingTitle": "What If Every Elevator Cable Snapped?",
+    "brief": "data/whatif-elevator-cables-short-shotlock-2026-12-06.md",
+    "status": "PAPER_EDIT_ONLY_NOT_GENERATED_OR_BOOKED",
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "oneSentencePayoff": "The independent overspeed governor and rail-gripping safeties are engineered to arrest a descending car even if all main hoisting ropes failed, provided safety mechanisms remain functional.",
+    "citation": "https://www.otis.com/en/us/tools-resources/high-rise-safety-systems",
+    "plannedActions": "same car visibly breaks multiple lifting ropes, moves down, governor spins and trips, rail safeties clamp and stop SAME cabin; no generic slideshow; 0-2 WHAT IF, full final AV-QA.",
+    "lastObservedCredits": 1385,
+    "maxSuggestedCredits": 550,
+    "allInQuote": "Not obtainable via existing AI Tuber public API; require current budget/shot feasibility before charge",
+    "reserve": "0 fully QA-approved unallocated What If masters; no artificial reserve",
+    "editorialVsProduction": "No video ID yet; not produced, scheduled, or published",
+    "noPurchase": true
   }
 }
