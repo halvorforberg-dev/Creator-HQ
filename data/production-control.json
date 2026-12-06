@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7605,8 +7605,8 @@
       "lastVerifiedAtOslo": "2026-12-05T18:39:00+01:00",
       "evidence": "Previously approved exact Roman master; completed analysis and prior same-day hash/full decode verified, no matches in 65 Metricool rows Oct1-Dec13. Allocated to Dec7 Short with actual confirmed booking 455621837. Not an unallocated reserve anymore.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-05T18:39:00+01:00",
-      "whatIfEvidence": "Fresh latest provider catalog, direct Lightning publication receipt and empty Metricool future queue. No new Suez/aviation final or verified QA-approved reserve; global direct queue inaccessible.",
+      "whatIfLastVerifiedAtOslo": "2026-12-06T08:31:44+01:00",
+      "whatIfEvidence": "Unchanged 55 catalog, last completed Lightning published, no other new masters, lone standalone clip is blackout repair; prior failed drafts not cleared. Bizarre previous Roman master now allocated Dec7, Metricool confirmed both networks pending, no new unallocated reserve independently verified.",
       "verifiedByChannel": {
         "bizarre": 0,
         "whatif": 0
@@ -10735,7 +10735,7 @@
         "credits": 4673,
         "monthlyCredits": 5000,
         "plan": "Pro",
-        "verified": "2026-12-05T08:32:28+01:00",
+        "verified": "2026-12-06T08:31:44+01:00",
         "source": "authenticated get_subscription"
       },
       "bizarreHiggsfield": {
@@ -13446,5 +13446,104 @@
     },
     "analytics": "Recent partial reports favor Pool Named in John variants (756 and 1074 views); compare same-age and format before claiming cause; day-views feed incomplete.",
     "compliance": "Zero new generation, purchases, ads or changes by this run. Existing agent's Monday reserve booking verified."
+  },
+  "whatIfAgentCheck20261206": {
+    "checkedAtOslo": "2026-12-06T08:31:44+01:00",
+    "lookaheadThrough": "2026-12-14T23:59:59+01:00",
+    "provider": {
+      "plan": "Pro",
+      "status": "active",
+      "credits": 4673,
+      "monthlyCredits": 5000,
+      "catalogCount": 55,
+      "channelConnected": true,
+      "channelHandle": "@whatifin35seconds",
+      "metricoolScheduledRowsDec6Through14": 0,
+      "standaloneClips": "Only completed blackout repair clip, no usable new Suez/aviation footage",
+      "directGlobalQueueAndAutoPilot": "Not exposed by connector; no fresh full queue or AutoPilot confirmation",
+      "billing": "Subscription active, but previous further-spend hold not cleared; active balance alone is not clearance."
+    },
+    "latestPublication": {
+      "publicationId": "42751288-125f-4a70-bc19-44e375a30ae7",
+      "status": "published",
+      "url": "https://www.youtube.com/watch?v=F2XrzKZGrbk",
+      "publishedAt": "2026-12-04T18:00:58.389+01:00",
+      "source": "fresh authenticated API receipt"
+    },
+    "suez": {
+      "status": "BOTH_DEADLINES_MISSED_SOURCE_RECOVERY_ONLY",
+      "slot": "2026-12-06T18:00:00+01:00",
+      "brief": "data/whatif-suez-closure-long-preproduction-2026-11-30.md",
+      "action": "Rendered original 10s route animation A1, two distinct moving markers showing wait vs Cape detour. Reworked caption/map geometry after sampled visual inspection. Technical full decode PASS. Optional educational insert, not cinematic disaster footage or finished master.",
+      "asset": {
+        "file": "whatif-suez-route-insert-2026-12-06.mp4",
+        "sha256": "9f10457a4e0154046fc4da98542529d822fa9cc0a62796aa4c11f5e54c312f6c",
+        "durationSeconds": 10,
+        "resolution": "1920x1080",
+        "fps": 24,
+        "bytes": 120876,
+        "audio": "none",
+        "storage": "local conversation attachment; not provider-imported"
+      },
+      "cost": "633 component credits including 140 retake provision, fresh model tariffs; no complete binding quote",
+      "blockers": "Prior payment hold not cleared; missing matched core action, approved Brian voice, all-in quote, provider editor import, full AV QA, complete direct duplicate check. No master or actual booking."
+    },
+    "aviation": {
+      "status": "PAPER_EDIT_AND_PRIOR_SILENT_PROTOTYPE_ONLY",
+      "brief": "data/whatif-dual-engine-loss-animatic-review-2026-11-30.md",
+      "remaining": "Dec7 export deadline missed, cabin motion, voice, full quote and QA booking absent; no reserve. Preserve prior prototype, no duplicate generation."
+    },
+    "independentDec9": {
+      "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+      "status": "NEW_EDITORIAL_PAPER_EDIT_ONLY",
+      "brief": "data/whatif-refrigeration-week-preproduction-2026-12-06.md",
+      "commit": "7168ef25b1e0cb37e8e2e591781f75eb599d91a5",
+      "durationSeconds": 94,
+      "beats": 10,
+      "componentEstimate": 756,
+      "allInQuote": "unavailable",
+      "distinct": "Power stays on; focused on cold-chain failure, not a replay of blackout. FDA CDC FAO checked. No matching catalog title; full global direct queue unavailable.",
+      "remaining": "No generation or new spend; reference frame and source verification, all-in quote, billing clearance, final master and full AV QA required."
+    },
+    "lookahead": [
+      {
+        "date": "2026-12-06",
+        "status": "Suez no verified master/booking, both deadlines missed"
+      },
+      {
+        "date": "2026-12-07",
+        "status": "Aviation no verified master/booking; export missed; QA/book due today 18:00"
+      },
+      {
+        "date": "2026-12-09",
+        "status": "Refrigeration candidate paper only; export Dec7 18:00, QA/book Dec8 18:00"
+      },
+      {
+        "date": "2026-12-11",
+        "status": "No verified booking; export Dec9, QA/book Dec10"
+      },
+      {
+        "date": "2026-12-13",
+        "status": "No verified booking; export Dec11, QA/book Dec12"
+      },
+      {
+        "date": "2026-12-14",
+        "status": "No verified booking; export Dec12, QA/book Dec13"
+      }
+    ],
+    "reserve": {
+      "whatIfVerifiedCount": 0,
+      "evidence": "Unchanged 55 catalog, last completed Lightning published, no other new masters, lone standalone clip is blackout repair; prior failed drafts not cleared. Bizarre previous Roman master now allocated Dec7, Metricool confirmed both networks pending, no new unallocated reserve independently verified."
+    },
+    "analytics": "Metricool YTVP Nov23-Dec6 fresh rows Blackout 11 views/10s avg, Gravity 11/23s avg; Lightning absent, not zero. No comparable retention claim.",
+    "compliance": {
+      "newGenerationCredits": 0,
+      "creditPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "existingBookingsChanged": 0,
+      "newPublications": 0
+    }
   }
 }
