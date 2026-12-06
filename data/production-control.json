@@ -13551,7 +13551,7 @@
     "slot": "2026-12-06T18:00:00+01:00 OVERDUE EXPORT/QA, target only",
     "videoId": "03dea95c-2b39-445a-9704-89bfdf57ae65",
     "title": "What If the Suez Canal Closed for 30 Days?",
-    "stage": "AITUBER_GENERATION_ACCEPTED_PENDING_NOT_QA_NOT_BOOKED",
+    "stage": "COMPLETED_162S_1080P_EXPORT_PROCESSING_NO_QA_NO_BOOKING",
     "generationMediaType": "video",
     "videoQuality": "good",
     "format": "16:9",
@@ -13569,7 +13569,9 @@
     "reserveWhatIf": 0,
     "generationJobId": "3c56485c-612a-466a-9a3a-c15afc370ea1",
     "status": "PROCESSING_NO_EXPORT_NO_QA_NO_BOOKING",
-    "creditsObservedAfterSubmit": 3160
+    "creditsObservedAfterSubmit": 3160,
+    "actualLength": 162,
+    "exportId": "2921935a-f018-4c2d-9d29-ad2945e4cfce"
   },
   "whatIfDualEngineOriginalProduction20261206": {
     "originalBrief": "data/whatif-dual-engine-short-locked-2026-12-06.md",
@@ -13585,7 +13587,35 @@
       "afterSubmit": 2866,
       "observedDifference": 294
     },
-    "noAutoPublishWithoutFullAV": true
+    "noAutoPublishWithoutFullAV": true,
+    "stage": "FINAL_VIDIQ_COMPOSED_35_46S_1080P_FULL_AV_QA_PASS_METRICOOL_SCHEDULED",
+    "finalVideoUrl": "https://assets.vidiq.com/compositions/466bfcfa-daa2-494b-9c6c-58261227fc89/opdb2bnc8wafxxrefen2k0b5.mp4",
+    "originalAituberExportId": "f68b6f49-5e9e-45d8-a910-1053264bca7e",
+    "finalDurationSeconds": 35.46,
+    "qa": {
+      "source": "vidIQ full-video-watch imported MP4 + after-repair second full video-watch analysis",
+      "originalAudit": "PASS all required aircraft and human moments, but historical reconstruction label absent; HOLD until fixed.",
+      "fix": "In existing original: add WHAT IF title at 0–2s and historical reconstruction label at 22–30s with vidIQ compose, preserve original audio and captions.",
+      "repairJobId": "job_6eff0b40-2f7b-446e-9264-2cac7f1edff8",
+      "finalAuditId": "job_455e31bd-b4f9-4599-a124-0dae42808d17",
+      "finalVerdict": "PASS visually verified by full-file analyzer 0–35.46s: WHAT IF immediate, thrust loss, continuous aircraft/cabin, controlled descent, wheels touch runway, small historical reconstruction, natural Brian voice, captions, complete final spoken line, clean audio ending",
+      "ongoingLimitation": "third-party video analysis report, not assistant direct local playback"
+    },
+    "provider": {
+      "publisher": "Metricool",
+      "brandId": 7751348,
+      "postId": 456147853,
+      "uuid": "-8132179562295967132",
+      "scheduledAtOslo": "2026-12-07T18:00:00+01:00",
+      "status": "PENDING",
+      "youtubeChannelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+      "madeForKids": false,
+      "aiGenerated": true,
+      "public": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7751348&openWithPostUuid=-8132179562295967132",
+      "sourceMedia": "https://static.metricool.com/planner/202612/7751348-file-626880189587694772.mp4"
+    },
+    "originalAituberStatus": "completed; unposted; do not publish it in parallel"
   },
   "whatIfRefrigerationOriginalProduction20261206": {
     "originalBrief": "data/whatif-refrigeration-shotlock-2026-12-06.md",
@@ -13597,7 +13627,10 @@
     "creditsBefore": 2866,
     "creditsObservedAfterSubmit": 1752,
     "observedDelta": 1114,
-    "fullBillingBreakdownUnavailable": true
+    "fullBillingBreakdownUnavailable": true,
+    "stage": "COMPLETED_113S_1080P_EXPORT_PROCESSING_NO_QA_NO_BOOKING",
+    "actualLength": 113,
+    "exportId": "72578f88-0c1d-4740-823f-a1ce721ce2e8"
   },
   "whatIfProductionRecovery20261206": {
     "source": "User 2026-12-06 requested proactive creation and publishing for planned What If films, and growth beyond 45k-view Bizarre Past Toe Short; authorized use of EXISTING AITuber credits, not new purchases.",
@@ -13614,6 +13647,10 @@
     "avoidDuplicate": true,
     "verifiedReserve": 0,
     "monitor": "Existing Creator HQ publishing control 16:35/18:35; next What If daily agent 08:30.",
-    "constraints": "No credit purchases, ads, Telegram, Little Wild. Preserve existing bookings. Only quality-approved, uniquely scheduled originals at 18:00 Europe/Oslo."
+    "constraints": "No credit purchases, ads, Telegram, Little Wild. Preserve existing bookings. Only quality-approved, uniquely scheduled originals at 18:00 Europe/Oslo.",
+    "latestAvailableCredits": 1385,
+    "lastObserved": "2026-12-06 morning Europe/Oslo",
+    "currentStatus": "3 new videos generated, aviation repaired and QA passed + provider scheduled Dec7 18, Suez and refrigeration awaiting complete 1080p export/full AV QA, no independent reserve",
+    "confirmPublicationLater": true
   }
 }
