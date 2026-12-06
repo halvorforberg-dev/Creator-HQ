@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-05T18:39:00+01:00",
-      "evidence": "Previously approved exact Roman master; completed analysis and prior same-day hash/full decode verified, no matches in 65 Metricool rows Oct1-Dec13. Allocated to Dec7 Short with actual confirmed booking 455621837. Not an unallocated reserve anymore.",
+      "lastVerifiedAtOslo": "2026-12-06T16:35:39+01:00",
+      "evidence": "Fresh Metricool Dec6–13 shows Roman 455621837 actively allocated. Jerusalem existing completed deep analysis cannot override new exact reference/raw/final-mix comparison MISMATCH job_35840096-4b4f-4319-90ce-fd5b00843ba8. Existing Vikings draft duplicate; no unallocated approved reserve verified.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-06T08:31:44+01:00",
-      "whatIfEvidence": "Unchanged 55 catalog, last completed Lightning published, no other new masters, lone standalone clip is blackout repair; prior failed drafts not cleared. Bizarre previous Roman master now allocated Dec7, Metricool confirmed both networks pending, no new unallocated reserve independently verified.",
+      "whatIfLastVerifiedAtOslo": "2026-12-06T16:35:39+01:00",
+      "whatIfEvidence": "Latest three completed exports each allocated to Dec6/7/9 with confirmed provider receipts. Earlier projects published or QA-held. No other approved unallocated master verified.",
       "verifiedByChannel": {
         "bizarre": 0,
         "whatif": 0
@@ -14043,5 +14043,113 @@
       "qa": "Preserve real object, timeline third–fourth century CE, not Pharaonic; false-colour/band map clearly labelled; check source citations, rights, full AV, 1080x1920, no overlapping captions. Free motion edit first, actual budget quote before credits. No generation or booking this run."
     },
     "next": "Verify both today's releases at 19 Oslo; preserve all 5 confirmed bookings, no parallel publishing. Bizarre 30.89 credits vs Galloway minimum 89.3 means prioritize free edit/rights and next-script planning; What If next editorial elevator paper only; underlying agent handles generation. No additional user spend requested."
+  },
+  "publicationPreflight20261206": {
+    "checkedAtOslo": "2026-12-06T16:35:39+01:00",
+    "lookaheadThrough": "2026-12-13T23:59:59+01:00",
+    "bizarre": {
+      "today": {
+        "postId": 445256438,
+        "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+        "time": "18:00 Europe/Oslo",
+        "status": "PENDING both YouTube/TikTok",
+        "autoPublish": true,
+        "draft": false,
+        "media": "https://static.metricool.com/planner/202611/7296504-file-12890558814309459556.mp4",
+        "planner": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=3396284480668780621"
+      },
+      "tomorrow": {
+        "postId": 455621837,
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "status": "PENDING both",
+        "autoPublish": true,
+        "draft": false,
+        "time": "18:00 Europe/Oslo"
+      },
+      "reserveCount": 0,
+      "jerusalemVoiceComparison": {
+        "date": "2026-12-06",
+        "referenceJob": "8121b809-6be2-4ae9-8bfc-6a2d1596cd22",
+        "rawJob": "2c00ba65-baec-496b-bf9a-85f1113264d9",
+        "master": "0089bc91-27d8-456b-88d4-4f61d8e33096",
+        "masterSha256": "9c78e93ade603ab4e770f9ae0e601d5959c7d46894fbc4baa03ba232e83a2dbb",
+        "comparisonMedia": "53208f5e-c210-4f47-8944-61f12b206765",
+        "comparisonSha256": "7eff6e3bfe6f15b6dd68c42a7639e3d27a0fda01387e196df7b4beea608e9977",
+        "duration": 36,
+        "segments": "0–12 approved raw reference; 12–24 new raw narration; 24–36 actual finished master mix; original pitch/tempo unchanged",
+        "decode": "PASS",
+        "vidiqUpload": "e57de528-08a6-4c49-9425-be7425630e90",
+        "analysisJob": "job_35840096-4b4f-4319-90ce-fd5b00843ba8",
+        "verdict": "MISMATCH",
+        "evidence": "Full 36s comparison analyzer reports raw and mixed Jerusalem voice noticeably higher/brighter and more rushed than reference, lacking its warmth/timbre. This is an automated perceptual assessment of three samples, not a human listening claim or objective proof of identity. Exact engine/voice metadata alone insufficient. No pitch shift or speculative regeneration; keep master unbooked.",
+        "vidiqCreditsUsed": 5
+      },
+      "dec9": {
+        "status": "NOT_BOOKED_PAPER_EDIT_ONLY",
+        "format": "16:9",
+        "candidate": "data/bizarre-past-sock-long-dec9-paper-edit-2026-12-06.md",
+        "exportDeadline": "2026-12-07T18:00:00+01:00",
+        "bookingDeadline": "2026-12-08T18:00:00+01:00",
+        "blockers": "30.89 credits, no binding all-in quote, exact approved voice, matching licensed motion and complete final AV missing; no generation."
+      },
+      "dec11": "No confirmed booking; Jerusalem not eligible; sock concept candidate for Dec9 long-form, do not silently duplicate as Short.",
+      "dec13": "No active booking; Viking 452364124 inactive duplicate draft, Galloway silent motion proof only; budget minimum 89.3 > 30.89."
+    },
+    "whatIf": {
+      "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+      "youtubeChannelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+      "connected": true,
+      "credits": 1385,
+      "plan": "Pro active",
+      "today": {
+        "title": "What If the Suez Canal Closed for 30 Days?",
+        "videoId": "03dea95c-2b39-445a-9704-89bfdf57ae65",
+        "publicationId": "b61f685b-2082-4721-8404-79220a73e21b",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-06T17:00:00.000Z",
+        "platformVideoId": null,
+        "platformVideoUrl": null,
+        "exportStatus": "completed",
+        "duration": 161.792,
+        "qa": "Prior full exact-file vidIQ review PASS job_ccca29b9-db04-4415-aaad-08c8c8715ddb; no independent local playback today."
+      },
+      "tomorrow": {
+        "postId": 456147853,
+        "service": "Metricool",
+        "title": "What If Both Engines Failed at 35,000 Feet?",
+        "status": "PENDING YouTube",
+        "autoPublish": true,
+        "time": "18:00 Europe/Oslo",
+        "qa": "Prior repaired exact master full-file analysis PASS; preserve Metricool booking, never separately publish original AITuber video."
+      },
+      "dec9": {
+        "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-09T17:00:00.000Z",
+        "platformVideoUrl": null,
+        "qa": "Prior documented full-file PASS; export completed."
+      },
+      "dec11": "Elevator paper edit only, no booking; export due Dec9",
+      "dec13": "No verified booking, export due Dec11",
+      "reserveCount": 0,
+      "directQueue": "Two exact direct bookings freshly verified; noon dashboard reported exactly those two and no active AutoPilot. Global direct list not exposed by current connector; no claim of new UI inspection."
+    },
+    "credits": {
+      "aituber": 1385,
+      "higgsfield": 30.89,
+      "vidiqQaUsed": 5,
+      "newGeneration": 0,
+      "newPurchases": 0
+    },
+    "compliance": {
+      "newBookings": 0,
+      "bookingChanges": 0,
+      "publications": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0
+    },
+    "actions": "Reconciled stale missed-slot alerts with new verified bookings; completed Jerusalem voice comparison with actual audio, recorded mismatch, developed fact-checked Dec9 long-form paper candidate."
   }
 }
