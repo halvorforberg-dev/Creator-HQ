@@ -13566,6 +13566,54 @@
       "creditPurchase": 0
     },
     "otherSlots": "Dec7 aviation Short, Dec9 refrigerator long, Dec11 Short, Dec13 long all unbooked. Existing confirmed bookings unchanged.",
-    "reserveWhatIf": 0
+    "reserveWhatIf": 0,
+    "generationJobId": "3c56485c-612a-466a-9a3a-c15afc370ea1",
+    "status": "PROCESSING_NO_EXPORT_NO_QA_NO_BOOKING",
+    "creditsObservedAfterSubmit": 3160
+  },
+  "whatIfDualEngineOriginalProduction20261206": {
+    "originalBrief": "data/whatif-dual-engine-short-locked-2026-12-06.md",
+    "videoId": "1553dccf-aafa-452c-bbe0-f29848209fad",
+    "exportId": "f68b6f49-5e9e-45d8-a910-1053264bca7e",
+    "durationSeconds": 36,
+    "status": "GENERATED_EXPORT_PROCESSING_QA_NOT_PASSED_NOT_BOOKED",
+    "target": "Monday 2026-12-07T18:00:00+01:00, missed early production deadline",
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "format": "9:16",
+    "budget": {
+      "before": 3160,
+      "afterSubmit": 2866,
+      "observedDifference": 294
+    },
+    "noAutoPublishWithoutFullAV": true
+  },
+  "whatIfRefrigerationOriginalProduction20261206": {
+    "originalBrief": "data/whatif-refrigeration-shotlock-2026-12-06.md",
+    "videoId": "7753f63e-2fc7-485d-91d9-fc9571d3373b",
+    "status": "GENERATION_PROCESSING_NOT_EXPORTED_QA_NOT_PASSED_NOT_BOOKED",
+    "target": "Wednesday 2026-12-09T18:00:00+01:00, 48h export deadline Dec7 18:00",
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "format": "16:9",
+    "creditsBefore": 2866,
+    "creditsObservedAfterSubmit": 1752,
+    "observedDelta": 1114,
+    "fullBillingBreakdownUnavailable": true
+  },
+  "whatIfProductionRecovery20261206": {
+    "source": "User 2026-12-06 requested proactive creation and publishing for planned What If films, and growth beyond 45k-view Bizarre Past Toe Short; authorized use of EXISTING AITuber credits, not new purchases.",
+    "currentThreeOriginalIds": [
+      "03dea95c-2b39-445a-9704-89bfdf57ae65",
+      "1553dccf-aafa-452c-bbe0-f29848209fad",
+      "7753f63e-2fc7-485d-91d9-fc9571d3373b"
+    ],
+    "status": "3 ORIGINAL PROJECTS CREATED; SUEZ/FRIDGE PROCESSING; AVIATION EXPORTED_PROCESSING; NO NEW BOOKING OR PUBLISH",
+    "qaRecovery": "AITuber CDN inaccessible from local container; tested server-side vidIQ video_upload of exact AITuber MP4 and vidIQ video_watch full AV via secure signed URL. Analysis correctly detected previously failed Rogue Wave visual actions and cut-off. Use per-original exact MP4 for full watch and voice+motion QA, no guessing.",
+    "aItuberCreditsBefore": 4673,
+    "creditsAfterThreeSubmits": 1752,
+    "observedBalanceDifference": 2921,
+    "avoidDuplicate": true,
+    "verifiedReserve": 0,
+    "monitor": "Existing Creator HQ publishing control 16:35/18:35; next What If daily agent 08:30.",
+    "constraints": "No credit purchases, ads, Telegram, Little Wild. Preserve existing bookings. Only quality-approved, uniquely scheduled originals at 18:00 Europe/Oslo."
   }
 }
