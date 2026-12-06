@@ -13545,5 +13545,27 @@
       "existingBookingsChanged": 0,
       "newPublications": 0
     }
+  },
+  "whatIfSuezOriginalProduction20261206": {
+    "source": "User explicitly asked Dec6 to make and schedule What If films without daily prompting, using existing credits only; episode script and 11 physical beat list stored in data/whatif-suez-locked-production-2026-12-06.md",
+    "slot": "2026-12-06T18:00:00+01:00 OVERDUE EXPORT/QA, target only",
+    "videoId": "03dea95c-2b39-445a-9704-89bfdf57ae65",
+    "title": "What If the Suez Canal Closed for 30 Days?",
+    "stage": "AITUBER_GENERATION_ACCEPTED_PENDING_NOT_QA_NOT_BOOKED",
+    "generationMediaType": "video",
+    "videoQuality": "good",
+    "format": "16:9",
+    "voiceId": "nPczCjzI2devNBz1zQrb",
+    "scriptWords": 428,
+    "physicalBeats": 11,
+    "createdInCurrentTurn": true,
+    "plannedQC": "Server-side vidIQ import of completed export to inspect real full MP4 audio/visual. Publish only if mandatory wedge/queue + stopped factory + actual delayed delivery/payoff shots pass, safe unique slot and AutoPilot, correct channel.",
+    "budget": {
+      "balanceBefore": 4673,
+      "creditCapEstimate": 2500,
+      "creditPurchase": 0
+    },
+    "otherSlots": "Dec7 aviation Short, Dec9 refrigerator long, Dec11 Short, Dec13 long all unbooked. Existing confirmed bookings unchanged.",
+    "reserveWhatIf": 0
   }
 }
