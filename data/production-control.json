@@ -14382,5 +14382,38 @@
     },
     "next": "Preserve Dec7 both channel bookings, Dec9 What If. Bizarre Dec9/11/13 and What If Dec11/13 not booked; work on remaining approved slots within existing credits; no purchases, ads or duplicates.",
     "userUpdate": "Sent after publication verification in private chat."
+  },
+  "bizarreSockSourceRecovery20261206": {
+    "checkedAtOslo": "2026-12-06 evening",
+    "status": "PRIMARY_PDF_FALLBACK_IDENTIFIED_NOT_DOWNLOADED_NOT_QA_APPROVED",
+    "target": "Earliest open Bizarre Past slot Dec9; preserve existing Monday booking.",
+    "source": {
+      "article": "https://doi.org/10.1371/journal.pone.0204699",
+      "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0204699&type=printable",
+      "figures": [
+        {
+          "figure": 1,
+          "printedPage": 5,
+          "url": "https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0204699.g001",
+          "use": "Authentic sock panel, visible-light opening"
+        },
+        {
+          "figure": 4,
+          "printedPage": 12,
+          "url": "https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0204699.g004",
+          "use": "Six genuine multispectral views"
+        },
+        {
+          "figure": 8,
+          "printedPage": 18,
+          "url": "https://journals.plos.org/plosone/article/figure?id=10.1371/journal.pone.0204699.g008",
+          "use": "Analytical imaging; verify exact panel for sock versus other fabric"
+        }
+      ],
+      "credit": "Dyer et al., PLOS ONE 13(10), e0204699 (2018), CC BY, figure(s) with crop/animation noted. Verify individual figure credit and no third-party restriction before reuse."
+    },
+    "recovery": "If separate PNG/TIFF URLs inaccessible, retrieve publisher PDF normally and verify embedded images, actual pages and panels; use pdfimages or high-resolution crop. Original sources and evidence metadata preserved; not yet downloaded, cropped or visually inspected locally. No need for new gen credits for source image. Combine with existing 12-second motion study only if clearly illustrative.",
+    "editorial": "Actual divided-toe child's wool sock third–fourth century CE; single-needle looping (nålbinding), not ordinary knitting. Show actual object and false-color analytical map early. Different wavelengths and targeted samples were complementary; avoid claiming imagery alone established all dye identity, no reconstructed hue claims. Discreet labeling, exact voice and full AV QA required.",
+    "constraints": "No purchase, no new booked or generated asset. Existing confirmed publications stay unchanged. If lawful source retrieval, voice or budget fail, hold rather than use misleading substitute."
   }
 }
