@@ -13749,5 +13749,120 @@
     "reserve": "0 fully QA-approved unallocated What If masters; no artificial reserve",
     "editorialVsProduction": "No video ID yet; not produced, scheduled, or published",
     "noPurchase": true
+  },
+  "bizarrePastSundayProduction20261206": {
+    "checkedAtOslo": "2026-12-06T09:07:00+01:00",
+    "scope": "Sunday-only Bizarre Past check and no-credit production advance",
+    "sevenDayWindow": {
+      "from": "2026-12-06",
+      "through": "2026-12-13",
+      "earliestUnfinishedSundaySlot": "2026-12-13T18:00:00+01:00"
+    },
+    "protectedBookings": [
+      {
+        "slot": "2026-12-06T18:00:00+01:00",
+        "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+        "metricool": {
+          "postId": 445256438,
+          "uuid": "3396284480668780621",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "draft": false,
+          "autoPublish": true
+        }
+      },
+      {
+        "slot": "2026-12-07T18:00:00+01:00",
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "metricool": {
+          "postId": 455621837,
+          "uuid": "2490405650095882396",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "draft": false,
+          "autoPublish": true
+        },
+        "note": "Former reserve allocated to active slot; not an unpublished reserve."
+      }
+    ],
+    "duplicateControl": {
+      "dec13InactiveDraft": {
+        "id": 452364124,
+        "uuid": "-1836041730485042893",
+        "active": false,
+        "topic": "Vikings duplicate already published 2026-11-26",
+        "action": "Do not reactivate, duplicate or book."
+      }
+    },
+    "providerEvidence": {
+      "higgsfield": {
+        "credits": 30.89,
+        "plan": "ultra",
+        "activeJobs": 0,
+        "recentJobs": {
+          "completed": 29,
+          "ipDetected": 1
+        },
+        "newSpend": 0,
+        "checkedAtOslo": "2026-12-06T09:00:00+01:00"
+      },
+      "metricoolCheckedAtOslo": "2026-12-06T09:00:00+01:00"
+    },
+    "reserveControl": {
+      "bizarrePastVerifiedUnpublishedFinishedQaApprovedReserveCount": 0,
+      "reason": "Roman Concrete is actively booked for 2026-12-07 and no other finished full-AV-QA-approved Bizarre reserve was found."
+    },
+    "dec13Sunday": {
+      "title": "They X-Rayed a Viking Hoard—What Was Hidden Inside?",
+      "package": "data/bizarre-past-galloway-hoard-sunday-preproduction-2026-12-04.json",
+      "assetAndMotionManifest": "data/bizarre-past-galloway-hoard-asset-animatic-plan-2026-12-05.json",
+      "status": "ZERO_CREDIT_MOTION_PROOF_RENDERED_FINAL_VIDEO_NOT_PRODUCED_BUDGET_BLOCKED",
+      "sourceAssetsDownloadedAndHashed": 10,
+      "zeroCreditMotionProof": {
+        "mediaId": "09d666b0-085f-4d76-ab82-b20feda6d420",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/09d666b0-085f-4d76-ab82-b20feda6d420.mp4",
+        "sha256": "1031d03b37eecf9061e81afa6e59d2bd618ad85d4094713e23b79c9b706a80de",
+        "durationSeconds": 45,
+        "resolution": "1280x720",
+        "audio": false,
+        "scenes": 15,
+        "visuallyInspected": true,
+        "qaStatus": "PASS_AS_DESK_MOTION_PROOF_ONLY_NOT_FINAL_AV_QA"
+      },
+      "exactVoice": {
+        "name": "Callum",
+        "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+        "pitchShift": false,
+        "voiceGeneration": "NOT_STARTED"
+      },
+      "manuscript": "Complete 494-word English script with five hooks and locked 15-scene storyboard; this is not a finished film.",
+      "blocker": {
+        "type": "BUDGET_AND_FINAL_ASSEMBLY",
+        "higgsfieldBalance": 30.89,
+        "minimumDocumentedHybridBaseline": 89.3,
+        "shortfall": 58.41,
+        "userActionRequiredNow": false,
+        "reason": "The live balance cannot cover the documented minimum hybrid baseline. No paid generation was attempted. Continue free edit and evidence work; only notify if the next authorized production is actually blocked and a concrete user action is required."
+      },
+      "factualVisualGate": {
+        "scene11": "Two licensed rune photographs were verified, downloaded, hashed and visually inspected. The rune sequence is not legible enough for exact tracing; use the official National Museums Scotland transcription as labelled textual evidence or obtain a readable licensed close-up. Do not invent letters."
+      },
+      "deadlines": {
+        "finishedExport": "2026-12-11T18:00:00+01:00",
+        "fullAvQaAndProviderBooking": "2026-12-12T18:00:00+01:00",
+        "publication": "2026-12-13T18:00:00+01:00"
+      },
+      "publicationState": "NOT_BOOKED",
+      "avQaPass": false,
+      "finalMp4": false
+    },
+    "hardLimits": [
+      "No credit purchase",
+      "No paid generation in this run",
+      "No ads",
+      "No Telegram",
+      "No Little Wild",
+      "No existing booking changes"
+    ]
   }
 }
