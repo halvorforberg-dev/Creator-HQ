@@ -4,10 +4,11 @@
   "channel": "Bizarre Past",
   "targetSlot": "2026-12-13T18:00:00+01:00",
   "productionPackage": "data/bizarre-past-galloway-hoard-sunday-preproduction-2026-12-04.json",
-  "status": "RIGHTS_INVENTORY_COMPLETE_MOTION_BOARD_COMPLETE_ANIMATIC_MEDIA_NOT_RENDERED_VIDEO_NOT_PRODUCED",
+  "status": "RIGHTS_AND_DOWNLOAD_INVENTORY_COMPLETE_ZERO_CREDIT_MOTION_PROOF_RENDERED_FINAL_VIDEO_NOT_PRODUCED_BUDGET_BLOCKED",
   "purpose": "Zero-credit rights and motion-feasibility gate before any paid narration or video generation.",
   "providerReadback": {
     "metricool": {
+      "checkedAtOslo": "2026-12-06T09:00:00+01:00",
       "dec6": {
         "postId": 445256438,
         "uuid": "3396284480668780621",
@@ -16,17 +17,28 @@
         "draft": false,
         "autoPublish": true
       },
+      "dec7": {
+        "postId": 455621837,
+        "uuid": "2490405650095882396",
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "draft": false,
+        "autoPublish": true,
+        "reserveAllocated": true
+      },
       "dec13": {
         "activeBooking": false,
         "inactiveDuplicateDraftId": 452364124,
-        "inactiveDuplicateUuid": "-1836041730485042893"
+        "inactiveDuplicateUuid": "-1836041730485042893",
+        "inactiveDuplicateTopic": "Vikings duplicate already published 2026-11-26"
       }
     },
     "higgsfield": {
       "credits": 30.89,
       "plan": "ultra",
       "activeJobs": 0,
-      "checkedAtOslo": "2026-12-05T09:00:00+01:00",
+      "checkedAtOslo": "2026-12-06T09:00:00+01:00",
       "newSpend": 0
     }
   },
@@ -440,12 +452,13 @@
     "beatsWithPurposefulMotion": 15,
     "genericZoomOnlyBeats": 0,
     "unresolvedEssentialItems": [
-      "Scene 11 needs a licensed image that clearly shows the documented runes; A3 may not be sufficient. Do not invent letters.",
-      "Scene 2 uses contextual UK field photography, not the actual Galloway discovery; it must be labelled CONTEXT IMAGE and paired with real object evidence.",
-      "Original media files still need downloading, checksum logging, masking and timeline assembly before a silent MP4 animatic can be truthfully marked rendered."
+      "Scene 11: two licensed runic-arm-ring photographs were downloaded, hashed and inspected, but neither makes the ECGBREHT sequence legible enough for truthful letter-by-letter tracing. Use the official NMS transcription as clearly labelled textual research evidence or obtain a licensed readable close-up.",
+      "The 45-second proxy validates scene order, source suitability and continuous visual change, but the final 4:28 timeline still needs beat-specific masks, parcel motion, map connections and layer reveals.",
+      "Final narration, music, captions, mix and full AV QA do not exist.",
+      "30.89 Higgsfield credits remain below the documented 89.3-credit minimum hybrid baseline."
     ],
     "paperMotionFeasibility": "PASS_CONDITIONAL",
-    "renderedSilentAnimatic": "NOT_RENDERED",
+    "renderedSilentAnimatic": "PROXY_RENDERED_VISUALLY_INSPECTED_MEDIA_09d666b0-085f-4d76-ab82-b20feda6d420",
     "videoProduced": false,
     "avQaPass": false,
     "booking": false
@@ -453,7 +466,7 @@
   "creditDecision": {
     "newSpend": 0,
     "generationAuthorized": false,
-    "reason": "30.89 credits cannot cover the documented 89.3-credit minimum hybrid baseline. Asset and motion work remains useful and free.",
+    "reason": "30.89 credits cannot cover the documented 89.3-credit minimum hybrid baseline. The no-credit asset inventory and silent motion proof are complete enough to expose visual risks before spending.",
     "exactApprovedVoice": {
       "name": "Callum",
       "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
@@ -462,11 +475,11 @@
     "voiceGeneration": "HOLD_UNTIL_RENDERED_SILENT_ANIMATIC_PASSES_AND_BALANCE_IS_RECHECKED"
   },
   "nextActions": [
-    "Download original files from each verified Commons file page and record checksum/local filename.",
-    "Locate a licensed exact runic-arm-ring photograph that visibly supports the documented transcription; if unavailable, revise Scene 11 to use NMS textual evidence without showing invented runes.",
-    "Assemble the 15-beat silent timeline using the motion rules above; export a no-audio MP4 and inspect every beat for meaningful movement and factual labels.",
-    "Only after silent animatic pass: re-read Higgsfield balance, re-quote Callum narration and decide whether any single essential paid reconstruction is defensible.",
-    "Final film still requires complete audio, full MP4 AV-QA, duplicate check and verified Metricool booking by 2026-12-12 18:00 Europe/Oslo."
+    "Revise Scene 11 to show the NMS transcription as labelled textual evidence unless a licensed readable close-up is found; never invent or visually trace unreadable runes.",
+    "Build the full-duration 4:28 beat-specific edit from the locked script and verified originals, including masks, parcel motion, map connections and textile layers.",
+    "Before any paid step, re-read the live Higgsfield balance and quote exact Callum narration plus any essential reconstruction; do not exceed the existing balance or buy credits.",
+    "Use exact voice Callum ID 858499d9-fef5-40e1-bc29-b4dc661dc283 with no pitch shift only after the visual and cost gates pass.",
+    "Final film still requires complete audio, full MP4 AV QA, duplicate check and verified Metricool booking by 2026-12-12 18:00 Europe/Oslo."
   ],
   "deadlines": {
     "export": "2026-12-11T18:00:00+01:00",
@@ -479,5 +492,82 @@
     "No Telegram",
     "No Little Wild",
     "No existing booking changes"
-  ]
+  ],
+  "updatedAtOslo": "2026-12-06T09:06:00+01:00",
+  "downloadedAssetInventory": [
+    {
+      "localFilename": "vessel.jpg",
+      "sha256": "1f4f7e28c79f470219ba42ac8d149a43b149184d3a55869293875bd39e6d5efd"
+    },
+    {
+      "localFilename": "crystal_jar.jpg",
+      "sha256": "39451b6ce0af216da7c8821f50510b661fbb47e006f2c41f60d2e9cd22691f9a"
+    },
+    {
+      "localFilename": "bracelets_detail.jpg",
+      "sha256": "fb8b66c30eb65264e49ac29360b4d5584b616f2be99079ed21309bb585adb1fb"
+    },
+    {
+      "localFilename": "cross_brooch.jpg",
+      "sha256": "6116ce31fb92f446037f7314c897976a9e21ceee0709abd68d2102d15d0b4cbd"
+    },
+    {
+      "localFilename": "silver_clasp.jpg",
+      "sha256": "cead897ff9ee5cc714eae9411d1a982a9ab7eab6103617534da373da90d81c31"
+    },
+    {
+      "localFilename": "object_selection.jpg",
+      "sha256": "25678e485dd3fec7a2a02834a2dc939a6997bfbdcb3064917494da6d4952fccf"
+    },
+    {
+      "localFilename": "museum_view.jpg",
+      "sha256": "e18edf8c485a552b08665921ad9025ae31494447e00253dfede1caa1ecd9c515"
+    },
+    {
+      "localFilename": "metal_detecting.jpg",
+      "sha256": "0f22fd0a209d263a8cbcd6f048d236396781908a8cb962cdcd4b2e80af069c65"
+    },
+    {
+      "localFilename": "rune_inscribed_arm_rings.jpg",
+      "sha256": "f0a89528aff0ed9445a8522b221d3718dd14325f7f5730f6a1a754e5274ce9ec",
+      "dimensions": "4896x2752",
+      "creator": "-JvL-",
+      "license": "CC BY 2.0",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Rune_inscribed_arm_rings.jpg",
+      "visualVerdict": "Inspected; genuine Galloway runic-arm-ring photograph, but the inscription is too faint to support an exact ECGBREHT transcription onscreen."
+    },
+    {
+      "localFilename": "nms_broad_band_runic_arm_ring.jpg",
+      "sha256": "bc946c37bf0e0faaf6104aef1e9c725264d0fefa29fba7c8ac0794945f15a25b",
+      "dimensions": "900x674",
+      "creator": "National Museums Scotland",
+      "license": "CC BY-SA 4.0",
+      "filePage": "https://commons.wikimedia.org/wiki/File:NMSGallowayHoard3_PF1034102_900x674_96dpi.jpg",
+      "visualVerdict": "Inspected; confirms the documented runic arm-ring object group, but the rune sequence is not sufficiently legible for letter-by-letter tracing."
+    }
+  ],
+  "zeroCreditMotionProof": {
+    "status": "RENDERED_AND_VISUALLY_INSPECTED_PROXY_NOT_FINAL_FILM",
+    "purpose": "Compressed silent proof of 15-beat ordering, source suitability, text hierarchy and continuous visible change. It is not the final 4:28 film and does not substitute for beat-specific masking, narration, sound design or AV QA.",
+    "mediaId": "09d666b0-085f-4d76-ab82-b20feda6d420",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/09d666b0-085f-4d76-ab82-b20feda6d420.mp4",
+    "sha256": "1031d03b37eecf9061e81afa6e59d2bd618ad85d4094713e23b79c9b706a80de",
+    "durationSeconds": 45,
+    "resolution": "1280x720",
+    "videoCodec": "H.264",
+    "audio": false,
+    "scenes": 15,
+    "visuallyInspectedFramesSeconds": [
+      1,
+      10,
+      31,
+      43
+    ],
+    "inspectionVerdict": "PASS_AS_DESK_MOTION_PROOF_ONLY",
+    "limitations": [
+      "Uses accelerated three-second proxies rather than final scene durations.",
+      "Scan-line and camera movement demonstrate continuous change but do not yet implement every planned mask, parcel move, map connection or layer peel.",
+      "Scene 11 may not trace ECGBREHT on an image until a legible, licensed close-up supports it; otherwise present the NMS transcription explicitly as textual research evidence."
+    ]
+  }
 }
