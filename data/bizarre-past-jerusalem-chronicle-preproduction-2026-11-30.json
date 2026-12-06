@@ -3,7 +3,7 @@
   "createdAtOslo": "2026-11-30T08:00:00+01:00",
   "channel": "Bizarre Past",
   "targetSlot": "2026-12-07T18:00:00+01:00",
-  "status": "MASTER_EXPORTED_TECHNICAL_AV_QA_PASS_VOICE_AB_REQUIRED_NOT_BOOKED",
+  "status": "MASTER_EXPORTED_VOICE_AB_MISMATCH_HOLD_NOT_BOOKED",
   "coordination": "Monday Short only. Wednesday and Sunday agents/scopes untouched. Existing bookings through Dec 6 preserved.",
   "project": {
     "provider": "Higgsfield",
@@ -232,8 +232,8 @@
       "finalOneSecondCaptionFree": "PASS",
       "factualBoundary597Versus586": "PASS",
       "voicePresetMetadata": "PASS_EXACT_ID",
-      "perceptualVoiceAB": "REQUIRED_NOT_YET_DOCUMENTED",
-      "overall": "HOLD_FOR_PERCEPTUAL_VOICE_AB"
+      "perceptualVoiceAB": "MISMATCH_REPORTED_BY_ACTUAL_AUDIO_COMPARISON_20261206",
+      "overall": "HOLD_VOICE_MATCH_FAILED"
     },
     "spend": {
       "balanceBefore": 146.59,
@@ -247,12 +247,33 @@
     },
     "booking": {
       "status": "NOT_BOOKED",
-      "reason": "Mandatory perceptual A/B against the approved older Herculaneum reference is not documented. Exact voice ID and engine match, but provider booking is prohibited until the listening gate passes.",
-      "deadlineOslo": "2026-12-06T18:00:00+01:00"
+      "reason": "A/B/C actual audio comparison MISMATCH; Dec7 slot already allocated to approved Roman Concrete Short. Preserve all bookings."
     },
     "reserve": {
       "title": "Roman Concrete Could Heal Its Own Cracks",
       "status": "UNCHANGED_UNPUBLISHED_QA_APPROVED_AVAILABLE"
+    },
+    "voiceComparison20261206": {
+      "date": "2026-12-06",
+      "referenceJob": "8121b809-6be2-4ae9-8bfc-6a2d1596cd22",
+      "rawJob": "2c00ba65-baec-496b-bf9a-85f1113264d9",
+      "master": "0089bc91-27d8-456b-88d4-4f61d8e33096",
+      "masterSha256": "9c78e93ade603ab4e770f9ae0e601d5959c7d46894fbc4baa03ba232e83a2dbb",
+      "comparisonMedia": "53208f5e-c210-4f47-8944-61f12b206765",
+      "comparisonSha256": "7eff6e3bfe6f15b6dd68c42a7639e3d27a0fda01387e196df7b4beea608e9977",
+      "duration": 36,
+      "segments": "0–12 approved raw reference; 12–24 new raw narration; 24–36 actual finished master mix; original pitch/tempo unchanged",
+      "decode": "PASS",
+      "vidiqUpload": "e57de528-08a6-4c49-9425-be7425630e90",
+      "analysisJob": "job_35840096-4b4f-4319-90ce-fd5b00843ba8",
+      "verdict": "MISMATCH",
+      "evidence": "Full 36s comparison analyzer reports raw and mixed Jerusalem voice noticeably higher/brighter and more rushed than reference, lacking its warmth/timbre. This is an automated perceptual assessment of three samples, not a human listening claim or objective proof of identity. Exact engine/voice metadata alone insufficient. No pitch shift or speculative regeneration; keep master unbooked.",
+      "vidiqCreditsUsed": 5
     }
+  },
+  "reserve": {
+    "title": "Roman Concrete Could Heal Its Own Cracks",
+    "status": "ALLOCATED_DEC7_NOT_RESERVE",
+    "bookingId": 455621837
   }
 }
