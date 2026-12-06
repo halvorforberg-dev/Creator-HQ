@@ -1,8 +1,35 @@
 {
-  "updatedAt": "2026-12-05T16:27:18.265Z",
+  "updatedAt": "2026-12-06T16:28:16.754Z",
   "source": "AITuber API read-only",
   "mappingStatus": "Channel mapping pending verification",
   "items": [
+    {
+      "id": "7753f63e-2fc7-485d-91d9-fc9571d3373b",
+      "title": "What if every refrigerator on Earth stopped cooling for seven",
+      "status": "completed",
+      "createdAt": "2026-12-06T07:47:48.009Z",
+      "scheduledAt": null,
+      "channelName": null,
+      "channelId": null
+    },
+    {
+      "id": "1553dccf-aafa-452c-bbe0-f29848209fad",
+      "title": "What if both engines failed at thirty-five thousand feet? One",
+      "status": "completed",
+      "createdAt": "2026-12-06T07:46:36.981Z",
+      "scheduledAt": null,
+      "channelName": null,
+      "channelId": null
+    },
+    {
+      "id": "03dea95c-2b39-445a-9704-89bfdf57ae65",
+      "title": "What if the Suez Canal closed for thirty days? Look",
+      "status": "completed",
+      "createdAt": "2026-12-06T07:45:32.042Z",
+      "scheduledAt": null,
+      "channelName": null,
+      "channelId": null
+    },
     {
       "id": "3f1952a3-69a4-49da-94cc-8a3906560a19",
       "title": "What If Lightning Hit Your Car?",
@@ -422,33 +449,6 @@
       "title": "It was the sunniest morning in the meadow, and Milo",
       "status": "completed",
       "createdAt": "2026-10-25T11:46:15.795Z",
-      "scheduledAt": null,
-      "channelName": null,
-      "channelId": null
-    },
-    {
-      "id": "081147bb-f8a3-43f8-95f1-940a19175296",
-      "title": "What If Cats Could See in Total Darkness?",
-      "status": "completed",
-      "createdAt": "2026-10-24T16:00:48.821Z",
-      "scheduledAt": null,
-      "channelName": null,
-      "channelId": null
-    },
-    {
-      "id": "19e34420-61fd-4fcf-8180-f5bb5603f75d",
-      "title": "The Snail’s Sunny Sail",
-      "status": "completed",
-      "createdAt": "2026-10-23T14:00:52.409Z",
-      "scheduledAt": null,
-      "channelName": null,
-      "channelId": null
-    },
-    {
-      "id": "8cfb8ad4-0641-4e12-b668-9fba160e88b4",
-      "title": "What If Every Bee Disappeared?",
-      "status": "completed",
-      "createdAt": "2026-10-22T16:00:59.678Z",
       "scheduledAt": null,
       "channelName": null,
       "channelId": null
