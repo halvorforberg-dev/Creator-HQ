@@ -13906,7 +13906,10 @@
       ],
       "allTimeOslo": "18:00",
       "noOtherActiveBookings": "Bizarre Dec9/11/13 and What If Dec11/13/14 not verified booked; inactive Dec13 Viking draft preserved. No unallocated QA-passed reserve verified.",
-      "qa": "New What If bookings based on channel agent's full-file vidIQ QA; exact current provider receipts confirmed, not independent playback today. Do not regenerate."
+      "qa": "New What If bookings based on channel agent's full-file vidIQ QA; exact current provider receipts confirmed, not independent playback today. Do not regenerate.",
+      "aiTuberDashboard": {
+        "verifiedDirect": "Current provider Publications UI shows exactly two upcoming direct AITuber entries (Suez Dec6 18:00 and Fridge Dec9 18:00). Dec7 aircraft exclusively Metricool. Autopilot screen shows Create Your First Autopilot, no active series listed. No duplicate active provider schedule found. No changes made."
+      }
     },
     "balances": {
       "higgsfield": 30.89,
@@ -13922,7 +13925,49 @@
         "videos": 37
       },
       "toeBenchmark": "Creator reports 45k; channel agent reported 45,560 in morning, not independently Studio-verified noon. Compare engaged views/stayed to watch, 24/72h and subscriber conversion; no guarantee.",
-      "studioVerification": "Pending; separate provider discrepancy explicitly noted."
+      "studioVerification": {
+        "source": "Authenticated YouTube Studio at about 12:00 Oslo, Dec6",
+        "bizarre": {
+          "subscribers": 83,
+          "viewsLast28Days": "55.5k",
+          "watchHoursLast28Days": 275,
+          "netSubscribersLast28Days": 48
+        },
+        "toe": {
+          "id": "lGaLBLlhKEE",
+          "durationSeconds": 38,
+          "views48h": 49754,
+          "viewsSincePublishRounded": "49.8k",
+          "engagedViewsRounded": "29.7k",
+          "averageViewSeconds": 29,
+          "averagePercentViewed": 77,
+          "stayedToWatchPercent": 74.1,
+          "swipedAwayPercent": 25.9,
+          "likes": 453,
+          "shares": 5,
+          "netSubscribers": 34,
+          "watchHours": 248.3,
+          "shortsFeed48hRounded": "48.9k",
+          "otherYouTubeFeatures": 386,
+          "other": 419,
+          "typicalViews": "100–620",
+          "typicalAvgPercentViewed": "52.4–65.8%",
+          "subscribersPerThousandViewsApprox": 0.68,
+          "subscribersPerThousandEngagedViewsApprox": 1.14,
+          "analyticsUrl": "https://studio.youtube.com/video/lGaLBLlhKEE/analytics/hub_overview"
+        },
+        "whatIf": {
+          "subscribers": 51,
+          "netSubscribersLast28Days": 3,
+          "viewsLast28Days": "2.3k",
+          "watchHoursLast28Days": 10.2,
+          "lightningViews": 256,
+          "lightningAveragePercentViewed": 65.8,
+          "lightningLikes": 6,
+          "rank": "5/10"
+        },
+        "interpretation": "Studio resolves the subscriber count discrepancy. 49,754 latest 48h, almost all from Shorts feed; no paid source displayed, not a full billing audit. Toe 77% average viewed vs prior typical 52.4–65.8%, 74.1% chose to watch, +34 subscribers. Test distinctive artifact-focused hook and visible evidence/payoff; do not infer causality from a single outlier. vidIQ lifetime figure lagged Studio period figures; retain labeled only."
+      }
     },
     "userFeedback": {
       "captions": "Bizarre: one or two short discreet lines only; keep artifacts, faces and action unobstructed, opening Did you know text temporary. Never alter a winning published video reflexively.",
