@@ -101,5 +101,18 @@
     "duplicateCheck": "No exact candidate match in production-control.json or creative-prompt-upgrades.json at Dec 7 check. Full historical channel/provider archive verification required before production.",
     "budget": "No generation, new credits, purchases or schedule changes. Candidate for an unfilled slot after verified existing queue and source-image retrieval; not a confirmed production.",
     "reason": "Distinct evidence-led ancient engineering story aligned with successful toe Short; authentic imagery reduces potential synthesis errors and credit costs."
+  },
+  "whatIfUserFeedback20261207": {
+    "source": "Halvor, 7 December 2026: What If films must have more exciting, groundbreaking, nearly shocking themes.",
+    "editorialRule": "Prefer extraordinary, instantly understandable hypothetical scientific phenomena or world-scale shifts with visibly distinct consequences and a genuinely unexpected reveal. Avoid mundane hazards, generic explanations and recycled disaster topics. No real-world attack scenarios or operational harm instructions.",
+    "selectionGate": "First two seconds must show an impossible-looking but clearly fictional image; explain the premise in one sentence; three escalating visually distinct consequences; end with an unexpected scientifically defensible payoff. Fact-check speculative premises and distinguish conjecture. Reject concepts if the title alone does not provoke curiosity or no clear full-motion visual progression is viable within existing credits.",
+    "candidateShortlist": [
+      "What If Earth Had Saturn's Rings?",
+      "What If the Moon Suddenly Became Invisible?",
+      "What If Gravity Became Half as Strong for One Day?",
+      "What If Every Ocean Became Perfectly Transparent?",
+      "What If a Second Sun Appeared in the Sky?"
+    ],
+    "nextAction": "Check complete historical library and scientific plausibility before selecting; score for novelty, visual hook, payoff, audience, production cost and real-world safety. Preserve the already verified Wednesday booking, reassess unbooked slots, no duplicate production or fresh purchases."
   }
 }
