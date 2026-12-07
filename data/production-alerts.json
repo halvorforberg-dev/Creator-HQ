@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T18:39:05+01:00",
+  "updatedAt": "2026-12-07T16:35:39+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1031,7 +1031,7 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-05T18:39:00+01:00",
-      "lastCheckedAt": "2026-12-06T18:39:05+01:00",
+      "lastCheckedAt": "2026-12-07T16:35:39+01:00",
       "notificationRevision": 1,
       "source": {
         "type": "authenticated_metricool_booking_and_prior_qa",
@@ -1043,7 +1043,8 @@
       "summary": "Roman Concrete actively booked Dec7, not reserve. Actual reference/raw/final mix comparison reports Jerusalem voice MISMATCH. No approved unallocated Bizarre reserve verified.",
       "action": "Preserve booked Roman film. Do not approve Jerusalem by voice ID alone or pitch shift; record comparison and find verified matching voice/review path. No new purchases.",
       "ownerActionRequired": false,
-      "notificationPolicy": "NO TELEGRAM"
+      "notificationPolicy": "NO TELEGRAM",
+      "latestControl": "data/production-control.json#publicationPreflight20261207"
     },
     {
       "id": "bizarre-dec9-longform-at-risk-2026-12-06",
@@ -1053,7 +1054,7 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T16:35:39+01:00",
-      "lastCheckedAt": "2026-12-06T18:39:05+01:00",
+      "lastCheckedAt": "2026-12-07T16:35:39+01:00",
       "notificationRevision": 1,
       "source": {
         "type": "authenticated_metricool_and_higgsfield",
@@ -1072,10 +1073,27 @@
           "credits": 0
         }
       },
-      "summary": "Dec9 long-form export due Dec7 18:00. No active booking or final master. Actual 12s silent original dye animation and fact/figure review completed; actual PNG downloads DNS failed. 30.89 credits, exact approved voice, all-in cost and full AV still missing.",
+      "summary": "No active Dec9 booking or final 16:9 master; Dec7 18:00 export deadline imminent. Noon portrait proof is not suitable or QA-approved. New 10s silent landscape optical-method schematic rendered and inspected without credits. Actual noon source figures not mounted here; PDF retry DNS failed; voice matching, full AV QA and complete master missing. Last recorded 29.39 Higgsfield; fresh balance requires interaction.",
       "action": "Obtain actual source figures with rights verification, use original educational insert only as supplement, confirm matching voice and all-in cost, then final AV and duplicate checks. Preserve existing bookings; no format swap or purchase.",
       "ownerActionRequired": false,
-      "notificationPolicy": "NO TELEGRAM"
+      "notificationPolicy": "NO TELEGRAM",
+      "latestControl": "data/production-control.json#publicationPreflight20261207",
+      "latestEvidence": {
+        "filename": "sock-optical-method-illustration-2026-12-07.mp4",
+        "sha256": "ed786ceca671d32dac2329ffdafee19b989b63cfb8ccc3bc8b9bbf6e653c720a",
+        "durationSeconds": 10,
+        "resolution": "1920x1080",
+        "fps": 24,
+        "codec": "h264",
+        "audio": false,
+        "decode": "PASS",
+        "visualInspection": "Actual decoded frame inspected at 4 seconds; clear UV mode, light source, generic wool, camera, explicit illustrative/no measured data label. Animated light markers and 3 modes. Silent supplemental schematic only, not final film or AV QA.",
+        "storage": "local conversation artifact only",
+        "credits": 0,
+        "source": "Dyer et al. PLOS ONE 2018 doi:10.1371/journal.pone.0204699; based on prior verified paper edit",
+        "editPlacement": "Use at most 10s inside 42–58s imaging segment, cut back to genuine figure; never replace actual evidence. Maintain 16:9 long-form; noon 35.5s portrait proof is not a replacement.",
+        "sourceRecovery": "Direct publisher PDF retry failed DNS in this runtime; noon agent's extracted figures and portrait proof recorded but /workspace/shared/jarvis-products/bizarre-sock-sources not mounted here. Do not claim they were re-inspected."
+      }
     },
     {
       "id": "whatif-reserve-and-dec11-risk-2026-12-06",
@@ -1085,16 +1103,17 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-06T18:39:05+01:00",
+      "lastCheckedAt": "2026-12-07T16:35:39+01:00",
       "notificationRevision": 1,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
         "control": "data/production-control.json#publicationPostflight20261206"
       },
-      "summary": "No verified unallocated QA-approved reserve. Dec11 elevator Short is paper edit only; 1385 credits, all-in quote absent, final motion and AV QA missing.",
+      "summary": "Today's aircraft Metricool booking and Dec9 refrigeration AI Tuber booking reconfirmed; no verified unallocated QA-approved reserve. Dec11 elevator paper edit and 12s silent study only. 1385 fresh AI Tuber credits; missing binding cost and final AV QA.",
       "action": "Preserve Dec7 and Dec9 bookings; prioritize priced and distinct Dec11 production and reserve within remaining existing credits. No duplicate upload or credit purchase.",
       "ownerActionRequired": false,
-      "notificationPolicy": "NO TELEGRAM"
+      "notificationPolicy": "NO TELEGRAM",
+      "latestControl": "data/production-control.json#publicationPreflight20261207"
     }
   ]
 }
