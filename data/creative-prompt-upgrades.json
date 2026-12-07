@@ -90,5 +90,16 @@
       "constraints": "Retain documented evidence, real artifact/false-colour-map label, exact figure license clearance and voices. Candidate wording only, not produced."
     },
     "protectExisting": "Preserve Dec6 published videos and Dec7/9 verified bookings; don't change or regenerate them. Apply gate to future unbooked candidates only."
+  },
+  "bizarreMechanicalDogCandidate20261207": {
+    "status": "SOURCE_VERIFIED_EDITORIAL_CANDIDATE_ONLY",
+    "title": "This 3,400-Year-Old Dog Could Move Its Mouth",
+    "source": "https://www.metmuseum.org/art/collection/search/544519",
+    "object": "Met 40.2.1, Egypt, ca. 1386–1347 BCE, painted ivory, 18.2 cm.",
+    "evidence": "The Met documents a lever under the chest that opens/closes the mouth; two teeth and red tongue are visible. Museum suggests symbolic or magical purpose, possibly associated with maintaining order after death; function as a child's toy is not established. Four authentic public-domain views, unrestricted commercial use per Met Open Access.",
+    "visualDirection": "Lead with real profile and visible jaw, then close-up of lever and clearly labelled illustrative movement if needed. Prefer authentic stills with simple motion, one short unobtrusive caption line, concrete payoff: an ancient mechanical sculpture. Do not claim audible bark, modern robot, or confirmed toy; avoid implying the surviving object has been operated recently.",
+    "duplicateCheck": "No exact candidate match in production-control.json or creative-prompt-upgrades.json at Dec 7 check. Full historical channel/provider archive verification required before production.",
+    "budget": "No generation, new credits, purchases or schedule changes. Candidate for an unfilled slot after verified existing queue and source-image retrieval; not a confirmed production.",
+    "reason": "Distinct evidence-led ancient engineering story aligned with successful toe Short; authentic imagery reduces potential synthesis errors and credit costs."
   }
 }
