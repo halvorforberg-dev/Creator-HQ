@@ -14477,5 +14477,82 @@
       "telegram": 0,
       "littleWild": 0
     }
+  },
+  "jarvisNoonOversight20261207": {
+    "checkedAtOslo": "2026-12-07 12:03",
+    "timeZone": "Europe/Oslo",
+    "status": "TODAY_TWO_BOOKINGS_CONFIRMED; NEXT_SOURCE_RECOVERY_IN_PROGRESS",
+    "protectedBookings": [
+      {
+        "channel": "Bizarre Past",
+        "date": "2026-12-07 18:00",
+        "provider": "Metricool",
+        "postId": 455621837,
+        "autoPublish": true,
+        "draft": false,
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "title": "Roman Concrete Could Heal Its Own Cracks"
+      },
+      {
+        "channel": "What If",
+        "date": "2026-12-07 18:00",
+        "provider": "Metricool",
+        "postId": 456147853,
+        "status": "PENDING",
+        "autoPublish": true,
+        "draft": false,
+        "title": "What If Both Engines Failed at 35,000 Feet?",
+        "doNotParallelPublish": true
+      },
+      {
+        "channel": "What If",
+        "date": "2026-12-09 18:00",
+        "provider": "AI Tuber",
+        "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "status": "scheduled",
+        "title": "What If Refrigeration Stopped Worldwide for 7 Days?"
+      }
+    ],
+    "hold": "Dec13 Bizarre duplicate draft 452364124 inactive, never reactivate. Bizarre Dec9/11/13, What If Dec11/13/14 lack active provider bookings.",
+    "credits": {
+      "higgsfieldBefore": 30.89,
+      "higgsfieldAfter": 29.39,
+      "voiceCreditsUsed": 1.5,
+      "aituber": 1385,
+      "creditPurchases": 0
+    },
+    "bizarreSock": {
+      "status": "REAL_SOURCE_IMAGES_RECOVERED; EXACT_VOICE_GENERATED; CANDIDATE_RENDER_IN_PROGRESS; NOT_BOOKED",
+      "source": "Dyer et al. PLOS ONE (2018) e0204699 CC BY",
+      "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0204699&type=printable",
+      "pdfSHA256": "dc2a08bee7fb6df7fe9673a079819d7f7df6e34d72420fb11b2ba40fbfaa372b",
+      "sourceImages": "Actual extracted fig1a, fig4a/b/d/f and fig8 panel verified; source images not generated. Local motion/reveal candidate.",
+      "voiceJob": "3685f919-0566-4285-b0dd-746328f42d5f",
+      "voice": "Callum preset ID 858499d9-fef5-40e1-bc29-b4dc661dc283; provider confirmed complete, duration 35.474s, actual vocal QA pending.",
+      "script": "Did you know this ancient sock hides a dye-maker's secret? An Egyptian child wore it around seventeen hundred years ago, with a separate big toe for sandals. Look at these faded stripes. Under infrared imaging, the same wool suddenly looks completely different. Those false colours helped researchers locate blue dye inside the green and purple stripes. Tiny fibre samples helped confirm the mixtures. Even a child's sock reveals how ancient craftsmen combined colours with extraordinary skill.",
+      "noDuplicate": "Fresh active and Nov20–Dec6 Metricool checks no sock; historical HQ no prior booking, full historical provider archive check still needed."
+    },
+    "competitiveResearch": [
+      {
+        "source": "https://www.youtube.com/channel/UCHMUVdT3A23xfRJYP4GHkMw",
+        "observed": "FeyLoriS 120 subs, ancient engineering Shorts 1.2–1.6k (Roman concrete 1.5k, gravity water 1.6k); public snapshot not matched-age metrics."
+      },
+      {
+        "source": "https://www.youtube.com/channel/UClNDwkD7y1r1affhXtwNASQ",
+        "observed": "What IFs Science 52 subs; giant ice cube New York 1.9k, falling elevator jump 1.4k vs elevator cable 35, both engine failure 58. Visual concrete scenario/recognisable place or personal stake worth testing, do not copy, age/causality unverified."
+      }
+    ],
+    "ownStats": {
+      "studioMorning": "94 Bizarre subscribers, toe 59k lifetime UI rounded, 46.8k/48h, What If 51. New Bizarre comment answered.",
+      "vidiqNoon": "95 subscribers Bizarre; 71899 lifetime overall channel views, not YPP valid views; What If disconnected from vidIQ."
+    },
+    "compliance": {
+      "noNewPurchases": true,
+      "noAds": true,
+      "noDuplicate": true,
+      "noNewBooking": true
+    },
+    "next": "Continue exact source-motion candidate and full AV QA before any booking; no publication without QA. What If later slots remain paper-edit only, existing agent budget/queue block unchanged."
   }
 }
