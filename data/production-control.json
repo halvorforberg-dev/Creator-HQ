@@ -14481,7 +14481,7 @@
   "jarvisNoonOversight20261207": {
     "checkedAtOslo": "2026-12-07 12:03",
     "timeZone": "Europe/Oslo",
-    "status": "TODAY_TWO_BOOKINGS_CONFIRMED; NEXT_SOURCE_RECOVERY_IN_PROGRESS",
+    "status": "TODAY_TWO_BOOKINGS_CONFIRMED; NEXT_CANDIDATE_PRIVATE_HOLD",
     "protectedBookings": [
       {
         "channel": "Bizarre Past",
@@ -14523,7 +14523,7 @@
       "creditPurchases": 0
     },
     "bizarreSock": {
-      "status": "REAL_SOURCE_IMAGES_RECOVERED; EXACT_VOICE_GENERATED; CANDIDATE_RENDER_IN_PROGRESS; NOT_BOOKED",
+      "status": "PRIVATE_1080x1920_PROOF_RENDERED; NOT_READY_FOR_PUBLICATION",
       "source": "Dyer et al. PLOS ONE (2018) e0204699 CC BY",
       "pdf": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0204699&type=printable",
       "pdfSHA256": "dc2a08bee7fb6df7fe9673a079819d7f7df6e34d72420fb11b2ba40fbfaa372b",
@@ -14531,7 +14531,16 @@
       "voiceJob": "3685f919-0566-4285-b0dd-746328f42d5f",
       "voice": "Callum preset ID 858499d9-fef5-40e1-bc29-b4dc661dc283; provider confirmed complete, duration 35.474s, actual vocal QA pending.",
       "script": "Did you know this ancient sock hides a dye-maker's secret? An Egyptian child wore it around seventeen hundred years ago, with a separate big toe for sandals. Look at these faded stripes. Under infrared imaging, the same wool suddenly looks completely different. Those false colours helped researchers locate blue dye inside the green and purple stripes. Tiny fibre samples helped confirm the mixtures. Even a child's sock reveals how ancient craftsmen combined colours with extraordinary skill.",
-      "noDuplicate": "Fresh active and Nov20–Dec6 Metricool checks no sock; historical HQ no prior booking, full historical provider archive check still needed."
+      "noDuplicate": "Fresh active and Nov20–Dec6 Metricool checks no sock; historical HQ no prior booking, full historical provider archive check still needed.",
+      "proof": {
+        "file": "/workspace/shared/jarvis-products/bizarre-sock-sources/sock-candidate.mp4",
+        "sha256": "ff03107ea7cd648b1a347055718c3fd0f00b59208c1b62df9c65895e47258407",
+        "duration": 35.5,
+        "video": "H264 1080x1920 30fps",
+        "audio": "AAC narration",
+        "technicalFullDecodePass": true,
+        "visualContactSheet": "Nine evenly spaced frames inspected; evidence panels genuine and color label correct, but too much dark dead space, crop clips artifact in early/closing scenes, insufficient varied cinematic motion. Needs stronger opening full object, meaningful motion and tighter composition; full direct auditory quality not verified (audio not supported here). Do not book this proof."
+      }
     },
     "competitiveResearch": [
       {
@@ -14553,6 +14562,6 @@
       "noDuplicate": true,
       "noNewBooking": true
     },
-    "next": "Continue exact source-motion candidate and full AV QA before any booking; no publication without QA. What If later slots remain paper-edit only, existing agent budget/queue block unchanged."
+    "next": "Improve authentic visible first-frame/artifact framing and compelling motion, fewer labels, one discreet caption; preserve actual voice/asset, no regeneration unless necessary. Full AV QA and historical duplicate check before any booking; if credit/visual standard cannot be met by deadline report. What If later slots remain paper-edit only."
   }
 }
