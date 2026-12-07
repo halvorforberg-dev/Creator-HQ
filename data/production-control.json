@@ -14694,5 +14694,50 @@
       "bookingChanges": 0,
       "newPublications": 0
     }
+  },
+  "jarvisEveningOversight20261207": {
+    "checkedAt": "2026-12-07T19:04:00+01:00",
+    "status": "BOTH_PUBLISHED; HIGGSFIELD_REAUTH_REQUIRED",
+    "published": [
+      {
+        "channel": "Bizarre Past",
+        "id": 455621837,
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "youtube": "https://www.youtube.com/shorts/nC9APOm1W7g",
+        "tiktok": "https://www.tiktok.com/@bizzare.past/video/7716613889890241814",
+        "providerStatus": "PUBLISHED"
+      },
+      {
+        "channel": "What If",
+        "id": 456147853,
+        "title": "What If Both Engines Failed at 35,000 Feet?",
+        "youtube": "https://www.youtube.com/shorts/l37MSqdwgOo",
+        "providerStatus": "PUBLISHED"
+      }
+    ],
+    "next": {
+      "whatIfDec9": {
+        "id": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "status": "scheduled",
+        "time": "2026-12-09T18:00:00+01:00"
+      },
+      "bizarreDec9": "Private sock candidate, audio and authentic images retrieved; full QA and booking pending. Reauth needed for Higgsfield provider.",
+      "otherSlots": "Bizarre Dec11/13, What If Dec11/13/14 not provider-confirmed; inactive duplicate Viking draft remains inactive."
+    },
+    "metrics": {
+      "bizarreSubscribers": 95,
+      "bizarreLifetimeViews": 71899,
+      "source": "free vidIQ channel snapshot",
+      "whatIfSubscribers": 51,
+      "whatIfAsOf": "Dec7 morning Studio, not freshly verified",
+      "toePublicViews": "User reports 60,000; no fresh direct verification",
+      "earnTab": "7,600 qualified as of Dec2 per user screenshot; not current"
+    },
+    "credits": {
+      "aiTuber": 1385,
+      "higgsfield": "29.39 last verified noon, fresh read unauthorized; reconnect card sent"
+    },
+    "spend": "No new purchases or ads.",
+    "policy": "See verified monetizationRoadmap20261207; no change in operating calendar."
   }
 }
