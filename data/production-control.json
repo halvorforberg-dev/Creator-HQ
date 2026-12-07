@@ -14563,5 +14563,37 @@
       "noNewBooking": true
     },
     "next": "Improve authentic visible first-frame/artifact framing and compelling motion, fewer labels, one discreet caption; preserve actual voice/asset, no regeneration unless necessary. Full AV QA and historical duplicate check before any booking; if credit/visual standard cannot be met by deadline report. What If later slots remain paper-edit only."
+  },
+  "monetizationRoadmap20261207": {
+    "verifiedAt": "2026-12-07",
+    "effectiveFrom": "2027-02-01",
+    "sources": [
+      "https://support.google.com/youtube/answer/12843009?hl=en",
+      "https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/"
+    ],
+    "entryBeforeEffectiveDate": {
+      "subscribers": 1000,
+      "qualifiedShortsViews90Days": 10000000,
+      "qualifiedWatchHours365Days": 4000
+    },
+    "entryFromEffectiveDate": {
+      "subscribers": 1000,
+      "qualifiedShortsViews90Days": 20000000,
+      "qualifiedWatchHours365Days": 8000
+    },
+    "earlyTierUnchanged": {
+      "subscribers": 500,
+      "qualifiedShortsViews90Days": 3000000,
+      "qualifiedWatchHours365Days": 3000,
+      "otherConditions": "Three public uploads in 90 days and applicable eligibility conditions; fan funding/shopping, not full ad revenue."
+    },
+    "shortsPoolOngoingQualifiedViews90Days": 10000000,
+    "metricDefinitions": {
+      "publicViews": "Editorial reach; user aspires to one million on a single organic Short.",
+      "engagedViews": "Compare content at comparable age; do not treat as confirmed qualified views.",
+      "qualifiedViews": "Rolling Earn tab figure, confirmed eligibility only; record as-of date and delay.",
+      "qualifiedWatchHours": "Earn tab long-form hours, not all-format Analytics watch time."
+    },
+    "planning": "Keep current production plan and credit caps unchanged; emphasize organic Shorts for discovery and engaging long-form content for qualified hours. For scale, 20M qualified in 90 days averages 222,222/day; 8,000 qualified hours/year averages approximately 667/month. Early tier 3M/90 days averages 33,333/day or 250 qualified hours/month. These are pacing equivalents not forecasts. No purchases, paid promotion, acceptance of terms, or channel changes."
   }
 }
