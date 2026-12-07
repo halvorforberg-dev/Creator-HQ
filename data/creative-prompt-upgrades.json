@@ -159,5 +159,19 @@
       }
     ],
     "strategy": "Rotate regions and periods: China, Mesopotamia, Islamic golden age, Egypt, medieval and modern oddities. Prioritize single documented object or event with first-frame visual and meaningful reveal. Complete source/rights and full channel-library duplicate check before credit spend. Preserve existing sock candidate and booking controls, no new purchases or publication changes."
+  },
+  "bizarreSeismoscopeResearch20261207": {
+    "status": "SOURCE_LOCKED_CANDIDATE_NOT_BOOKED",
+    "userApproval": "Halvor: Du styrer, Dec 7; editorial direction, not extra purchase.",
+    "sources": [
+      "https://doi.org/10.5610/jaee.9.4_1",
+      "https://www.si.edu/object/chinese-seismoscope-replica%3Anmah_1135162",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co54055/model-of-the-zhang-heng-seismoscope"
+    ],
+    "facts": "132 CE historical account, eight dragons with balls and toads, directional indication after a tremor; messenger episode as reported account. Original lost, exact internal mechanism disputed. No prediction, exact magnitude, or epicenter claim.",
+    "proposedHook": "One bronze dragon dropped a ball. Nobody in the capital felt an earthquake.",
+    "ending": "The original machine is gone. Modern models suggest how it might have worked, but its exact mechanism is still debated.",
+    "visualRights": "Science Museum images CC BY-NC-SA, avoid commercial use; Commons https://commons.wikimedia.org/wiki/File:Antique_Chinese_seismograph.jpg CC BY-SA with attribution and adaptation conditions. Prefer original clearly labeled reconstruction when rights uncertain.",
+    "production": "Check whole existing library; use free script prep before final script; no new credits before source and shot lock. Preserve Dec9 sock candidate pending QA, seismoscope next uncommitted production candidate. No fresh credit spend."
   }
 }
