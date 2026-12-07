@@ -114,5 +114,50 @@
       "What If a Second Sun Appeared in the Sky?"
     ],
     "nextAction": "Check complete historical library and scientific plausibility before selecting; score for novelty, visual hook, payoff, audience, production cost and real-world safety. Preserve the already verified Wednesday booking, reassess unbooked slots, no duplicate production or fresh purchases."
+  },
+  "bizarrePastDiversification20261207": {
+    "userFeedback": "Too many Vikings and Romans; diversify and research popular fresh history videos.",
+    "signals": [
+      {
+        "title": "Why Electronics Went Haywire in 1859",
+        "url": "https://www.youtube.com/watch?v=R4qejHAvpxI",
+        "published": "2026-11-19",
+        "indexedViews": 1147265,
+        "source": "YouTube indexed snapshot, not current exact count"
+      },
+      {
+        "title": "The First Civilization in the World Was Rather Strange",
+        "url": "https://www.youtube.com/watch?v=NHSg9NPPRuw",
+        "published": "2026-08-03",
+        "indexedViews": 3517561,
+        "source": "YouTube indexed snapshot, older long-form example, not current Shorts trend"
+      },
+      {
+        "title": "Experts Still Can't Explain These Ancient ARTIFACTS",
+        "url": "https://www.youtube.com/watch?v=xQTXhZDNa4E",
+        "published": "2026-11-24",
+        "indexedViews": 27278,
+        "source": "YouTube indexed snapshot, long-form, major established channel"
+      }
+    ],
+    "ownSignal": "Toe film approximately 60k reported by Halvor, strongest own signal: concrete recognizable object + unexpected function + evidence. Avoid claiming causal certainty.",
+    "candidatePriority": [
+      {
+        "title": "The 1,900-Year-Old Machine That Detected Earthquakes",
+        "source": "https://americanhistory.si.edu/collections/object/nmah_1135162",
+        "note": "Chinese seismoscope; surviving museum example is replica, original mechanism disputed; demonstrate labeled illustrative reconstruction."
+      },
+      {
+        "title": "This 800-Year-Old Elephant Was a Clock",
+        "source": "https://www.metmuseum.org/art/collection/search/451402",
+        "note": "Al-Jazari designed water clock; 1315 manuscript later copy, animated explanation clearly identified."
+      },
+      {
+        "title": "This 3,400-Year-Old Dog Could Move Its Mouth",
+        "source": "https://www.metmuseum.org/art/collection/search/544519",
+        "note": "Ancient Egyptian mechanical artifact, lever; not proven a child's toy."
+      }
+    ],
+    "strategy": "Rotate regions and periods: China, Mesopotamia, Islamic golden age, Egypt, medieval and modern oddities. Prioritize single documented object or event with first-frame visual and meaningful reveal. Complete source/rights and full channel-library duplicate check before credit spend. Preserve existing sock candidate and booking controls, no new purchases or publication changes."
   }
 }
