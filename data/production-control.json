@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-06T18:39:05+01:00",
-      "evidence": "Fresh Metricool full date window and AI Tuber latest 12 catalog: Suez published, aircraft and refrigeration allocated, prior candidates QA-held or published; no unallocated approved What If master. Roman allocated tomorrow, Jerusalem mismatch, Viking duplicate, Galloway and sock not finished; zero verified Bizarre reserves.",
+      "lastVerifiedAtOslo": "2026-12-07T16:35:39+01:00",
+      "evidence": "Fresh Metricool queues both active brands Dec7–15; Roman and aircraft allocated, refrigeration scheduled, other recent AI Tuber catalog candidates prior published/held, no newly exported entries after Dec6. Jerusalem mismatch, inactive Viking duplicate, sock proof not final. Zero verified unallocated QA-approved reserves, not a claim of exhaustive provider archive.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-06T18:39:05+01:00",
-      "whatIfEvidence": "Fresh Metricool full date window and AI Tuber latest 12 catalog: Suez published, aircraft and refrigeration allocated, prior candidates QA-held or published; no unallocated approved What If master. Roman allocated tomorrow, Jerusalem mismatch, Viking duplicate, Galloway and sock not finished; zero verified Bizarre reserves.",
+      "whatIfLastVerifiedAtOslo": "2026-12-07T16:35:39+01:00",
+      "whatIfEvidence": "Fresh Metricool queues both active brands Dec7–15; Roman and aircraft allocated, refrigeration scheduled, other recent AI Tuber catalog candidates prior published/held, no newly exported entries after Dec6. Jerusalem mismatch, inactive Viking duplicate, sock proof not final. Zero verified unallocated QA-approved reserves, not a claim of exhaustive provider archive.",
       "verifiedByChannel": {
         "bizarre": 0,
         "whatif": 0
@@ -7856,7 +7856,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-05T09:00:00+01:00",
+  "lastUpdatedAt": "2026-12-07T16:35:39+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -14595,5 +14595,104 @@
       "qualifiedWatchHours": "Earn tab long-form hours, not all-format Analytics watch time."
     },
     "planning": "Keep current production plan and credit caps unchanged; emphasize organic Shorts for discovery and engaging long-form content for qualified hours. For scale, 20M qualified in 90 days averages 222,222/day; 8,000 qualified hours/year averages approximately 667/month. Early tier 3M/90 days averages 33,333/day or 250 qualified hours/month. These are pacing equivalents not forecasts. No purchases, paid promotion, acceptance of terms, or channel changes."
+  },
+  "publicationPreflight20261207": {
+    "checkedAtOslo": "2026-12-07T16:35:39+01:00",
+    "lookaheadThrough": "2026-12-15T23:59:59+01:00",
+    "bizarre": {
+      "today": {
+        "postId": 455621837,
+        "uuid": "2490405650095882396",
+        "title": "Roman Concrete Could Heal Its Own Cracks",
+        "status": "PENDING",
+        "providers": [
+          "youtube",
+          "tiktok"
+        ],
+        "autoPublish": true,
+        "draft": false,
+        "scheduledAtOslo": "2026-12-07T18:00:00+01:00",
+        "media": "https://static.metricool.com/planner/202612/7296504-file-7233047623156831703.mp4",
+        "qa": "data/bizarre-past-roman-concrete-reserve-qc-2026-11-27.json prior documented pass reread; no new independent playback",
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=2490405650095882396"
+      },
+      "tomorrow": "No planned slot or active booking on Dec8.",
+      "dec9": {
+        "status": "NO ACTIVE BOOKING OR VERIFIED FINAL 16:9 MASTER",
+        "exportDeadline": "2026-12-07T18:00:00+01:00",
+        "bookingDeadline": "2026-12-08T18:00:00+01:00",
+        "correction": {
+          "filename": "sock-optical-method-illustration-2026-12-07.mp4",
+          "sha256": "ed786ceca671d32dac2329ffdafee19b989b63cfb8ccc3bc8b9bbf6e653c720a",
+          "durationSeconds": 10,
+          "resolution": "1920x1080",
+          "fps": 24,
+          "codec": "h264",
+          "audio": false,
+          "decode": "PASS",
+          "visualInspection": "Actual decoded frame inspected at 4 seconds; clear UV mode, light source, generic wool, camera, explicit illustrative/no measured data label. Animated light markers and 3 modes. Silent supplemental schematic only, not final film or AV QA.",
+          "storage": "local conversation artifact only",
+          "credits": 0,
+          "source": "Dyer et al. PLOS ONE 2018 doi:10.1371/journal.pone.0204699; based on prior verified paper edit",
+          "editPlacement": "Use at most 10s inside 42–58s imaging segment, cut back to genuine figure; never replace actual evidence. Maintain 16:9 long-form; noon 35.5s portrait proof is not a replacement.",
+          "sourceRecovery": "Direct publisher PDF retry failed DNS in this runtime; noon agent's extracted figures and portrait proof recorded but /workspace/shared/jarvis-products/bizarre-sock-sources not mounted here. Do not claim they were re-inspected."
+        },
+        "blockers": "No complete landscape export, verified matching final voice or full audiovisual QA; actual noon source assets inaccessible locally; latest Higgsfield balance call requires interaction. Last documented balance 29.39 at noon."
+      },
+      "dec11": "No active booking, Jerusalem voice mismatch.",
+      "dec13": "Only inactive duplicate Viking draft 452364124; never activate. Galloway not final.",
+      "dec14": "No active booking or verified master.",
+      "reserveCount": 0
+    },
+    "whatIf": {
+      "today": {
+        "postId": 456147853,
+        "uuid": "-8132179562295967132",
+        "title": "What If Both Engines Failed at 35,000 Feet?",
+        "status": "PENDING",
+        "provider": "Metricool",
+        "youtubeChannelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+        "autoPublish": true,
+        "draft": false,
+        "scheduledAtOslo": "2026-12-07T18:00:00+01:00",
+        "media": "https://static.metricool.com/planner/202612/7751348-file-626880189587694772.mp4",
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7751348&openWithPostUuid=-8132179562295967132",
+        "qa": "Prior final vidIQ full-file audit recorded job_455e31bd-b4f9-4599-a124-0dae42808d17; no new playback",
+        "doNotParallelPublish": true
+      },
+      "tomorrow": "No planned slot or active booking on Dec8.",
+      "dec9": {
+        "status": "scheduled",
+        "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+        "scheduledAtOslo": "2026-12-09T18:00:00+01:00",
+        "videoId": "7753f63e-2fc7-485d-91d9-fc9571d3373b",
+        "exportStatus": "completed",
+        "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+        "publicUrl": null
+      },
+      "dec11": "Elevator paper edit and silent 12s motion study only; no binding cost or full final QA.",
+      "dec13": "Tides paper edit only.",
+      "dec14": "No verified master or booking.",
+      "reserveCount": 0,
+      "credits": 1385,
+      "globalQueueLimitation": "AI Tuber targeted known publication GET and 20-video catalog checked; global queue and AutoPilot UI unavailable. Do not parallel publish today's original."
+    },
+    "reserveEvidence": "Fresh Metricool queues both active brands Dec7–15; Roman and aircraft allocated, refrigeration scheduled, other recent AI Tuber catalog candidates prior published/held, no newly exported entries after Dec6. Jerusalem mismatch, inactive Viking duplicate, sock proof not final. Zero verified unallocated QA-approved reserves, not a claim of exhaustive provider archive.",
+    "balances": {
+      "aiTuber": 1385,
+      "higgsfieldLastDocumented": 29.39,
+      "higgsfieldFresh": "Not retrieved; connection requires interaction in this run."
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "creditPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "newBookings": 0,
+      "bookingChanges": 0,
+      "newPublications": 0
+    }
   }
 }
