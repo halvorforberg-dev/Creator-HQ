@@ -14415,5 +14415,67 @@
     "recovery": "If separate PNG/TIFF URLs inaccessible, retrieve publisher PDF normally and verify embedded images, actual pages and panels; use pdfimages or high-resolution crop. Original sources and evidence metadata preserved; not yet downloaded, cropped or visually inspected locally. No need for new gen credits for source image. Combine with existing 12-second motion study only if clearly illustrative.",
     "editorial": "Actual divided-toe child's wool sock third–fourth century CE; single-needle looping (nålbinding), not ordinary knitting. Show actual object and false-color analytical map early. Different wavelengths and targeted samples were complementary; avoid claiming imagery alone established all dye identity, no reconstructed hue claims. Discreet labeling, exact voice and full AV QA required.",
     "constraints": "No purchase, no new booked or generated asset. Existing confirmed publications stay unchanged. If lawful source retrieval, voice or budget fail, hold rather than use misleading substitute."
+  },
+  "whatIfAgentCheck20261207": {
+    "checkedDateOslo": "2026-12-07",
+    "lookaheadThrough": "2026-12-15",
+    "detailedLog": "data/whatif-agent-check-2026-12-07.md",
+    "logCommit": "ee715cd022271299a14547fcc0274156b06cf99c",
+    "freshProvider": {
+      "plan": "Pro",
+      "credits": 1385,
+      "vidIQCredits": 1763,
+      "channelConnected": true,
+      "channelHandle": "@whatifin35seconds",
+      "metricoolPendingRows": 1,
+      "globalQueueAndAutoPilotFreshUi": "Unavailable through API; last pause documented; no new publication attempted"
+    },
+    "suez": {
+      "status": "published",
+      "publicationId": "b61f685b-2082-4721-8404-79220a73e21b",
+      "liveUrl": "https://www.youtube.com/watch?v=yKKK0t3wy_c",
+      "publishedAtOslo": "2026-12-06T18:01:04.344+01:00"
+    },
+    "aviation": {
+      "status": "PENDING",
+      "postId": 456147853,
+      "provider": "Metricool",
+      "scheduledAtOslo": "2026-12-07T18:00:00+01:00",
+      "doNotParallelPublish": true
+    },
+    "refrigeration": {
+      "status": "scheduled",
+      "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+      "scheduledAtOslo": "2026-12-09T18:00:00+01:00"
+    },
+    "priorAvAudits": "All three original completed vidIQ job results reread; no new watch credits or new direct playback.",
+    "dec11": {
+      "status": "PAPER_EDIT_AND_12S_SILENT_MOTION_STUDY_ONLY",
+      "title": "What If Every Elevator Cable Snapped?",
+      "assetSha256": "5a924453190dc1c5e27bd45c3655195e1a9c0a6f79b01af61f8206dfb6f25255",
+      "assetStorage": "local conversation asset; not provider-uploaded",
+      "technicalDecode": "PASS",
+      "blocker": "no binding full-project cost/hard cap or fresh complete global queue and AutoPilot UI; missing final approved Brian voice/cinematic master/full AV QA"
+    },
+    "dec13": {
+      "status": "PAPER_EDIT_ONLY",
+      "title": "What If the Tides Stopped for a Week?",
+      "brief": "data/whatif-tides-week-shotlock-2026-12-07.md",
+      "commit": "84e8bcba012dc3f7aa1ea965777e7a0a9c4bf9ea"
+    },
+    "dec14": {
+      "status": "NO_VERIFIED_MASTER_OR_BOOKING"
+    },
+    "reserveCount": 0,
+    "compliance": {
+      "newGenerationCredits": 0,
+      "vidIQAnalysisCredits": 0,
+      "purchases": 0,
+      "ads": 0,
+      "bookingChanges": 0,
+      "newPublications": 0,
+      "telegram": 0,
+      "littleWild": 0
+    }
   }
 }
