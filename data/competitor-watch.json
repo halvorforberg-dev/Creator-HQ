@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T22:30:00+01:00",
+  "updatedAt": "2026-12-08",
   "updatedTimezone": "Europe/Oslo",
   "mission": "Ongoing original, copyright-respecting competitive research for ACTIVE Bizarre Past and What If in 40 Seconds only. Little Wild paused indefinitely since Nov17; historical records retained but no new research. Organic views, retention and qualifying watch time.",
   "cadence": "Weekly two-active-channel research plus active channel agent micro-research; no Telegram.",
@@ -314,361 +314,346 @@
     }
   ],
   "lastResearch": {
-    "id": "weekly-competitor-analysis-2026-12-01",
-    "researchedOn": "2026-12-01",
-    "evidenceStatus": "PUBLIC_TRACKER_METADATA_AND_AUTHENTICATED_METRICOOL_NO_PLAYBACK",
-    "method": "Read canonical GitHub files first, use free public tracker and authoritative source checks; Metricool authenticated evolution, all videos and traffic data. Only active two channels.",
+    "id": "weekly-competitor-analysis-2026-12-08",
+    "researchedOn": "2026-12-08",
+    "evidenceStatus": "AUTHENTICATED_METRICOOL_AND_PUBLIC_TRACKER_METADATA_NO_PLAYBACK",
+    "method": "Canonical production-control and competitor-watch fetched before research. Public free vidIQ listings and museum/science sources; authenticated Metricool; only active two channels.",
     "sampleVideos": {
       "bizarre": [
         {
-          "channel": "Uncharted Mysteries",
-          "subscribers": 312000,
-          "publishedUTC": "2026-11-27",
-          "snapshotDate": "2026-11-30",
-          "daysSinceUploadCalendar": 3,
-          "reportedSnapshotAge": "2d 11h",
-          "viewsApprox": 50740,
-          "title": "10,000 Ancient Caves Carved Where No One Could Climb",
-          "duration": "2:09:22 (secondary mirror, not independently played)",
-          "format": "long-form compilation",
-          "source": "https://vidiq.com/youtube-stats/channel/@theunchartedmysteries/",
-          "additionalSource": "https://natokhd.com/video/10000-ancient-caves-carved-where-no-one-could-climb/7M5WqwEBxuM",
-          "youtube": "https://www.youtube.com/watch?v=7M5WqwEBxuM",
-          "observed": "Title combines a number and seemingly inaccessible location; description indicates compilation of 20 topics. Do not adopt unverified impossible-engineering claims or long compilation length.",
-          "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
+          "channel": "History with Cy",
+          "subscribers": 305000,
+          "title": "The Epic of Ancient Assyria: The Neo-Assyrian Period (c. 934-609 BC)",
+          "publishedUTC": "2026-12-04",
+          "snapshotDate": "2026-12-08",
+          "daysSinceUploadCalendar": 4,
+          "views": 35231,
+          "viewsPerCalendarDayApprox": 8808,
+          "duration": "3:42:51",
+          "format": "long-form",
+          "source": "https://vidiq.com/youtube-stats/channel/@historywithcy/videos/",
+          "detail": "https://vidiq.com/youtube-stats/channel/@historywithcy/videos/eEDzZBYhIrs/",
+          "youtube": "https://www.youtube.com/watch?v=eEDzZBYhIrs",
+          "observed": "Title promises specific historical era and broad narrative, not a directly comparable length. Detail view differs (32820); use dated list consistently.",
+          "unknown": "No playback, thumbnail composition, first two seconds, tempo, full-motion, narrative or payoff directly verified. Metadata only; no causal claim."
         },
         {
           "channel": "Absolute History",
           "subscribers": 3700000,
-          "publishedUTC": "2026-11-26",
-          "snapshotDate": "2026-11-30",
-          "daysSinceUploadCalendar": 4,
-          "views": 14793,
-          "title": "Inside Ermin Way: Silchester’s Walls, Cunetio’s 55,000 Coins & Gloucester’s Buried Wall",
-          "duration": "44:03",
+          "title": "Stane Street Uncovered: Londinium’s Bridge to Portchester via Bignor’s Lost Mosaics",
+          "publishedUTC": "2026-12-01",
+          "snapshotDate": "2026-12-08",
+          "daysSinceUploadCalendar": 7,
+          "views": 20104,
+          "viewsPerCalendarDayApprox": 2872,
+          "duration": "43:59",
           "format": "long-form",
           "source": "https://vidiq.com/youtube-stats/channel/@absolutehistory/videos/",
-          "youtube": "https://www.youtube.com/watch?v=dKgq5fA5ISA",
-          "observed": "Named sites and specific object count promise tangible archaeology; different scale and length from our channel.",
-          "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
+          "detail": "https://vidiq.com/youtube-stats/channel/@absolutehistory/videos/K7yt8jexNFY/",
+          "youtube": "https://www.youtube.com/watch?v=K7yt8jexNFY",
+          "observed": "Title names tangible objects and locations; no reason to copy Roman topic/long duration. Detail snapshot 20022 differs slightly.",
+          "unknown": "No playback, thumbnail composition, first two seconds, tempo, full-motion, narrative or payoff directly verified. Metadata only; no causal claim."
         }
       ],
       "whatif": [
         {
           "channel": "What If",
           "subscribers": 9000000,
-          "publishedUTC": "2026-11-28",
-          "snapshotDate": "2026-11-30",
-          "daysSinceUploadCalendar": 2,
-          "views": 140241,
-          "title": "What If Earth Collided With Mars?",
-          "duration": "2:55",
+          "title": "What If Earth Gradually Came to a Standstill?",
+          "publishedUTC": "2026-11-30",
+          "snapshotDate": "2026-12-07",
+          "daysSinceUploadCalendar": 7,
+          "views": 320867,
+          "viewsPerCalendarDayApprox": 45838,
+          "duration": "2:58",
           "format": "Short (tracker)",
           "source": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/",
-          "additionalSource": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/Wls_mDPcW9M/",
-          "youtube": "https://www.youtube.com/watch?v=Wls_mDPcW9M",
-          "observed": "One extreme event with familiar planets, visual stakes obvious from title. Detail page differs (107467); dated list used consistently. No inference on the depicted collision.",
-          "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
+          "detail": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/WOYNV4hu2Uk/",
+          "youtube": "https://www.youtube.com/watch?v=WOYNV4hu2Uk",
+          "observed": "Single extreme planetary change with explicit gradual progression in title; no proof of scene execution.",
+          "unknown": "No playback, thumbnail composition, first two seconds, tempo, full-motion, narrative or payoff directly verified. Metadata only; no causal claim."
         },
         {
           "channel": "xkcd's What If?",
           "subscribers": 1380000,
-          "publishedUTC": "2026-11-24",
-          "snapshotDate": "2026-12-01",
+          "title": "What if you dropped a bowling ball in the Mariana Trench?",
+          "publishedUTC": "2026-12-01",
+          "snapshotDate": "2026-12-08",
           "daysSinceUploadCalendar": 7,
-          "views": 601080,
-          "title": "How many bananas would you need to power a house?",
-          "duration": "1:42",
+          "views": 469756,
+          "viewsPerCalendarDayApprox": 67108,
+          "duration": "1:28",
           "format": "Short (tracker)",
           "source": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/",
-          "youtube": "https://www.youtube.com/watch?v=QzZpwCRqYGs",
-          "observed": "Question promises a numerical answer using everyday objects. Do not copy the scenario or art; evidence that extreme catastrophe is not the only accessible framing.",
-          "unknown": "Not played: first 2 seconds, narration, tempo, full-motion, story beats, final payoff and actual thumbnail composition not inspected; no causal attribution. Title-only observations."
+          "detail": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/Familiar object vs extreme scale; repeat tracked from Dec2 snapshot 236828, not same-age comparison to own channel. Do not copy scenario or visuals./",
+          "youtube": "https://www.youtube.com/watch?v=Familiar object vs extreme scale; repeat tracked from Dec2 snapshot 236828, not same-age comparison to own channel. Do not copy scenario or visuals.",
+          "unknown": "No playback, thumbnail composition, first two seconds, tempo, full-motion, narrative or payoff directly verified. Metadata only; no causal claim."
         }
       ]
     },
-    "rotationNote": "Smaller relative history peer 312k; established science peers. Also screened Pete Kelly (179k) and Stickstory (3.15k, no new videos in 28 days) but no sufficiently fresh comparable small science examples with verified video detail. Prioritize genuinely emerging channels next week; avoid treating any sample as a causal benchmark.",
+    "rotationNote": "History with Cy is a smaller relative peer (305k), but no genuinely emerging small channel with fresh comparable verified video detail found this run; screened smaller Pete Kelly/Dan Davis and irrelevant What If Science Lab, no usable current match. Prioritize emerging channels next run; sample skew remains.",
     "ownedChannelComparison": {
-      "asOf": "2026-12-01",
-      "source": "Authenticated Metricool YouTube 2026-11-03 through 2026-11-30",
+      "asOf": "2026-12-08",
+      "source": "Authenticated Metricool YouTube evolution, all videos, traffic source 2026-11-10 through 2026-12-07",
       "bizarre": {
-        "subscribers": 48,
-        "subscriberDate": "2026-11-30",
+        "subscribers": 92,
+        "subscriberDate": "20261207",
         "week": {
-          "from": "20261124",
-          "to": "20261130",
-          "views": 1914,
+          "from": "20261201",
+          "to": "20261207",
+          "views": 48110,
           "daysWithViews": 5,
-          "gained": 3,
-          "lost": 0,
-          "grossSubsPer1000": 1.57
+          "gained": 35,
+          "lost": 1,
+          "grossSubsPer1000": 0.73,
+          "missingDays": [
+            "20261206",
+            "20261207"
+          ]
         },
         "priorWeek": {
-          "from": "20261117",
-          "to": "20261123",
-          "views": 4259,
+          "from": "20261124",
+          "to": "20261130",
+          "views": 2616,
           "daysWithViews": 7,
-          "gained": 12,
-          "lost": 2,
-          "grossSubsPer1000": 2.82
-        },
-        "priorMatchedFiveDays": {
-          "from": "20261117",
-          "to": "20261121",
-          "views": 2227,
-          "daysWithViews": 5,
-          "gained": 6,
-          "lost": 2,
-          "grossSubsPer1000": 2.69
+          "gained": 4,
+          "lost": 0,
+          "grossSubsPer1000": 1.53,
+          "missingDays": []
         },
         "month": {
-          "from": "20261103",
-          "to": "20261130",
-          "views": 7018,
+          "from": "20261110",
+          "to": "20261207",
+          "views": 55444,
           "daysWithViews": 26,
-          "gained": 16,
-          "lost": 2,
-          "grossSubsPer1000": 2.28
+          "gained": 51,
+          "lost": 3,
+          "grossSubsPer1000": 0.92,
+          "missingDays": [
+            "20261206",
+            "20261207"
+          ]
         },
-        "missingWeekViews": [
-          "2026-11-29",
-          "2026-11-30"
-        ],
+        "latestAvailableDailyViews": "20261205",
         "recentUploads": [
           {
-            "title": "The Lost Ark's Cave",
-            "date": "2026-11-20",
-            "views": 2597,
-            "averageViewDurationSeconds": 20,
-            "id": "l3Bm7AwPFDg"
+            "title": "This 3,000-Year-Old Toe Could Walk",
+            "date": "2026-12-04",
+            "id": "lGaLBLlhKEE",
+            "views": 60253,
+            "averageViewDurationSeconds": 17,
+            "likes": 494,
+            "comments": 5,
+            "shares": 5
           },
           {
-            "title": "The Stone That Named Pontius Pilate",
-            "date": "2026-11-23",
-            "views": 1999,
-            "averageViewDurationSeconds": 14,
-            "id": "9dbl4f4jlnw"
+            "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+            "date": "2026-12-06",
+            "id": "RlPDwbNq-Yc",
+            "views": 25,
+            "averageViewDurationSeconds": 22
           },
           {
-            "title": "The Great Pyramid's Hidden Corridor",
-            "date": "2026-11-22",
-            "views": 49,
-            "averageViewDurationSeconds": 34,
-            "id": "JHiBDTVdpSw"
+            "title": "The Ancient Blessing Hidden Inside Two Silver Scrolls",
+            "date": "2026-12-02",
+            "views": 8,
+            "averageViewDurationSeconds": 14
           },
           {
-            "title": "Vikings Were in America 471 Years Before Columbus",
-            "date": "2026-11-26",
-            "views": 2,
-            "averageViewDurationSeconds": 177,
-            "id": "aT7X0EkjC6Q"
-          },
-          {
-            "title": "They Found the Pool Named in John",
-            "date": "2026-11-27",
-            "views": 103,
-            "averageViewDurationSeconds": 11,
-            "id": "DRiXTFNvu7I"
-          },
-          {
-            "title": "They Found the Pool Named in John",
-            "date": "2026-11-28",
-            "views": 1,
-            "averageViewDurationSeconds": 21,
-            "id": "y-N6IlVyNtQ"
+            "title": "This 4,500-Year-Old Diary Reveals How Stone Reached the Great Pyramid",
+            "date": "2026-11-30",
+            "views": 293,
+            "averageViewDurationSeconds": 12
           }
         ],
         "trafficSourceReported": {
-          "SHORTS": 6679,
-          "YT_SEARCH": 324,
+          "SHORTS": 66266,
+          "YT_SEARCH": 651,
           "ADVERTISING": null
         }
       },
       "whatif": {
-        "subscribers": 50,
-        "subscriberDate": "2026-11-30",
+        "subscribers": 51,
+        "subscriberDate": "20261207",
         "week": {
-          "from": "20261124",
-          "to": "20261130",
-          "views": 235,
-          "daysWithViews": 5,
-          "gained": 0,
+          "from": "20261201",
+          "to": "20261207",
+          "views": 257,
+          "daysWithViews": 3,
+          "gained": 1,
           "lost": 0,
-          "grossSubsPer1000": 0
+          "grossSubsPer1000": 3.89,
+          "missingDays": [
+            "20261202",
+            "20261203",
+            "20261206",
+            "20261207"
+          ]
         },
         "priorWeek": {
-          "from": "20261117",
-          "to": "20261123",
-          "views": 517,
+          "from": "20261124",
+          "to": "20261130",
+          "views": 247,
           "daysWithViews": 7,
-          "gained": 2,
-          "lost": 1,
-          "grossSubsPer1000": 3.87
-        },
-        "priorMatchedFiveDays": {
-          "from": "20261117",
-          "to": "20261121",
-          "views": 415,
-          "daysWithViews": 5,
-          "gained": 2,
-          "lost": 1,
-          "grossSubsPer1000": 4.82
+          "gained": 0,
+          "lost": 0,
+          "grossSubsPer1000": 0,
+          "missingDays": []
         },
         "month": {
-          "from": "20261103",
-          "to": "20261130",
-          "views": 4973,
-          "daysWithViews": 26,
-          "gained": 37,
-          "lost": 6,
-          "grossSubsPer1000": 7.44
+          "from": "20261110",
+          "to": "20261207",
+          "views": 2130,
+          "daysWithViews": 24,
+          "gained": 4,
+          "lost": 1,
+          "grossSubsPer1000": 1.88,
+          "missingDays": [
+            "20261202",
+            "20261203",
+            "20261206",
+            "20261207"
+          ]
         },
-        "missingWeekViews": [
-          "2026-11-29",
-          "2026-11-30"
-        ],
+        "latestAvailableDailyViews": "20261205",
         "recentUploads": [
+          {
+            "title": "What If Lightning Hit Your Car?",
+            "date": "2026-12-04",
+            "id": "F2XrzKZGrbk",
+            "views": 255,
+            "averageViewDurationSeconds": 5
+          },
           {
             "title": "What If the Entire World Lost Power for 30 Days?",
             "date": "2026-11-29",
-            "views": 7,
-            "averageViewDurationSeconds": 8,
-            "id": "S7HxDG14zVA"
-          },
-          {
-            "title": "What If Earth's Gravity Doubled for 24 Hours?",
-            "date": "2026-11-26",
-            "views": 9,
-            "averageViewDurationSeconds": 27,
-            "id": "2OldLaPls1Y"
-          },
-          {
-            "title": "What If a 10-Kilometer Asteroid Hit the Pacific?",
-            "date": "2026-11-22",
-            "views": 311,
-            "averageViewDurationSeconds": 17,
-            "id": "-ki5IDO6Nbg"
+            "views": 11,
+            "averageViewDurationSeconds": 10
           },
           {
             "title": "What If a Black Hole Passed Our Solar System?",
             "date": "2026-11-15",
             "views": 1230,
-            "averageViewDurationSeconds": 15,
-            "id": "I887Dlx9kRA"
-          },
-          {
-            "title": "What If You Could See Flowers Like a Bee?",
-            "date": "2026-11-08",
-            "views": 39,
-            "averageViewDurationSeconds": 49,
-            "id": "kYiWk0WUrLM"
+            "averageViewDurationSeconds": 15
           }
         ],
         "trafficSourceReported": {
-          "SHORTS": 5296,
-          "YT_SEARCH": 262,
-          "ADVERTISING": 723
+          "SHORTS": 2629,
+          "YT_SEARCH": 145,
+          "ADVERTISING": 69
+        }
+      },
+      "otherEvidence": {
+        "toe": {
+          "source": "User-confirmed results as recorded for Dec6 in Creator HQ prior context; not freshly verified in Studio",
+          "subscribersFromVideo": 34,
+          "reportedRetentionPercent": 77,
+          "retentionDefinition": "not independently checked",
+          "date": "2026-12-06"
+        },
+        "latestChannelSnapshot": {
+          "bizarre": 95,
+          "date": "2026-12-07",
+          "source": "production-control.json jarvisEveningOversight20261207 free vidIQ snapshot; Metricool daily snapshot 92 may differ"
         }
       },
       "unavailableMetrics": [
-        "per-upload 24h/7d/28d cohorts",
+        "per-upload comparable 24h/7d/28d cohorts",
         "engaged views",
         "retention curve",
         "viewed vs swiped",
         "longform impressions CTR",
-        "qualifying public watch hours",
-        "clean organic vs paid attribution"
+        "fresh official Earn tab qualified watch hours/views",
+        "clean organic/paid attribution"
       ],
-      "limits": "November 29–30 daily views missing, subscriber count Nov30 available. All-video values are provider reported in requested window, not lifetime or age cohorts. Traffic totals do not reconcile with evolution, not safe to subtract advertising. No duration-based retention % unless exact duration known. Same-title Pool entries have different IDs; no mutation or conclusion on duplication; refer to existing publication controls."
+      "limits": "Metricool channel-period evolution and all-video rows differ and have incomplete coverage. Do not reconcile by subtraction, treat missing days as zero, or call watch minutes qualified. Traffic advertising row on What If is historical period attribution, not evidence of newly running campaign. Recent Dec6/7 What If publications missing from video analytics; do not infer zero."
     },
     "top3OriginalTestsPerChannel": {
       "whatif": [
         {
           "rank": 1,
-          "title": "What If GPS Stopped Working for 24 Hours?",
-          "format": "16:9 2–4 min as story warrants",
-          "idea": "Clearly assume GPS/GNSS signals unavailable for 24h (specify all GNSS if claiming global loss). Start with normal navigation, show position lost and delivery rerouting, farm guidance stops or switches to manual, aircraft use approved alternate procedures; no inevitable mass crashes. Payoff: positioning AND precise timing underpin infrastructure, but backups limit harm. Use existing licensed motion, original map/clock graphics, one coherent human-scale route; no credit quote yet.",
-          "testVariable": "Visible human-scale disruption vs generic satellite opening",
+          "title": "What If Every Ocean Became Transparent?",
+          "format": "35–40s Short",
+          "idea": "Existing Dec11 shotlock. Assume altered visible-light transmission, not loss of water; begin with familiar sea surface and a clear impossible reveal of deep terrain; show organisms adapted to darkness exposed to light; distinguish optical thought experiment from claims of automatic visibility/instant extinction, address absorption/scattering assumptions. Keep one visual mechanism and clear payoff.",
+          "testVariable": "Instant extraordinary visible transformation versus generic setup",
           "sources": [
-            "https://www.nesdis.noaa.gov/our-environment/space-weather/the-effects-of-space-weather-earth"
+            "https://oceanservice.noaa.gov/facts/light_travel.html"
           ],
-          "effort": "medium, research and paper edit free; priced motion only after balance and queue allow",
-          "status": "RESEARCH_ONLY; verify catalog overlap and existing aviation/Suez priorities before any generation"
+          "effort": "medium; existing script, estimated 399 credits at 38s in Dec8 agent check, not a binding quote; no generation until verified",
+          "status": "EXISTING PAPER EDIT ONLY; preserve queue"
         },
         {
           "rank": 2,
-          "title": "What If a Volcano Closed the Skies for a Week?",
-          "format": "16:9 2–4 min",
-          "idea": "Regional ash scenario, happy-to-bad airport sequence, cancelled flights, diverted air traffic and supply delays; ash mechanism and safe diversion payoff, no claim all aircraft crash.",
-          "testVariable": "One clear mechanism shown in motion",
+          "title": "What If All the Water in the Sky Fell at Once?",
+          "format": "35–40s Short or ordinary 16:9 if justified",
+          "idea": "Normal street -> sudden rain -> global scale comparison. USGS estimates total atmospheric water would make a global-average layer of only 2.5cm. Local intensity and flooding depend on distribution/time; no invented giant tsunami. Reveal counterintuitive answer.",
+          "testVariable": "Extreme-sounding question with measured surprising answer",
           "sources": [
-            "https://www.usgs.gov/publications/airborne-volcanic-ash-a-global-threat-aviation",
-            "https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_effects_on_aircraft.html"
+            "https://www.usgs.gov/water-science-school/science/atmosphere-and-water-cycle"
           ],
-          "effort": "medium-high, defer to existing aviation draft first",
-          "status": "RESEARCH_ONLY"
+          "effort": "low-medium; one rain sequence plus simple original scale graphic",
+          "status": "NEW RESEARCH ONLY; check existing catalog"
         },
         {
           "rank": 3,
-          "title": "What If Earth Had a 12-Hour Day?",
-          "format": "16:9 2–4 min",
-          "idea": "Retain prior candidate; steady faster rotation assumption, day/night and equatorial scale demonstration, no speculative destruction claims.",
-          "testVariable": "Concrete visible time change",
+          "title": "What If the Tides Stopped?",
+          "format": "ordinary 16:9, length as approved",
+          "idea": "Build on existing Dec13 tide paper candidate, not a new parallel project. Define hypothetical suppression of tidal range rather than removal of gravity; compare intertidal life, ports and mixing, not immediate global apocalypse.",
+          "testVariable": "Visible familiar before/after with cumulative consequences",
           "sources": [
-            "https://science.nasa.gov/earth/facts/",
-            "https://pwg.gsfc.nasa.gov/stargaze/Srotfram1.htm"
+            "https://www.noaa.gov/education/resource-collections/ocean-coasts/tides"
           ],
-          "effort": "medium-high",
-          "status": "PRIOR_RESEARCH_ONLY"
+          "effort": "medium-high, research only",
+          "status": "EXISTING PAPER CANDIDATE; reassess exact premise and queue"
         }
       ],
       "bizarre": [
         {
           "rank": 1,
-          "title": "The Clay Cylinder That Told Babylon's Side of the Story",
-          "format": "16:9 2–3 min",
-          "idea": "Did you know… open on turning clay cylinder, cuneiform, Babylon 539 BCE, restoration and return of deported groups. Payoff: royal inscription offers historical context for biblical return, but does not name Jews or Jerusalem; royal self-presentation not neutral chronicle. Restrained subtitles and approved Callum voice.",
-          "testVariable": "Concrete biblical-era artifact in first frame, evidence vs claim in ending",
+          "title": "The 1,500-Year-Old Sock Made for Sandals",
+          "format": "existing sock candidate; format governed by its approved slot",
+          "idea": "Continue existing Dec9 private sock candidate; verify its exact museum object and source (do not conflate Scottish and British Museum socks). Show split-toe construction and why it likely fit sandals, dry preservation; no invention claim. Use real artifact where rights permit and accurate original motion reconstruction.",
+          "testVariable": "Familiar everyday artifact close-up, as toe film, without copying",
           "sources": [
-            "https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder"
+            "https://www.nms.ac.uk/discover-catalogue/the-lost-sock-restoring-an-ancient-egyptian-textile",
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171845/"
           ],
-          "effort": "medium; reuse approved ancient-city assets where rights permit; new artifact action essential",
-          "status": "RESEARCH_ONLY; check backlog, no replacement of Dec2/4/6 confirmed bookings"
+          "effort": "existing materials, low incremental planning; Higgsfield reauth and full QA pending",
+          "status": "EXISTING CANDIDATE; no new booking"
         },
         {
           "rank": 2,
-          "title": "Why Did Romans Make This 12-Sided Object?",
+          "title": "A Teacher Marked This Homework in Red Ink 4,000 Years Ago",
           "format": "35–40s Short",
-          "idea": "Dig reveal, rotating copper-alloy dodecahedron, holes and craftsmanship, demonstrate plausible hypotheses without claiming any solved; honest payoff is lack of conclusive purpose.",
-          "testVariable": "Close-up object first vs generic historical setup",
+          "idea": "Met writing board 28.9.4 (1981–1802 BCE). Show actual corrections in red, a student copying a model letter, board reused by whitewashing. Don't claim age/identity of student or school system beyond evidence.",
+          "testVariable": "Recognizable modern habit in an ancient artifact, evidence reveal",
           "sources": [
-            "https://www.newark-sherwooddc.gov.uk/news/2025/mysterious-roman-dodecahedron-returns-national-civil-war-centre",
-            "https://www.lincolnshire.gov.uk/news/article/1853/mysterious-roman-dodecahedron-found-in-norton-disney-to-go-on-display-in-lincolnshire-for-the-first-time"
+            "https://www.metmuseum.org/art/collection/search/544319"
           ],
-          "effort": "low-medium, one key motion object plus brief dig/museum context",
-          "status": "RESEARCH_ONLY"
+          "effort": "low-medium; public-domain image plus source-accurate moving scene",
+          "status": "NEW RESEARCH ONLY"
         },
         {
           "rank": 3,
-          "title": "Did You Know Scientists Unwrapped a Pharaoh Without Touching His Bandages?",
-          "format": "16:9 2–3 min",
-          "idea": "Retain prior candidate; CT evidence of ancient repairs and amulets, no claim cause of death.",
-          "testVariable": "Visible evidence reveal",
+          "title": "This Ancient Roman Pocket Tool Had a Folding Fork",
+          "format": "35–40s Short",
+          "idea": "Fitzwilliam GR.1.1991 dated 201–300 CE. Silver folding eating implement; reveal utensils one by one, distinguish proposed uses from known ones. No claim Romans invented the modern Swiss Army knife.",
+          "testVariable": "Mechanical object opening in first two seconds",
           "sources": [
-            "https://doi.org/10.3389/FMED.2021.778498"
+            "https://data.fitzmuseum.cam.ac.uk/id/object/70534"
           ],
-          "effort": "medium-high",
-          "status": "PRIOR_RESEARCH_ONLY"
+          "effort": "medium; precise hinge/shape animation needs QA; lower priority to diversify beyond Rome",
+          "status": "NEW RESEARCH ONLY"
         }
       ]
     },
     "findings": [
-      "Bizarre Past: Ark and Pilate are strongest recent reported videos; 48 subscribers vs 41 last report. Biblical artifacts are a useful hypothesis; not all related uploads succeed.",
-      "What If: 50 subscribers unchanged; blackout 7 views and 8s average viewing, tiny sample. Dramatic headline alone insufficient; test actual visible consequence early and deliver causal story. Do not infer retention curve.",
-      "On comparable first five weekdays Nov24–28 vs Nov17–21 both channels have fewer views. No proof of algorithm changes; preserve quality and test one variable."
+      "Bizarre Past breakout: 60253 toe-film views in requested period; 494 likes, 17s average viewing. Metricool subscribers 92 Dec7 vs 48 Nov30; independent Dec7 evening log 95. One artifact with modern relevance is a promising test, not proven causation; rotate away from repetitive Viking/Rome subjects.",
+      "What If: 51 subscribers vs 50 Nov30; lightning 255 views/5s average; blackout 11 views/10s. Two established external examples show promising extraordinary but simple questions; make first scene itself the visual event, not merely a verbal intro. Tiny samples and reporting delay limit inference.",
+      "Organic long-form route still important; total reach and gross subscriber conversion are not Earn qualification. Preserve existing Dec9 refrigeration booking and Bizarre sock candidate, compare next 3 unique releases/channel by matched age and format."
     ],
-    "measurementPlan": "Use equal-format and age-specific 24h/7d/28d data if available; record engaged views, viewed-vs-swiped, first 30s, CTR, subscriber conversion and qualified watch time. Current data channel-period only. Test single first-frame variable; record actual production cost and repeat/improve/stop.",
-    "policyPreserved": "No Telegram; no Little Wild analysis or action; no paid promotion or purchases; no generation, bookings, posts or comments. Existing confirmed queue and 18:00 Oslo unchanged. Script-first before any spend; latest canonical What If balance 55 and Bizarre 146.59 dated Nov29; no new quote claimed. Research does not reorder existing work.",
+    "measurementPlan": "Capture 24h/7d/28d engaged views and subscriber conversion, viewed-vs-swiped and retention, CTR for ordinary uploads; official Earn rolling views/hours separately. Use existing queue and next genuinely comparable upload; test opening artifact or immediate visual change; log actual credits, repeat/improve/stop based on repeated evidence. No mechanical pacing or forced loops.",
+    "policyPreserved": "No Telegram, no Little Wild activity, no ads/purchases/generation/comments/publishing. 18:00 and existing queue unchanged. December 8 AI Tuber 1385 remaining per canonical agent check, Higgsfield 29.39 last verified Dec7, latest connection reauth required; no fresh quote. Production-control already has active two-channel scope; not modified.",
     "cost": {
       "vidiqCreditsSpent": 0,
       "newAIProductionCreditsSpent": 0,
@@ -2633,30 +2618,378 @@
         "newAIProductionCreditsSpent": 0,
         "paidPromotionsStarted": false
       }
+    },
+    {
+      "id": "weekly-competitor-analysis-2026-12-08",
+      "researchedOn": "2026-12-08",
+      "evidenceStatus": "AUTHENTICATED_METRICOOL_AND_PUBLIC_TRACKER_METADATA_NO_PLAYBACK",
+      "method": "Canonical production-control and competitor-watch fetched before research. Public free vidIQ listings and museum/science sources; authenticated Metricool; only active two channels.",
+      "sampleVideos": {
+        "bizarre": [
+          {
+            "channel": "History with Cy",
+            "subscribers": 305000,
+            "title": "The Epic of Ancient Assyria: The Neo-Assyrian Period (c. 934-609 BC)",
+            "publishedUTC": "2026-12-04",
+            "snapshotDate": "2026-12-08",
+            "daysSinceUploadCalendar": 4,
+            "views": 35231,
+            "viewsPerCalendarDayApprox": 8808,
+            "duration": "3:42:51",
+            "format": "long-form",
+            "source": "https://vidiq.com/youtube-stats/channel/@historywithcy/videos/",
+            "detail": "https://vidiq.com/youtube-stats/channel/@historywithcy/videos/eEDzZBYhIrs/",
+            "youtube": "https://www.youtube.com/watch?v=eEDzZBYhIrs",
+            "observed": "Title promises specific historical era and broad narrative, not a directly comparable length. Detail view differs (32820); use dated list consistently.",
+            "unknown": "No playback, thumbnail composition, first two seconds, tempo, full-motion, narrative or payoff directly verified. Metadata only; no causal claim."
+          },
+          {
+            "channel": "Absolute History",
+            "subscribers": 3700000,
+            "title": "Stane Street Uncovered: Londinium’s Bridge to Portchester via Bignor’s Lost Mosaics",
+            "publishedUTC": "2026-12-01",
+            "snapshotDate": "2026-12-08",
+            "daysSinceUploadCalendar": 7,
+            "views": 20104,
+            "viewsPerCalendarDayApprox": 2872,
+            "duration": "43:59",
+            "format": "long-form",
+            "source": "https://vidiq.com/youtube-stats/channel/@absolutehistory/videos/",
+            "detail": "https://vidiq.com/youtube-stats/channel/@absolutehistory/videos/K7yt8jexNFY/",
+            "youtube": "https://www.youtube.com/watch?v=K7yt8jexNFY",
+            "observed": "Title names tangible objects and locations; no reason to copy Roman topic/long duration. Detail snapshot 20022 differs slightly.",
+            "unknown": "No playback, thumbnail composition, first two seconds, tempo, full-motion, narrative or payoff directly verified. Metadata only; no causal claim."
+          }
+        ],
+        "whatif": [
+          {
+            "channel": "What If",
+            "subscribers": 9000000,
+            "title": "What If Earth Gradually Came to a Standstill?",
+            "publishedUTC": "2026-11-30",
+            "snapshotDate": "2026-12-07",
+            "daysSinceUploadCalendar": 7,
+            "views": 320867,
+            "viewsPerCalendarDayApprox": 45838,
+            "duration": "2:58",
+            "format": "Short (tracker)",
+            "source": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/",
+            "detail": "https://vidiq.com/youtube-stats/channel/@whatifscienceshow/videos/WOYNV4hu2Uk/",
+            "youtube": "https://www.youtube.com/watch?v=WOYNV4hu2Uk",
+            "observed": "Single extreme planetary change with explicit gradual progression in title; no proof of scene execution.",
+            "unknown": "No playback, thumbnail composition, first two seconds, tempo, full-motion, narrative or payoff directly verified. Metadata only; no causal claim."
+          },
+          {
+            "channel": "xkcd's What If?",
+            "subscribers": 1380000,
+            "title": "What if you dropped a bowling ball in the Mariana Trench?",
+            "publishedUTC": "2026-12-01",
+            "snapshotDate": "2026-12-08",
+            "daysSinceUploadCalendar": 7,
+            "views": 469756,
+            "viewsPerCalendarDayApprox": 67108,
+            "duration": "1:28",
+            "format": "Short (tracker)",
+            "source": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/",
+            "detail": "https://vidiq.com/youtube-stats/channel/@xkcd_whatif/videos/Familiar object vs extreme scale; repeat tracked from Dec2 snapshot 236828, not same-age comparison to own channel. Do not copy scenario or visuals./",
+            "youtube": "https://www.youtube.com/watch?v=Familiar object vs extreme scale; repeat tracked from Dec2 snapshot 236828, not same-age comparison to own channel. Do not copy scenario or visuals.",
+            "unknown": "No playback, thumbnail composition, first two seconds, tempo, full-motion, narrative or payoff directly verified. Metadata only; no causal claim."
+          }
+        ]
+      },
+      "rotationNote": "History with Cy is a smaller relative peer (305k), but no genuinely emerging small channel with fresh comparable verified video detail found this run; screened smaller Pete Kelly/Dan Davis and irrelevant What If Science Lab, no usable current match. Prioritize emerging channels next run; sample skew remains.",
+      "ownedChannelComparison": {
+        "asOf": "2026-12-08",
+        "source": "Authenticated Metricool YouTube evolution, all videos, traffic source 2026-11-10 through 2026-12-07",
+        "bizarre": {
+          "subscribers": 92,
+          "subscriberDate": "20261207",
+          "week": {
+            "from": "20261201",
+            "to": "20261207",
+            "views": 48110,
+            "daysWithViews": 5,
+            "gained": 35,
+            "lost": 1,
+            "grossSubsPer1000": 0.73,
+            "missingDays": [
+              "20261206",
+              "20261207"
+            ]
+          },
+          "priorWeek": {
+            "from": "20261124",
+            "to": "20261130",
+            "views": 2616,
+            "daysWithViews": 7,
+            "gained": 4,
+            "lost": 0,
+            "grossSubsPer1000": 1.53,
+            "missingDays": []
+          },
+          "month": {
+            "from": "20261110",
+            "to": "20261207",
+            "views": 55444,
+            "daysWithViews": 26,
+            "gained": 51,
+            "lost": 3,
+            "grossSubsPer1000": 0.92,
+            "missingDays": [
+              "20261206",
+              "20261207"
+            ]
+          },
+          "latestAvailableDailyViews": "20261205",
+          "recentUploads": [
+            {
+              "title": "This 3,000-Year-Old Toe Could Walk",
+              "date": "2026-12-04",
+              "id": "lGaLBLlhKEE",
+              "views": 60253,
+              "averageViewDurationSeconds": 17,
+              "likes": 494,
+              "comments": 5,
+              "shares": 5
+            },
+            {
+              "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+              "date": "2026-12-06",
+              "id": "RlPDwbNq-Yc",
+              "views": 25,
+              "averageViewDurationSeconds": 22
+            },
+            {
+              "title": "The Ancient Blessing Hidden Inside Two Silver Scrolls",
+              "date": "2026-12-02",
+              "views": 8,
+              "averageViewDurationSeconds": 14
+            },
+            {
+              "title": "This 4,500-Year-Old Diary Reveals How Stone Reached the Great Pyramid",
+              "date": "2026-11-30",
+              "views": 293,
+              "averageViewDurationSeconds": 12
+            }
+          ],
+          "trafficSourceReported": {
+            "SHORTS": 66266,
+            "YT_SEARCH": 651,
+            "ADVERTISING": null
+          }
+        },
+        "whatif": {
+          "subscribers": 51,
+          "subscriberDate": "20261207",
+          "week": {
+            "from": "20261201",
+            "to": "20261207",
+            "views": 257,
+            "daysWithViews": 3,
+            "gained": 1,
+            "lost": 0,
+            "grossSubsPer1000": 3.89,
+            "missingDays": [
+              "20261202",
+              "20261203",
+              "20261206",
+              "20261207"
+            ]
+          },
+          "priorWeek": {
+            "from": "20261124",
+            "to": "20261130",
+            "views": 247,
+            "daysWithViews": 7,
+            "gained": 0,
+            "lost": 0,
+            "grossSubsPer1000": 0,
+            "missingDays": []
+          },
+          "month": {
+            "from": "20261110",
+            "to": "20261207",
+            "views": 2130,
+            "daysWithViews": 24,
+            "gained": 4,
+            "lost": 1,
+            "grossSubsPer1000": 1.88,
+            "missingDays": [
+              "20261202",
+              "20261203",
+              "20261206",
+              "20261207"
+            ]
+          },
+          "latestAvailableDailyViews": "20261205",
+          "recentUploads": [
+            {
+              "title": "What If Lightning Hit Your Car?",
+              "date": "2026-12-04",
+              "id": "F2XrzKZGrbk",
+              "views": 255,
+              "averageViewDurationSeconds": 5
+            },
+            {
+              "title": "What If the Entire World Lost Power for 30 Days?",
+              "date": "2026-11-29",
+              "views": 11,
+              "averageViewDurationSeconds": 10
+            },
+            {
+              "title": "What If a Black Hole Passed Our Solar System?",
+              "date": "2026-11-15",
+              "views": 1230,
+              "averageViewDurationSeconds": 15
+            }
+          ],
+          "trafficSourceReported": {
+            "SHORTS": 2629,
+            "YT_SEARCH": 145,
+            "ADVERTISING": 69
+          }
+        },
+        "otherEvidence": {
+          "toe": {
+            "source": "User-confirmed results as recorded for Dec6 in Creator HQ prior context; not freshly verified in Studio",
+            "subscribersFromVideo": 34,
+            "reportedRetentionPercent": 77,
+            "retentionDefinition": "not independently checked",
+            "date": "2026-12-06"
+          },
+          "latestChannelSnapshot": {
+            "bizarre": 95,
+            "date": "2026-12-07",
+            "source": "production-control.json jarvisEveningOversight20261207 free vidIQ snapshot; Metricool daily snapshot 92 may differ"
+          }
+        },
+        "unavailableMetrics": [
+          "per-upload comparable 24h/7d/28d cohorts",
+          "engaged views",
+          "retention curve",
+          "viewed vs swiped",
+          "longform impressions CTR",
+          "fresh official Earn tab qualified watch hours/views",
+          "clean organic/paid attribution"
+        ],
+        "limits": "Metricool channel-period evolution and all-video rows differ and have incomplete coverage. Do not reconcile by subtraction, treat missing days as zero, or call watch minutes qualified. Traffic advertising row on What If is historical period attribution, not evidence of newly running campaign. Recent Dec6/7 What If publications missing from video analytics; do not infer zero."
+      },
+      "top3OriginalTestsPerChannel": {
+        "whatif": [
+          {
+            "rank": 1,
+            "title": "What If Every Ocean Became Transparent?",
+            "format": "35–40s Short",
+            "idea": "Existing Dec11 shotlock. Assume altered visible-light transmission, not loss of water; begin with familiar sea surface and a clear impossible reveal of deep terrain; show organisms adapted to darkness exposed to light; distinguish optical thought experiment from claims of automatic visibility/instant extinction, address absorption/scattering assumptions. Keep one visual mechanism and clear payoff.",
+            "testVariable": "Instant extraordinary visible transformation versus generic setup",
+            "sources": [
+              "https://oceanservice.noaa.gov/facts/light_travel.html"
+            ],
+            "effort": "medium; existing script, estimated 399 credits at 38s in Dec8 agent check, not a binding quote; no generation until verified",
+            "status": "EXISTING PAPER EDIT ONLY; preserve queue"
+          },
+          {
+            "rank": 2,
+            "title": "What If All the Water in the Sky Fell at Once?",
+            "format": "35–40s Short or ordinary 16:9 if justified",
+            "idea": "Normal street -> sudden rain -> global scale comparison. USGS estimates total atmospheric water would make a global-average layer of only 2.5cm. Local intensity and flooding depend on distribution/time; no invented giant tsunami. Reveal counterintuitive answer.",
+            "testVariable": "Extreme-sounding question with measured surprising answer",
+            "sources": [
+              "https://www.usgs.gov/water-science-school/science/atmosphere-and-water-cycle"
+            ],
+            "effort": "low-medium; one rain sequence plus simple original scale graphic",
+            "status": "NEW RESEARCH ONLY; check existing catalog"
+          },
+          {
+            "rank": 3,
+            "title": "What If the Tides Stopped?",
+            "format": "ordinary 16:9, length as approved",
+            "idea": "Build on existing Dec13 tide paper candidate, not a new parallel project. Define hypothetical suppression of tidal range rather than removal of gravity; compare intertidal life, ports and mixing, not immediate global apocalypse.",
+            "testVariable": "Visible familiar before/after with cumulative consequences",
+            "sources": [
+              "https://www.noaa.gov/education/resource-collections/ocean-coasts/tides"
+            ],
+            "effort": "medium-high, research only",
+            "status": "EXISTING PAPER CANDIDATE; reassess exact premise and queue"
+          }
+        ],
+        "bizarre": [
+          {
+            "rank": 1,
+            "title": "The 1,500-Year-Old Sock Made for Sandals",
+            "format": "existing sock candidate; format governed by its approved slot",
+            "idea": "Continue existing Dec9 private sock candidate; verify its exact museum object and source (do not conflate Scottish and British Museum socks). Show split-toe construction and why it likely fit sandals, dry preservation; no invention claim. Use real artifact where rights permit and accurate original motion reconstruction.",
+            "testVariable": "Familiar everyday artifact close-up, as toe film, without copying",
+            "sources": [
+              "https://www.nms.ac.uk/discover-catalogue/the-lost-sock-restoring-an-ancient-egyptian-textile",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171845/"
+            ],
+            "effort": "existing materials, low incremental planning; Higgsfield reauth and full QA pending",
+            "status": "EXISTING CANDIDATE; no new booking"
+          },
+          {
+            "rank": 2,
+            "title": "A Teacher Marked This Homework in Red Ink 4,000 Years Ago",
+            "format": "35–40s Short",
+            "idea": "Met writing board 28.9.4 (1981–1802 BCE). Show actual corrections in red, a student copying a model letter, board reused by whitewashing. Don't claim age/identity of student or school system beyond evidence.",
+            "testVariable": "Recognizable modern habit in an ancient artifact, evidence reveal",
+            "sources": [
+              "https://www.metmuseum.org/art/collection/search/544319"
+            ],
+            "effort": "low-medium; public-domain image plus source-accurate moving scene",
+            "status": "NEW RESEARCH ONLY"
+          },
+          {
+            "rank": 3,
+            "title": "This Ancient Roman Pocket Tool Had a Folding Fork",
+            "format": "35–40s Short",
+            "idea": "Fitzwilliam GR.1.1991 dated 201–300 CE. Silver folding eating implement; reveal utensils one by one, distinguish proposed uses from known ones. No claim Romans invented the modern Swiss Army knife.",
+            "testVariable": "Mechanical object opening in first two seconds",
+            "sources": [
+              "https://data.fitzmuseum.cam.ac.uk/id/object/70534"
+            ],
+            "effort": "medium; precise hinge/shape animation needs QA; lower priority to diversify beyond Rome",
+            "status": "NEW RESEARCH ONLY"
+          }
+        ]
+      },
+      "findings": [
+        "Bizarre Past breakout: 60253 toe-film views in requested period; 494 likes, 17s average viewing. Metricool subscribers 92 Dec7 vs 48 Nov30; independent Dec7 evening log 95. One artifact with modern relevance is a promising test, not proven causation; rotate away from repetitive Viking/Rome subjects.",
+        "What If: 51 subscribers vs 50 Nov30; lightning 255 views/5s average; blackout 11 views/10s. Two established external examples show promising extraordinary but simple questions; make first scene itself the visual event, not merely a verbal intro. Tiny samples and reporting delay limit inference.",
+        "Organic long-form route still important; total reach and gross subscriber conversion are not Earn qualification. Preserve existing Dec9 refrigeration booking and Bizarre sock candidate, compare next 3 unique releases/channel by matched age and format."
+      ],
+      "measurementPlan": "Capture 24h/7d/28d engaged views and subscriber conversion, viewed-vs-swiped and retention, CTR for ordinary uploads; official Earn rolling views/hours separately. Use existing queue and next genuinely comparable upload; test opening artifact or immediate visual change; log actual credits, repeat/improve/stop based on repeated evidence. No mechanical pacing or forced loops.",
+      "policyPreserved": "No Telegram, no Little Wild activity, no ads/purchases/generation/comments/publishing. 18:00 and existing queue unchanged. December 8 AI Tuber 1385 remaining per canonical agent check, Higgsfield 29.39 last verified Dec7, latest connection reauth required; no fresh quote. Production-control already has active two-channel scope; not modified.",
+      "cost": {
+        "vidiqCreditsSpent": 0,
+        "newAIProductionCreditsSpent": 0,
+        "paidPromotionsStarted": false
+      }
     }
   ],
   "latestRecommendations": {
     "bizarre": {
-      "dated": "2026-12-01",
-      "insight": "Bizarre Past: Ark and Pilate are strongest recent reported videos; 48 subscribers vs 41 last report. Biblical artifacts are a useful hypothesis; not all related uploads succeed.",
-      "action": "The Clay Cylinder That Told Babylon's Side of the Story",
-      "format": "16:9 2–3 min",
+      "dated": "2026-12-08",
+      "insight": "Bizarre Past breakout: 60253 toe-film views in requested period; 494 likes, 17s average viewing. Metricool subscribers 92 Dec7 vs 48 Nov30; independent Dec7 evening log 95. One artifact with modern relevance is a promising test, not proven causation; rotate away from repetitive Viking/Rome subjects.",
+      "action": "The 1,500-Year-Old Sock Made for Sandals",
+      "format": "existing sock candidate; format governed by its approved slot",
       "sourceLinks": [
-        "https://www.metmuseum.org/exhibitions/listings/2013/cyrus-cylinder"
+        "https://www.nms.ac.uk/discover-catalogue/the-lost-sock-restoring-an-ancient-egyptian-textile",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171845/"
       ],
-      "status": "RESEARCH_ONLY; check backlog, no replacement of Dec2/4/6 confirmed bookings",
-      "competitorRunId": "weekly-competitor-analysis-2026-12-01"
+      "status": "EXISTING CANDIDATE; no new booking",
+      "competitorRunId": "weekly-competitor-analysis-2026-12-08"
     },
     "whatif": {
-      "dated": "2026-12-01",
-      "insight": "What If: 50 subscribers unchanged; blackout 7 views and 8s average viewing, tiny sample. Dramatic headline alone insufficient; test actual visible consequence early and deliver causal story. Do not infer retention curve.",
-      "action": "What If GPS Stopped Working for 24 Hours?",
-      "format": "16:9 2–4 min as story warrants",
+      "dated": "2026-12-08",
+      "insight": "What If: 51 subscribers vs 50 Nov30; lightning 255 views/5s average; blackout 11 views/10s. Two established external examples show promising extraordinary but simple questions; make first scene itself the visual event, not merely a verbal intro. Tiny samples and reporting delay limit inference.",
+      "action": "What If Every Ocean Became Transparent?",
+      "format": "35–40s Short",
       "sourceLinks": [
-        "https://www.nesdis.noaa.gov/our-environment/space-weather/the-effects-of-space-weather-earth"
+        "https://oceanservice.noaa.gov/facts/light_travel.html"
       ],
-      "status": "RESEARCH_ONLY; verify catalog overlap and existing aviation/Suez priorities before any generation",
-      "competitorRunId": "weekly-competitor-analysis-2026-12-01"
+      "status": "EXISTING PAPER EDIT ONLY; preserve queue",
+      "competitorRunId": "weekly-competitor-analysis-2026-12-08"
     },
     "wild": {
       "dated": "2026-11-17",
@@ -2868,7 +3201,7 @@
     "releaseStatus": "NOT_GENERATED_NOT_BOOKED",
     "ownFreshAnalytics": "No retention or paid/organic breakdown available. Only 250 subscribers / 7,386 views / 17 public videos from free connected vidIQ on Nov9."
   },
-  "latestWeeklyResearchId": "weekly-competitor-analysis-2026-12-01",
+  "latestWeeklyResearchId": "weekly-competitor-analysis-2026-12-08",
   "bizarreResearchNote20261110Agent": {
     "checkedAt": "2026-11-10T16:08:43Z",
     "previousWeeklyResearch": "2026-11-10 weekly competitor analysis exists; not rerun or charged vidIQ for this concept",
@@ -3923,5 +4256,10 @@
       "cost": "Track credits per release and credits per 1000 organic engaged views where available. Reduce unit costs by storyboarding, licensed assets, reuse own assets appropriately, no extra purchases."
     },
     "state": "Research and strategy only, no generation, bookings, edits to already published videos, purchases, or ads."
+  },
+  "currentActionableHypotheses20261208": {
+    "bizarre": "Bizarre Past breakout: 60253 toe-film views in requested period; 494 likes, 17s average viewing. Metricool subscribers 92 Dec7 vs 48 Nov30; independent Dec7 evening log 95. One artifact with modern relevance is a promising test, not proven causation; rotate away from repetitive Viking/Rome subjects.",
+    "whatif": "What If: 51 subscribers vs 50 Nov30; lightning 255 views/5s average; blackout 11 views/10s. Two established external examples show promising extraordinary but simple questions; make first scene itself the visual event, not merely a verbal intro. Tiny samples and reporting delay limit inference.",
+    "measurement": "Capture 24h/7d/28d engaged views and subscriber conversion, viewed-vs-swiped and retention, CTR for ordinary uploads; official Earn rolling views/hours separately. Use existing queue and next genuinely comparable upload; test opening artifact or immediate visual change; log actual credits, repeat/improve/stop based on repeated evidence. No mechanical pacing or forced loops."
   }
 }
