@@ -15088,5 +15088,33 @@
       "bookingChanges": 0,
       "newPublications": 0
     }
+  },
+  "jarvisEveningOversight20261208": {
+    "checkedAt": "2026-12-08T19:00:00+01:00",
+    "status": "NO_PLANNED_TUESDAY_RELEASE; BIZARRE_100_MILESTONE; WHAT_IF_DEC9_CONFIRMED",
+    "metrics": {
+      "bizarreSubscribers": 102,
+      "bizarreLifetimeViews": 78688,
+      "publicVideos": 39,
+      "source": "free connected vidIQ; 100 verified earlier today, not Earn-tab qualified views",
+      "whatIfSubscribers": "51 last verified Dec7; no fresh count"
+    },
+    "credits": {
+      "higgsfield": 29.39,
+      "aiTuber": 1385,
+      "newPurchases": 0
+    },
+    "next": {
+      "whatIfDec9": {
+        "id": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+        "status": "scheduled",
+        "time": "2026-12-09T18:00:00+01:00"
+      },
+      "bizarreDec9": "Missed booking deadline; source figures recovered, portrait QA hold, long-form master not verified. No publication.",
+      "bizarreDec11_13_14": "Unbooked; seismoscope source-locked candidate; duplicate Viking draft inactive.",
+      "whatIfDec11_13_14": "Unbooked; transparent ocean paper edit priority; no binding quote/full direct queue verified."
+    },
+    "spend": "No purchases, new generation or ads. Higgsfield connection restored."
   }
 }
