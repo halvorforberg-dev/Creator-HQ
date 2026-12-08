@@ -14807,5 +14807,45 @@
       "newPublications": 0,
       "existingBookingsChanged": 0
     }
+  },
+  "jarvisNoonOversight20261208": {
+    "checkedAt": "2026-12-08T12:04:00+01:00",
+    "status": "HIGGSFIELD_RECONNECTED; PRIVATE_V2_SOCK_QA_HOLD; WHAT_IF_DEC9_CONFIRMED",
+    "metrics": {
+      "bizarreSubscribers": 99,
+      "lifetimeChannelViews": 78688,
+      "publicVideos": 39,
+      "source": "free vidIQ; not Earn-tab qualified counts",
+      "whatIfSubscribers": "51 last verified"
+    },
+    "credits": {
+      "higgsfield": 29.39,
+      "aiTuber": 1385,
+      "additionalUsed": 0,
+      "newPurchases": 0
+    },
+    "next": {
+      "whatIfDec9": {
+        "id": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "status": "scheduled",
+        "time": "2026-12-09T18:00:00+01:00"
+      },
+      "bizarreDec9": {
+        "status": "PRIVATE_QA_HOLD_UNBOOKED",
+        "v2Sha256": "0437005a0f91d2e00e6be167bedde98def889227555fbac99f94fa472b723822",
+        "render": "1080x1920 H264/AAC, 35.44 sec, decode PASS; audio mean -17.6 dB peak -0.7 dB, narration reused.",
+        "review": "Visual montage inspected; whole sock visible but rotated and annotated still imagery repeated, motion insufficient for full-motion quality. Actual auditory review unavailable. Not ready to book. Improve if possible; no new spend."
+      },
+      "bizarreDec11_13_14": "Not booked; seismoscope source-locked candidate, elephant reserve, do not activate old duplicate Viking draft.",
+      "whatIfDec11_13_14": "Unbooked; Dec11 transparent-ocean paper edit, indicative 399 existing credits but not binding quote. Agent monitoring, no duplicate job."
+    },
+    "competition": {
+      "title": "9 Discoveries from 2026 That Shouldn't Exist, According to the History Books",
+      "url": "https://www.youtube.com/watch?v=cLY9Iy1XKJ4",
+      "published": "2026-11-13",
+      "indexedViews": 91958,
+      "lesson": "Long-form example of tangible discoveries that shift established timelines; do not imitate unsupported claims. Distinct from Shorts audience."
+    },
+    "compliance": "No paid ads, purchases, generation or publication changes."
   }
 }
