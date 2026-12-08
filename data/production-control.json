@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-08T16:33:10+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-07T16:35:39+01:00",
-      "evidence": "Fresh Metricool queues both active brands Dec7–15; Roman and aircraft allocated, refrigeration scheduled, other recent AI Tuber catalog candidates prior published/held, no newly exported entries after Dec6. Jerusalem mismatch, inactive Viking duplicate, sock proof not final. Zero verified unallocated QA-approved reserves, not a claim of exhaustive provider archive.",
+      "lastVerifiedAtOslo": "2026-12-08T16:33:10+01:00",
+      "evidence": "Fresh Metricool both active brands Dec7–16, AI Tuber 58-video catalog plus targeted publication; Higgsfield private workspace returned four projects, three named Bizarre Past are existing published or held topics; no verified free QA-passed master. Not exhaustive of unlinked private files.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-07T16:35:39+01:00",
-      "whatIfEvidence": "Fresh Metricool queues both active brands Dec7–15; Roman and aircraft allocated, refrigeration scheduled, other recent AI Tuber catalog candidates prior published/held, no newly exported entries after Dec6. Jerusalem mismatch, inactive Viking duplicate, sock proof not final. Zero verified unallocated QA-approved reserves, not a claim of exhaustive provider archive.",
+      "whatIfLastVerifiedAtOslo": "2026-12-08T16:33:10+01:00",
+      "whatIfEvidence": "Fresh Metricool both active brands Dec7–16, AI Tuber 58-video catalog plus targeted publication; Higgsfield private workspace returned four projects, three named Bizarre Past are existing published or held topics; no verified free QA-passed master. Not exhaustive of unlinked private files.",
       "verifiedByChannel": {
         "bizarre": 0,
         "whatif": 0
@@ -7856,7 +7856,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-07T16:35:39+01:00",
+  "lastUpdatedAt": "2026-12-08T16:33:10+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -14847,5 +14847,147 @@
       "lesson": "Long-form example of tangible discoveries that shift established timelines; do not imitate unsupported claims. Distinct from Shorts audience."
     },
     "compliance": "No paid ads, purchases, generation or publication changes."
+  },
+  "publicationPreflight20261208": {
+    "runStartedAtOslo": "2026-12-08T16:33:10+01:00",
+    "lookaheadThrough": "2026-12-16",
+    "today": "No planned release and no active Metricool booking on Dec8; no unscheduled posting.",
+    "yesterday": {
+      "bizarre": {
+        "postId": 455621837,
+        "status": "PUBLISHED",
+        "youtube": "https://www.youtube.com/shorts/nC9APOm1W7g",
+        "tiktok": "https://www.tiktok.com/@bizzare.past/video/7716613889890241814"
+      },
+      "whatIf": {
+        "postId": 456147853,
+        "status": "PUBLISHED",
+        "youtube": "https://www.youtube.com/shorts/l37MSqdwgOo"
+      },
+      "source": "Fresh authenticated Metricool returned both published provider IDs; no independent playback."
+    },
+    "bizarre": {
+      "dec9": {
+        "status": "NO_ACTIVE_BOOKING; EXPORT_DEADLINE_MISSED; BOOKING_DEADLINE_TODAY_18",
+        "sourceRecovery": {
+          "status": "SOURCE_FILES_RECOVERED_AND_PROVIDER_UPLOAD_CONFIRMED",
+          "doi": "10.1371/journal.pone.0204699",
+          "license": "Article CC BY; credit Dyer et al. (2018), PLOS ONE, mark any crop/annotation; verify exact panels before use",
+          "files": [
+            {
+              "figure": 1,
+              "sha256": "239105ba36fddd796a1561f7c33f8aa90c4d4de9368af4751de591eae34edf4b",
+              "pixels": "1200x2314"
+            },
+            {
+              "figure": 4,
+              "sha256": "d97bcef56a34c63de0e1a808d4ed565cdb28148b0a99d118eb90f9bf9a237ee6",
+              "pixels": "1546x4373"
+            },
+            {
+              "figure": 8,
+              "sha256": "00f187888bc970bba79668b013eb67310766034c391d6bded728a44eb0b27caf",
+              "pixels": "2250x2128"
+            }
+          ],
+          "bundle": {
+            "filename": "bizarre-sock-research-figures-2026-12-08.zip",
+            "mediaId": "0cff4a87-a06a-4d8c-acf7-6eedb157fbfc",
+            "sha256": "8bd026c8db1254d23a33485d06c298b6ed49177bbab57633d16662e1cc85842e",
+            "confirmation": "Higgsfield media_confirm uploaded, HTTP 200; contains unmodified PNGs, SOURCE.txt, SHA256SUMS.txt; no public URL returned",
+            "sandboxPath": "/home/user/bizarre-sock-dec8"
+          },
+          "inspection": "Pillow decoded all PNGs. Article figure captions checked; generated thumbnails not delivered to model by connector, no visual panel-level QA claimed.",
+          "credits": 0
+        },
+        "privateV2": "Noon portrait 35.44s proof still HOLD; no final landscape master or verified voice/audio; not retrieved for independent review.",
+        "quote": {
+          "provider": "Higgsfield estimate_video_cost",
+          "model": "seedance_2_5",
+          "durationSeconds": 5,
+          "requestedResolution": "1080p",
+          "credits": 80,
+          "balance": 29.39,
+          "shortfall": 50.61,
+          "quoteRef": "quote:6doFLzBZXxzQnKGfn-0xng",
+          "scope": "one illustrative textile shot, not all-in production quote; no generation"
+        },
+        "blocker": "Final 16:9 master, motion, voice match and full AV QA absent; default five-second shot quote exceeds balance. Source download blocker resolved; do not use portrait proof as long film."
+      },
+      "dec11": "No active booking or final master; seismoscope source-locked candidate, Jerusalem mismatch remains held.",
+      "dec13": "Inactive duplicate Viking draft 452364124 (draft=true, autoPublish=false), do not activate; Galloway not final.",
+      "dec14": "No confirmed booking or verified master",
+      "dec16": "No confirmed booking or verified master",
+      "verifiedReserveCount": 0
+    },
+    "whatIf": {
+      "dec9": {
+        "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+        "status": "scheduled",
+        "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "videoId": "7753f63e-2fc7-485d-91d9-fc9571d3373b",
+        "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+        "platformChannelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+        "scheduledAtOslo": "2026-12-09T18:00:00+01:00",
+        "exportId": "72578f88-0c1d-4740-823f-a1ce721ce2e8",
+        "exportStatus": "completed",
+        "durationSeconds": 113,
+        "qa": "Prior full-file vidIQ QA recorded in whatIfRefrigerationOriginalProduction20261206; not newly played. Existing shorter-than-editorial-target landscape booking preserved.",
+        "publicUrl": null
+      },
+      "dec11": "Transparent ocean paper edit ready; no binding price or hard cap; no generation or booking.",
+      "dec13": "Tides candidate, no verified master or booking",
+      "dec14": "No verified master or booking",
+      "dec16": "No verified master or booking",
+      "verifiedReserveCount": 0,
+      "queueLimitation": "Fresh catalog 58 entries; no newer video since Dec6. Known publication queried directly; global AI Tuber queue and AutoPilot UI not accessible, no duplicate jobs."
+    },
+    "reserveEvidence": "Fresh Metricool both active brands Dec7–16, AI Tuber 58-video catalog plus targeted publication; Higgsfield private workspace returned four projects, three named Bizarre Past are existing published or held topics; no verified free QA-passed master. Not exhaustive of unlinked private files.",
+    "balances": {
+      "aiTuber": 1385,
+      "higgsfield": 29.39,
+      "source": "Fresh get_subscription and Higgsfield balance, active Pro / Ultra"
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "creditPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "newBookings": 0,
+      "bookingChanges": 0,
+      "newPublications": 0
+    }
+  },
+  "bizarreSockSourceRecovery20261208": {
+    "status": "SOURCE_FILES_RECOVERED_AND_PROVIDER_UPLOAD_CONFIRMED",
+    "doi": "10.1371/journal.pone.0204699",
+    "license": "Article CC BY; credit Dyer et al. (2018), PLOS ONE, mark any crop/annotation; verify exact panels before use",
+    "files": [
+      {
+        "figure": 1,
+        "sha256": "239105ba36fddd796a1561f7c33f8aa90c4d4de9368af4751de591eae34edf4b",
+        "pixels": "1200x2314"
+      },
+      {
+        "figure": 4,
+        "sha256": "d97bcef56a34c63de0e1a808d4ed565cdb28148b0a99d118eb90f9bf9a237ee6",
+        "pixels": "1546x4373"
+      },
+      {
+        "figure": 8,
+        "sha256": "00f187888bc970bba79668b013eb67310766034c391d6bded728a44eb0b27caf",
+        "pixels": "2250x2128"
+      }
+    ],
+    "bundle": {
+      "filename": "bizarre-sock-research-figures-2026-12-08.zip",
+      "mediaId": "0cff4a87-a06a-4d8c-acf7-6eedb157fbfc",
+      "sha256": "8bd026c8db1254d23a33485d06c298b6ed49177bbab57633d16662e1cc85842e",
+      "confirmation": "Higgsfield media_confirm uploaded, HTTP 200; contains unmodified PNGs, SOURCE.txt, SHA256SUMS.txt; no public URL returned",
+      "sandboxPath": "/home/user/bizarre-sock-dec8"
+    },
+    "inspection": "Pillow decoded all PNGs. Article figure captions checked; generated thumbnails not delivered to model by connector, no visual panel-level QA claimed.",
+    "credits": 0
   }
 }
