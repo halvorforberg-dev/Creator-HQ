@@ -173,5 +173,17 @@
     "ending": "The original machine is gone. Modern models suggest how it might have worked, but its exact mechanism is still debated.",
     "visualRights": "Science Museum images CC BY-NC-SA, avoid commercial use; Commons https://commons.wikimedia.org/wiki/File:Antique_Chinese_seismograph.jpg CC BY-SA with attribution and adaptation conditions. Prefer original clearly labeled reconstruction when rights uncertain.",
     "production": "Check whole existing library; use free script prep before final script; no new credits before source and shot lock. Preserve Dec9 sock candidate pending QA, seismoscope next uncommitted production candidate. No fresh credit spend."
+  },
+  "whatIfTransparentOceanPreflight20261208": {
+    "status": "SOURCE_LOCKED_EDITORIAL_CANDIDATE_NOT_BOOKED",
+    "sources": [
+      "https://science.nasa.gov/blogs/earth-expeditions/2022/11/21/nasas-s-mode-mission-sea-ing-through-rainbow-colored-glasses/",
+      "https://oceanexplorer.noaa.gov/ocean-fact/light-distributed/",
+      "https://www.noaa.gov/office-of-general-counsel/gc-international-section/rms-titanic-history-and-significance",
+      "https://oceanservice.noaa.gov/facts/oceandepth.html"
+    ],
+    "premise": "Fictional reduction of optical attenuation and scattering, ordinary pressure and buoyancy, assume light can reach and return from depth. Do not claim tiny wrecks would be readily recognized by naked eye from surface.",
+    "visuals": "Boat above seemingly endless drop; near-surface whale; distinct labeled illustrative zooms in two different locations to Titanic at 3.8 km and Challenger Deep near 11 km; final reveal about normally sunless deep sea and animals adapted to darkness. No guaranteed mass mortality.",
+    "next": "Check complete channel library and active What If agent before production, use free script prep and approve detailed shot lock and existing-credit quote. Preserve Wednesday's confirmed booking; no spend."
   }
 }
