@@ -14989,5 +14989,104 @@
     },
     "inspection": "Pillow decoded all PNGs. Article figure captions checked; generated thumbnails not delivered to model by connector, no visual panel-level QA claimed.",
     "credits": 0
+  },
+  "publicationPostflight20261208": {
+    "checkedDateOslo": "2026-12-08",
+    "phase": "evening after 18:00",
+    "lookaheadThrough": "2026-12-16",
+    "today": "No editorial slot; no active Metricool queue entry; no unscheduled publishing.",
+    "metricool": {
+      "bizarreBrand": 7296504,
+      "whatIfBrand": 7751348,
+      "activeBookingsDec8Through16": 0,
+      "onlyBizarreDraft": {
+        "id": 452364124,
+        "date": "2026-12-13",
+        "draft": true,
+        "autoPublish": false,
+        "duplicate": true,
+        "preserveInactive": true
+      }
+    },
+    "whatIf": {
+      "dec9": {
+        "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "videoId": "7753f63e-2fc7-485d-91d9-fc9571d3373b",
+        "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+        "platformChannelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-09T17:00:00.000Z",
+        "publicUrl": null,
+        "exportStatus": "completed",
+        "qa": "prior recorded full-file QA, not replayed tonight",
+        "durationSeconds": 113
+      },
+      "dec11": "Transparent ocean paper edit only; AITuber search again confirms no binding quote endpoint exposed, no new video.",
+      "dec13": "No verified master or booking",
+      "dec14": "No verified master or booking",
+      "dec16": "No verified master or booking",
+      "catalogCount": 58,
+      "catalogLatest": "2026-12-06",
+      "globalQueueLimitation": "Direct complete publications/AutoPilot list not exposed; known publication checked directly."
+    },
+    "bizarre": {
+      "dec9": {
+        "status": "NO_ACTIVE_BOOKING_EXPORT_AND_BOOKING_DEADLINES_MISSED",
+        "sourceAdvance": {
+          "figure": 3,
+          "mediaId": "911304f8-a6c2-41ee-94cd-b59986596dd9",
+          "size": "2203x1434",
+          "sha256": "d3ce474a654536c6ed1f611acb2654709f6c7adb5fcf084cb71e1c47b752be49",
+          "source": "https://doi.org/10.1371/journal.pone.0204699.g003",
+          "upload": "HTTP 200 confirmed",
+          "visualPanelReview": "not exposed by connector"
+        },
+        "quotes": {
+          "magiNeedle": {
+            "credits": 12.5,
+            "ref": "quote:4qmdAgJYQvbqGzGXTmmBRg"
+          },
+          "magiLab": {
+            "credits": 10,
+            "ref": "quote:eBxkYcysL4o4hpixUFu5ug"
+          },
+          "exactCallumNarration": {
+            "credits": 6,
+            "ref": "quote:XEoeMPzj_0PBenK2G3e0vA",
+            "words": 330
+          },
+          "partialSum": 28.5,
+          "remainder": 0.89,
+          "scope": "Two motion inserts and narration only; missing full moving coverage, audio audition and retakes. Not a validated all-in cost."
+        },
+        "paperEdit": "data/bizarre-past-sock-long-dec9-paper-edit-2026-12-06.md",
+        "paperEditCommit": "555716604d75d87720be6f868097b01d02f41d66",
+        "blocker": "No final landscape master, verified motion coverage, perceptual exact-voice comparison or full AV QA. Prior portrait proof not a substitute; no spend."
+      },
+      "dec11": "No active booking or final approved master",
+      "dec13": "Duplicate draft remains inactive; no verified Galloway master",
+      "dec14": "No verified master or booking",
+      "dec16": "No verified master or booking"
+    },
+    "reserves": {
+      "bizarre": 0,
+      "whatIf": 0,
+      "definition": "verified available, not proven absent everywhere",
+      "evidence": "Fresh both Metricool queues, unchanged 58-video AI Tuber catalog, four unchanged Higgsfield projects and empty editing room; same-day preflight checked prior QA and candidates. Unlinked private files/global direct queue not exhaustive."
+    },
+    "credits": {
+      "higgsfield": 29.39,
+      "aiTuber": 1385
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "creditPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "newBookings": 0,
+      "bookingChanges": 0,
+      "newPublications": 0
+    }
   }
 }
