@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T16:35:39+01:00",
+  "updatedAt": "2026-12-08T16:33:10+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1049,13 +1049,13 @@
     {
       "id": "bizarre-dec9-longform-at-risk-2026-12-06",
       "channel": "Bizarre Past",
-      "category": "production_deadline_risk",
+      "category": "quality_gate_blocker",
       "state": "open",
-      "severity": "warning",
+      "severity": "blocker",
       "confirmed": true,
-      "confirmedAt": "2026-12-06T16:35:39+01:00",
-      "lastCheckedAt": "2026-12-07T16:35:39+01:00",
-      "notificationRevision": 1,
+      "confirmedAt": "2026-12-08T16:33:10+01:00",
+      "lastCheckedAt": "2026-12-08T16:33:10+01:00",
+      "notificationRevision": 2,
       "source": {
         "type": "authenticated_metricool_and_higgsfield",
         "paperEdit": "data/bizarre-past-sock-long-dec9-paper-edit-2026-12-06.md",
@@ -1073,26 +1073,19 @@
           "credits": 0
         }
       },
-      "summary": "No active Dec9 booking or final 16:9 master; Dec7 18:00 export deadline imminent. Noon portrait proof is not suitable or QA-approved. New 10s silent landscape optical-method schematic rendered and inspected without credits. Actual noon source figures not mounted here; PDF retry DNS failed; voice matching, full AV QA and complete master missing. Last recorded 29.39 Higgsfield; fresh balance requires interaction.",
-      "action": "Obtain actual source figures with rights verification, use original educational insert only as supplement, confirm matching voice and all-in cost, then final AV and duplicate checks. Preserve existing bookings; no format swap or purchase.",
+      "summary": "Dec9 planned long-form still has no active Metricool booking or verified final 16:9 export; Dec7 18:00 export deadline passed. Dec8 18:00 booking deadline upcoming. Original three PLOS figures now successfully recovered and preserved in Higgsfield bundle, but final motion, matching narration and full AV QA are missing. Fresh Higgsfield balance 29.39; provider quoted 80 credits for one default 5s 1080p reconstruction shot, not an all-in quote or proof every model is unaffordable.",
+      "action": "Use recovered original figures with attribution, verify panel crops and inventory matching motion and approved narration; obtain affordable all-in quote or finish without paid generation if feasible. No silent switch to unapproved 35.44s portrait candidate, no extra purchase, preserve other bookings.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPreflight20261207",
+      "latestControl": "data/production-control.json#publicationPreflight20261208",
       "latestEvidence": {
-        "filename": "sock-optical-method-illustration-2026-12-07.mp4",
-        "sha256": "ed786ceca671d32dac2329ffdafee19b989b63cfb8ccc3bc8b9bbf6e653c720a",
-        "durationSeconds": 10,
-        "resolution": "1920x1080",
-        "fps": 24,
-        "codec": "h264",
-        "audio": false,
-        "decode": "PASS",
-        "visualInspection": "Actual decoded frame inspected at 4 seconds; clear UV mode, light source, generic wool, camera, explicit illustrative/no measured data label. Animated light markers and 3 modes. Silent supplemental schematic only, not final film or AV QA.",
-        "storage": "local conversation artifact only",
-        "credits": 0,
-        "source": "Dyer et al. PLOS ONE 2018 doi:10.1371/journal.pone.0204699; based on prior verified paper edit",
-        "editPlacement": "Use at most 10s inside 42–58s imaging segment, cut back to genuine figure; never replace actual evidence. Maintain 16:9 long-form; noon 35.5s portrait proof is not a replacement.",
-        "sourceRecovery": "Direct publisher PDF retry failed DNS in this runtime; noon agent's extracted figures and portrait proof recorded but /workspace/shared/jarvis-products/bizarre-sock-sources not mounted here. Do not claim they were re-inspected."
+        "type": "authenticated Metricool + Higgsfield + publisher figures",
+        "control": "data/production-control.json#bizarreSockSourceRecovery20261208",
+        "bundleMediaId": "0cff4a87-a06a-4d8c-acf7-6eedb157fbfc",
+        "bundleSha256": "8bd026c8db1254d23a33485d06c298b6ed49177bbab57633d16662e1cc85842e",
+        "higgsfieldCredits": 29.39,
+        "quoteCredits": 80,
+        "metricoolActiveBooking": false
       }
     },
     {
@@ -1103,17 +1096,17 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-07T16:35:39+01:00",
+      "lastCheckedAt": "2026-12-08T16:33:10+01:00",
       "notificationRevision": 1,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
         "control": "data/production-control.json#publicationPostflight20261206"
       },
-      "summary": "Today's aircraft Metricool booking and Dec9 refrigeration AI Tuber booking reconfirmed; no verified unallocated QA-approved reserve. Dec11 elevator paper edit and 12s silent study only. 1385 fresh AI Tuber credits; missing binding cost and final AV QA.",
-      "action": "Preserve Dec7 and Dec9 bookings; prioritize priced and distinct Dec11 production and reserve within remaining existing credits. No duplicate upload or credit purchase.",
+      "summary": "Dec9 refrigeration booking reconfirmed on correct YouTube channel; export completed, prior full-file QA, no public URL yet. No verified unallocated approved reserve. Dec11 transparent-ocean paper edit supersedes elevator as editorial priority only; no binding quote, master or booking. AI Tuber Pro 1385 credits freshly confirmed; global direct queue/AutoPilot visibility remains limited.",
+      "action": "Preserve Dec9. Verify binding quote and duplicate checks for Dec11 before generating, and full AV QA before booking; preserve reserve where feasible. No purchases.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPreflight20261207"
+      "latestControl": "data/production-control.json#publicationPreflight20261208"
     }
   ]
 }
