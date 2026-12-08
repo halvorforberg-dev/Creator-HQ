@@ -15116,5 +15116,27 @@
       "whatIfDec11_13_14": "Unbooked; transparent ocean paper edit priority; no binding quote/full direct queue verified."
     },
     "spend": "No purchases, new generation or ads. Higgsfield connection restored."
+  },
+  "channelRetirement20261208": {
+    "status": "PERMANENT_DELETION_ACCEPTED_BY_YOUTUBE_PROCESSING",
+    "userConfirmed": true,
+    "requestedChannels": [
+      {
+        "title": "Little Wild Adventures",
+        "id": "UCiey2ZXNP7Mb1hjmcKhrjcg",
+        "status": "Google channel-specific removal success page confirms permanent deletion underway"
+      },
+      {
+        "title": "Highlights Of Everything",
+        "id": "UCOdgzz7nrlUmhdmMTKgVDlA",
+        "status": "Google channel-specific removal success page confirms permanent deletion underway"
+      }
+    ],
+    "preserved": [
+      "Bizarre Past UCBO7keO3jYYoXbc_TtkXiTA",
+      "What If UCUZ1h_XukdY1IQvwwuEnW0Q"
+    ],
+    "note": "Halvor said Little Wild subscriber count came from campaigns. Retired channels must never receive production, uploads or promotion. Do not infer Ads account or brand account deletion; no such changes made. Public caches may lag.",
+    "checkedAtOslo": "2026-12-08T20:33:19+01:00"
   }
 }
