@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T16:33:10+01:00",
+  "updatedAt": "2026-12-08T18:31:10+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1054,8 +1054,8 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-08T16:33:10+01:00",
-      "lastCheckedAt": "2026-12-08T16:33:10+01:00",
-      "notificationRevision": 2,
+      "lastCheckedAt": "2026-12-08T18:31:10+01:00",
+      "notificationRevision": 3,
       "source": {
         "type": "authenticated_metricool_and_higgsfield",
         "paperEdit": "data/bizarre-past-sock-long-dec9-paper-edit-2026-12-06.md",
@@ -1073,19 +1073,23 @@
           "credits": 0
         }
       },
-      "summary": "Dec9 planned long-form still has no active Metricool booking or verified final 16:9 export; Dec7 18:00 export deadline passed. Dec8 18:00 booking deadline upcoming. Original three PLOS figures now successfully recovered and preserved in Higgsfield bundle, but final motion, matching narration and full AV QA are missing. Fresh Higgsfield balance 29.39; provider quoted 80 credits for one default 5s 1080p reconstruction shot, not an all-in quote or proof every model is unaffordable.",
-      "action": "Use recovered original figures with attribution, verify panel crops and inventory matching motion and approved narration; obtain affordable all-in quote or finish without paid generation if feasible. No silent switch to unapproved 35.44s portrait candidate, no extra purchase, preserve other bookings.",
+      "summary": "Dec9 Bizarre Past long-form: export deadline Dec7 and QA/provider booking deadline Dec8 at 18:00 Oslo both missed. Fresh Metricool confirms no active booking. Fig3 workflow downloaded and uploaded; lower-cost provider quotes found, but 28.5 credits covers only two motion inserts and narration, not a complete quality-approved film. Final 16:9 master, adequate motion coverage, perceptual voice match and full AV QA remain absent. No verified reserve.",
+      "action": "Preserve existing bookings; use source figures and cheaper quoted options only once full motion inventory and complete budget validated. No silent portrait substitution, purchases, or unreviewed publication.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPreflight20261208",
+      "latestControl": "data/production-control.json#publicationPostflight20261208",
       "latestEvidence": {
         "type": "authenticated Metricool + Higgsfield + publisher figures",
-        "control": "data/production-control.json#bizarreSockSourceRecovery20261208",
+        "control": "data/production-control.json#publicationPostflight20261208",
         "bundleMediaId": "0cff4a87-a06a-4d8c-acf7-6eedb157fbfc",
         "bundleSha256": "8bd026c8db1254d23a33485d06c298b6ed49177bbab57633d16662e1cc85842e",
         "higgsfieldCredits": 29.39,
         "quoteCredits": 80,
-        "metricoolActiveBooking": false
+        "metricoolActiveBooking": false,
+        "figure3MediaId": "911304f8-a6c2-41ee-94cd-b59986596dd9",
+        "partialQuoteCredits": 28.5,
+        "bookingDeadlineMissed": true,
+        "fullAvQa": false
       }
     },
     {
@@ -1096,7 +1100,7 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-08T16:33:10+01:00",
+      "lastCheckedAt": "2026-12-08T18:31:10+01:00",
       "notificationRevision": 1,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
@@ -1106,7 +1110,16 @@
       "action": "Preserve Dec9. Verify binding quote and duplicate checks for Dec11 before generating, and full AV QA before booking; preserve reserve where feasible. No purchases.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPreflight20261208"
+      "latestControl": "data/production-control.json#publicationPostflight20261208",
+      "latestEvidence": {
+        "dec9PublicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-09T17:00:00Z",
+        "aiTuberCredits": 1385,
+        "catalogCount": 58,
+        "bindingQuote": "not exposed",
+        "verifiedReserve": 0
+      }
     }
   ]
 }
