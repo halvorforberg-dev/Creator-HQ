@@ -14739,5 +14739,73 @@
     },
     "spend": "No new purchases or ads.",
     "policy": "See verified monetizationRoadmap20261207; no change in operating calendar."
+  },
+  "whatIfAgentCheck20261208": {
+    "checkedDateOslo": "2026-12-08",
+    "lookaheadThrough": "2026-12-16",
+    "log": "data/whatif-agent-check-2026-12-08.md",
+    "logCommit": "4f454d653c66a774194c2e95c74fdf0f8f3e613f",
+    "provider": {
+      "plan": "Pro",
+      "status": "active",
+      "credits": 1385,
+      "monthlyCredits": 5000,
+      "catalogCount": 58,
+      "nextPageEmpty": true,
+      "channel": "@whatifin35seconds",
+      "channelConnected": true,
+      "metricoolFutureRows": 0,
+      "globalDirectQueueAndAutoPilot": "Unavailable through connector; prior pause not freshly verified."
+    },
+    "suez": {
+      "status": "published",
+      "publicationId": "b61f685b-2082-4721-8404-79220a73e21b",
+      "url": "https://www.youtube.com/watch?v=yKKK0t3wy_c"
+    },
+    "aviation": {
+      "status": "PUBLISHED",
+      "metricoolPostId": 456147853,
+      "url": "https://www.youtube.com/shorts/l37MSqdwgOo",
+      "doNotParallelPublish": true
+    },
+    "refrigeration": {
+      "status": "scheduled",
+      "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+      "scheduledAtOslo": "2026-12-09T18:00:00+01:00",
+      "preserve": true
+    },
+    "dec11": {
+      "status": "SOURCE_CHECKED_PAPER_EDIT_ONLY_NOT_GENERATED",
+      "title": "What If Every Ocean Became Transparent?",
+      "brief": "data/whatif-transparent-ocean-short-shotlock-2026-12-08.md",
+      "commit": "edcda0cca58664393608c868258247249581198d",
+      "selection": "Dec7 user request for more extraordinary shock themes; editorial priority only, elevator alternate preserved unbooked.",
+      "voiceId": "nPczCjzI2devNBz1zQrb",
+      "providerPublishedRate": "Good 10 credits/sec + voice 30/min",
+      "indicativeCreditsAt38s": 399,
+      "proposedCap": 550,
+      "bindingQuote": "Unavailable via connector; create form estimate requires UI; not a binding price or enforced cap.",
+      "blocker": "Canonical binding quote and direct whole queue/AutoPilot UI not verifiable; no new generation or booking."
+    },
+    "dec13": {
+      "status": "PAPER_EDIT_TIDES_CANDIDATE_ONLY",
+      "reassess": "New extraordinary topic mandate; no existing booking or generated video."
+    },
+    "dec14": {
+      "status": "NO_VERIFIED_MASTER_OR_BOOKING"
+    },
+    "dec16": {
+      "status": "NO_VERIFIED_MASTER_OR_BOOKING"
+    },
+    "reserveCount": 0,
+    "compliance": {
+      "newGenerationCredits": 0,
+      "creditPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "littleWild": 0,
+      "newPublications": 0,
+      "existingBookingsChanged": 0
+    }
   }
 }
