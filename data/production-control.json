@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-08T16:33:10+01:00",
-      "evidence": "Fresh Metricool both active brands Dec7–16, AI Tuber 58-video catalog plus targeted publication; Higgsfield private workspace returned four projects, three named Bizarre Past are existing published or held topics; no verified free QA-passed master. Not exhaustive of unlinked private files.",
+      "lastVerifiedAtOslo": "2026-12-09T16:35:00+01:00",
+      "evidence": "Fresh Metricool both queues Dec9–16; 60 AI Tuber catalog entries (newest two Giza constituent exports already allocated to Dec16), prior candidate QA holds, fresh four Higgsfield projects including listed 26 video assets across named three historical projects, no Editing Room projects. No verified available QA-approved master; not exhaustive of unlinked private files or global direct publication queue.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-08T16:33:10+01:00",
-      "whatIfEvidence": "Fresh Metricool both active brands Dec7–16, AI Tuber 58-video catalog plus targeted publication; Higgsfield private workspace returned four projects, three named Bizarre Past are existing published or held topics; no verified free QA-passed master. Not exhaustive of unlinked private files.",
+      "whatIfLastVerifiedAtOslo": "2026-12-09T16:35:00+01:00",
+      "whatIfEvidence": "Fresh Metricool both queues Dec9–16; 60 AI Tuber catalog entries (newest two Giza constituent exports already allocated to Dec16), prior candidate QA holds, fresh four Higgsfield projects including listed 26 video assets across named three historical projects, no Editing Room projects. No verified available QA-approved master; not exhaustive of unlinked private files or global direct publication queue.",
       "verifiedByChannel": {
         "bizarre": 0,
         "whatif": 0
@@ -15219,6 +15219,95 @@
       "telegram": 0,
       "retiredChannels": 0,
       "existingBookingsChanged": 0,
+      "newPublications": 0
+    }
+  },
+  "publicationPreflight20261209": {
+    "checkedDateOslo": "2026-12-09",
+    "phase": "afternoon before 18:00",
+    "lookaheadThrough": "2026-12-16",
+    "timeNote": "16:35 preflight window; exact tool timestamps not supplied",
+    "today": {
+      "bizarre": {
+        "status": "NO_ACTIVE_BOOKING_EXPORT_AND_BOOKING_DEADLINES_MISSED",
+        "title": "This Ancient Sock Hid Three Dyes",
+        "metricoolBrandId": 7296504,
+        "sourceAdvance": {
+          "file": "bizarre-sock-analytical-workflow-insert-2026-12-09.mp4",
+          "mediaId": "7cdaf349-9a5b-4d80-bec8-0097dffcfa38",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/7cdaf349-9a5b-4d80-bec8-0097dffcfa38.mp4",
+          "durationSeconds": 17,
+          "resolution": "1920x1080",
+          "bytes": 235945,
+          "sha256": "6ceef004a96e5657f4b41a8715ecfef71eae71b0438610bc4661c9252ccc65ae",
+          "source": "Dyer et al. 2018, PLOS ONE figure 3 https://doi.org/10.1371/journal.pone.0204699.g003; original full figure with separate animated explanatory labels",
+          "technicalDecode": "PASS",
+          "upload": "HTTP 200; Higgsfield media_confirm uploaded",
+          "audio": false,
+          "visualQA": "Preview path created but connector did not expose native image on earlier panel inspection; no perceptual full-file QA claimed",
+          "credits": 0,
+          "role": "supporting insert 74–91s; not a substitute for actual reconstruction motion, final export or full AV QA"
+        },
+        "blocker": "No finished landscape master, adequate pivotal motion, exact audible voice match, full AV QA or reserve; 29.39 credits, prior partial quote 28.5 is not complete cost. No silent format substitution."
+      },
+      "whatIf": {
+        "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+        "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "videoId": "7753f63e-2fc7-485d-91d9-fc9571d3373b",
+        "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+        "platformChannelId": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+        "status": "scheduled",
+        "scheduledAt": "2026-12-09T17:00:00.000Z",
+        "publicUrl": null,
+        "exportId": "72578f88-0c1d-4740-823f-a1ce721ce2e8",
+        "exportStatus": "completed",
+        "durationSeconds": 113,
+        "qa": "prior exact full-file vidIQ watch PASS job_d7a7cf39-5602-497b-9e2a-102781459db1; not replayed during this run",
+        "preserve": true
+      }
+    },
+    "tomorrow": "Dec10 no editorial slot; no Metricool row or known AI Tuber booking; global direct queue not exposed",
+    "future": [
+      {
+        "date": "2026-12-11",
+        "bizarre": "No verified booking/master; QA deadline Dec10 18:00, export deadline Dec9 18:00",
+        "whatIf": "Transparent ocean paper edit; 399 indicative vs 287 available, shortfall 112 before binding quote; no verified booking/master"
+      },
+      {
+        "date": "2026-12-13",
+        "bizarre": "Only inactive duplicate Viking draft 452364124, autoPublish false; leave unchanged",
+        "whatIf": "Tides paper edit only; no verified booking/master"
+      },
+      {
+        "date": "2026-12-14",
+        "bizarre": "No verified booking/master",
+        "whatIf": "No verified booking/master"
+      },
+      {
+        "date": "2026-12-16",
+        "bizarre": "No verified booking/master",
+        "whatIf": "Metricool 459944813 / UUID -202256530907314880 PENDING, autoPublish true, draft false, public YouTube, same confirmed channel; preserve; prior exact-file vidIQ reported PASS, exact voice identity and original shotlock not independently verified; no duplicate AI Tuber upload"
+      }
+    ],
+    "reserves": {
+      "bizarre": 0,
+      "whatIf": 0,
+      "evidence": "Fresh Metricool both queues Dec9–16; 60 AI Tuber catalog entries (newest two Giza constituent exports already allocated to Dec16), prior candidate QA holds, fresh four Higgsfield projects including listed 26 video assets across named three historical projects, no Editing Room projects. No verified available QA-approved master; not exhaustive of unlinked private files or global direct publication queue."
+    },
+    "credits": {
+      "higgsfield": 29.39,
+      "aiTuber": 287,
+      "aiTuberDeltaSinceDec8": -1098,
+      "attribution": "balance change since yesterday; no new generation in this run; cause not assigned by balance alone"
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "creditPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "retiredChannels": 0,
+      "newBookings": 0,
+      "bookingChanges": 0,
       "newPublications": 0
     }
   }
