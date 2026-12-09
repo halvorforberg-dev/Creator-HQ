@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T16:33:10+01:00",
+  "updatedAt": "2026-12-09T18:35:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-09T16:35:00+01:00",
-      "evidence": "Fresh Metricool both queues Dec9–16; 60 AI Tuber catalog entries (newest two Giza constituent exports already allocated to Dec16), prior candidate QA holds, fresh four Higgsfield projects including listed 26 video assets across named three historical projects, no Editing Room projects. No verified available QA-approved master; not exhaustive of unlinked private files or global direct publication queue.",
+      "lastVerifiedAtOslo": "2026-12-09T18:35:00+01:00",
+      "evidence": "Current Metricool queues; 61 AI Tuber entries, only new ocean export assigned Dec11, corrected not fully cleared; 4 Higgsfield projects and no Editing Room projects, previous detailed asset inventory this afternoon. No verified unallocated master; not exhaustive of unlinked private files.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-09T16:35:00+01:00",
-      "whatIfEvidence": "Fresh Metricool both queues Dec9–16; 60 AI Tuber catalog entries (newest two Giza constituent exports already allocated to Dec16), prior candidate QA holds, fresh four Higgsfield projects including listed 26 video assets across named three historical projects, no Editing Room projects. No verified available QA-approved master; not exhaustive of unlinked private files or global direct publication queue.",
+      "whatIfLastVerifiedAtOslo": "2026-12-09T18:35:00+01:00",
+      "whatIfEvidence": "Current Metricool queues; 61 AI Tuber entries, only new ocean export assigned Dec11, corrected not fully cleared; 4 Higgsfield projects and no Editing Room projects, previous detailed asset inventory this afternoon. No verified unallocated master; not exhaustive of unlinked private files.",
       "verifiedByChannel": {
         "bizarre": 0,
         "whatif": 0
@@ -7856,7 +7856,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-08T16:33:10+01:00",
+  "lastUpdatedAt": "2026-12-09T18:35:00+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -15324,14 +15324,28 @@
       "Japanese wadokei seasonal clock"
     ],
     "today": {
-      "status": "BOOKED_NOT_YET_PUBLISHED",
+      "status": "PUBLISHED",
       "postId": 461160367,
       "title": "This 1,700-Year-Old Sock Hid Three Dyes",
       "plannedAtOslo": "2026-12-09T18:00:00+01:00",
       "qaJob": "job_40a18e7f-8ad5-48ef-9b79-5cfa248f6661",
       "qaResult": "PASS",
       "assetSha256": "b07bd4db0f27837c586859b0dcf6858b522aa3885bfbf17028f77778e0f78546",
-      "details": "data/bizarre-past-dec9-publication-2026-12-09.md"
+      "details": "data/bizarre-past-dec9-publication-2026-12-09.md",
+      "youtube": {
+        "id": "GqXbZaiV7Y0",
+        "url": "https://www.youtube.com/watch?v=GqXbZaiV7Y0"
+      },
+      "tiktok": {
+        "id": "7717351861342260502",
+        "url": "https://www.tiktok.com/@bizzare.past/video/7717351861342260502"
+      }
+    },
+    "nextBrief": {
+      "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md",
+      "briefCommit": "242cfe0369557b0a47e84fd335738f41143a22ab",
+      "status": "SOURCE_LOCKED_SCRIPT_AND_SHOTLIST_NOT_GENERATED",
+      "remaining": "Image rights, full duplicate history, valid total quote, exact legacy Callum match, full AV QA and booking; target 80–95 credits not binding."
     }
   },
   "whatIfWowEditorialReset20261209": {
@@ -15343,14 +15357,18 @@
       "videoId": "f33c50a9-4499-472c-8662-55fdb29fd135",
       "jobId": "e69b9bf3-cc87-4f98-909f-201632e89699",
       "title": "What If Every Ocean Became Transparent?",
-      "status": "processing",
+      "status": "EXPORTED_CORRECTED_PROVIDER_REPORTED_AV_PASS_VOICE_MATCH_AND_DUPLICATE_CLEARANCE_PENDING_NOT_BOOKED",
       "estimatedDuration": 23,
       "estimatedCredits": 242,
       "actualBalanceChange": 242,
       "balanceAfter": 45,
       "aspect": "9:16",
       "target": "Dec11 18:00 Oslo",
-      "doNotDuplicate": true
+      "doNotDuplicate": true,
+      "actualDuration": 31.7,
+      "correctedUrl": "https://assets.vidiq.com/compositions/466bfcfa-daa2-494b-9c6c-58261227fc89/f8m54j6tvruvgqjtr5at8x3t.mp4",
+      "qaJob": "job_3b33db91-1e2e-48aa-bf29-fae2afb23e4d",
+      "remaining": "Exact approved What If voice match not established; corrected actual file outside AI Tuber; complete direct queue not exposed in current connector, do not publish either version until clear. Prior latest UI recorded zero future direct posts, not a fresh full queue proof. Need detailed actual-file recheck if geography still uncertain."
     },
     "provider": {
       "autopilot": "PAUSED — My Videos only, nothing posts",
@@ -15366,5 +15384,112 @@
       "You could see heat"
     ],
     "workflow": "Await existing exact video. Export free, 1080p full actual AV QA, no booking before pass, no additional spend/purchase."
+  },
+  "publicationPostflight20261209": {
+    "checkedDateOslo": "2026-12-09",
+    "phase": "evening postflight",
+    "timeNote": "18:35 run window; exact tool call time not supplied",
+    "lookaheadThrough": "2026-12-16",
+    "today": {
+      "bizarre": {
+        "status": "PUBLISHED",
+        "title": "This 1,700-Year-Old Sock Hid Three Dyes",
+        "metricoolPostId": 461160367,
+        "uuid": "6266826917912724464",
+        "youtube": {
+          "id": "GqXbZaiV7Y0",
+          "url": "https://www.youtube.com/watch?v=GqXbZaiV7Y0"
+        },
+        "tiktok": {
+          "id": "7717351861342260502",
+          "url": "https://www.tiktok.com/@bizzare.past/video/7717351861342260502"
+        },
+        "qa": "Prior exact full file vidIQ PASS job_40a18e7f-8ad5-48ef-9b79-5cfa248f6661; exact legacy perceptual comparison not independently repeated tonight",
+        "deadline": "late recovery; booking 17:56 Dec9, no retrospective deadline pass"
+      },
+      "whatIf": {
+        "status": "published",
+        "title": "What If Refrigeration Stopped Worldwide for 7 Days?",
+        "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+        "platformVideoId": "i5shinx0X9I",
+        "url": "https://www.youtube.com/watch?v=i5shinx0X9I",
+        "publishedAt": "2026-12-09T17:00:53.472Z",
+        "channelId": "78dcabfb-3657-41ab-89b8-8c04da2f43d5",
+        "feedback": "User considers concept too ordinary; keep published, no re-upload"
+      }
+    },
+    "publicAccess": "All three provider IDs and public URLs verified in authenticated provider calls; external web open failed on all three, not independently playable.",
+    "tomorrow": "Dec10 new Bizarre Short target as available, no active Metricool row; no planned What If slot or known direct booking. Global direct publication list not exposed.",
+    "future": [
+      {
+        "date": "2026-12-10",
+        "bizarre": "No active booking; seismoscope source-locked brief, no master; export/booking deadlines missed",
+        "whatIf": "No editorial slot"
+      },
+      {
+        "date": "2026-12-11",
+        "bizarre": "No confirmed booking/master",
+        "whatIf": "Transparent ocean completed and repaired, hold for full voice match and queue confirmation; see below"
+      },
+      {
+        "date": "2026-12-13",
+        "bizarre": "Inactive Viking draft 452364124 preserved, not a booking",
+        "whatIf": "Tides paper edit superseded by WOW editorial priorities; no confirmed booking"
+      },
+      {
+        "date": "2026-12-14",
+        "bizarre": "No verified booking/master",
+        "whatIf": "No verified booking/master"
+      },
+      {
+        "date": "2026-12-16",
+        "bizarre": "No verified booking/master",
+        "whatIf": "Existing active public YouTube Metricool 459944813 UUID -202256530907314880 PENDING, preserved"
+      }
+    ],
+    "ocean": {
+      "videoId": "f33c50a9-4499-472c-8662-55fdb29fd135",
+      "originalExport": "067a2736-f86b-4a7e-90ff-4b01aeaa4bf2",
+      "originalDurationSeconds": 31.701,
+      "originalQA": "FAIL 00:14–00:20 North Atlantic/Pacific transition confusion",
+      "originalQAJob": "job_80b13356-3a68-4f3d-86a6-b0ea4080e144",
+      "correction": "Added separate North Atlantic and Western Pacific location labels in upper safe area using existing original full video and native audio; original retained, no regeneration",
+      "composeJob": "job_b66ab106-5886-472e-8834-52161c8ea4cc",
+      "correctedUrl": "https://assets.vidiq.com/compositions/466bfcfa-daa2-494b-9c6c-58261227fc89/f8m54j6tvruvgqjtr5at8x3t.mp4",
+      "correctedDuration": 31.7,
+      "width": 1080,
+      "height": 1920,
+      "correctedQaJob": "job_3b33db91-1e2e-48aa-bf29-fae2afb23e4d",
+      "correctedQA": "vidIQ reported PASS, no problems found, warm inquisitive scientific storyteller. Report did not supply requested detailed timestamps or compare exact approved narrator. No full independent voice-match claim; local direct MP4 DNS failed.",
+      "status": "EXPORTED_CORRECTED_PROVIDER_REPORTED_AV_PASS_VOICE_MATCH_AND_DUPLICATE_CLEARANCE_PENDING_NOT_BOOKED",
+      "blocker": "Exact approved What If voice match not established; corrected actual file outside AI Tuber; complete direct queue not exposed in current connector, do not publish either version until clear. Prior latest UI recorded zero future direct posts, not a fresh full queue proof. Need detailed actual-file recheck if geography still uncertain.",
+      "target": "Dec11 18:00",
+      "doNotDuplicate": true
+    },
+    "bizarreNext": {
+      "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md",
+      "briefCommit": "242cfe0369557b0a47e84fd335738f41143a22ab",
+      "status": "SOURCE_LOCKED_SCRIPT_AND_SHOTLIST_NOT_GENERATED",
+      "remaining": "Image rights, full duplicate history, valid total quote, exact legacy Callum match, full AV QA and booking; target 80–95 credits not binding."
+    },
+    "reserves": {
+      "bizarre": 0,
+      "whatIf": 0,
+      "evidence": "Current Metricool queues; 61 AI Tuber entries, only new ocean export assigned Dec11, corrected not fully cleared; 4 Higgsfield projects and no Editing Room projects, previous detailed asset inventory this afternoon. No verified unallocated master; not exhaustive of unlinked private files."
+    },
+    "credits": {
+      "aiTuber": 0,
+      "higgsfield": 403.39,
+      "vidIQUsedThisRun": 18,
+      "note": "AI Tuber down from earlier 287, and later logged 45; entire balance change attribution not confirmed. No AI Tuber or Higgsfield generation started this run."
+    },
+    "compliance": {
+      "newPurchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "newPublications": 0,
+      "existingBookingsChanged": 0,
+      "retiredChannelActivity": 0
+    }
   }
 }
