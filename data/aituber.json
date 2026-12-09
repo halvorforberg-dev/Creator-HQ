@@ -1,8 +1,35 @@
 {
-  "updatedAt": "2026-12-08T19:37:27.932Z",
+  "updatedAt": "2026-12-09T22:35:03.703Z",
   "source": "AITuber API read-only",
   "mappingStatus": "Channel mapping pending verification",
   "items": [
+    {
+      "id": "f33c50a9-4499-472c-8662-55fdb29fd135",
+      "title": "What if every ocean turned transparent? Imagine water stopped blocking",
+      "status": "completed",
+      "createdAt": "2026-12-09T17:14:46.510Z",
+      "scheduledAt": null,
+      "channelName": null,
+      "channelId": null
+    },
+    {
+      "id": "ca373a03-941d-4d42-9f0e-6f1706646b57",
+      "title": "What if eight giant shafts were hidden beneath Egypt's pyramids?",
+      "status": "completed",
+      "createdAt": "2026-12-08T21:09:38.553Z",
+      "scheduledAt": null,
+      "channelName": null,
+      "channelId": null
+    },
+    {
+      "id": "0b5a97e3-4316-4d4b-8c06-dad376936eff",
+      "title": "What if we lowered a camera six hundred and fifty",
+      "status": "completed",
+      "createdAt": "2026-12-08T20:58:06.779Z",
+      "scheduledAt": null,
+      "channelName": null,
+      "channelId": null
+    },
     {
       "id": "7753f63e-2fc7-485d-91d9-fc9571d3373b",
       "title": "What if every refrigerator on Earth stopped cooling for seven",
@@ -422,33 +449,6 @@
       "title": "The Runaway Water Gourd",
       "status": "completed",
       "createdAt": "2026-10-25T15:00:45.011Z",
-      "scheduledAt": null,
-      "channelName": null,
-      "channelId": null
-    },
-    {
-      "id": "c764fbb9-53f2-4b9d-b290-c9cdc6c8211a",
-      "title": "Milo the meerkat had a brilliant idea. Today, his best",
-      "status": "completed",
-      "createdAt": "2026-10-25T12:35:08.611Z",
-      "scheduledAt": null,
-      "channelName": null,
-      "channelId": null
-    },
-    {
-      "id": "9202429c-c831-4ca0-9f74-2b40e16930b7",
-      "title": "What if dogs could talk? Make a 38 to 40",
-      "status": "completed",
-      "createdAt": "2026-10-25T11:54:57.667Z",
-      "scheduledAt": null,
-      "channelName": null,
-      "channelId": null
-    },
-    {
-      "id": "0a955403-a28a-49d8-8066-b309ecb39907",
-      "title": "It was the sunniest morning in the meadow, and Milo",
-      "status": "completed",
-      "createdAt": "2026-10-25T11:46:15.795Z",
       "scheduledAt": null,
       "channelName": null,
       "channelId": null
