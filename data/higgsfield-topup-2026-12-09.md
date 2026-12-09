@@ -1,0 +1,3 @@
+# Higgsfield credits — 9 December 2026
+
+Halvor explicitly approved the one-time purchase of 500 credits at USD 29.41 (about NOK 290), confirmed successful in authenticated Higgsfield settings. Fresh provider balance: 529.39 credits. Auto-refill remains disabled. Ultra annual plan monthly allowance: 3,000; next verified reset: 19 December 2026 at 11:23 UTC (12:23 Oslo); unused subscription credits do not roll over. Extra pack validity: 90 days. This approval is only for the completed purchase, not further spending. Prioritize Bizarre Past scheduled targets, script and cost-estimate before generating, use existing footage/assets where suitable and actual full AV quality checks before booking. No duplicate production or publishing. Recheck balance before each generation.
