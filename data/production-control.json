@@ -15368,7 +15368,12 @@
       "actualDuration": 31.7,
       "correctedUrl": "https://assets.vidiq.com/compositions/466bfcfa-daa2-494b-9c6c-58261227fc89/f8m54j6tvruvgqjtr5at8x3t.mp4",
       "qaJob": "job_3b33db91-1e2e-48aa-bf29-fae2afb23e4d",
-      "remaining": "Exact approved What If voice match not established; corrected actual file outside AI Tuber; complete direct queue not exposed in current connector, do not publish either version until clear. Prior latest UI recorded zero future direct posts, not a fresh full queue proof. Need detailed actual-file recheck if geography still uncertain."
+      "remaining": "Confirmed Brian voice ID and speed in provider full video data; corrected file outside AITuber needs separate Metricool booking after fresh complete direct queue clearance. No duplicate. Original export not approved.",
+      "voiceVerification": {
+        "providerVoiceId": "nPczCjzI2devNBz1zQrb",
+        "speed": 1,
+        "match": "Matches approved Brian settings in editorial brief; corrected composition retained native original audio; no independent biometric voice comparison."
+      }
     },
     "provider": {
       "autopilot": "PAUSED — My Videos only, nothing posts",
