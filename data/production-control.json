@@ -15357,7 +15357,7 @@
       "videoId": "f33c50a9-4499-472c-8662-55fdb29fd135",
       "jobId": "e69b9bf3-cc87-4f98-909f-201632e89699",
       "title": "What If Every Ocean Became Transparent?",
-      "status": "EXPORTED_CORRECTED_PROVIDER_REPORTED_AV_PASS_VOICE_MATCH_AND_DUPLICATE_CLEARANCE_PENDING_NOT_BOOKED",
+      "status": "BOOKED_QA_PASS",
       "estimatedDuration": 23,
       "estimatedCredits": 242,
       "actualBalanceChange": 242,
@@ -15368,16 +15368,25 @@
       "actualDuration": 31.7,
       "correctedUrl": "https://assets.vidiq.com/compositions/466bfcfa-daa2-494b-9c6c-58261227fc89/f8m54j6tvruvgqjtr5at8x3t.mp4",
       "qaJob": "job_3b33db91-1e2e-48aa-bf29-fae2afb23e4d",
-      "remaining": "Confirmed Brian voice ID and speed in provider full video data; corrected file outside AITuber needs separate Metricool booking after fresh complete direct queue clearance. No duplicate. Original export not approved.",
+      "remaining": "Postflight verify actual Dec11 publication. Do not publish original or intermediate.",
       "voiceVerification": {
         "providerVoiceId": "nPczCjzI2devNBz1zQrb",
         "speed": 1,
         "match": "Matches approved Brian settings in editorial brief; corrected composition retained native original audio; no independent biometric voice comparison."
-      }
+      },
+      "metricoolPostId": 461298875,
+      "uuid": "219778285640829574",
+      "scheduledAtOslo": "2026-12-11T18:00:00+01:00",
+      "providerMedia": "https://static.metricool.com/planner/202612/7751348-file-11993980011623971175.mp4",
+      "finalSha256": "4235b853bd1d84fe4be70e20290c6b4a66f55d9c078ddb8eaac135fcf3643184",
+      "finalQaJob": "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
+      "repair": "Actual frame inspection found geographically wrong generated trench map and dim unrecognizable Titanic. Replaced with labeled moving NOAA 2004 Titanic bow and NOAA/NCEI real bathymetry animation. Preserved native Brian narration and original remaining scenes. Full decode and montage passed; actual-file vidIQ reported PASS no problems.",
+      "credits": "0 new generation or purchases; 5 existing vidIQ QA credits",
+      "duplicateCheck": "AITuber all channels UI 0 up next and Metricool only existing Giza before booking; exact readback confirms both future rows, no duplicate."
     },
     "provider": {
       "autopilot": "PAUSED — My Videos only, nothing posts",
-      "publicationQueue": "0 upcoming authenticated UI; external Metricool Giza Dec16 protected",
+      "publicationQueue": "AITuber authenticated UI 0 upcoming; external Metricool ocean Dec11 and existing Giza Dec16 both PENDING",
       "refill": "Jan 3 shown authenticated dashboard"
     },
     "refrigeration": {
@@ -15388,7 +15397,7 @@
       "Earth had Saturn's rings",
       "You could see heat"
     ],
-    "workflow": "Await existing exact video. Export free, 1080p full actual AV QA, no booking before pass, no additional spend/purchase."
+    "workflow": "Final NOAA repaired file booked as Metricool Short; no duplicate AITuber upload."
   },
   "publicationPostflight20261209": {
     "checkedDateOslo": "2026-12-09",
@@ -15466,10 +15475,20 @@
       "height": 1920,
       "correctedQaJob": "job_3b33db91-1e2e-48aa-bf29-fae2afb23e4d",
       "correctedQA": "vidIQ reported PASS, no problems found, warm inquisitive scientific storyteller. Report did not supply requested detailed timestamps or compare exact approved narrator. No full independent voice-match claim; local direct MP4 DNS failed.",
-      "status": "EXPORTED_CORRECTED_PROVIDER_REPORTED_AV_PASS_VOICE_MATCH_AND_DUPLICATE_CLEARANCE_PENDING_NOT_BOOKED",
+      "status": "BOOKED_QA_PASS",
       "blocker": "Exact approved What If voice match not established; corrected actual file outside AI Tuber; complete direct queue not exposed in current connector, do not publish either version until clear. Prior latest UI recorded zero future direct posts, not a fresh full queue proof. Need detailed actual-file recheck if geography still uncertain.",
       "target": "Dec11 18:00",
-      "doNotDuplicate": true
+      "doNotDuplicate": true,
+      "metricoolPostId": 461298875,
+      "uuid": "219778285640829574",
+      "scheduledAtOslo": "2026-12-11T18:00:00+01:00",
+      "providerMedia": "https://static.metricool.com/planner/202612/7751348-file-11993980011623971175.mp4",
+      "finalSha256": "4235b853bd1d84fe4be70e20290c6b4a66f55d9c078ddb8eaac135fcf3643184",
+      "finalQaJob": "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
+      "actualDuration": 31.7,
+      "repair": "Actual frame inspection found geographically wrong generated trench map and dim unrecognizable Titanic. Replaced with labeled moving NOAA 2004 Titanic bow and NOAA/NCEI real bathymetry animation. Preserved native Brian narration and original remaining scenes. Full decode and montage passed; actual-file vidIQ reported PASS no problems.",
+      "credits": "0 new generation or purchases; 5 existing vidIQ QA credits",
+      "duplicateCheck": "AITuber all channels UI 0 up next and Metricool only existing Giza before booking; exact readback confirms both future rows, no duplicate."
     },
     "bizarreNext": {
       "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md",
