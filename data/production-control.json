@@ -15138,5 +15138,88 @@
     ],
     "note": "Halvor said Little Wild subscriber count came from campaigns. Retired channels must never receive production, uploads or promotion. Do not infer Ads account or brand account deletion; no such changes made. Public caches may lag.",
     "checkedAtOslo": "2026-12-08T20:33:19+01:00"
+  },
+  "whatIfAgentCheck20261209": {
+    "checkedDateOslo": "2026-12-09",
+    "lookaheadThrough": "2026-12-16",
+    "log": "data/whatif-agent-check-2026-12-09.md",
+    "logCommit": "7221ad8388df0a317b3481effcd09d741e95dc65",
+    "provider": {
+      "plan": "Pro",
+      "status": "active",
+      "credits": 287,
+      "monthlyCredits": 5000,
+      "netBalanceChangeSinceDec8": -1098,
+      "attribution": "not established by balance alone",
+      "catalogCount": 60,
+      "nextPageEmpty": true,
+      "channel": "@whatifin35seconds",
+      "channelConnected": true,
+      "metricoolFutureRows": 1,
+      "globalQueueAutoPilot": "not exposed; last pause historical"
+    },
+    "suez": {
+      "status": "published",
+      "publicationId": "b61f685b-2082-4721-8404-79220a73e21b",
+      "url": "https://www.youtube.com/watch?v=yKKK0t3wy_c"
+    },
+    "aviation": {
+      "status": "PUBLISHED_PRIOR_VERIFIED_DEC8",
+      "metricoolPostId": 456147853,
+      "url": "https://www.youtube.com/shorts/l37MSqdwgOo"
+    },
+    "refrigeration": {
+      "status": "scheduled",
+      "publicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
+      "scheduledAtOslo": "2026-12-09T18:00:00+01:00",
+      "preserve": true
+    },
+    "dec11": {
+      "status": "HOLD_NO_VERIFIED_MASTER_OR_BOOKING",
+      "title": "What If Every Ocean Became Transparent?",
+      "indicativeFullCost": 399,
+      "shortfall": 112,
+      "blocker": "287 available; binding quote and complete queue unavailable; no verified matching assets for cheaper mixed motion plan."
+    },
+    "dec13": {
+      "status": "HOLD_PAPER_EDIT_ONLY",
+      "title": "What If the Tides Stopped for a Week?"
+    },
+    "dec14": {
+      "status": "NO_VERIFIED_MASTER_OR_BOOKING"
+    },
+    "dec16": {
+      "status": "PENDING_EXISTING_BOOKING_PRESERVE",
+      "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?",
+      "metricoolPostId": 459944813,
+      "scheduledAtOslo": "2026-12-16T18:00:00+01:00",
+      "exactBookedFile": {
+        "width": 1920,
+        "height": 1080,
+        "durationSeconds": 110
+      },
+      "relatedProjects": [
+        "0b5a97e3-4316-4d4b-8c06-dad376936eff",
+        "ca373a03-941d-4d42-9f0e-6f1706646b57"
+      ],
+      "retrospectiveAvAudit": {
+        "jobId": "job_9e6e36d8-fca8-4243-a8dd-d1992135bf53",
+        "status": "PASS_REPORTED_BY_FULL_FILE_WATCH",
+        "exactVoiceIdentityAndOriginalShotlock": "not independently verified",
+        "vidiqCredits": 10
+      },
+      "doNotDuplicate": true
+    },
+    "reserveCount": 0,
+    "compliance": {
+      "newAiTuberGenerationCredits": 0,
+      "vidIQAnalysisCredits": 10,
+      "purchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "retiredChannels": 0,
+      "existingBookingsChanged": 0,
+      "newPublications": 0
+    }
   }
 }
