@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:31:10+01:00",
+  "updatedAt": "2026-12-09T16:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1054,8 +1054,8 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-08T16:33:10+01:00",
-      "lastCheckedAt": "2026-12-08T18:31:10+01:00",
-      "notificationRevision": 3,
+      "lastCheckedAt": "2026-12-09T16:35:00+01:00",
+      "notificationRevision": 4,
       "source": {
         "type": "authenticated_metricool_and_higgsfield",
         "paperEdit": "data/bizarre-past-sock-long-dec9-paper-edit-2026-12-06.md",
@@ -1073,14 +1073,14 @@
           "credits": 0
         }
       },
-      "summary": "Dec9 Bizarre Past long-form: export deadline Dec7 and QA/provider booking deadline Dec8 at 18:00 Oslo both missed. Fresh Metricool confirms no active booking. Fig3 workflow downloaded and uploaded; lower-cost provider quotes found, but 28.5 credits covers only two motion inserts and narration, not a complete quality-approved film. Final 16:9 master, adequate motion coverage, perceptual voice match and full AV QA remain absent. No verified reserve.",
+      "summary": "Dec9 Bizarre Past long film has no active Metricool booking; both deadlines missed. 17s source workflow animation rendered and uploaded for 0 credits. No final master, full motion coverage, exact voice match, full AV QA or approved available reserve. 29.39 credits; partial quote not total.",
       "action": "Preserve existing bookings; use source figures and cheaper quoted options only once full motion inventory and complete budget validated. No silent portrait substitution, purchases, or unreviewed publication.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPostflight20261208",
+      "latestControl": "data/production-control.json#publicationPreflight20261209",
       "latestEvidence": {
         "type": "authenticated Metricool + Higgsfield + publisher figures",
-        "control": "data/production-control.json#publicationPostflight20261208",
+        "control": "data/production-control.json#publicationPreflight20261209",
         "bundleMediaId": "0cff4a87-a06a-4d8c-acf7-6eedb157fbfc",
         "bundleSha256": "8bd026c8db1254d23a33485d06c298b6ed49177bbab57633d16662e1cc85842e",
         "higgsfieldCredits": 29.39,
@@ -1089,7 +1089,23 @@
         "figure3MediaId": "911304f8-a6c2-41ee-94cd-b59986596dd9",
         "partialQuoteCredits": 28.5,
         "bookingDeadlineMissed": true,
-        "fullAvQa": false
+        "fullAvQa": false,
+        "insert": {
+          "file": "bizarre-sock-analytical-workflow-insert-2026-12-09.mp4",
+          "mediaId": "7cdaf349-9a5b-4d80-bec8-0097dffcfa38",
+          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/7cdaf349-9a5b-4d80-bec8-0097dffcfa38.mp4",
+          "durationSeconds": 17,
+          "resolution": "1920x1080",
+          "bytes": 235945,
+          "sha256": "6ceef004a96e5657f4b41a8715ecfef71eae71b0438610bc4661c9252ccc65ae",
+          "source": "Dyer et al. 2018, PLOS ONE figure 3 https://doi.org/10.1371/journal.pone.0204699.g003; original full figure with separate animated explanatory labels",
+          "technicalDecode": "PASS",
+          "upload": "HTTP 200; Higgsfield media_confirm uploaded",
+          "audio": false,
+          "visualQA": "Preview path created but connector did not expose native image on earlier panel inspection; no perceptual full-file QA claimed",
+          "credits": 0,
+          "role": "supporting insert 74–91s; not a substitute for actual reconstruction motion, final export or full AV QA"
+        }
       }
     },
     {
@@ -1100,25 +1116,26 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-08T18:31:10+01:00",
-      "notificationRevision": 1,
+      "lastCheckedAt": "2026-12-09T16:35:00+01:00",
+      "notificationRevision": 2,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
         "control": "data/production-control.json#publicationPostflight20261206"
       },
-      "summary": "Dec9 refrigeration booking reconfirmed on correct YouTube channel; export completed, prior full-file QA, no public URL yet. No verified unallocated approved reserve. Dec11 transparent-ocean paper edit supersedes elevator as editorial priority only; no binding quote, master or booking. AI Tuber Pro 1385 credits freshly confirmed; global direct queue/AutoPilot visibility remains limited.",
+      "summary": "Dec9 refrigeration scheduled for 18:00 on correct channel; no public ID yet. Dec16 Giza active Metricool booking preserved. Dec11 transparent ocean indicative 399 vs 287 credits, 112 short; no binding quote, approved master or booking; no verified reserve.",
       "action": "Preserve Dec9. Verify binding quote and duplicate checks for Dec11 before generating, and full AV QA before booking; preserve reserve where feasible. No purchases.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPostflight20261208",
+      "latestControl": "data/production-control.json#publicationPreflight20261209",
       "latestEvidence": {
         "dec9PublicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
         "status": "scheduled",
         "scheduledAt": "2026-12-09T17:00:00Z",
-        "aiTuberCredits": 1385,
-        "catalogCount": 58,
+        "aiTuberCredits": 287,
+        "catalogCount": 60,
         "bindingQuote": "not exposed",
-        "verifiedReserve": 0
+        "verifiedReserve": 0,
+        "dec16MetricoolPostId": 459944813
       }
     }
   ]
