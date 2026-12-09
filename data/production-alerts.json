@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T16:35:00+01:00",
+  "updatedAt": "2026-12-09T18:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1050,11 +1050,11 @@
       "id": "bizarre-dec9-longform-at-risk-2026-12-06",
       "channel": "Bizarre Past",
       "category": "quality_gate_blocker",
-      "state": "open",
+      "state": "resolved",
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-08T16:33:10+01:00",
-      "lastCheckedAt": "2026-12-09T16:35:00+01:00",
+      "lastCheckedAt": "2026-12-09T18:35:00+01:00",
       "notificationRevision": 4,
       "source": {
         "type": "authenticated_metricool_and_higgsfield",
@@ -1073,11 +1073,11 @@
           "credits": 0
         }
       },
-      "summary": "Dec9 Bizarre Past long film has no active Metricool booking; both deadlines missed. 17s source workflow animation rendered and uploaded for 0 credits. No final master, full motion coverage, exact voice match, full AV QA or approved available reserve. 29.39 credits; partial quote not total.",
+      "summary": "Recovered Dec9 long film and both networks PUBLISHED according to authenticated Metricool 461160367; original export and booking deadlines were missed.",
       "action": "Preserve existing bookings; use source figures and cheaper quoted options only once full motion inventory and complete budget validated. No silent portrait substitution, purchases, or unreviewed publication.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPreflight20261209",
+      "latestControl": "data/production-control.json#publicationPostflight20261209",
       "latestEvidence": {
         "type": "authenticated Metricool + Higgsfield + publisher figures",
         "control": "data/production-control.json#publicationPreflight20261209",
@@ -1106,6 +1106,12 @@
           "credits": 0,
           "role": "supporting insert 74–91s; not a substitute for actual reconstruction motion, final export or full AV QA"
         }
+      },
+      "resolvedAt": "2026-12-09T18:35:00+01:00",
+      "resolution": {
+        "youtube": "https://www.youtube.com/watch?v=GqXbZaiV7Y0",
+        "tiktok": "https://www.tiktok.com/@bizzare.past/video/7717351861342260502",
+        "externalPlaybackVerified": false
       }
     },
     {
@@ -1116,27 +1122,46 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-09T16:35:00+01:00",
-      "notificationRevision": 2,
+      "lastCheckedAt": "2026-12-09T18:35:00+01:00",
+      "notificationRevision": 3,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
         "control": "data/production-control.json#publicationPostflight20261206"
       },
-      "summary": "Dec9 refrigeration scheduled for 18:00 on correct channel; no public ID yet. Dec16 Giza active Metricool booking preserved. Dec11 transparent ocean indicative 399 vs 287 credits, 112 short; no binding quote, approved master or booking; no verified reserve.",
-      "action": "Preserve Dec9. Verify binding quote and duplicate checks for Dec11 before generating, and full AV QA before booking; preserve reserve where feasible. No purchases.",
+      "summary": "Dec9 refrigeration published at 18:00:53; Dec11 ocean 31.7s corrected export after original QA FAIL geography, corrected provider AV report PASS but exact voice match and direct duplicate clearance remain unverified, no booking. AI Tuber balance zero; reserve zero verified.",
+      "action": "Do not regenerate or duplicate. Confirm exact approved narrator via actual audio comparison and complete direct queue; verify corrected file and schedule only when all gates clear. Preserve Dec16.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPreflight20261209",
+      "latestControl": "data/production-control.json#publicationPostflight20261209",
       "latestEvidence": {
-        "dec9PublicationId": "d0925166-87e2-4d05-ad1d-d67d8c165b3f",
-        "status": "scheduled",
-        "scheduledAt": "2026-12-09T17:00:00Z",
-        "aiTuberCredits": 287,
-        "catalogCount": 60,
-        "bindingQuote": "not exposed",
-        "verifiedReserve": 0,
-        "dec16MetricoolPostId": 459944813
+        "dec9Url": "https://www.youtube.com/watch?v=i5shinx0X9I",
+        "oceanOriginalQA": "job_80b13356-3a68-4f3d-86a6-b0ea4080e144",
+        "oceanCorrection": "job_b66ab106-5886-472e-8834-52161c8ea4cc",
+        "oceanCorrectedQA": "job_3b33db91-1e2e-48aa-bf29-fae2afb23e4d",
+        "correctedUrl": "https://assets.vidiq.com/compositions/466bfcfa-daa2-494b-9c6c-58261227fc89/f8m54j6tvruvgqjtr5at8x3t.mp4",
+        "aiTuberCredits": 0,
+        "metricoolDec16": 459944813
       }
+    },
+    {
+      "id": "bizarre-dec10-short-reserve-risk-2026-12-09",
+      "channel": "Bizarre Past",
+      "category": "production_deadline_blocker",
+      "state": "open",
+      "severity": "warning",
+      "confirmed": true,
+      "confirmedAt": "2026-12-09T18:35:00+01:00",
+      "lastCheckedAt": "2026-12-09T18:35:00+01:00",
+      "notificationRevision": 1,
+      "ownerActionRequired": false,
+      "notificationPolicy": "NO TELEGRAM",
+      "summary": "Dec10 preferred next Short has no active booking or verified master, 48h export and prior-day booking targets missed; no verified unallocated reserve. Seismoscope source-locked brief prepared, 403.39 Higgsfield credits observed.",
+      "source": {
+        "type": "authenticated Metricool and Higgsfield project/balance",
+        "control": "data/production-control.json#publicationPostflight20261209",
+        "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
+      },
+      "action": "Confirm image rights, duplicate history, full quote and exact Callum reference; produce/QA earliest feasible Short before booking; no purchases or reactivating duplicate Viking draft."
     }
   ]
 }
