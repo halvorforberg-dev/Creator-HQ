@@ -15310,5 +15310,28 @@
       "bookingChanges": 0,
       "newPublications": 0
     }
+  },
+  "latestBizarreShortRun20261209": {
+    "userInstruction": "Prioritize 3–5 engaging Shorts in succession; long-form later. Existing Dec9 booking preserved. New Bizarre slots after Dec9: 4–5 Shorts, aim next consecutive releases from Dec10 if available and QA passes; as budget allows, no superseded long-form production or duplicate draft activation.",
+    "precedence": "Overrides earlier Wednesday/Sunday long-form editorial target for unbooked Bizarre Past slots until 3–5 Shorts released. Does not change What If plan.",
+    "format": "9:16 1080p, 35–40s, strong 0–2s visual, precise narrative and payoff, subtle captions, historical facts, authentic artifact and clearly labeled reconstructions, full AV QA before publication.",
+    "budget": "403.39 Higgsfield credits at 17:57 Oslo; monthly replenishment 19 Dec 12:23 Oslo; target max around 80–95 credits per Short for 4–5 releases, quote and check balance ahead, no additional purchases.",
+    "candidates": [
+      "Zhang Heng seismoscope",
+      "al-Jazari elephant clock",
+      "Maya whistling vessel",
+      "Egyptian mechanical dog",
+      "Japanese wadokei seasonal clock"
+    ],
+    "today": {
+      "status": "BOOKED_NOT_YET_PUBLISHED",
+      "postId": 461160367,
+      "title": "This 1,700-Year-Old Sock Hid Three Dyes",
+      "plannedAtOslo": "2026-12-09T18:00:00+01:00",
+      "qaJob": "job_40a18e7f-8ad5-48ef-9b79-5cfa248f6661",
+      "qaResult": "PASS",
+      "assetSha256": "b07bd4db0f27837c586859b0dcf6858b522aa3885bfbf17028f77778e0f78546",
+      "details": "data/bizarre-past-dec9-publication-2026-12-09.md"
+    }
   }
 }
