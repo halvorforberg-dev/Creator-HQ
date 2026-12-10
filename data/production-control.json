@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T18:35:00+01:00",
+  "updatedAt": "2026-12-10T19:08:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -24,7 +24,7 @@
     "publishTimePrecision": "All newly produced or rescheduled videos target 18:00 Europe/Oslo. Existing six Bizarre Past publications are already verified at 18:00.",
     "watchHours": "Only valid public watch time from ordinary long-form uploads counts toward the standard public watch-hour route to YPP; Shorts-feed watch hours do not count toward that route. Do not treat 8 minutes as a minimum qualifying duration. Normal YPP eligibility rules and YouTube reporting still apply.",
     "oldLongFilmRuleSuperseded": "8–10-minute Sunday goal paused 2026-11-03 until user revisits it. No auto-extension of current scheduled video durations, and preserve existing verified bookings without duplicate.",
-    "productionPlatforms": "Active two-channel system: Bizarre Past -> Higgsfield -> Metricool; What If -> AI Tuber -> its own YouTube channel. Little Wild paused.",
+    "productionPlatforms": "Bizarre Past only: Higgsfield -> Metricool YouTube/TikTok. What If paused; only two existing Metricool bookings Dec 11 and 16 may publish; cancel AI Tuber afterward.",
     "creditBudgetBoundary": "AI Tuber credit budgets cover ONLY Little Wild Adventures and What If; What If does NOT require full-motion generated footage for every scene. Maintain current What If creative style and use efficient mixed visuals when it genuinely makes the film better. Little Wild still requires fully animated full motion; Bizarre Past remains Higgsfield-only.",
     "visualPolicyDecision": {
       "date": "2026-11-03",
@@ -255,6 +255,27 @@
         "approvedByHalvor": "2026-12-03 19:06 Europe/Oslo",
         "scope": "Only Dec4 What If Lightning Hit Your Car, up to 500 existing credits inclusive, no new charges; acknowledged potential refund effect. Dramatic throughout. Do not authorize other production."
       }
+    },
+    "latestActiveChannelDecision20261210": {
+      "decidedAt": "2026-12-10T19:07:54+01:00",
+      "userDecision": "Ingen flere filmer på What If. Publiser de to som er planlagt og så si opp abonnementet hos AI Tuber.",
+      "activeChannels": [
+        "Bizarre Past"
+      ],
+      "whatIfStatus": "PAUSED_NO_NEW_PRODUCTION",
+      "allowedRemainingBookings": [
+        {
+          "metricoolPostId": 461298875,
+          "date": "2026-12-11T18:00:00+01:00",
+          "title": "What If Every Ocean Became Transparent?"
+        },
+        {
+          "metricoolPostId": 459944813,
+          "date": "2026-12-16T18:00:00+01:00",
+          "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?"
+        }
+      ],
+      "instruction": "Preserve and verify these two existing bookings only. No new What If concepts, scripts, production, credits, exports, scheduling, reactivation, or extra uploads. After both publish, cancel AI Tuber subscription renewal, preserve account and content, verify cancellation. Do not resume automatically. Bizarre Past is sole active channel; preserve its QA, budget and existing queue."
     }
   },
   "channels": {
@@ -449,23 +470,14 @@
       "firstWords": "What if…",
       "mandatory": "Every new What If has a strong visible and spoken WHAT IF in 0–2 sec; specific exciting question, causal escalation and visible surprise at the end. Catastrophe videos must show the destructive consequences ON SCREEN, not only describe them. Example for ocean asteroid: actual tsunami wave impacting coast with distinctive damage, plausible recognisable locations/landmarks as explicitly fictional scenarios, changing cause/effect and a strong aftermath. No random still-image collage, repetitive narration, vague global map, unsupported landmark damage forecasts, or weak generic ending. Final MP4 must pass a documented visual beat-by-beat audit before booking.",
       "weeklyTarget": {
-        "shorts": 2,
-        "regularLongForm": 2,
-        "regularLongFormDurationMinutes": "3–4",
-        "time": "18:00 Europe/Oslo",
-        "formatOfLongForm": "ordinary public 16:9 upload",
-        "days": {
-          "monday": "Short 35–40 sec",
-          "wednesday": "Long-form 3–4 min",
-          "friday": "Short 35–40 sec",
-          "sunday": "Long-form 3–4 min"
-        },
-        "effectiveFrom": "2026-11-09",
-        "existingBookings": "Keep unchanged; only apply to new not-yet-booked uploads"
+        "shorts": 0,
+        "regularLongForm": 0,
+        "status": "PAUSED",
+        "existingBookings": "Preserve only Dec 11 and Dec 16 confirmed bookings."
       },
       "visualPolicy": "Priority: show the SPECIFIC impact/consequence explicitly, not generic narration over space/ocean imagery. For high-stakes disaster scenarios, script and storyboard must show the shock event, physical cascade, affected coastline/city, actual visible damage, human-scale aftermath and distinctive evidence-based payoff. Use purposeful continuous animated video for pivotal action; graphics/stills only for short factual bridges. Locations/landmarks may be used as clearly hypothetical visualizations when geographically plausible; do not assert exact flooding heights/destruction as a forecast. Keep story/audio cohesive and avoid montage confusion; the existing mixed-media format remains permissible in supporting scenes.",
       "productionCreditPolicy": "Prefer current AI Tuber setup and choose efficient visual type/clip mixes by topic. Do not force costly Max/Premium full-motion for all scenes. Confirm costs before generating and inspect finished MP4.",
-      "priority": "PRIMARY channel for shared AITuber production budget and agent focus",
+      "priority": "PAUSED; only two existing booked releases; cancel AI Tuber after both publish.",
       "nextGrowthTest20261114": {
         "producer": "AI Tuber; mixed visual media remain acceptable; not full-motion on every second.",
         "opening": "Open in 0–2 seconds with the most shocking clear visual/consequence and an explicit 'What if…?' question, then immediately progress the scenario.",
@@ -473,7 +485,7 @@
         "nextTest": "Test drastic high-stakes scenarios versus previous tame science explainers using comparable Shorts retention/engaged views, without claiming causality.",
         "cta": "A short invitation to consider the what-if only if it naturally follows the final insight."
       },
-      "status": "ACTIVE",
+      "status": "PAUSED_NO_NEW_PRODUCTION",
       "latestCatastropheQualityGate": "whatIfHappyTimesBadTimesQualityGate20261129"
     }
   },
@@ -7856,7 +7868,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-10T18:33:18+01:00",
+  "lastUpdatedAt": "2026-12-10T19:08:00+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -15950,5 +15962,26 @@
       "existingBookingsChanged": 0,
       "retiredChannelActivity": 0
     }
+  },
+  "whatIfPause20261210": {
+    "decidedAt": "2026-12-10T19:07:54+01:00",
+    "userDecision": "Ingen flere filmer på What If. Publiser de to som er planlagt og så si opp abonnementet hos AI Tuber.",
+    "activeChannels": [
+      "Bizarre Past"
+    ],
+    "whatIfStatus": "PAUSED_NO_NEW_PRODUCTION",
+    "allowedRemainingBookings": [
+      {
+        "metricoolPostId": 461298875,
+        "date": "2026-12-11T18:00:00+01:00",
+        "title": "What If Every Ocean Became Transparent?"
+      },
+      {
+        "metricoolPostId": 459944813,
+        "date": "2026-12-16T18:00:00+01:00",
+        "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?"
+      }
+    ],
+    "instruction": "Preserve and verify these two existing bookings only. No new What If concepts, scripts, production, credits, exports, scheduling, reactivation, or extra uploads. After both publish, cancel AI Tuber subscription renewal, preserve account and content, verify cancellation. Do not resume automatically. Bizarre Past is sole active channel; preserve its QA, budget and existing queue."
   }
 }
