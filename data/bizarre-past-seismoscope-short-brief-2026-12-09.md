@@ -4,3 +4,17 @@ Candidate for earliest new slot after Dec 9; no booking, no render, no credit sp
 Shotlock: 0–2s macro ball falls from dragon mouth into open toad (instant motion); 2–8s reveal eight oriented dragon heads on bronze vessel, title small; 8–16s same vessel shakes subtly, one dragon releases ball, audible metallic clink; 16–23s restrained animated directional ring, no exact epicenter/magnitude claim; 23–30s museum replica (only use cleared imagery; distinguish simplified replica); 30–38s original vessel silhouette fades to question-mark cutaway, do not present a particular internal mechanism as established. Label all AI scenes illustrative reconstruction. No invented historical footage.
 Sources: https://americanhistory.si.edu/collections/object/nmah_1135162 ; https://www.si.edu/object/chinese-seismoscope-replica%3Anmah_1135162 ; https://collection.sciencemuseumgroup.org.uk/objects/co54055/model-of-the-zhang-heng-seismoscope- . Smithsonian metadata CC0 does not establish image rights; clear image before use. No claim of predicting earthquakes, exact original internal design or surviving original.
 Budget target 80–95 Higgsfield credits, indicative only; exact MAGI model quote, source image rights, duplicate history check and legacy Callum engine/preset full audible comparison required before generation/booking. No purchases. Alternate candidate with authentic public-domain manuscript: Al-Jazari elephant clock, Met folio 1315 https://www.metmuseum.org/art/collection/search/451402 and https://www.metmuseum.org/art/collection/search/451300?pg=1 . The Dec9 published long remains protected.
+
+## Production and provider proof — 10 Dec 2026
+
+- Final title: **The Dragon That Pointed Toward Earthquakes**.
+- Locked narration: 94 words, exact Callum voice ID `858499d9-fef5-40e1-bc29-b4dc661dc283`, no pitch shift.
+- Higgsfield generation jobs: scenes `ca6cee6a-9c96-436f-baf6-25452f5f82f8`, `11bfdf0d-4a7d-4522-9095-fc9be671863e`, `a44d5f44-9520-44ea-9da8-7bba8fc2a570`; narration `018cdee9-2e08-43ff-81e3-ad2cbf968530`.
+- Exact paid production cost: **91.8 Higgsfield credits** (30 + 30 + 30 + 1.8). Balance after production: **311.59**, Ultra. No active Higgsfield jobs.
+- Final v4: 38.80 s, 1080×1920, H.264/AAC, SHA256 `159982aed00abd0c1768530290ce51366d396717d690bf477cba70b1930dcf28`; Higgsfield media ID `26304f64-8135-4045-85a3-dabe582dde51`.
+- Corrections before approval: clipped over-wide subtitles were rebuilt; single-frame caption overlaps were removed; misleading compass frames were cut; existing footage was reframed instead of spending more credits.
+- Final audio: complete ASR match through 38.78 s, −16.3 LUFS, −1.4 dBTP, no detected long silence. Full decode passed.
+- Full vidIQ AV audit job `job_e0609931-ff65-4ed2-878e-5124a18644d2` used 5 existing analysis credits and returned **PASS — no problems found**.
+- Viewer payoff: the seismoscope indicated the direction of shaking; the original internal mechanism is lost and modern reconstructions remain theories.
+- Metricool provider proof: post **462029570**, UUID `-5954523385455030902`, Saturday **12 Dec 2026 at 18:00 Europe/Oslo**, YouTube **PENDING**, TikTok **PENDING**, autoPublish=true, draft=false. Stored media: `https://static.metricool.com/planner/202612/7296504-file-10662918841553961517.mp4`.
+- Existing 13 Dec Viking item **452364124** remains a protected draft with autoPublish=false and was not changed or counted as an active verified booking/reserve.
