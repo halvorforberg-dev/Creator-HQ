@@ -256,6 +256,34 @@
         "scope": "Only Dec4 What If Lightning Hit Your Car, up to 500 existing credits inclusive, no new charges; acknowledged potential refund effect. Dramatic throughout. Do not authorize other production."
       }
     },
+    "bizarrePastGrowthPromptWorkflow20261210": {
+      "effectiveDate": "2026-12-10",
+      "approvedByHalvor": "2026-12-10 22:48 Europe/Oslo",
+      "scope": "Bizarre Past only; applies to every new editorial batch, never overrides existing bookings or quality/credit limits.",
+      "workflow": [
+        {
+          "step": "Viral content discovery",
+          "instruction": "Analyze the last 28 days of verified audience demand and recent high-performing comparable history/archaeology videos; identify underserved topics, content gaps, and 10 original ideas. Rank by actual demand evidence, topic fit, visual payoff, factual confidence, existing backlog overlap and estimated production cost. Separate unavailable demand data from a verified trend."
+        },
+        {
+          "step": "High-CTR titles and packaging",
+          "instruction": "Generate 10 accurate English titles for the selected topic. Rank realistic curiosity potential and test title/thumbnail congruence; avoid misleading claims, inflated values, and fake guarantees. Choose final title before production. Shorts: optimize first frame and viewed-vs-swiped; long-form: title/thumbnail and CTR."
+        },
+        {
+          "step": "High-retention script",
+          "instruction": "Write a natural English script and timecoded shot plan with spoken/visible Did you know hook and compelling authentic object or action in the first two seconds, curiosity-driven transitions, visual evidence, escalating reveals, and a clear truthful payoff. Remove filler and distracting overlay text. Verify authoritative sources, visual rights, labeled reconstruction, voice/music and full finished playback before scheduling."
+        },
+        {
+          "step": "Viral video reverse engineering",
+          "instruction": "Compare relevant outlier videos against their channels and publication age; analyze topic selection, hook, titles, thumbnails, visual sequence, storytelling, pacing and payoff. Adapt original techniques without copying content or claiming correlation is causation. Use the successful toe prosthesis film as a useful own-channel benchmark, not a guarantee."
+        },
+        {
+          "step": "Growth audit",
+          "instruction": "Weekly compare equivalent formats and publication age using engaged views, early retention, viewed-vs-swiped, subscriptions per 1000 views, long-form CTR and qualified public watch hours; distinguish Shorts feed watch time from eligible long-form hours. Identify bottlenecks and prioritize a rolling 30-day action plan."
+        }
+      ],
+      "preflight": "Document evidence, originality, estimated Higgsfield credits and shot plan before generating. No new purchases, ads or extra subscriptions absent approval. Existing publishing plan and QA remain unchanged."
+    },
     "latestActiveChannelDecision20261210": {
       "decidedAt": "2026-12-10T19:07:54+01:00",
       "userDecision": "Ingen flere filmer på What If. Publiser de to som er planlagt og så si opp abonnementet hos AI Tuber.",
