@@ -15661,5 +15661,58 @@
     ],
     "nextPriority": "Prepare Short 2 script-first, beginning with al-Jazari's elephant clock unless a fresh queue/duplicate/source-rights check selects a stronger approved candidate. Do not start new longform.",
     "blockers": []
+  },
+  "jarvisNoonOversight20261210": {
+    "checkedAtOslo": "2026-12-10 12:00 run",
+    "lookaheadThrough": "2026-12-17",
+    "verifiedBookings": [
+      {
+        "channel": "What If",
+        "id": 461298875,
+        "date": "2026-12-11 18:00",
+        "status": "PENDING",
+        "title": "What If Every Ocean Became Transparent?"
+      },
+      {
+        "channel": "Bizarre Past",
+        "id": 462029570,
+        "date": "2026-12-12 18:00",
+        "status": "PENDING YouTube and TikTok",
+        "title": "The Dragon That Pointed Toward Earthquakes"
+      },
+      {
+        "channel": "What If",
+        "id": 459944813,
+        "date": "2026-12-16 18:00",
+        "status": "PENDING",
+        "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?"
+      }
+    ],
+    "preservedDraft": {
+      "id": 452364124,
+      "date": "2026-12-13",
+      "status": "draft, autoPublish false; not scheduled"
+    },
+    "credits": {
+      "higgsfield": 311.59,
+      "aiTuber": 0,
+      "monthlyAiTuber": 5000
+    },
+    "next": {
+      "bizarre": "Elephant clock paper lock, data/bizarre-past-elephant-clock-short-brief-2026-12-10.md commit 911d90836609dc2fd35ff41f6e85991331bbe877; check queue and active agent before any generation. May target Dec14 but not booked.",
+      "whatif": "Ringed Earth paper lock already prepared by channel agent; zero credits. Preserve Dec11 and Dec16, no duplicate."
+    },
+    "freeResearch": {
+      "whatif": "Large competitor's 2019 Earth rings hypothetical 5.04M lifetime views, Oct23 2026 ancient rings story 283,874 reported; directional topic signal only.",
+      "bizarre": "Elephant clock narrow demand mixed; Met primary artifact source and public domain verified. Opening focus mechanical action rather than unsupported world-first claims."
+    },
+    "compliance": {
+      "newCreditsSpent": 0,
+      "purchases": 0,
+      "newBookings": 0,
+      "publicationChanges": 0,
+      "retiredChannels": 0
+    },
+    "blocker": "No new AI Tuber credits; no new user action needed today, existing bookings preserved."
   }
 }
