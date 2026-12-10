@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T18:35:00+01:00",
+  "updatedAt": "2026-12-10T16:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1122,25 +1122,23 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-09T18:35:00+01:00",
-      "notificationRevision": 3,
+      "lastCheckedAt": "2026-12-10T16:35:00+01:00",
+      "notificationRevision": 4,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
         "control": "data/production-control.json#publicationPostflight20261206"
       },
-      "summary": "Dec9 refrigeration published at 18:00:53; Dec11 ocean 31.7s corrected export after original QA FAIL geography, corrected provider AV report PASS but exact voice match and direct duplicate clearance remain unverified, no booking. AI Tuber balance zero; reserve zero verified.",
-      "action": "Do not regenerate or duplicate. Confirm exact approved narrator via actual audio comparison and complete direct queue; verify corrected file and schedule only when all gates clear. Preserve Dec16.",
+      "summary": "Dec11 transparent ocean repaired final is actively booked on correct YouTube via Metricool 461298875, prior exact-file PASS re-read. Dec16 booking preserved. Dec13/14/18 no verified master; AI Tuber 0 credits; no verified reserve. Global direct queue not exposed; new playback blocked by DNS.",
+      "action": "Preserve both active bookings; no duplicate AI Tuber upload. Ringed Earth paper lock only; no generation with zero credits. Review next qualified reserve when possible.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPostflight20261209",
+      "latestControl": "data/production-control.json#publicationPreflight20261210",
       "latestEvidence": {
-        "dec9Url": "https://www.youtube.com/watch?v=i5shinx0X9I",
-        "oceanOriginalQA": "job_80b13356-3a68-4f3d-86a6-b0ea4080e144",
-        "oceanCorrection": "job_b66ab106-5886-472e-8834-52161c8ea4cc",
-        "oceanCorrectedQA": "job_3b33db91-1e2e-48aa-bf29-fae2afb23e4d",
-        "correctedUrl": "https://assets.vidiq.com/compositions/466bfcfa-daa2-494b-9c6c-58261227fc89/f8m54j6tvruvgqjtr5at8x3t.mp4",
+        "metricoolDec11": 461298875,
+        "metricoolDec16": 459944813,
+        "finalQA": "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
         "aiTuberCredits": 0,
-        "metricoolDec16": 459944813
+        "reserve": 0
       }
     },
     {
@@ -1151,17 +1149,25 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-09T18:35:00+01:00",
-      "notificationRevision": 1,
+      "lastCheckedAt": "2026-12-10T16:35:00+01:00",
+      "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec10 preferred next Short has no active booking or verified master, 48h export and prior-day booking targets missed; no verified unallocated reserve. Seismoscope source-locked brief prepared, 403.39 Higgsfield credits observed.",
+      "summary": "Preferred Dec10 Short not booked; channel agent recovered seismoscope for Dec12, both providers PENDING, prior actual-file QA PASS re-read; original date missed. No verified unallocated reserve. Next elephant clock no YouTube title match; three motion shots plus Callum quoted 76.65 credits, total assembly/QA and TikTok/active job duplicate clearance remain.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Confirm image rights, duplicate history, full quote and exact Callum reference; produce/QA earliest feasible Short before booking; no purchases or reactivating duplicate Viking draft."
+      "action": "Preserve Dec12 booking and inactive Viking draft. Finish next distinct short within verified 311.59 balance after full preflight; do not start duplicate parallel work. No purchases.",
+      "latestControl": "data/production-control.json#publicationPreflight20261210",
+      "latestEvidence": {
+        "metricoolDec12": 462029570,
+        "finalQA": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
+        "higgsfieldCredits": 311.59,
+        "quoteSubtotal": 76.65,
+        "reserve": 0
+      }
     }
   ]
 }
