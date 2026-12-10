@@ -15983,5 +15983,17 @@
       }
     ],
     "instruction": "Preserve and verify these two existing bookings only. No new What If concepts, scripts, production, credits, exports, scheduling, reactivation, or extra uploads. After both publish, cancel AI Tuber subscription renewal, preserve account and content, verify cancellation. Do not resume automatically. Bizarre Past is sole active channel; preserve its QA, budget and existing queue."
+  },
+  "bizarreAssetFirstReserve20261210": {
+    "status": "RESEARCH_RESERVE_NOT_PRODUCTION_APPROVAL",
+    "checkedAt": "2026-12-10",
+    "priority": "Optional low-credit visual research for Bizarre Past only. Preserve existing booked topics and established Higgsfield production pipeline.",
+    "candidate": "Roman dodecahedron, Hunt Museum HCM 157: 12 pentagonal faces with unequal circular holes, miniature spheres at vertices. Purpose unknown; measuring, game, candle or ritual explanations remain hypotheses, not proven.",
+    "sources": [
+      "https://www.huntmuseum.com/stories/objects-in-focus/roman-empire-dodecahedron/",
+      "https://sketchfab.com/3d-models/dodecahedron-ed2916a7d53d4b80bc22e75fbf526979",
+      "https://www.metmuseum.org/fr/press-releases/3-d-models-announcement-2026"
+    ],
+    "workflow": "Check own published/scheduled catalog and prior topic backlog for duplicate, demand compared with existing reserve candidates, exact download license and attribution. Hunt model CC Attribution reported by research; exact version and availability not yet independently verified. The Met confirms >100 scans; majority CC0, check individual asset license. Test local genuine-3D asset motion as factual insert (camera/lighting only, retain geometry), pair with original Higgsfield contextual reconstructions marked illustrative. No still slideshow, no claim any purpose solved, no credits committed; do not substitute this for already booked or active production. Full AV-QA still mandatory."
   }
 }
