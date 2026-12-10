@@ -15515,5 +15515,74 @@
       "existingBookingsChanged": 0,
       "retiredChannelActivity": 0
     }
+  },
+  "whatIfAgentCheck20261210": {
+    "checkedDateOslo": "2026-12-10",
+    "lookaheadThrough": "2026-12-18",
+    "provider": {
+      "plan": "Pro",
+      "status": "active",
+      "credits": 0,
+      "monthlyCredits": 5000,
+      "previousUiRefill": "2027-01-03 (not freshly verified)",
+      "channel": "@whatifin35seconds",
+      "channelConnected": true,
+      "catalog": "complete first page, empty continuation; latest entry ocean, older original IDs confirmed completed/exported",
+      "directQueue": "GET /publications not supported; no live global UI/AutoPilot read; prior Dec9 authenticated UI paused and 0 upcoming only",
+      "vidIQCredits": 1663
+    },
+    "refrigeration": {
+      "status": "published",
+      "url": "https://www.youtube.com/watch?v=i5shinx0X9I",
+      "publishedAt": "2026-12-09T17:00:53.472Z",
+      "preserve": true
+    },
+    "dec11": {
+      "status": "PENDING_EXISTING_BOOKING_PRESERVE",
+      "title": "What If Every Ocean Became Transparent?",
+      "videoId": "f33c50a9-4499-472c-8662-55fdb29fd135",
+      "originalExportId": "067a2736-f86b-4a7e-90ff-4b01aeaa4bf2",
+      "metricoolPostId": 461298875,
+      "uuid": "219778285640829574",
+      "scheduledAtOslo": "2026-12-11T18:00:00+01:00",
+      "media": "https://static.metricool.com/planner/202612/7751348-file-11993980011623971175.mp4",
+      "finalQaJob": "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
+      "qa": "prior corrected exact-file PASS reread from completed vidIQ job today; no independent new AV playback or voice biometric test. Do not repost original or intermediate.",
+      "madeForKids": false,
+      "aiDisclosure": true,
+      "doNotDuplicate": true
+    },
+    "dec13": {
+      "status": "HOLD_NO_MASTER_ZERO_CREDITS",
+      "candidate": "What If Earth Had Saturn's Rings?",
+      "brief": "data/whatif-ringed-earth-long-shotlock-2026-12-10.md",
+      "briefCommit": "c2c65d2f0e6003b3d14f5ecdfd36dcf3324b706a",
+      "editorial": "supersedes unbooked tides candidate; ring geometry with polar horizon twist, 112s 16:9, 19 motion shots, two titles, four hooks, sources and voice locked on paper",
+      "indicativeCredits": 1176,
+      "quote": "not binding; no spending"
+    },
+    "dec14": {
+      "status": "HOLD_NO_MASTER_ZERO_CREDITS"
+    },
+    "dec16": {
+      "status": "PENDING_EXISTING_BOOKING_PRESERVE",
+      "metricoolPostId": 459944813,
+      "scheduledAtOslo": "2026-12-16T18:00:00+01:00",
+      "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?"
+    },
+    "dec18": {
+      "status": "HOLD_NO_MASTER_ZERO_CREDITS"
+    },
+    "reserveCount": 0,
+    "compliance": {
+      "newAiTuberGenerationCredits": 0,
+      "vidIQCreditsUsed": 0,
+      "purchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "retiredChannels": 0,
+      "existingBookingsChanged": 0,
+      "newPublications": 0
+    }
   }
 }
