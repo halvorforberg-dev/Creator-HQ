@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T16:35:00+01:00",
+  "updatedAt": "2026-12-10T18:33:18+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1122,7 +1122,7 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-10T16:35:00+01:00",
+      "lastCheckedAt": "2026-12-10T18:33:18+01:00",
       "notificationRevision": 4,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
@@ -1132,13 +1132,15 @@
       "action": "Preserve both active bookings; no duplicate AI Tuber upload. Ringed Earth paper lock only; no generation with zero credits. Review next qualified reserve when possible.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPreflight20261210",
+      "latestControl": "data/production-control.json#publicationPostflight20261210",
       "latestEvidence": {
         "metricoolDec11": 461298875,
         "metricoolDec16": 459944813,
         "finalQA": "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
         "aiTuberCredits": 0,
-        "reserve": 0
+        "reserve": 0,
+        "correctChannel": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+        "bookingPending": true
       }
     },
     {
@@ -1149,24 +1151,26 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-10T16:35:00+01:00",
+      "lastCheckedAt": "2026-12-10T18:33:18+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Preferred Dec10 Short not booked; channel agent recovered seismoscope for Dec12, both providers PENDING, prior actual-file QA PASS re-read; original date missed. No verified unallocated reserve. Next elephant clock no YouTube title match; three motion shots plus Callum quoted 76.65 credits, total assembly/QA and TikTok/active job duplicate clearance remain.",
+      "summary": "Dec10 preferred Short missed, not a failed verified booking. Dec12 seismoscope remains actively booked on both networks. No verified reserve. Elephant clock TikTok history search now clear for reported 39 rows (one blank description); both Met folios public domain, but direct image retrieval DNS blocked. No generation started; final assembly, continuity and QA remain.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Preserve Dec12 booking and inactive Viking draft. Finish next distinct short within verified 311.59 balance after full preflight; do not start duplicate parallel work. No purchases.",
-      "latestControl": "data/production-control.json#publicationPreflight20261210",
+      "action": "Preserve Dec12 booking and inactive Viking draft. Recover the public-domain Met image bytes, confirm remaining total quote and no parallel jobs, then produce distinct short within existing budget; no purchases.",
+      "latestControl": "data/production-control.json#publicationPostflight20261210",
       "latestEvidence": {
         "metricoolDec12": 462029570,
         "finalQA": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
         "higgsfieldCredits": 311.59,
         "quoteSubtotal": 76.65,
-        "reserve": 0
+        "reserve": 0,
+        "tiktokDuplicateSearch": "No match in reported 39 descriptions",
+        "metSourceAsset": "DNS retrieval failed"
       }
     }
   ]
