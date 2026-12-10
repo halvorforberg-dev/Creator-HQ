@@ -15584,5 +15584,82 @@
       "existingBookingsChanged": 0,
       "newPublications": 0
     }
+  },
+  "bizarrePastShortRunProgress20261210": {
+    "checkedAt": "2026-12-10T09:20:00+01:00",
+    "sourceDecision": "latestBizarreShortRun20261209",
+    "runTarget": "3–5 strong Shorts before any new longform; attempt four within the existing budget",
+    "status": "short_1_qa_passed_and_provider_booked",
+    "completedInCurrentRun": 1,
+    "currentShort": {
+      "subject": "Zhang Heng seismoscope",
+      "title": "The Dragon That Pointed Toward Earthquakes",
+      "finalDurationSeconds": 38.8,
+      "format": "1080x1920 9:16 H.264/AAC",
+      "exactVoice": {
+        "name": "Callum",
+        "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+        "pitchShift": false
+      },
+      "scriptWords": 94,
+      "scriptSha256": "0f672343be994c9db930406d97ce2ec1f4548686210b73567229f0a8a249744d",
+      "finalSha256": "159982aed00abd0c1768530290ce51366d396717d690bf477cba70b1930dcf28",
+      "finalMediaId": "26304f64-8135-4045-85a3-dabe582dde51",
+      "finalMediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/26304f64-8135-4045-85a3-dabe582dde51.mp4",
+      "providerJobs": {
+        "scene1": "ca6cee6a-9c96-436f-baf6-25452f5f82f8",
+        "scene2": "11bfdf0d-4a7d-4522-9095-fc9be671863e",
+        "scene3": "a44d5f44-9520-44ea-9da8-7bba8fc2a570",
+        "narration": "018cdee9-2e08-43ff-81e3-ad2cbf968530"
+      },
+      "higgsfieldCreditsSpent": 91.8,
+      "qa": {
+        "decode": "pass",
+        "transcript": "complete and matched through 38.78s",
+        "audio": "-16.3 LUFS, -1.4 dBTP, no detected long silence",
+        "visual": "full-motion reviewed; inaccurate compass frames removed; mobile captions corrected",
+        "vidiqFullAvAudit": {
+          "jobId": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
+          "credits": 5,
+          "verdict": "PASS",
+          "problems": "none"
+        },
+        "conclusion": "Viewer learns that the device indicated shaking direction, while the lost internal mechanism remains unknown."
+      },
+      "metricool": {
+        "brandId": "7296504",
+        "postId": 462029570,
+        "uuid": "-5954523385455030902",
+        "publicationDate": "2026-12-12T18:00:00+01:00",
+        "timezone": "Europe/Oslo",
+        "autoPublish": true,
+        "draft": false,
+        "youtubeStatus": "PENDING",
+        "tiktokStatus": "PENDING",
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=-5954523385455030902",
+        "storedMedia": "https://static.metricool.com/planner/202612/7296504-file-10662918841553961517.mp4"
+      }
+    },
+    "providerState": {
+      "higgsfieldPlan": "ultra",
+      "higgsfieldCreditsRemaining": 311.59,
+      "activeHiggsfieldJobs": 0,
+      "nextMonthlyCreditsAt": "2026-12-19T12:23:00+01:00"
+    },
+    "protectedQueue": [
+      {
+        "postId": 461160367,
+        "title": "This 1,700-Year-Old Sock Hid Three Dyes",
+        "state": "published; do not duplicate"
+      },
+      {
+        "postId": 452364124,
+        "date": "2026-12-13T18:00:00+01:00",
+        "title": "Vikings Were in America 471 Years Before Columbus — The Proof in the Wood",
+        "state": "existing draft, autoPublish=false; preserve and do not count as verified booking or QA reserve"
+      }
+    ],
+    "nextPriority": "Prepare Short 2 script-first, beginning with al-Jazari's elephant clock unless a fresh queue/duplicate/source-rights check selects a stronger approved candidate. Do not start new longform.",
+    "blockers": []
   }
 }
