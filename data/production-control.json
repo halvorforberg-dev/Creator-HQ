@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-10T16:35:00+01:00",
-      "evidence": "Fresh Metricool both brands Dec10–18, 61 AI Tuber catalog rows, 4 Higgsfield projects (26 video assets in 3 historical projects, none in All generations), no Editing Room projects; new seismoscope and ocean masters already allocated. Older candidates not documented as approved and unallocated; no verified reserve. Global direct AI Tuber queue not exposed; inventory not exhaustive of unlinked media.",
+      "lastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
+      "evidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-10T16:35:00+01:00",
-      "whatIfEvidence": "Fresh Metricool both brands Dec10–18, 61 AI Tuber catalog rows, 4 Higgsfield projects (26 video assets in 3 historical projects, none in All generations), no Editing Room projects; new seismoscope and ocean masters already allocated. Older candidates not documented as approved and unallocated; no verified reserve. Global direct AI Tuber queue not exposed; inventory not exhaustive of unlinked media.",
+      "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
+      "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
       "verifiedByChannel": {
         "bizarre": 0,
         "whatif": 0
@@ -7856,7 +7856,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-09T18:35:00+01:00",
+  "lastUpdatedAt": "2026-12-10T18:33:18+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -15805,6 +15805,144 @@
     },
     "compliance": {
       "newGenerationCredits": 0,
+      "purchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "newBookings": 0,
+      "existingBookingsChanged": 0,
+      "retiredChannelActivity": 0
+    }
+  },
+  "publicationPostflight20261210": {
+    "checkedAtOslo": "2026-12-10T18:33:18+01:00",
+    "phase": "evening postflight",
+    "lookaheadThrough": "2026-12-18",
+    "today": {
+      "bizarre": {
+        "status": "MISSED_PREFERRED_UNBOOKED_SHORT_NO_VERIFIED_RECOVERY_TODAY",
+        "detail": "No Dec10 active Metricool row. Dec12 seismoscope is already booked; preserve. No new TikTok video reported in connected analytics today; no proof of a platform failure."
+      },
+      "whatIf": {
+        "status": "NO_EDITORIAL_SLOT",
+        "detail": "No Dec10 Metricool booking; complete direct queue unavailable. Dec9 refrigeration reconfirmed published directly via AI Tuber d0925166-87e2-4d05-ad1d-d67d8c165b3f, platform i5shinx0X9I."
+      }
+    },
+    "future": [
+      {
+        "date": "2026-12-11",
+        "whatIf": {
+          "title": "What If Every Ocean Became Transparent?",
+          "status": "PENDING",
+          "id": 461298875,
+          "uuid": "219778285640829574",
+          "time": "18:00",
+          "media": "https://static.metricool.com/planner/202612/7751348-file-11993980011623971175.mp4",
+          "qaJob": "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
+          "qa": "Prior exact-file vidIQ PASS reread at zero cost; no fresh full playback or independent voice match; active Metricool short, correct connected YouTube UCUZ1h_XukdY1IQvwwuEnW0Q, autoPublish true, draft false."
+        },
+        "bizarre": "No active booking; preferred consecutive Shorts target not met."
+      },
+      {
+        "date": "2026-12-12",
+        "bizarre": {
+          "title": "The Dragon That Pointed Toward Earthquakes",
+          "id": 462029570,
+          "uuid": "-5954523385455030902",
+          "time": "18:00",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "qaJob": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
+          "qa": "Prior PASS re-read; 38.8s portrait; Metricool metadata type video rather than short. No format change or booking edit."
+        }
+      },
+      {
+        "date": "2026-12-13",
+        "bizarre": "Inactive Viking draft 452364124; preserve, not a booking",
+        "whatIf": "Ringed Earth brief only; 0 AI Tuber credits, no master"
+      },
+      {
+        "date": "2026-12-14",
+        "bizarre": "Elephant clock next candidate; no booking",
+        "whatIf": "No verified master/booking"
+      },
+      {
+        "date": "2026-12-16",
+        "bizarre": "No verified booking",
+        "whatIf": {
+          "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?",
+          "status": "PENDING",
+          "id": 459944813,
+          "uuid": "-202256530907314880",
+          "time": "18:00"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "bizarre": "No verified booking",
+        "whatIf": "No verified booking"
+      }
+    ],
+    "providerReadback": {
+      "metricool": [
+        {
+          "id": 461298875,
+          "uuid": "219778285640829574",
+          "date": "2026-12-11T18:00:00+01:00",
+          "youtube": "PENDING",
+          "draft": false,
+          "autoPublish": true
+        },
+        {
+          "id": 462029570,
+          "uuid": "-5954523385455030902",
+          "date": "2026-12-12T18:00:00+01:00",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "draft": false,
+          "autoPublish": true
+        },
+        {
+          "id": 459944813,
+          "uuid": "-202256530907314880",
+          "date": "2026-12-16T18:00:00+01:00",
+          "youtube": "PENDING",
+          "draft": false,
+          "autoPublish": true
+        },
+        {
+          "id": 452364124,
+          "date": "2026-12-13T18:00:00+01:00",
+          "draft": true,
+          "autoPublish": false
+        }
+      ],
+      "aiTuberCredits": 0,
+      "higgsfieldCredits": 311.59,
+      "qaReread": [
+        "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
+        "job_e0609931-ff65-4ed2-878e-5124a18644d2"
+      ],
+      "qaRereadResult": "Both completed PASS, no problems found; not a new full playback."
+    },
+    "reserve": {
+      "bizarre": 0,
+      "whatIf": 0,
+      "evidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive."
+    },
+    "action": {
+      "elephantClock": {
+        "tiktokDuplicateCheck": "Authenticated Metricool TikTok descriptions, dates and URLs Oct7–Dec10: 39 rows, none mention elephant clock/al-Jazari. One blank description; not exhaustive of private/deleted/unreported media. Prior owner YouTube title search no match.",
+        "sourceRights": "Met object 57.51.23 (451402) and 55.121.13 (451300) freshly confirmed Public Domain, dated 1315; Met documents bird, ball, driver and water-clock design.",
+        "sourceImageUrls": [
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/451402/903999/main-image",
+          "https://collectionapi.metmuseum.org/api/collection/v1/iiif/451300/1520155/main-image"
+        ],
+        "assetBlocker": "Both binary image fetches failed DNS locally, web image endpoint inaccessible; no downloaded master or upload claimed. Prior subtotal 76.65 credits excludes full assembly and audio/QA. No new parallel production started until source continuity, remaining quote and agent coordination clear."
+      }
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "vidIQUsed": 0,
       "purchases": 0,
       "ads": 0,
       "telegram": 0,
