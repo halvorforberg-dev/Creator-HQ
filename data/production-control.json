@@ -7602,11 +7602,11 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-09T18:35:00+01:00",
-      "evidence": "Current Metricool queues; 61 AI Tuber entries, only new ocean export assigned Dec11, corrected not fully cleared; 4 Higgsfield projects and no Editing Room projects, previous detailed asset inventory this afternoon. No verified unallocated master; not exhaustive of unlinked private files.",
+      "lastVerifiedAtOslo": "2026-12-10T16:35:00+01:00",
+      "evidence": "Fresh Metricool both brands Dec10–18, 61 AI Tuber catalog rows, 4 Higgsfield projects (26 video assets in 3 historical projects, none in All generations), no Editing Room projects; new seismoscope and ocean masters already allocated. Older candidates not documented as approved and unallocated; no verified reserve. Global direct AI Tuber queue not exposed; inventory not exhaustive of unlinked media.",
       "whatIfVerifiedCount": 0,
-      "whatIfLastVerifiedAtOslo": "2026-12-09T18:35:00+01:00",
-      "whatIfEvidence": "Current Metricool queues; 61 AI Tuber entries, only new ocean export assigned Dec11, corrected not fully cleared; 4 Higgsfield projects and no Editing Room projects, previous detailed asset inventory this afternoon. No verified unallocated master; not exhaustive of unlinked private files.",
+      "whatIfLastVerifiedAtOslo": "2026-12-10T16:35:00+01:00",
+      "whatIfEvidence": "Fresh Metricool both brands Dec10–18, 61 AI Tuber catalog rows, 4 Higgsfield projects (26 video assets in 3 historical projects, none in All generations), no Editing Room projects; new seismoscope and ocean masters already allocated. Older candidates not documented as approved and unallocated; no verified reserve. Global direct AI Tuber queue not exposed; inventory not exhaustive of unlinked media.",
       "verifiedByChannel": {
         "bizarre": 0,
         "whatif": 0
@@ -15714,5 +15714,103 @@
       "retiredChannels": 0
     },
     "blocker": "No new AI Tuber credits; no new user action needed today, existing bookings preserved."
+  },
+  "publicationPreflight20261210": {
+    "checkedDateOslo": "2026-12-10",
+    "phase": "16:35 preflight",
+    "lookaheadThrough": "2026-12-18",
+    "today": {
+      "bizarre": "No active booking for preferred Dec10 Short; recovery completed by channel agent for Dec12, preserve and do not duplicate. No verified unallocated reserve for today.",
+      "whatIf": "No editorial slot; no Metricool booking today. Global AI Tuber queue not exposed."
+    },
+    "future": [
+      {
+        "date": "2026-12-11",
+        "whatIf": {
+          "title": "What If Every Ocean Became Transparent?",
+          "status": "PENDING",
+          "id": 461298875,
+          "uuid": "219778285640829574",
+          "time": "18:00",
+          "media": "https://static.metricool.com/planner/202612/7751348-file-11993980011623971175.mp4",
+          "qaJob": "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
+          "qa": "Prior final-file PASS re-read; no fresh playback; CDN DNS failed. Exact channel UCUZ1h_XukdY1IQvwwuEnW0Q matches AI Tuber. Preserve existing booking; no duplicate."
+        },
+        "bizarre": "No active booking; preferred consecutive Shorts target not met."
+      },
+      {
+        "date": "2026-12-12",
+        "bizarre": {
+          "title": "The Dragon That Pointed Toward Earthquakes",
+          "id": 462029570,
+          "uuid": "-5954523385455030902",
+          "time": "18:00",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "qaJob": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
+          "qa": "Prior PASS re-read; 38.8s portrait; Metricool metadata type video rather than short. No format change or booking edit."
+        }
+      },
+      {
+        "date": "2026-12-13",
+        "bizarre": "Inactive Viking draft 452364124; preserve, not a booking",
+        "whatIf": "Ringed Earth brief only; 0 AI Tuber credits, no master"
+      },
+      {
+        "date": "2026-12-14",
+        "bizarre": "Elephant clock next candidate; no booking",
+        "whatIf": "No verified master/booking"
+      },
+      {
+        "date": "2026-12-16",
+        "bizarre": "No verified booking",
+        "whatIf": {
+          "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?",
+          "status": "PENDING",
+          "id": 459944813,
+          "uuid": "-202256530907314880",
+          "time": "18:00"
+        }
+      },
+      {
+        "date": "2026-12-18",
+        "bizarre": "No verified booking",
+        "whatIf": "No verified booking"
+      }
+    ],
+    "reserves": {
+      "bizarre": 0,
+      "whatIf": 0,
+      "evidence": "Fresh Metricool both brands Dec10–18, 61 AI Tuber catalog rows, 4 Higgsfield projects (26 video assets in 3 historical projects, none in All generations), no Editing Room projects; new seismoscope and ocean masters already allocated. Older candidates not documented as approved and unallocated; no verified reserve. Global direct AI Tuber queue not exposed; inventory not exhaustive of unlinked media."
+    },
+    "credits": {
+      "higgsfield": 311.59,
+      "aiTuber": 0,
+      "vidIQUsedThisRun": 5
+    },
+    "action": {
+      "elephantClock": {
+        "brief": "data/bizarre-past-elephant-clock-short-brief-2026-12-10.md",
+        "ownerTitleSearch": "No YouTube matches for elephant (all privacy states, 50 limit, no next page); TikTok history and active unlinked generation not fully verified.",
+        "quotedMotion": [
+          25,
+          25,
+          25
+        ],
+        "quotedNarration": 1.65,
+        "subtotal": 76.65,
+        "scope": "Three 10s MAGI-2 1080p portrait no native audio; exact Callum preset via text2speech_v2; excludes source assembly, music/SFX and final QA. Quotes cost-only, no job started.",
+        "remaining": "Confirm active agent ownership and TikTok duplicate search, actual source image/continuity, sound and assembly budget, final AV QA. Do not launch parallel paid work or claim master."
+      }
+    },
+    "compliance": {
+      "newGenerationCredits": 0,
+      "purchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "newBookings": 0,
+      "existingBookingsChanged": 0,
+      "retiredChannelActivity": 0
+    }
   }
 }
