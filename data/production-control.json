@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T19:08:00+01:00",
+  "updatedAt": "2026-12-11T09:24:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -15626,63 +15626,65 @@
     }
   },
   "bizarrePastShortRunProgress20261210": {
-    "checkedAt": "2026-12-10T09:20:00+01:00",
+    "checkedAt": "2026-12-11T09:24:00+01:00",
     "sourceDecision": "latestBizarreShortRun20261209",
     "runTarget": "3–5 strong Shorts before any new longform; attempt four within the existing budget",
-    "status": "short_1_qa_passed_and_provider_booked",
-    "completedInCurrentRun": 1,
+    "status": "short_2_qa_passed_and_provider_booked",
+    "completedInCurrentRun": 2,
     "currentShort": {
-      "subject": "Zhang Heng seismoscope",
-      "title": "The Dragon That Pointed Toward Earthquakes",
-      "finalDurationSeconds": 38.8,
+      "subject": "al-Jazari elephant clock",
+      "title": "This 1206 Elephant Clock Came Alive Every Half Hour",
+      "finalDurationSeconds": 36.4,
       "format": "1080x1920 9:16 H.264/AAC",
       "exactVoice": {
         "name": "Callum",
         "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
         "pitchShift": false
       },
-      "scriptWords": 94,
-      "scriptSha256": "0f672343be994c9db930406d97ce2ec1f4548686210b73567229f0a8a249744d",
-      "finalSha256": "159982aed00abd0c1768530290ce51366d396717d690bf477cba70b1930dcf28",
-      "finalMediaId": "26304f64-8135-4045-85a3-dabe582dde51",
-      "finalMediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/26304f64-8135-4045-85a3-dabe582dde51.mp4",
+      "scriptWords": 93,
+      "scriptSha256": "0fccbf8f13eb29e66d8620cc820103ffb425800ef13a1abef4bd662dd7d3c5e7",
+      "finalSha256": "01c34721ae89eea656cf29b078f7133eaf73beda9acf8789e65cf79fd9d7af47",
+      "finalMediaId": "1e478830-4261-43df-afbe-38bfeefcdf33",
+      "finalMediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/1e478830-4261-43df-afbe-38bfeefcdf33.mp4",
       "providerJobs": {
-        "scene1": "ca6cee6a-9c96-436f-baf6-25452f5f82f8",
-        "scene2": "11bfdf0d-4a7d-4522-9095-fc9be671863e",
-        "scene3": "a44d5f44-9520-44ea-9da8-7bba8fc2a570",
-        "narration": "018cdee9-2e08-43ff-81e3-ad2cbf968530"
+        "scene1": "6531e32d-5eea-4852-868c-b0611947b1c9",
+        "scene2": "50f69248-a5ad-42d0-98cf-a9e39d4b0727",
+        "scene3": "b904bde4-2bda-4540-a8eb-a6745c454e7a",
+        "narration": "52fae01f-d0c6-4d31-96d9-781a74a8a95a"
       },
-      "higgsfieldCreditsSpent": 91.8,
+      "higgsfieldCreditsSpent": 93.7,
       "qa": {
         "decode": "pass",
-        "transcript": "complete and matched through 38.78s",
-        "audio": "-16.3 LUFS, -1.4 dBTP, no detected long silence",
-        "visual": "full-motion reviewed; inaccurate compass frames removed; mobile captions corrected",
+        "transcript": "complete Callum narration through the final payoff",
+        "audio": "-16.51 LUFS, -1.58 dBTP, LRA 2.60, no detected long silence",
+        "visual": "full-motion reviewed; reconstructions labeled; actual 1315 Met folio closes the film; discreet mobile captions",
         "vidiqFullAvAudit": {
-          "jobId": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
+          "jobId": "job_ad7a4ebd-d629-4d9e-aaa5-ea50ccb72c5e",
           "credits": 5,
           "verdict": "PASS",
           "problems": "none"
         },
-        "conclusion": "Viewer learns that the device indicated shaking direction, while the lost internal mechanism remains unknown."
+        "conclusion": "Viewer learns that al-Jazari made timekeeping a visible mechanical performance, preserved by a 1315 manuscript although the original machine is lost."
       },
       "metricool": {
         "brandId": "7296504",
-        "postId": 462029570,
-        "uuid": "-5954523385455030902",
-        "publicationDate": "2026-12-12T18:00:00+01:00",
+        "postId": 463571324,
+        "uuid": "5316472741933302115",
+        "publicationDate": "2026-12-14T18:00:00+01:00",
         "timezone": "Europe/Oslo",
         "autoPublish": true,
         "draft": false,
         "youtubeStatus": "PENDING",
         "tiktokStatus": "PENDING",
-        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=-5954523385455030902",
-        "storedMedia": "https://static.metricool.com/planner/202612/7296504-file-10662918841553961517.mp4"
-      }
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=5316472741933302115",
+        "storedMedia": "https://static.metricool.com/planner/202612/7296504-file-12053999892869201418.mp4"
+      },
+      "evidenceFile": "data/bizarre-past-elephant-clock-short-brief-2026-12-11.md",
+      "evidenceCommit": "c1eaabe2f601b7ef58e15ed100dc311bc0ca0df1"
     },
     "providerState": {
       "higgsfieldPlan": "ultra",
-      "higgsfieldCreditsRemaining": 311.59,
+      "higgsfieldCreditsRemaining": 217.89,
       "activeHiggsfieldJobs": 0,
       "nextMonthlyCreditsAt": "2026-12-19T12:23:00+01:00"
     },
@@ -15693,14 +15695,128 @@
         "state": "published; do not duplicate"
       },
       {
+        "postId": 462029570,
+        "date": "2026-12-12T18:00:00+01:00",
+        "title": "The Dragon That Pointed Toward Earthquakes",
+        "state": "verified PENDING, autoPublish=true, draft=false; preserve"
+      },
+      {
         "postId": 452364124,
         "date": "2026-12-13T18:00:00+01:00",
         "title": "Vikings Were in America 471 Years Before Columbus — The Proof in the Wood",
         "state": "existing draft, autoPublish=false; preserve and do not count as verified booking or QA reserve"
+      },
+      {
+        "postId": 463571324,
+        "date": "2026-12-14T18:00:00+01:00",
+        "title": "This 1206 Elephant Clock Came Alive Every Half Hour",
+        "state": "verified PENDING on YouTube and TikTok, autoPublish=true, draft=false; preserve"
       }
     ],
-    "nextPriority": "Prepare Short 2 script-first, beginning with al-Jazari's elephant clock unless a fresh queue/duplicate/source-rights check selects a stronger approved candidate. Do not start new longform.",
-    "blockers": []
+    "nextPriority": "Prepare Short 3 script-first from the approved run, beginning with the Maya whistling vessel unless a fresh queue, duplicate, source-rights and factual check selects a stronger approved candidate. Do not start new longform. Remaining Higgsfield balance 217.89 supports at most two target-budget Shorts only if each passes paper QA and current quote.",
+    "blockers": [],
+    "completedShorts": [
+      {
+        "subject": "Zhang Heng seismoscope",
+        "title": "The Dragon That Pointed Toward Earthquakes",
+        "finalDurationSeconds": 38.8,
+        "format": "1080x1920 9:16 H.264/AAC",
+        "exactVoice": {
+          "name": "Callum",
+          "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+          "pitchShift": false
+        },
+        "scriptWords": 94,
+        "scriptSha256": "0f672343be994c9db930406d97ce2ec1f4548686210b73567229f0a8a249744d",
+        "finalSha256": "159982aed00abd0c1768530290ce51366d396717d690bf477cba70b1930dcf28",
+        "finalMediaId": "26304f64-8135-4045-85a3-dabe582dde51",
+        "finalMediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/26304f64-8135-4045-85a3-dabe582dde51.mp4",
+        "providerJobs": {
+          "scene1": "ca6cee6a-9c96-436f-baf6-25452f5f82f8",
+          "scene2": "11bfdf0d-4a7d-4522-9095-fc9be671863e",
+          "scene3": "a44d5f44-9520-44ea-9da8-7bba8fc2a570",
+          "narration": "018cdee9-2e08-43ff-81e3-ad2cbf968530"
+        },
+        "higgsfieldCreditsSpent": 91.8,
+        "qa": {
+          "decode": "pass",
+          "transcript": "complete and matched through 38.78s",
+          "audio": "-16.3 LUFS, -1.4 dBTP, no detected long silence",
+          "visual": "full-motion reviewed; inaccurate compass frames removed; mobile captions corrected",
+          "vidiqFullAvAudit": {
+            "jobId": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
+            "credits": 5,
+            "verdict": "PASS",
+            "problems": "none"
+          },
+          "conclusion": "Viewer learns that the device indicated shaking direction, while the lost internal mechanism remains unknown."
+        },
+        "metricool": {
+          "brandId": "7296504",
+          "postId": 462029570,
+          "uuid": "-5954523385455030902",
+          "publicationDate": "2026-12-12T18:00:00+01:00",
+          "timezone": "Europe/Oslo",
+          "autoPublish": true,
+          "draft": false,
+          "youtubeStatus": "PENDING",
+          "tiktokStatus": "PENDING",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=-5954523385455030902",
+          "storedMedia": "https://static.metricool.com/planner/202612/7296504-file-10662918841553961517.mp4"
+        }
+      },
+      {
+        "subject": "al-Jazari elephant clock",
+        "title": "This 1206 Elephant Clock Came Alive Every Half Hour",
+        "finalDurationSeconds": 36.4,
+        "format": "1080x1920 9:16 H.264/AAC",
+        "exactVoice": {
+          "name": "Callum",
+          "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+          "pitchShift": false
+        },
+        "scriptWords": 93,
+        "scriptSha256": "0fccbf8f13eb29e66d8620cc820103ffb425800ef13a1abef4bd662dd7d3c5e7",
+        "finalSha256": "01c34721ae89eea656cf29b078f7133eaf73beda9acf8789e65cf79fd9d7af47",
+        "finalMediaId": "1e478830-4261-43df-afbe-38bfeefcdf33",
+        "finalMediaUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/1e478830-4261-43df-afbe-38bfeefcdf33.mp4",
+        "providerJobs": {
+          "scene1": "6531e32d-5eea-4852-868c-b0611947b1c9",
+          "scene2": "50f69248-a5ad-42d0-98cf-a9e39d4b0727",
+          "scene3": "b904bde4-2bda-4540-a8eb-a6745c454e7a",
+          "narration": "52fae01f-d0c6-4d31-96d9-781a74a8a95a"
+        },
+        "higgsfieldCreditsSpent": 93.7,
+        "qa": {
+          "decode": "pass",
+          "transcript": "complete Callum narration through the final payoff",
+          "audio": "-16.51 LUFS, -1.58 dBTP, LRA 2.60, no detected long silence",
+          "visual": "full-motion reviewed; reconstructions labeled; actual 1315 Met folio closes the film; discreet mobile captions",
+          "vidiqFullAvAudit": {
+            "jobId": "job_ad7a4ebd-d629-4d9e-aaa5-ea50ccb72c5e",
+            "credits": 5,
+            "verdict": "PASS",
+            "problems": "none"
+          },
+          "conclusion": "Viewer learns that al-Jazari made timekeeping a visible mechanical performance, preserved by a 1315 manuscript although the original machine is lost."
+        },
+        "metricool": {
+          "brandId": "7296504",
+          "postId": 463571324,
+          "uuid": "5316472741933302115",
+          "publicationDate": "2026-12-14T18:00:00+01:00",
+          "timezone": "Europe/Oslo",
+          "autoPublish": true,
+          "draft": false,
+          "youtubeStatus": "PENDING",
+          "tiktokStatus": "PENDING",
+          "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=5316472741933302115",
+          "storedMedia": "https://static.metricool.com/planner/202612/7296504-file-12053999892869201418.mp4"
+        },
+        "evidenceFile": "data/bizarre-past-elephant-clock-short-brief-2026-12-11.md",
+        "evidenceCommit": "c1eaabe2f601b7ef58e15ed100dc311bc0ca0df1"
+      }
+    ]
   },
   "jarvisNoonOversight20261210": {
     "checkedAtOslo": "2026-12-10 12:00 run",
