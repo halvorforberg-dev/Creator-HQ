@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T16:35:00+01:00",
+  "updatedAt": "2026-12-11T18:35:15+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1122,25 +1122,24 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-11T16:35:00+01:00",
+      "lastCheckedAt": "2026-12-11T18:35:15+01:00",
       "notificationRevision": 4,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
         "control": "data/production-control.json#publicationPostflight20261206"
       },
-      "summary": "Superseded by user pause Dec10. Both allowed existing Metricool bookings 461298875 and 459944813 freshly verified PENDING, autoPublish true and correct channel. No new What If production or reserve obligation.",
+      "summary": "Dec11 allowed booking 461298875 now PUBLISHED by authenticated Metricool, YouTube HfN9_KdvRVU; independent live URL fetch unavailable. Dec16 booking 459944813 remains PENDING unchanged. No new production; subscription cancellation only after remaining publication.",
       "action": "Preserve exactly the two existing bookings and verify publication; subscription cancellation handled separately after both publish.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPreflight20261211",
+      "latestControl": "data/production-control.json#publicationPostflight20261211",
       "latestEvidence": {
         "metricoolDec11": 461298875,
+        "status": "PUBLISHED",
+        "publicUrl": "https://www.youtube.com/shorts/HfN9_KdvRVU",
+        "externalPlaybackVerified": false,
         "metricoolDec16": 459944813,
-        "finalQA": "job_9b1f7aae-b993-45c1-bb8c-6c5e507e82b4",
-        "aiTuberCredits": 0,
-        "reserve": 0,
-        "correctChannel": "UCUZ1h_XukdY1IQvwwuEnW0Q",
-        "bookingPending": true
+        "remainingStatus": "PENDING"
       },
       "resolvedAt": "2026-12-11T16:35:00+01:00"
     },
@@ -1152,29 +1151,28 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-11T16:35:00+01:00",
+      "lastCheckedAt": "2026-12-11T18:35:15+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Elephant clock production recovered and QA approved; both networks booked Dec14 18:00 (463571324). Dec12 seismoscope protected. No unallocated finished QA-approved reserve found; Roman Concrete already public; Jerusalem voice mismatch remains. Dec13 only inactive duplicate draft, no active Bizarre booking after Dec14 through Dec18. Maya short public-domain source images recovered and uploaded; script draft and video/narration quote 76.8 credits, full production not yet complete.",
+      "summary": "Fresh Metricool confirms Dec12 and Dec14 both networks pending; no Dec11 release, Dec13 duplicate inactive draft, no active booking beyond Dec14 through Dec18. No verified unallocated final reserve; 26 old video jobs across accessible projects and no Editing Room projects. Maya source mechanics and continuity refined from museum curator record; full quote, source visual review, production, exact Callum final AV QA and booking still missing.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
       "action": "Do not activate duplicate Viking draft or move existing bookings. Complete coordinated Maya short within 217.89 current Higgsfield credits, validate full quote, source continuity, voice, audiovisual QA, duplicate control; replenish reserve. No new purchases.",
-      "latestControl": "data/production-control.json#publicationPreflight20261211",
+      "latestControl": "data/production-control.json#publicationPostflight20261211",
       "latestEvidence": {
         "metricoolDec12": 462029570,
         "metricoolDec14": 463571324,
+        "qaDec12": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
         "qaDec14": "job_ad7a4ebd-d629-4d9e-aaa5-ea50ccb72c5e",
         "reserve": 0,
         "higgsfieldCredits": 217.89,
-        "sourceAssetIds": [
-          "31954fb1-581e-484b-8754-aa7fceb2d22a",
-          "a3346937-556c-4d81-8425-32f7e8545b5d"
-        ],
-        "componentQuote": 76.8
+        "componentQuote": 76.8,
+        "source": "https://www.metmuseum.org/art/collection/search/310542",
+        "exportDeadlineMissedForDec13": true
       }
     }
   ]
