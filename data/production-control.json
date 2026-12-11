@@ -7642,8 +7642,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-11T16:35:00+01:00",
-      "evidence": "Fresh Metricool future queue; owned YouTube catalog 40 rows, no continuation; Roman concrete actually public Dec7 nC9APOm1W7g and TikTok reported same publication. Jerusalem documented voice mismatch; no other fully approved unallocated master. Four accessible Higgsfield projects, 26 video assets (25 complete, 1 ip_detected), no editing room projects; unlinked media inventory not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-11T18:35:15+01:00",
+      "evidence": "Fresh Metricool both brands, four Higgsfield projects, 26 video job assets (25 completed, 1 ip_detected), no Editing Room projects. No new unallocated final identified. Prior verified catalog and Jerusalem mismatch remain; unlinked uploads not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7895,7 +7895,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-11T16:35:00+01:00",
+  "lastUpdatedAt": "2026-12-11T18:35:15+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -16251,6 +16251,114 @@
       "ads": 0,
       "telegram": 0,
       "littleWild": 0
+    }
+  },
+  "publicationPostflight20261211": {
+    "checkedAtOslo": "2026-12-11T18:35:15+01:00",
+    "phase": "evening postflight",
+    "authority": "whatIfPause20261210; Bizarre Past sole active channel; latestBizarreShortRun20261209",
+    "lookaheadThrough": "2026-12-18T23:59:59+01:00",
+    "today": {
+      "whatIf": {
+        "postId": 461298875,
+        "uuid": "219778285640829574",
+        "title": "What If Every Ocean Became Transparent?",
+        "status": "PUBLISHED",
+        "providerVideoId": "HfN9_KdvRVU",
+        "publicUrl": "https://www.youtube.com/shorts/HfN9_KdvRVU",
+        "youtubeChannel": "UCUZ1h_XukdY1IQvwwuEnW0Q",
+        "source": "Authenticated Metricool getScheduledPosts and getBrandSettings; public privacy; independent web open inaccessible; exact publication timestamp not returned",
+        "doNotDuplicate": true
+      },
+      "bizarre": {
+        "status": "NO_ACTIVE_BOOKING_TODAY",
+        "detail": "Fresh Metricool Dec11–18 has no Dec11 Bizarre row; no verified unallocated approved recovery. Dec12 and Dec14 preserved."
+      }
+    },
+    "future": [
+      {
+        "date": "2026-12-12",
+        "time": "18:00",
+        "channel": "Bizarre Past",
+        "id": 462029570,
+        "uuid": "-5954523385455030902",
+        "title": "The Dragon That Pointed Toward Earthquakes",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "autoPublish": true,
+        "draft": false,
+        "qa": "Prior completed PASS job_e0609931-ff65-4ed2-878e-5124a18644d2 re-read this run, not a fresh playback; portrait master, provider type video unchanged."
+      },
+      {
+        "date": "2026-12-13",
+        "channel": "Bizarre Past",
+        "id": 452364124,
+        "status": "INACTIVE duplicate Viking draft; autoPublish=false; do not activate"
+      },
+      {
+        "date": "2026-12-14",
+        "time": "18:00",
+        "channel": "Bizarre Past",
+        "id": 463571324,
+        "uuid": "5316472741933302115",
+        "title": "This 1206 Elephant Clock Came Alive Every Half Hour",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "autoPublish": true,
+        "draft": false,
+        "qa": "Prior completed PASS job_ad7a4ebd-d629-4d9e-aaa5-ea50ccb72c5e re-read, not a new playback; provider type video unchanged."
+      },
+      {
+        "date": "2026-12-16",
+        "time": "18:00",
+        "channel": "What If",
+        "id": 459944813,
+        "uuid": "-202256530907314880",
+        "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?",
+        "youtube": "PENDING",
+        "autoPublish": true,
+        "draft": false,
+        "preserve": true
+      },
+      {
+        "date": "2026-12-15 through 18",
+        "channel": "Bizarre Past",
+        "status": "No active booking beyond Dec14; earliest unfilled preferred short Dec13 has duplicate inactive draft; export deadline missed for new Dec13 master."
+      }
+    ],
+    "reserve": {
+      "bizarre": 0,
+      "whatIf": "NOT_APPLICABLE_PAUSED",
+      "evidence": "Fresh Metricool both brands, four Higgsfield projects, 26 video job assets (25 completed, 1 ip_detected), no Editing Room projects. No new unallocated final identified. Prior verified catalog and Jerusalem mismatch remain; unlinked uploads not exhaustive."
+    },
+    "budget": {
+      "higgsfieldCredits": 217.89,
+      "newGenerationCredits": 0,
+      "vidIQCreditsUsed": 0
+    },
+    "mayaShort3": {
+      "status": "SOURCE_FACTS_AND_SHOT_CONTINUITY_REFINED_NOT_GENERATED",
+      "source": "https://www.metmuseum.org/art/collection/search/310542",
+      "sourceReadback": "Met public-domain object 1978.412.90a,b, 400–500 CE: two cylinders linked by hollow bridge, fixed bird lid, removable opposite lid with kneeling figure, hidden spherical whistle seen in radiograph; curator confirms sound when pouring into opposite chamber. Do not imply museum sound recording is freely licensed.",
+      "script": "This ancient Maya bird could sing without anyone blowing into it. But the secret was hidden inside its head. Around fifteen hundred years ago, a potter joined two ceramic chambers with a hollow bridge. Water poured into the chamber opposite the bird pushed air toward a hidden whistle. X-rays reveal a small spherical chamber inside the bird's head. The bird represented a supernatural deity, and the vessel likely belonged in special ceremonies. Imagine lifting a lid, pouring water, and hearing the bird answer. The potter had turned a vessel into an instrument.",
+      "shotLock": [
+        "0–2s immediate pour at opposite removable lid; bird remains fixed, audible reconstructed whistle cue, labeled.",
+        "2–10s lateral motion on same blackware silhouette, two cylindrical chambers and bridge, avoid invented moving bird.",
+        "10–20s conceptual cutaway of water/air, no invented exact hidden channel geometry; distinguish illustration.",
+        "20–30s same vessel and subtle ritual context; no unsupported depiction of exact ceremony.",
+        "30–38s authentic radiograph and museum photograph, pinpoint whistle with non-obscuring labels and payoff; no reuse of museum audio."
+      ],
+      "remaining": "Prior component quote 76.8 only, not full film. Need visual source inspection, full current quote incl. assembly/sound/rework, coordinated production ownership, final export and exact Callum AV QA. No generation launched in this run; no new long-form."
+    },
+    "compliance": {
+      "purchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "newUploads": 0,
+      "newBookings": 0,
+      "existingBookingsChanged": 0,
+      "newWhatIfActivity": 0,
+      "retiredChannelActivity": 0
     }
   }
 }
