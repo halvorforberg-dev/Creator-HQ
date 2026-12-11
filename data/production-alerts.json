@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T18:33:18+01:00",
+  "updatedAt": "2026-12-11T16:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1118,21 +1118,21 @@
       "id": "whatif-reserve-and-dec11-risk-2026-12-06",
       "channel": "What If",
       "category": "production_deadline_risk",
-      "state": "open",
+      "state": "resolved",
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-06T18:39:05+01:00",
-      "lastCheckedAt": "2026-12-10T18:33:18+01:00",
+      "lastCheckedAt": "2026-12-11T16:35:00+01:00",
       "notificationRevision": 4,
       "source": {
         "type": "authenticated AI Tuber and Metricool",
         "control": "data/production-control.json#publicationPostflight20261206"
       },
-      "summary": "Dec11 transparent ocean repaired final is actively booked on correct YouTube via Metricool 461298875, prior exact-file PASS re-read. Dec16 booking preserved. Dec13/14/18 no verified master; AI Tuber 0 credits; no verified reserve. Global direct queue not exposed; new playback blocked by DNS.",
-      "action": "Preserve both active bookings; no duplicate AI Tuber upload. Ringed Earth paper lock only; no generation with zero credits. Review next qualified reserve when possible.",
+      "summary": "Superseded by user pause Dec10. Both allowed existing Metricool bookings 461298875 and 459944813 freshly verified PENDING, autoPublish true and correct channel. No new What If production or reserve obligation.",
+      "action": "Preserve exactly the two existing bookings and verify publication; subscription cancellation handled separately after both publish.",
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "latestControl": "data/production-control.json#publicationPostflight20261210",
+      "latestControl": "data/production-control.json#publicationPreflight20261211",
       "latestEvidence": {
         "metricoolDec11": 461298875,
         "metricoolDec16": 459944813,
@@ -1141,7 +1141,8 @@
         "reserve": 0,
         "correctChannel": "UCUZ1h_XukdY1IQvwwuEnW0Q",
         "bookingPending": true
-      }
+      },
+      "resolvedAt": "2026-12-11T16:35:00+01:00"
     },
     {
       "id": "bizarre-dec10-short-reserve-risk-2026-12-09",
@@ -1151,26 +1152,29 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-10T18:33:18+01:00",
+      "lastCheckedAt": "2026-12-11T16:35:00+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec10 preferred Short missed, not a failed verified booking. Dec12 seismoscope remains actively booked on both networks. No verified reserve. Elephant clock TikTok history search now clear for reported 39 rows (one blank description); both Met folios public domain, but direct image retrieval DNS blocked. No generation started; final assembly, continuity and QA remain.",
+      "summary": "Elephant clock production recovered and QA approved; both networks booked Dec14 18:00 (463571324). Dec12 seismoscope protected. No unallocated finished QA-approved reserve found; Roman Concrete already public; Jerusalem voice mismatch remains. Dec13 only inactive duplicate draft, no active Bizarre booking after Dec14 through Dec18. Maya short public-domain source images recovered and uploaded; script draft and video/narration quote 76.8 credits, full production not yet complete.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Preserve Dec12 booking and inactive Viking draft. Recover the public-domain Met image bytes, confirm remaining total quote and no parallel jobs, then produce distinct short within existing budget; no purchases.",
-      "latestControl": "data/production-control.json#publicationPostflight20261210",
+      "action": "Do not activate duplicate Viking draft or move existing bookings. Complete coordinated Maya short within 217.89 current Higgsfield credits, validate full quote, source continuity, voice, audiovisual QA, duplicate control; replenish reserve. No new purchases.",
+      "latestControl": "data/production-control.json#publicationPreflight20261211",
       "latestEvidence": {
         "metricoolDec12": 462029570,
-        "finalQA": "job_e0609931-ff65-4ed2-878e-5124a18644d2",
-        "higgsfieldCredits": 311.59,
-        "quoteSubtotal": 76.65,
+        "metricoolDec14": 463571324,
+        "qaDec14": "job_ad7a4ebd-d629-4d9e-aaa5-ea50ccb72c5e",
         "reserve": 0,
-        "tiktokDuplicateSearch": "No match in reported 39 descriptions",
-        "metSourceAsset": "DNS retrieval failed"
+        "higgsfieldCredits": 217.89,
+        "sourceAssetIds": [
+          "31954fb1-581e-484b-8754-aa7fceb2d22a",
+          "a3346937-556c-4d81-8425-32f7e8545b5d"
+        ],
+        "componentQuote": 76.8
       }
     }
   ]
