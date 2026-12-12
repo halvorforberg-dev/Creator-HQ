@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T09:20:00+01:00",
+  "updatedAt": "2026-12-12T18:40:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
     "decidedOn": "2026-11-02",
-    "appliesTo": "All newly scheduled and remaining future posts for Bizarre Past YouTube and TikTok, Little Wild Adventures YouTube, and What If in 40 Seconds YouTube; Shorts and long-form.",
+    "appliesTo": "Bizarre Past YouTube and TikTok only; Shorts and long-form.",
     "checkBeforeScheduling": "Read actual queue first. Check unique video ID and correct target channel, reject duplicates.",
     "mandatoryQC": [
       "Channel-specific visuals: Bizarre Past cinematic motion; Little Wild animated full-motion throughout; What If preserves its currently approved effective mixed-media approach, using animated video only where helpful plus well-chosen images/stock when storytelling improves. No dull static slideshow or unnecessary credit spend.",
@@ -20,11 +20,11 @@
     "truth": "Status produced, scheduled, published or failed must originate from a verified platform response.",
     "apiLimit": "AI Tuber Autopilot recurring settings cannot currently be read/changed with connected public API; manual confirmation required.",
     "qualityVsVolume": "REVISED EDITORIAL GOALS effective 2026-11-09: Bizarre Past 2 Shorts (Mon/Fri), Wednesday ordinary public 16:9 2–4 min, Sunday ordinary public 16:9 3–6 min; What If 2 Shorts (Mon/Fri) and 2 ordinary public 16:9 films 3–4 min (Wed/Sun); Little Wild 3 Shorts (Mon/Wed/Fri) and 1 ordinary public 16:9 film 3–6 min (Sun). TOTAL 7 Shorts + 5 regular long-form films per week across 3 channels, 12 uploads overall. All 18:00 Europe/Oslo editorial targets, and no existing booking changes. Strong hook, satisfying payoff, full QC before scheduling, do not inflate runtime.",
-    "governingPlan": "NYESTE BESLUTNING 03.11.2026 – BIZARRE PAST ONSDAG: For NYE, ikke allerede bookede filmer fra 09.11.2026: onsdag er ordinær offentlig 16:9-film på 2–4 minutter, IKKE Short. Bizarre Past har mandag/fredag Shorts 35–40 sekunder og søndag ordinær offentlig 16:9 langfilm 3–6 minutter (uendret). Alt kl. 18:00 Europe/Oslo som redaksjonelt mål. Allerede bookede filmer, inkl. 4/6/8. november, skal IKKE flyttes, slettes, dupliseres eller endres. Bruk fortsatt bare Higgsfield og Metricool, med 'Did you know…', faktasjekk og full QC. What If beholder mandag/fredag Shorts og onsdag/søndag 3–4 minutters langfilmer; Little Wild beholder mandag/onsdag/fredag Shorts og søndag 3–6 min langfilm. Seks promptprinsipper og kvalitet over volum gjelder alltid. WHAT IF ONLY (new editorial plan 2026-11-03; applies to new, not-yet-booked uploads from 2026-11-09): Monday + Friday = 9:16 Shorts 35–40 seconds; Wednesday + Sunday = regular public 16:9 long-form videos 3–4 minutes each. Target 18:00 Europe/Oslo. Maintain the opening 'What if…', upbeat curiosity and clear payoff. Do NOT reschedule, delete, replace or duplicate any existing scheduled/published content. Quality and 10,000 shared AI Tuber monthly credits constrain production; no credit purchase without approval. Little Wild and Bizarre Past schedules remain unchanged (Mon/Wed/Fri Shorts and Sun 3–6 min long-form). This is the newest channel-specific schedule decision and supersedes the previously shared 3-Shorts-per-channel universal template for What If. All other rules remain valid.",
+    "governingPlan": "Bizarre Past only. Keep its existing editorial plan in channels.bizarre, QA gates and verified bookings unchanged. All other channels are inactive; What If retired on 2026-12-12 (whatIfRetired20261212).",
     "publishTimePrecision": "All newly produced or rescheduled videos target 18:00 Europe/Oslo. Existing six Bizarre Past publications are already verified at 18:00.",
     "watchHours": "Only valid public watch time from ordinary long-form uploads counts toward the standard public watch-hour route to YPP; Shorts-feed watch hours do not count toward that route. Do not treat 8 minutes as a minimum qualifying duration. Normal YPP eligibility rules and YouTube reporting still apply.",
     "oldLongFilmRuleSuperseded": "8–10-minute Sunday goal paused 2026-11-03 until user revisits it. No auto-extension of current scheduled video durations, and preserve existing verified bookings without duplicate.",
-    "productionPlatforms": "Bizarre Past only: Higgsfield -> Metricool YouTube/TikTok. What If paused; only two existing Metricool bookings Dec 11 and 16 may publish; cancel AI Tuber afterward.",
+    "productionPlatforms": "Bizarre Past only: Higgsfield -> Metricool YouTube/TikTok. What If retired; prior files are historical.",
     "creditBudgetBoundary": "AI Tuber credit budgets cover ONLY Little Wild Adventures and What If; What If does NOT require full-motion generated footage for every scene. Maintain current What If creative style and use efficient mixed visuals when it genuinely makes the film better. Little Wild still requires fully animated full motion; Bizarre Past remains Higgsfield-only.",
     "visualPolicyDecision": {
       "date": "2026-11-03",
@@ -500,12 +500,12 @@
       "weeklyTarget": {
         "shorts": 0,
         "regularLongForm": 0,
-        "status": "PAUSED",
-        "existingBookings": "Preserve only Dec 11 and Dec 16 confirmed bookings."
+        "status": "RETIRED",
+        "existingBookings": "None. Giza stopped."
       },
       "visualPolicy": "Priority: show the SPECIFIC impact/consequence explicitly, not generic narration over space/ocean imagery. For high-stakes disaster scenarios, script and storyboard must show the shock event, physical cascade, affected coastline/city, actual visible damage, human-scale aftermath and distinctive evidence-based payoff. Use purposeful continuous animated video for pivotal action; graphics/stills only for short factual bridges. Locations/landmarks may be used as clearly hypothetical visualizations when geographically plausible; do not assert exact flooding heights/destruction as a forecast. Keep story/audio cohesive and avoid montage confusion; the existing mixed-media format remains permissible in supporting scenes.",
       "productionCreditPolicy": "Prefer current AI Tuber setup and choose efficient visual type/clip mixes by topic. Do not force costly Max/Premium full-motion for all scenes. Confirm costs before generating and inspect finished MP4.",
-      "priority": "PAUSED; only two existing booked releases; cancel AI Tuber after both publish.",
+      "priority": "Retired; no production or publication",
       "nextGrowthTest20261114": {
         "producer": "AI Tuber; mixed visual media remain acceptable; not full-motion on every second.",
         "opening": "Open in 0–2 seconds with the most shocking clear visual/consequence and an explicit 'What if…?' question, then immediately progress the scenario.",
@@ -513,26 +513,26 @@
         "nextTest": "Test drastic high-stakes scenarios versus previous tame science explainers using comparable Shorts retention/engaged views, without claiming causality.",
         "cta": "A short invitation to consider the what-if only if it naturally follows the final insight."
       },
-      "status": "PAUSED_NO_NEW_PRODUCTION",
+      "status": "RETIRED_NO_PUBLICATION",
       "latestCatastropheQualityGate": "whatIfHappyTimesBadTimesQualityGate20261129"
     }
   },
   "goalSchedule": {
     "effectiveFrom": "2026-11-09",
-    "monday": "Bizarre Past Short; What If Short; Little Wild PAUSED",
-    "wednesday": "Bizarre Past regular 16:9 2–4min; What If regular 16:9 3–4min; Little Wild PAUSED",
-    "friday": "Bizarre Past Short; What If Short; Little Wild PAUSED",
-    "sunday": "Bizarre Past regular 16:9 3–6min; What If regular 16:9 3–4min; Little Wild PAUSED",
+    "monday": "Bizarre Past Short",
+    "wednesday": "Bizarre Past regular 16:9 2–4min",
+    "friday": "Bizarre Past Short",
+    "sunday": "Bizarre Past regular 16:9 3–6min",
     "time": "18:00",
     "status": "EDITORIAL_GOAL_NOT_BOOKED",
-    "authority": "Updated 2026-11-17: two-channel-only editorial plan. Historical goals for Little Wild are cancelled. Actual future bookings must still be verified at each provider.",
+    "authority": "Bizarre Past is the sole active channel (2026-12-12). Editorial goals are not verified provider bookings.",
     "weeklyPerChannel": {
       "note": "Legacy universal schedule replaced by explicit weeklyByChannel; retain counts per channel below."
     },
     "weeklyAllThreeChannels": {
-      "shorts": 4,
-      "regularVideos": 4,
-      "status": "LEGACY_KEY_NOW_ONLY_TWO_ACTIVE_CHANNELS"
+      "shorts": 2,
+      "regularVideos": 2,
+      "status": "LEGACY_KEY_BIZARRE_PAST_ONLY"
     },
     "weeklyByChannel": {
       "bizarre": {
@@ -544,12 +544,9 @@
         "regularVideos": 2
       },
       "whatif": {
-        "monday": "Short 35–40 sec, 9:16",
-        "wednesday": "Regular 16:9 public film 3–4 minutes",
-        "friday": "Short 35–40 sec, 9:16",
-        "sunday": "Regular 16:9 public film 3–4 minutes",
-        "shorts": 2,
-        "regularVideos": 2
+        "shorts": 0,
+        "regularVideos": 0,
+        "status": "RETIRED"
       },
       "wild": {
         "shorts": 0,
@@ -16141,20 +16138,9 @@
     "activeChannels": [
       "Bizarre Past"
     ],
-    "whatIfStatus": "PAUSED_NO_NEW_PRODUCTION",
-    "allowedRemainingBookings": [
-      {
-        "metricoolPostId": 461298875,
-        "date": "2026-12-11T18:00:00+01:00",
-        "title": "What If Every Ocean Became Transparent?"
-      },
-      {
-        "metricoolPostId": 459944813,
-        "date": "2026-12-16T18:00:00+01:00",
-        "title": "What If Eight Giant Shafts Were Hidden Beneath Giza?"
-      }
-    ],
-    "instruction": "Preserve and verify these two existing bookings only. No new What If concepts, scripts, production, credits, exports, scheduling, reactivation, or extra uploads. After both publish, cancel AI Tuber subscription renewal, preserve account and content, verify cancellation. Do not resume automatically. Bizarre Past is sole active channel; preserve its QA, budget and existing queue."
+    "whatIfStatus": "SUPERSEDED",
+    "allowedRemainingBookings": [],
+    "instruction": "Superseded by whatIfRetired20261212. No pending publication exceptions."
   },
   "bizarreAssetFirstReserve20261210": {
     "status": "RESEARCH_RESERVE_NOT_PRODUCTION_APPROVAL",
@@ -16618,5 +16604,20 @@
       "newWhatIfActivity": 0,
       "retiredChannelActivity": 0
     }
+  },
+  "whatIfRetired20261212": {
+    "decidedAt": "2026-12-12T18:39:27+01:00",
+    "activeChannels": [
+      "Bizarre Past"
+    ],
+    "whatIfStatus": "RETIRED_NO_PUBLICATION",
+    "allowedRemainingBookings": [],
+    "giza": {
+      "previousId": 459944813,
+      "draftId": 465422583,
+      "autoPublish": false,
+      "dayPreviouslyBooked": "2026-12-16"
+    },
+    "instruction": "No What If work or reporting: no production, spend, booking, upload, reactivation, or restoring Giza. The December 11 upload is historical, not an active booking. Do not erase the public channel or existing uploads until exact scope is clarified. Bizarre Past schedule, QA and spend rules unchanged."
   }
 }
