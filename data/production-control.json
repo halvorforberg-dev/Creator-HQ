@@ -271,7 +271,7 @@
         },
         {
           "step": "High-retention script",
-          "instruction": "Write a natural English script and timecoded shot plan with spoken/visible Did you know hook and compelling authentic object or action in the first two seconds, curiosity-driven transitions, visual evidence, escalating reveals, and a clear truthful payoff. Remove filler and distracting overlay text. Verify authoritative sources, visual rights, labeled reconstruction, voice/music and full finished playback before scheduling."
+          "instruction": "Write a natural English script and timecoded shot plan with spoken Did you know hook and compelling authentic object or action in the first two seconds, curiosity-driven transitions, visual evidence, escalating reveals, and a clear truthful payoff. Remove filler and do not burn in any overlay text. Verify authoritative sources, visual rights, labeled reconstruction, voice/music and full finished playback before scheduling."
         },
         {
           "step": "Viral video reverse engineering",
@@ -304,7 +304,8 @@
         }
       ],
       "instruction": "Preserve and verify these two existing bookings only. No new What If concepts, scripts, production, credits, exports, scheduling, reactivation, or extra uploads. After both publish, cancel AI Tuber subscription renewal, preserve account and content, verify cancellation. Do not resume automatically. Bizarre Past is sole active channel; preserve its QA, budget and existing queue."
-    }
+    },
+    "latestBizarrePastCoverDecision": "See bizarrePastTextFreeCoverPolicy20261212. It supersedes all older Bizarre Past prompts requiring visible hook text/captions or merely optional covers for new productions."
   },
   "channels": {
     "bizarre": {
@@ -317,16 +318,16 @@
         "effectiveAfter": "2026-11-08",
         "userConfirmed": "2026-11-03",
         "priority": "Quality and engagement are mandatory while keeping a strong publishing volume; the goal is organic views, subscribers and eventual monetization.",
-        "opening": "Start EVERY new Bizarre Past film with a clear spoken and visually legible 'Did you know…' within the first two seconds; get straight to the surprising claim/question.",
+        "opening": "Use a clear spoken 'Did you know…' and a visually compelling action or authentic object within the first two seconds; no on-screen hook text.",
         "storytelling": "One intriguing historically grounded premise, immediate visual action, escalation, reveals and a compelling, complete payoff, no meandering or abrupt end.",
         "requiredBeforeScheduling": [
           "Independent fact checking with reputable historical/archaeological sources; clearly distinguish documented evidence, legend and religious interpretation",
           "Real full-motion cinematic Higgsfield sequences; scenes must match the exact narrator lines",
-          "Previously approved engaging narration (avoid rejected deeper voice), balanced suspenseful music, crisp captions, smooth cuts and 1080p",
+          "Previously approved engaging narration (avoid rejected deeper voice), balanced suspenseful music, smooth cuts and 1080p",
           "Review full MP4 including spoken and visual first two seconds, mid-video pacing, all historical claims and final sentence; rework weak film",
           "Strong accurate searchable title and thumbnail (especially for long-form), description, useful hashtags and proper AI/synthetic disclosure",
           "Confirm correct channel(s), single publication per destination, no duplicate upload and 18:00 Europe/Oslo booked time",
-          "Text-overlay QA: restrained one-line/subtle two-line subtitles, no dense overlays or repeated giant headlines obscuring archaeological finds, faces, moving scenes or film action; check phone-sized 9:16 preview with YouTube/TikTok UI safe zones; see bizarrePastTextOverlayQualityGate20261127."
+          "Verify text-free master with optional viewer-controlled captions only; distinct Roman-sock-style cover on every new film (see latest cover policy)."
         ],
         "monitorAfterRelease": {
           "periods": [
@@ -366,7 +367,7 @@
       },
       "nextGrowthTest20261114": {
         "producer": "Higgsfield only; Metricool publishing to YouTube+TikTok.",
-        "opening": "Must begin clearly with 'Did you know…' spoken and on-screen; show a physical historical object, discovery or evidence rather than generic cinematic background.",
+        "opening": "Use spoken 'Did you know…' with a physical historical object, discovery or evidence shown in the first two seconds; no text burned into the image.",
         "narrative": "Reveal primary-source-grounded human stakes, surprising discovery, counter-question and credible final explanation. Distinguish history from legends; no unsupported mystery claim.",
         "nextTest": "Make first 2 seconds a close action shot of the authentic discovery/artefact linked to a precise curiosity question; finish showing exact historical answer.",
         "cta": "After story payoff, optional brief accurate next-episode curiosity line; no generic subscribe request at expense of ending."
@@ -16619,5 +16620,14 @@
       "dayPreviouslyBooked": "2026-12-16"
     },
     "instruction": "No What If work or reporting: no production, spend, booking, upload, reactivation, or restoring Giza. The December 11 upload is historical, not an active booking. Do not erase the public channel or existing uploads until exact scope is clarified. Bizarre Past schedule, QA and spend rules unchanged."
+  },
+  "bizarrePastTextFreeCoverPolicy20261212": {
+    "effectiveAt": "2026-12-12T20:46:09+01:00",
+    "scope": "All NEW Bizarre Past YouTube Shorts and long-form masters. The same clean master may be used for matching cross-posts. Do not alter published or already booked uploads.",
+    "video": "No burned-in subtitles, captions, headlines, hook text or decorative overlays. Speak the hook and let the image carry it. Optional viewer-controlled YouTube captions are separate and may remain; do not burn them in. Explicitly distinguish reconstructions in narration and supporting metadata, rather than showing them as evidence.",
+    "cover": "Prepare and visually check a distinct cinematic cover for every new film in the Roman sock style. Use a real/licensed artifact or historical subject as the clear foreground focal point where available; show the historically plausible use or setting behind it, as an illustration, with strong contrast and mobile readability. Image-led, no type by default. Do not misrepresent an illustration as a genuine find.",
+    "shorts": "Compose one compelling in-video frame, preferably in the moving opening, that can be selected as the Shorts cover in the YouTube mobile app; no frozen title card, no claim that Metricool set a separate YouTube Shorts thumbnail. Verify actual selected frame when supported; report any platform limitation.",
+    "longForm": "Export a matching 16:9 thumbnail and verify it where uploaded.",
+    "qa": "Inspect final MP4 with sound for no burned-in overlay text and source transparency. Inspect distinct cover on a small screen before scheduling. Existing budgets, channel focus, timestamps, anti-duplicate controls and schedules unchanged."
   }
 }
