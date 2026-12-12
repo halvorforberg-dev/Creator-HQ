@@ -7642,8 +7642,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-11T18:35:15+01:00",
-      "evidence": "Fresh Metricool both brands, four Higgsfield projects, 26 video job assets (25 completed, 1 ip_detected), no Editing Room projects. No new unallocated final identified. Prior verified catalog and Jerusalem mismatch remain; unlinked uploads not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-12T16:36:07+01:00",
+      "evidence": "Fresh Metricool through Dec19: three active Bizarre bookings, inactive duplicate Viking draft; four Higgsfield projects, 26 historical video jobs (25 completed, one ip_detected), zero Editing Room projects. No verified unallocated QA-passed export; unlinked media not exhaustive. Today's Maya master assigned Dec15.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7895,7 +7895,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-11T18:35:15+01:00",
+  "lastUpdatedAt": "2026-12-12T16:36:07+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -16510,5 +16510,113 @@
     "brief": "data/bizarre-past-maya-whistling-vessel-short-brief-2026-12-12.md",
     "briefCommit": "76d0775582d4aa193fd596f74772406674a31e1b",
     "nextAction": "Short 4 remains the next editorial priority, Egyptian mechanical dog subject to fresh fact, rights, duplicate, queue and exact-cost gates. No new long-form before the four-Short checkpoint."
+  },
+  "publicationPreflight20261212": {
+    "checkedAtOslo": "2026-12-12T16:36:07+01:00",
+    "lookaheadThrough": "2026-12-19T23:59:59+01:00",
+    "authority": "whatIfPause20261210; latestBizarreShortRun20261209; Bizarre sole active",
+    "today": {
+      "id": 462029570,
+      "title": "The Dragon That Pointed Toward Earthquakes",
+      "uuid": "-5954523385455030902",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "draft": false,
+      "media": "https://static.metricool.com/planner/202612/7296504-file-10662918841553961517.mp4",
+      "youtubeChannel": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktokAccount": "bizzare.past",
+      "qa": "Prior exact master audit job_e0609931-ff65-4ed2-878e-5124a18644d2 PASS in canonical record; current vidIQ poll blocked, not a fresh playback or fresh QA receipt. Preserve booking.",
+      "type": "video (portrait 38.8s master; unchanged)"
+    },
+    "future": [
+      {
+        "date": "2026-12-13",
+        "id": 452364124,
+        "status": "INACTIVE duplicate Viking draft, autoPublish false, do not activate. No verified replacement; missed 48h export deadline for preferred vacant slot."
+      },
+      {
+        "date": "2026-12-14",
+        "id": 463571324,
+        "status": "PENDING YouTube and TikTok",
+        "autoPublish": true,
+        "draft": false
+      },
+      {
+        "date": "2026-12-15",
+        "id": 464955032,
+        "title": "This Maya Vessel Whistled When Water Moved",
+        "status": "PENDING YouTube and TikTok",
+        "autoPublish": true,
+        "draft": false,
+        "qa": "Morning recorded PASS job_5759e819-1a9c-4ffd-a860-e85bff22f2ca; no new audition."
+      },
+      {
+        "date": "2026-12-16",
+        "channel": "What If",
+        "id": 459944813,
+        "status": "PENDING YouTube; preserved"
+      },
+      {
+        "date": "2026-12-16 through 19",
+        "channel": "Bizarre Past",
+        "status": "No active booking; preferred fourth short not yet produced"
+      }
+    ],
+    "whatIf": {
+      "published": {
+        "id": 461298875,
+        "providerId": "HfN9_KdvRVU",
+        "status": "PUBLISHED",
+        "url": "https://www.youtube.com/shorts/HfN9_KdvRVU"
+      },
+      "remaining": 459944813,
+      "paused": true
+    },
+    "reserve": {
+      "bizarre": 0,
+      "whatIf": "NOT_APPLICABLE_PAUSED",
+      "evidence": "Fresh Metricool through Dec19: three active Bizarre bookings, inactive duplicate Viking draft; four Higgsfield projects, 26 historical video jobs (25 completed, one ip_detected), zero Editing Room projects. No verified unallocated QA-passed export; unlinked media not exhaustive. Today's Maya master assigned Dec15."
+    },
+    "budget": {
+      "higgsfieldCredits": 124.29,
+      "newGenerationCredits": 0,
+      "vidIQCreditsUsed": 0
+    },
+    "nextShort": {
+      "status": "SOURCE_AND_SCRIPT_READY_COMPONENT_COST_ONLY_NOT_GENERATED",
+      "target": "Fourth short; earliest viable vacant slot after protected queue, not booked",
+      "title": "This 3,400-Year-Old Egyptian Dog Could Move Its Jaw",
+      "source": "https://www.metmuseum.org/art/collection/search/544519",
+      "object": "40.2.1; 1386–1347 BCE, 18.2 cm, ivory, paint; lever opens jaw exposing teeth and red tongue, purpose uncertain",
+      "rights": "Museum page explicitly Public Domain for object images; no museum audio reuse",
+      "duplicateCheck": "70 Metricool records Oct7–Dec19, both date batches, no matching mechanical/ivory/hunting dog, object number or automaton terms. Not exhaustive of direct or private uploads.",
+      "script": "This ancient Egyptian dog could move its mouth over three thousand years ago. Look beneath its chest. A tiny lever opens the carved ivory jaw, revealing two teeth and a red tongue. It was made during the reign of Amenhotep the Third, and fits in one hand. The lever was originally fastened with a thong, then secured with a metal pin. Was it a plaything or a magical protector? We cannot know for certain. But a single movement could turn this silent carving into a dog that seemed to bark.",
+      "shots": [
+        "0–10s labelled reconstruction, side profile of handheld ivory carving, finger moves under-chest lever immediately, jaw opens, two teeth and painted red tongue visible; no locomotion or actual barking claim.",
+        "10–22s same silhouette, macro tracking shot of lever and jaw, simple labelled attachment comparison thong then metal pin in shoulder, no invented hidden gears.",
+        "22–32s contextual ancient Egyptian craftsman and same object, no claim of exact owner or use; transition to authentic museum photograph.",
+        "32–38s original museum image with subtle pointer and final jaw-movement payoff; source credit and illustrative reconstruction labels, no fabricated original audio."
+      ],
+      "quote": {
+        "magi12seconds": 30,
+        "threeScenes": 90,
+        "voice": 1.5,
+        "subtotal": 91.5,
+        "remainingAfterSubtotal": 32.79,
+        "scope": "Price-only video and exact preset dialogue quote; source-referenced requests, assembly, music, sound, retake allowance and AV QA not validated. Not authorization to render."
+      },
+      "remaining": "Inspect and download public-domain source images; complete direct owned-channel duplicate check, source-conditioned scene quotes, final assembly and QA path; vidIQ poll unavailable in this run. Do not generate in parallel with production agent or book without exact-file full AV and voice match."
+    },
+    "compliance": {
+      "purchases": 0,
+      "ads": 0,
+      "telegram": 0,
+      "newUploads": 0,
+      "newBookings": 0,
+      "existingBookingsChanged": 0,
+      "newWhatIfActivity": 0,
+      "retiredChannelActivity": 0
+    }
   }
 }
