@@ -217,5 +217,14 @@
       "credits": "Existing vidIQ credits only, no purchases."
     },
     "next": "Use for upcoming Bizarre Past films; verify historical accuracy, legibility at mobile size and exact upload eligibility; no new paid service."
+  },
+  "bizarrePastTextFreeCoverPolicy20261212": {
+    "effectiveAt": "2026-12-12T20:46:09+01:00",
+    "scope": "All NEW Bizarre Past YouTube Shorts and long-form masters. The same clean master may be used for matching cross-posts. Do not alter published or already booked uploads.",
+    "video": "No burned-in subtitles, captions, headlines, hook text or decorative overlays. Speak the hook and let the image carry it. Optional viewer-controlled YouTube captions are separate and may remain; do not burn them in. Explicitly distinguish reconstructions in narration and supporting metadata, rather than showing them as evidence.",
+    "cover": "Prepare and visually check a distinct cinematic cover for every new film in the Roman sock style. Use a real/licensed artifact or historical subject as the clear foreground focal point where available; show the historically plausible use or setting behind it, as an illustration, with strong contrast and mobile readability. Image-led, no type by default. Do not misrepresent an illustration as a genuine find.",
+    "shorts": "Compose one compelling in-video frame, preferably in the moving opening, that can be selected as the Shorts cover in the YouTube mobile app; no frozen title card, no claim that Metricool set a separate YouTube Shorts thumbnail. Verify actual selected frame when supported; report any platform limitation.",
+    "longForm": "Export a matching 16:9 thumbnail and verify it where uploaded.",
+    "qa": "Inspect final MP4 with sound for no burned-in overlay text and source transparency. Inspect distinct cover on a small screen before scheduling. Existing budgets, channel focus, timestamps, anti-duplicate controls and schedules unchanged."
   }
 }
