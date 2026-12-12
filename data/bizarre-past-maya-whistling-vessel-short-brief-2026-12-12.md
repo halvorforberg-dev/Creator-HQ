@@ -1,7 +1,7 @@
 # Bizarre Past Short 3 — Maya Whistling Vessel
 
 **Date:** 2026-12-12  
-**Status:** APPROVED_PREPRODUCTION — script/shot/cost gate passed; this is not a finished video and not an AV-QA pass.  
+**Status:** QA_PASS_BOOKED_PENDING — final export passed full AV QA and is provider-verified PENDING; not yet published.  
 **Target:** Earliest verified clear provider slot, 2026-12-15 18:00 Europe/Oslo, only after full export, AV QA and a fresh duplicate/queue check.
 
 ## Viewer promise
@@ -102,3 +102,20 @@ No extra generation, credit purchase or retake without a fresh quote and a docum
 ## Release state rule
 
 This brief authorizes the quoted initial generation only. It is not proof of completion, QA, booking or publication. Booking may occur only after actual full AV QA and fresh provider queue verification.
+
+
+## Completed production and release evidence — 2026-12-12
+
+- Paid jobs: MAGI-2 scene A `073f7083-8443-4d3c-bcd9-33e77385a10f`; scene B `1839f185-4b2a-438c-83a1-7d80409efc1a`; scene C `8f83fda3-9593-4bb0-bcb2-892fe90e9ae9`; Seed Audio Callum `3c76d7fd-cec2-4d86-8b66-ffc523f1bb28`.
+- Exact spend: **93.6 Higgsfield credits**; no retake, purchase or speculative fourth clip. Fresh post-production balance: **124.29**.
+- Callum source was 50.28 seconds because the generator inserted silent gaps of 8.288 and 5.563 seconds. Only those silent gaps were removed locally; pitch was not changed. Tight narration duration: 36.982667 seconds; SHA-256 `e8ec5d1889f46d78cc9d4a2f177720480561e091b90de8bb15b4704e85ac68ea`.
+- First export was rejected because captions covered too much of the object. The second was also rejected because subtitle script-coordinate margins placed captions at the top. Both were corrected locally at zero credits.
+- Approved final: 37.100 seconds, 1080×1920, 25 fps, H.264/AAC, 48 kHz, 19,476,742 bytes. SHA-256 `4bdc1ff41bf8803b0e9df7522b90d6ed33b663e9da83609f0051ecfb0b6f11c3`.
+- Confirmed Higgsfield media ID `edef4f13-a96d-4ff4-a1f9-0b284af3b435`; URL `https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/edef4f13-a96d-4ff4-a1f9-0b284af3b435.mp4`.
+- Technical QA: full decode clean; integrated loudness −16.66 LUFS; true peak −0.96 dBTP; no detected silence ≥0.7 seconds at −42 dB.
+- Visual QA: first frame has active water pour and written/spoken “Did you know”; actual Met images anchor the object; mechanism is labelled `ILLUSTRATIVE CUTAWAY`; feast scene is labelled `RECONSTRUCTION`; captions are mobile-safe in the lower area; final actual-object close-up resolves “THE BIRD WAS THE VOICE.”
+- External AV audit `job_9df30c52-35f9-4b8c-9fcd-e7df60784327` was internally contradictory (all gates PASS and “No problems found,” but header HOLD), so it was not used as release evidence. The required unambiguous recheck `job_5759e819-1a9c-4ffd-a860-e85bff22f2ca` returned **PASS — No problems found**.
+- Fresh Metricool queue immediately before booking preserved Dec 12 post 462029570, inactive Dec 13 draft 452364124 and Dec 14 post 463571324; Dec 15 was clear.
+- Provider booking: Metricool post **464955032**, uuid `1542616058433063730`, YouTube **PENDING**, TikTok **PENDING**, `autoPublish=true`, `draft=false`, scheduled **2026-12-15 18:00 Europe/Oslo**.
+- Selected title: **This Maya Vessel Whistled When Water Moved**.
+- Publication is not claimed until provider postflight confirms it after release.
