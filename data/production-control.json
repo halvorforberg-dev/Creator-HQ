@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T09:24:00+01:00",
+  "updatedAt": "2026-12-12T09:20:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -15385,6 +15385,35 @@
       "briefCommit": "242cfe0369557b0a47e84fd335738f41143a22ab",
       "status": "SOURCE_LOCKED_SCRIPT_AND_SHOTLIST_NOT_GENERATED",
       "remaining": "Image rights, full duplicate history, valid total quote, exact legacy Callum match, full AV QA and booking; target 80–95 credits not binding."
+    },
+    "progress": {
+      "completed": 3,
+      "target": 4,
+      "completedShorts": [
+        {
+          "order": 1,
+          "title": "The Dragon That Pointed Toward Earthquakes",
+          "postId": 462029570,
+          "scheduled": "2026-12-12T18:00:00+01:00",
+          "status": "PENDING"
+        },
+        {
+          "order": 2,
+          "title": "This 1206 Elephant Clock Came Alive Every Half Hour",
+          "postId": 463571324,
+          "scheduled": "2026-12-14T18:00:00+01:00",
+          "status": "PENDING"
+        },
+        {
+          "order": 3,
+          "title": "This Maya Vessel Whistled When Water Moved",
+          "postId": 464955032,
+          "scheduled": "2026-12-15T18:00:00+01:00",
+          "status": "PENDING"
+        }
+      ],
+      "next": "Short 4: Egyptian mechanical dog if primary-source evidence and rights pass; otherwise Japanese wadokei. Fresh balance 124.29 supports one more 80–95 credit Short, but exact quote required.",
+      "longform": "HOLD until four Shorts are released and user reassesses."
     }
   },
   "whatIfWowEditorialReset20261209": {
@@ -16360,5 +16389,126 @@
       "newWhatIfActivity": 0,
       "retiredChannelActivity": 0
     }
+  },
+  "bizarrePastMayaWhistleShort20261212": {
+    "checkedAtOslo": "2026-12-12T09:20:00+01:00",
+    "authority": "latestBizarreShortRun20261209 + scriptFirstCreditEfficiency20261129 + productionReliability20261125",
+    "runPosition": 3,
+    "targetRunTotal": 4,
+    "status": "QA_PASS_BOOKED_PENDING",
+    "topic": "Maya whistling vessel, Met object 1978.412.90a,b",
+    "title": "This Maya Vessel Whistled When Water Moved",
+    "source": "https://www.metmuseum.org/art/collection/search/310542",
+    "rights": "Met Open Access/Public Domain object images; illustrative generated cutaway and feast explicitly labelled",
+    "script": {
+      "words": 95,
+      "sha256": "e12ae8feb6cb5f25da3a8e6b44d39260315040172d11718862d0834f648cd052",
+      "payoff": "The supernatural bird was functional: the hidden spherical whistle chamber made the sound appear to emerge from its beak."
+    },
+    "voice": {
+      "preset": "Callum",
+      "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+      "voiceType": "preset",
+      "jobId": "3c76d7fd-cec2-4d86-8b66-ffc523f1bb28",
+      "sourceDurationSeconds": 50.28,
+      "finalNarrationDurationSeconds": 36.982667,
+      "edit": "Removed two generator-inserted silent gaps only; no pitch change",
+      "finalNarrationSha256": "e8ec5d1889f46d78cc9d4a2f177720480561e091b90de8bb15b4704e85ac68ea"
+    },
+    "generations": [
+      {
+        "scene": "water demonstration",
+        "jobId": "073f7083-8443-4d3c-bcd9-33e77385a10f",
+        "model": "magi_2",
+        "durationSeconds": 12,
+        "costCredits": 30,
+        "status": "completed"
+      },
+      {
+        "scene": "illustrative cutaway",
+        "jobId": "1839f185-4b2a-438c-83a1-7d80409efc1a",
+        "model": "magi_2",
+        "durationSeconds": 12,
+        "costCredits": 30,
+        "status": "completed"
+      },
+      {
+        "scene": "special-feast reconstruction",
+        "jobId": "8f83fda3-9593-4bb0-bcb2-892fe90e9ae9",
+        "model": "magi_2",
+        "durationSeconds": 12,
+        "costCredits": 30,
+        "status": "completed"
+      }
+    ],
+    "cost": {
+      "preflightBalance": 217.89,
+      "videoCredits": 90,
+      "voiceCredits": 3.6,
+      "totalCredits": 93.6,
+      "finalBalance": 124.29,
+      "extraRetakes": 0,
+      "purchases": 0
+    },
+    "finalMedia": {
+      "mediaId": "edef4f13-a96d-4ff4-a1f9-0b284af3b435",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/edef4f13-a96d-4ff4-a1f9-0b284af3b435.mp4",
+      "durationSeconds": 37.1,
+      "width": 1080,
+      "height": 1920,
+      "fps": 25,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "audioSampleRate": 48000,
+      "sizeBytes": 19476742,
+      "sha256": "4bdc1ff41bf8803b0e9df7522b90d6ed33b663e9da83609f0051ecfb0b6f11c3"
+    },
+    "qa": {
+      "paper": "PASS",
+      "technical": "PASS full decode; -16.66 LUFS; -0.96 dBTP; no >=0.7s silence at -42 dB",
+      "visual": "PASS after rejecting two zero-credit caption-layout exports; discreet lower captions, accurate labels and complete payoff",
+      "firstAudit": {
+        "jobId": "job_9df30c52-35f9-4b8c-9fcd-e7df60784327",
+        "status": "DISCARDED_CONTRADICTORY",
+        "detail": "Header HOLD but every criterion PASS and No problems found"
+      },
+      "releaseAudit": {
+        "jobId": "job_5759e819-1a9c-4ffd-a860-e85bff22f2ca",
+        "status": "PASS",
+        "detail": "No problems found"
+      }
+    },
+    "booking": {
+      "provider": "Metricool",
+      "brandId": 7296504,
+      "postId": 464955032,
+      "uuid": "1542616058433063730",
+      "scheduledAtOslo": "2026-12-15T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "draft": false,
+      "verifiedReadback": true
+    },
+    "preservedQueue": [
+      {
+        "postId": 462029570,
+        "date": "2026-12-12",
+        "status": "PENDING"
+      },
+      {
+        "postId": 452364124,
+        "date": "2026-12-13",
+        "status": "INACTIVE_DRAFT_DO_NOT_ACTIVATE"
+      },
+      {
+        "postId": 463571324,
+        "date": "2026-12-14",
+        "status": "PENDING"
+      }
+    ],
+    "brief": "data/bizarre-past-maya-whistling-vessel-short-brief-2026-12-12.md",
+    "briefCommit": "76d0775582d4aa193fd596f74772406674a31e1b",
+    "nextAction": "Short 4 remains the next editorial priority, Egyptian mechanical dog subject to fresh fact, rights, duplicate, queue and exact-cost gates. No new long-form before the four-Short checkpoint."
   }
 }
