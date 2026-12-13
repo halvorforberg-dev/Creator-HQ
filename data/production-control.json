@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-12T16:36:07+01:00",
-      "evidence": "Fresh Metricool through Dec19: three active Bizarre bookings, inactive duplicate Viking draft; four Higgsfield projects, 26 historical video jobs (25 completed, one ip_detected), zero Editing Room projects. No verified unallocated QA-passed export; unlinked media not exhaustive. Today's Maya master assigned Dec15.",
+      "lastVerifiedAtOslo": "2026-12-13T09:18:00+01:00",
+      "evidence": "Four-Short run reached 4/4: Dec14 elephant clock, Dec15 Maya vessel and Dec16 mechanical dog are assigned active PENDING posts; Dec13 Viking is inactive draft. The new mechanical-dog master is assigned, not reserve. Fresh balance 30.79; no unallocated fully QA-passed export verified.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -15385,7 +15385,7 @@
       "remaining": "Image rights, full duplicate history, valid total quote, exact legacy Callum match, full AV QA and booking; target 80–95 credits not binding."
     },
     "progress": {
-      "completed": 3,
+      "completed": 4,
       "target": 4,
       "completedShorts": [
         {
@@ -15408,10 +15408,18 @@
           "postId": 464955032,
           "scheduled": "2026-12-15T18:00:00+01:00",
           "status": "PENDING"
+        },
+        {
+          "order": 4,
+          "title": "This 3,400-Year-Old Dog Could Move Its Mouth",
+          "postId": 465997017,
+          "scheduled": "2026-12-16T18:00:00+01:00",
+          "status": "PENDING"
         }
       ],
-      "next": "Short 4: Egyptian mechanical dog if primary-source evidence and rights pass; otherwise Japanese wadokei. Fresh balance 124.29 supports one more 80–95 credit Short, but exact quote required.",
-      "longform": "HOLD until four Shorts are released and user reassesses."
+      "next": "Target met: 4/4 Shorts produced, fully QA-passed and provider-booked. Do not start Short 5: fresh Higgsfield balance is 30.79, below the 80–95 target, and user requires reassessment after four.",
+      "longform": "HOLD pending new Halvor decision after four Shorts; no new long-form production.",
+      "completedAtOslo": "2026-12-13T09:18:00+01:00"
     }
   },
   "whatIfWowEditorialReset20261209": {
@@ -16629,5 +16637,103 @@
     "shorts": "For the next new private Bizarre Past Short, first check in desktop YouTube Studio → Content → Shorts → details → Thumbnail for Upload file. YouTube documents this at https://support.google.com/youtube/answer/72431?hl=no, but channel access is unverified. If available, upload and visually verify a separate text-free 9:16 JPG/PNG (2160 × 3840 preferred) alongside the clean MP4. Otherwise select a naturally moving, text-free hero frame in the YouTube mobile app where supported. No static cover card, no assumed Metricool support, no duplicate upload, and no changes to scheduled or published films.",
     "longForm": "Export a matching 16:9 thumbnail and verify it where uploaded.",
     "qa": "Inspect final MP4 with sound for no burned-in overlay text and source transparency. Inspect distinct cover on a small screen before scheduling. Existing budgets, channel focus, timestamps, anti-duplicate controls and schedules unchanged."
+  },
+  "bizarrePastMechanicalDogShort20261213": {
+    "status": "QA_PASS_AND_PROVIDER_BOOKED_PENDING",
+    "preparedAtOslo": "2026-12-13T09:07:00+01:00",
+    "bookedAtOslo": "2026-12-13T09:17:00+01:00",
+    "title": "This 3,400-Year-Old Dog Could Move Its Mouth",
+    "question": "How could a 3,400-year-old Egyptian ivory dog move its mouth, and what was it for?",
+    "payoff": "The lever-driven jaw is documented; the original purpose remains uncertain, with a magical or royal-afterlife use presented only as a museum-supported possibility.",
+    "brief": "data/bizarre-past-mechanical-dog-short-brief-2026-12-13.md",
+    "briefCommit": "9d43c9652051111a7da019c17ec288f8781a1f9d",
+    "sources": [
+      "https://www.metmuseum.org/art/collection/search/544519",
+      "https://resources.metmuseum.org/resources/metpublications/pdf/The_Art_of_Ancient_Egypt_A_Resource_for_Educators.pdf#page=116",
+      "https://www.metmuseum.org/policies/frequently-asked-questions-image-and-data-resources"
+    ],
+    "rights": "The Met object images were marked Public Domain; the Met Open Access policy permits unrestricted commercial reuse. AI-assisted historical setting is disclosed as illustration, never evidence.",
+    "duplicateChecks": {
+      "vidiqOwnedTitleSearch": "dog returned zero uploads",
+      "metricoolQueue": "No mechanical-dog post through 2026-12-21 before booking",
+      "inactiveDraftPreserved": "Metricool 452364124 remains autoPublish=false,draft=true"
+    },
+    "format": {
+      "durationSeconds": 37.233333,
+      "width": 1080,
+      "height": 1920,
+      "videoCodec": "h264",
+      "audioCodec": "aac",
+      "sampleRate": 48000,
+      "textFreeMaster": true,
+      "burnedInCaptions": false,
+      "openingHeroFrame": true
+    },
+    "voice": {
+      "model": "seed_audio",
+      "preset": "Callum",
+      "voiceId": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+      "pitchShift": false,
+      "sourceJob": "86029472-3cbc-4a2f-9475-332ae412c5cb",
+      "generatedDurationSeconds": 32.28
+    },
+    "sourceJobs": [
+      "4128c4cc-28dd-4f05-b557-0e56795eb26c",
+      "a5987428-bdf5-4bc6-b6b1-f2a48d3ff6eb",
+      "e1dd6ef2-9480-4d92-8cf1-642cfa9b7a31"
+    ],
+    "cost": {
+      "quotedCredits": 93.5,
+      "actualCredits": 93.5,
+      "balanceBefore": 124.29,
+      "balanceAfter": 30.79,
+      "purchases": 0,
+      "retakes": 0
+    },
+    "media": {
+      "finalMediaId": "6107aa56-2e8d-4a2e-9b5e-69f98c3e4f8a",
+      "finalUrl": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/6107aa56-2e8d-4a2e-9b5e-69f98c3e4f8a.mp4",
+      "finalSha256": "d2a716049d6401b0b27e670c7685da72c845a023edcab4c6b8614b75c2b22d7e",
+      "coverMediaId": "aa53f3e8-c24e-447e-afd7-6d7151db64e9",
+      "coverSha256": "7f55b88cabc452650a6d7945edd9d097052ceb31f780b9b236b46e9334c13845",
+      "coverSize": "2160x3840",
+      "coverPolicy": "Text-free, authentic public-domain object in foreground, illustrative New Kingdom context behind.",
+      "providerCoverStatus": "Separate cover created and visually checked. Metricool did not expose a verified separate YouTube Shorts cover field; opening hero frame was composed for later app selection where supported."
+    },
+    "qa": {
+      "result": "PASS",
+      "fullDecode": "PASS",
+      "audio": "-16.40 LUFS integrated, -1.40 dBTP; intelligible Callum narration; only deliberate ending ambience/silence",
+      "textFreeVisualScan": "PASS — no burned-in captions, subtitles, opening card, text graphic, logo or watermark",
+      "sourceTransparency": "PASS — authentic object images and reconstruction disclosed in metadata",
+      "sceneCorrection": "Generated open-mouth intervals with invented extra teeth were excluded; only the accurate lever interval was retained.",
+      "coverSmallScreenInspection": "PASS",
+      "vidiqJob": "job_2894fbf4-c589-4073-922a-58ff6d8702fd",
+      "vidiqResult": "PASS — No problems found"
+    },
+    "booking": {
+      "metricoolPostId": 465997017,
+      "uuid": "4061879141882741284",
+      "scheduledAtOslo": "2026-12-16T18:00:00+01:00",
+      "autoPublish": true,
+      "draft": false,
+      "youtube": {
+        "status": "PENDING",
+        "privacy": "public",
+        "madeForKids": false,
+        "isAiGeneratedContent": true
+      },
+      "tiktok": {
+        "status": "PENDING",
+        "privacy": "PUBLIC_TO_EVERYONE",
+        "isAigc": true
+      },
+      "providerReadbackVerified": true
+    },
+    "reserve": {
+      "verifiedUnassignedQAPassedCount": 0,
+      "note": "This master is assigned to Dec16 and is not an unallocated reserve. Remaining 30.79 Higgsfield credits cannot fund another target-cost Short without the Dec19 replenishment; no purchase."
+    },
+    "nextAction": "Do not produce Short 5 or long-form. Preserve all bookings, run preflight/postflight, and await a new Halvor decision."
   }
 }
