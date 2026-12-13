@@ -151,3 +151,19 @@ Expected balance after generation: **30.79 credits**. This is inside the user's 
 - Existing bookings preserved; no duplicate in current queue: PASS.
 
 This approval authorizes only the quoted source jobs. It is **not** a finished film, an AV-QA pass or a provider booking.
+
+
+## Production outcome — 2026-12-13
+
+**Status:** QA PASS — PROVIDER BOOKED PENDING
+
+- Final master: 37.233333s, 1080×1920, H.264/AAC, SHA-256 `d2a716049d6401b0b27e670c7685da72c845a023edcab4c6b8614b75c2b22d7e`.
+- Final media ID: `6107aa56-2e8d-4a2e-9b5e-69f98c3e4f8a`.
+- Cover: 2160×3840 text-free JPG, media ID `aa53f3e8-c24e-447e-afd7-6d7151db64e9`, SHA-256 `7f55b88cabc452650a6d7945edd9d097052ceb31f780b9b236b46e9334c13845`.
+- Actual spend: 93.5 Higgsfield credits; balance 124.29 → 30.79; no purchase and no retake.
+- Correction without new credits: generated open-mouth intervals invented extra teeth, so they were excluded. The accurate lever interval, authentic Met images and clearly illustrative context were retained.
+- Technical QA: full decode PASS; -16.40 LUFS integrated / -1.40 dBTP; no burned-in text, subtitles, opening card, graphics, logo or watermark; complete ending.
+- External full-video QA: vidIQ `job_2894fbf4-c589-4073-922a-58ff6d8702fd` — PASS, no problems found.
+- Metricool: post `465997017`, UUID `4061879141882741284`, 2026-12-16 18:00 Europe/Oslo, YouTube + TikTok PENDING, autoPublish=true, draft=false.
+- Metricool did not expose a verified separate YouTube Shorts-cover field. The separate cover is archived and checked; the clean opening contains a selectable text-free hero frame for later app selection where supported.
+- Four-Short target is now 4/4. Short 5 and long-form remain HOLD pending a new Halvor decision; balance 30.79 is below the 80–95 target.
