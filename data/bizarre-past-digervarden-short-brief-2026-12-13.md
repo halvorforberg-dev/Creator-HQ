@@ -1,0 +1,47 @@
+# Bizarre Past Short draft — Norway’s lost ski
+
+**Chosen title:** It Took 7 Years to Find the Other Ski  
+**Status:** Fact-checked script and timed storyboard. Not rendered, QA-approved or booked. Confirm exact visual assets and credits before generation.  
+**Format:** 9:16, 1080 × 1920, approximately 37–40 seconds; no burned-in text or subtitles. Approved Callum narration. Separate cover.  
+**Viewer question:** Why did two skis found only five metres apart turn up seven years apart, and could you really ski on them?
+
+## What the audience evidence says
+
+Sampled December 13, 2026; lifetime public counts, not age-matched, not private retention or subscriber conversion.
+
+- [Archaeology Girl — I Discovered a Hidden Ancient Object!](https://www.youtube.com/shorts/yUmh4Zv4EZU): 3,057,614 views, 12,291 likes. Full visual analysis: the search is in progress immediately, and detection → excavation → rinse creates repeatable reveals. In the ten top comments checked, several viewers questioned whether the finds were planted. Those are viewer reactions, not proof. Transfer visible progress and genuine evidence, not the staging cues or the 171-second length.
+- [Quach Phong — Restoring a curious ancient artifact](https://www.youtube.com/shorts/ebl7Y-zAeUU): 1,383,029 views and 7,590 likes. The title asks viewers to identify the object; commenters did exactly that. Transfer the invitation to solve something and deliver a credible answer; no visual timing inferred from the title and comments.
+- [Anatolian Mysteries — What Was This Ancient Object Really Used For?](https://www.youtube.com/shorts/RRh9NQwfmxE): 26,397 views and 144 likes for a 13-second example; reported as a 14× outlier, not a prediction. The function question recurs across channels, but three total comments here are insufficient to infer audience sentiment.
+- [Bizarre Past — This 3,000-Year-Old Toe Could Walk](https://www.youtube.com/shorts/lGaLBLlhKEE): 112,168 views and 702 likes. Its published premise promises a real object plus a modern functional test. The small comment sample included curiosity and skepticism. Do not infer the mechanism caused performance; test it again with a different verified object.
+
+**Test:** Lead with physical action, give visual clues as the search progresses, and finish with real proof of function. Combine the discovery with a familiar modern object. Compare YouTube engaged views, stayed to watch and new subscribers per 1,000 engaged views at the same age. Track TikTok separately. Use an optional spoken subscribe prompt only if it fits after payoff; otherwise link the next related story in description/comment or via YouTube’s related-video feature when supported.
+
+## Hook options
+
+1. **Chosen:** “Did you know these skis were found seven years apart, just five metres from each other?” The numerical contradiction is backed by excavators and the image is already in motion.
+2. “Did you know this wooden ski still had its binding after thirteen hundred years?” The binding is the mystery but the seven-year search becomes secondary.
+3. “Did you know people have skied downhill on replicas of a thirteen-hundred-year-old ski?” Leads with the functional answer, useful as an alternate opening, but weaker as a search mystery.
+
+## Exact narration
+
+> Did you know these skis were found seven years apart, just five metres from each other? In 2014, melting ice in Norway exposed one wooden ski, about thirteen hundred years old. Part of the binding was still there. In 2021, the team spotted another ski, frozen upside down. When they turned it over, the binding gave it away: they’d found the matching ski. Twisted wood held the front of the foot. A leather strap held the heel. A modern skier tried replicas. And they worked.
+
+Approximately 90 words. Rehearse at 145–155 wpm; time the export to allow a clean audible and visual downhill ending rather than speeding up the voice.
+
+## Timed action and sound
+
+| Time | Action | Sound / editorial guard |
+|---|---|---|
+| 0–6s | Immediately reveal wood against snow/ice, preferably original recovery footage; match cut to two ski shapes. No landscape-only introduction. | Ice scrape and wind under the spoken contrast. If using a reconstruction, identify it as such in narration or description; never present it as the 2021 find. |
+| 6–14s | Ground the discovery in 2014 with the original ski emerging and then a close detail of the original binding. The ski stays large in portrait framing. | Let the binding close-up land on the claim that it survived; keep music low. |
+| 14–27s | Show a different, back-facing piece in ice. Hold the reveal just long enough for the flip to make sense; match the two binding shapes. If authenticated, use the 2021 field sequence; otherwise use an explicitly illustrative match cut, not a fake dig. | Subtle ice crack/lift and brief quiet before “the matching ski.” Do not imply they waited in place for seven years. |
+| 27–34s | In a replica close-up, slide the boot into the front loop, then show the heel strap. Cut on each action. | Leather tension cue, understated. No invented buckles. |
+| 34–39s | Use actual footage of the modern replica descent, clear from spoken narration that it is not the original artifact. Hold the glide just past the last word. | Bring up snow hiss; no additional narration that competes with the payoff. |
+
+## Cover, sourcing and gates
+
+Cover: authentic 2014 ski angled across the foreground, leather or twisted-wood binding readable at mobile size, with a real licensed replica skier descending behind it; no text. Keep original ski and replica distinguishable. Compose a strong opening hero frame in case Shorts cover upload is unavailable; no static cover card inside the video.
+
+Primary evidence: [Secrets of the Ice field report, 2021](https://secretsoftheice.com/news/2021/10/05/the-best-preserved-pair-of-skis-from-prehistory/) for the five metres, 2014/2021 and binding match; [Museum of Cultural History](https://www.khm.uio.no/english/collections/objects/the-ski-from-reinheimen.html) dates the first ski to 670–775 CE and describes the binding; [Secrets of the Ice experimental skiing and media note](https://secretsoftheice.com/news/2018/10/04/skis/) documents the modern experiment and offers a media folder for free use with per-item credit. Do not call these the oldest skis or claim the original skier’s identity or purpose. The two skis are not identical in size. No claim that the original skis were ridden today.
+
+Before any render: inspect the publisher’s exact recovery, binding and descent files and their credits; 2021 material outside the released folder is not presumed cleared. Use original audio only where permitted; otherwise use independently cleared sound. If the descent file is not cleared, do not imply real footage or replace it with an AI shot presented as proof; recut or hold. Confirm archive/queue duplicate checks, current credits and a budget quote, then require full final picture/sound QA and actual provider booking. No additional credit purchase. Research used 35 existing vidIQ credits; zero Higgsfield rendering credits used.
