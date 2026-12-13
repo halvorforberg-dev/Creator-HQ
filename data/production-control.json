@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T18:40:00+01:00",
+  "updatedAt": "2026-12-13T16:32:18+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-13T09:18:00+01:00",
-      "evidence": "Four-Short run reached 4/4: Dec14 elephant clock, Dec15 Maya vessel and Dec16 mechanical dog are assigned active PENDING posts; Dec13 Viking is inactive draft. The new mechanical-dog master is assigned, not reserve. Fresh balance 30.79; no unallocated fully QA-passed export verified.",
+      "lastVerifiedAtOslo": "2026-12-13T16:32:18+01:00",
+      "evidence": "Fresh Metricool queue, four Higgsfield projects with 26 historical video job placements (25 completed, one ip_detected), zero Editing Room projects; known masters assigned or already published. Unlinked uploads not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -16735,5 +16735,73 @@
       "note": "This master is assigned to Dec16 and is not an unallocated reserve. Remaining 30.79 Higgsfield credits cannot fund another target-cost Short without the Dec19 replenishment; no purchase."
     },
     "nextAction": "Do not produce Short 5 or long-form. Preserve all bookings, run preflight/postflight, and await a new Halvor decision."
+  },
+  "publicationPreflight20261213": {
+    "checkedAtOslo": "2026-12-13T16:32:18+01:00",
+    "lookaheadThrough": "2026-12-20T23:59:59+01:00",
+    "authority": "bizarrePastTextFreeCoverPolicy20261212; latestBizarreShortRun20261209; productionReliability20261125; Bizarre Past only",
+    "today": {
+      "date": "2026-12-13",
+      "status": "NO_ACTIVE_BOOKING",
+      "inactiveDraftId": 452364124,
+      "autoPublish": false,
+      "draft": true,
+      "reason": "Protected duplicate Viking draft; no safe replacement or reserve. Not a failed provider release."
+    },
+    "future": [
+      {
+        "date": "2026-12-14",
+        "title": "This 1206 Elephant Clock Came Alive Every Half Hour",
+        "id": 463571324,
+        "uuid": "5316472741933302115",
+        "status": "PENDING both networks",
+        "autoPublish": true,
+        "draft": false,
+        "qa": "Recorded full AV PASS; protected existing booking"
+      },
+      {
+        "date": "2026-12-15",
+        "title": "This Maya Vessel Whistled When Water Moved",
+        "id": 464955032,
+        "uuid": "1542616058433063730",
+        "status": "PENDING both networks",
+        "autoPublish": true,
+        "draft": false,
+        "qa": "Recorded full AV PASS; protected existing booking"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "This 3,400-Year-Old Dog Could Move Its Mouth",
+        "id": 465997017,
+        "uuid": "4061879141882741284",
+        "status": "PENDING both networks",
+        "autoPublish": true,
+        "draft": false,
+        "qa": "Morning recorded AV PASS, text-free master and distinct inspected cover; custom Shorts cover application not verified"
+      },
+      {
+        "date": "2026-12-17 through 20",
+        "status": "NO_ACTIVE_BOOKING; no additional production permitted before four-Short checkpoint reassessment"
+      }
+    ],
+    "destination": {
+      "metricoolBrand": 7296504,
+      "youtubeChannel": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktokAccount": "bizzare.past"
+    },
+    "reserve": {
+      "verifiedUnassignedQAPassed": 0,
+      "evidence": "Fresh Metricool queue, four Higgsfield projects with 26 historical video job placements (25 completed, one ip_detected), zero Editing Room projects; known masters assigned or already published. Unlinked uploads not exhaustive."
+    },
+    "budget": {
+      "higgsfieldCredits": 30.79,
+      "subscription": "ultra",
+      "newCreditsSpent": 0,
+      "purchases": 0,
+      "checkpoint": "4 of 4 completed; no Short 5 or long-form pending reassessment; next monthly refill recorded Dec19, not guaranteed by fresh balance response"
+    },
+    "qaLimitation": "Previously documented master QA read; no new playback performed. New text-free rule does not alter earlier bookings.",
+    "action": "Confirmed tomorrow and next two days; preserved all active bookings and inactive draft; updated existing reserve blocker. No unsafe recovery or additional generation.",
+    "alertCommit": "342c92024939a267ee96bd69792a496aee19ed6a"
   }
 }
