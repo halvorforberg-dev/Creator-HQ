@@ -16891,5 +16891,30 @@
     "firstReserve": "Syltholm chewed birch pitch, ~5,700 years old: visible tooth impressions, complete ancient human genome reported, reason for chewing unknown. The historic object is not modern gum. Primary DOI 10.1038/s41467-019-13549-9; check exact figure permission and duplicate gate.",
     "secondReserve": "Early Neolithic wooden wells, ~7,000 years: surprising carpentry evidenced by preserved joinery, DOI 10.1371/journal.pone.0051374. Show actual joint into use; no superlatives without qualification.",
     "unchanged": "Four Shorts per week editorial target, occasional long-form, Bizarre Past only, no burned-in text, authentic image-led cover, no credits purchased."
+  },
+  "bizarrePastFamousPeoplePilot20261213": {
+    "decidedAt": "2026-12-13T21:06:17+01:00",
+    "type": "Editorial test proposed by Halvor; not a replacement of the channel identity",
+    "trial": "In the first fully open four-Short week, aim for two famous-person/unexpected-true-story Shorts and two unusual object or discovery Shorts. Preserve Digervarden as next and current bookings. Keep preference for older topics where possible.",
+    "editorialGate": "Lead with recognizable person plus a precise counterintuitive act. Show one piece of evidence or primary documentation and deliver a real answer. Attribute anecdotes from later texts explicitly; no manufactured quotations, legends as fact, fake archival footage, or burned-in text. Build script and story before generation.",
+    "candidates": [
+      {
+        "topic": "Julius Caesar demanded a higher ransom",
+        "source": "https://penelope.uchicago.edu/Thayer/e/roman/texts/plutarch/lives/caesar%2A.html",
+        "caveat": "Attribute the 20-to-50 claim to Plutarch, a much later author. Keep focus on his counterintuitive response, not violence. Check aliases and duplicates before production."
+      },
+      {
+        "topic": "Benjamin Franklin’s musical glasses",
+        "source": "https://fi.edu/en/science-and-education/collection/benjamin-franklins-glass-armonica",
+        "caveat": "Opening sound and real working instrument are the payoff. Verify exact clip rights; no haunting or insanity claims."
+      },
+      {
+        "topic": "Tycho Brahe’s metal nose",
+        "brief": "data/bizarre-past-tycho-brahe-brass-nose-short-brief-2026-12-13.md",
+        "caveat": "Use revised green-clue cut as reserve. Not booked."
+      }
+    ],
+    "measure": "Compare first 48 hours and first seven days: engaged views and subscribers gained per 1,000 engaged YouTube views, plus total subscribers gained; separately check stayed-to-watch. Do not infer causal effect from one week; keep TikTok separate.",
+    "constraints": "Four weekly Shorts as target, occasional longform, existing included credits only, no extra purchases or ads. Protect bookings and require final QA."
   }
 }
