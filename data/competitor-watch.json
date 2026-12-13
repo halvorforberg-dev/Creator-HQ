@@ -4261,5 +4261,36 @@
     "bizarre": "Bizarre Past breakout: 60253 toe-film views in requested period; 494 likes, 17s average viewing. Metricool subscribers 92 Dec7 vs 48 Nov30; independent Dec7 evening log 95. One artifact with modern relevance is a promising test, not proven causation; rotate away from repetitive Viking/Rome subjects.",
     "whatif": "What If: 51 subscribers vs 50 Nov30; lightning 255 views/5s average; blackout 11 views/10s. Two established external examples show promising extraordinary but simple questions; make first scene itself the visual event, not merely a verbal intro. Tiny samples and reporting delay limit inference.",
     "measurement": "Capture 24h/7d/28d engaged views and subscriber conversion, viewed-vs-swiped and retention, CTR for ordinary uploads; official Earn rolling views/hours separately. Use existing queue and next genuinely comparable upload; test opening artifact or immediate visual change; log actual credits, repeat/improve/stop based on repeated evidence. No mechanical pacing or forced loops."
+  },
+  "bizarrePastDiscoveryAndProof20261213": {
+    "date": "2026-12-13",
+    "channel": "Bizarre Past",
+    "sample": [
+      {
+        "video": "https://www.youtube.com/shorts/yUmh4Zv4EZU",
+        "views": 3057614,
+        "signal": "Completed visual review: search already in motion before successive reveals. Sampled viewers questioned authenticity; not proof of staging."
+      },
+      {
+        "video": "https://www.youtube.com/shorts/ebl7Y-zAeUU",
+        "views": 1383029,
+        "signal": "Identification question prompted viewers to offer identifications. Comment/metadata only; not watched."
+      },
+      {
+        "video": "https://www.youtube.com/shorts/RRh9NQwfmxE",
+        "views": 26397,
+        "signal": "Titles repeat the purpose question across independent channels; limited comments and no watch or comparable retention."
+      },
+      {
+        "video": "https://www.youtube.com/shorts/lGaLBLlhKEE",
+        "views": 112168,
+        "signal": "Owned example couples an unfamiliar object to a documented modern test. Not causal evidence."
+      }
+    ],
+    "selected": "Digervarden skis; movement → second-find reveal → real replica descent. No burned-in text, separate image-led cover.",
+    "brief": "data/bizarre-past-digervarden-short-brief-2026-12-13.md",
+    "briefCommit": "64ed447d70e671350a65cda18590ed4ca88536e2",
+    "limitation": "Selected lifetime samples at unequal ages; no competitor retention or subscriber attribution.",
+    "status": "SCRIPT_ONLY; verify media inventory/rights, duplicate gate and included credit balance before render; no booking."
   }
 }
