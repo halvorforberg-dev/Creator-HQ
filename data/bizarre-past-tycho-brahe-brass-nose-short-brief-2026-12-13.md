@@ -33,3 +33,15 @@ Read at about 145–150 wpm with two beats for reaction, target 36–39 seconds.
 - [Aarhus University project team's report](https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death/) documents partial nose loss, tradition of precious metal, the missing prosthesis, green trace, and copper/zinc pointing to brass. No claim as to exact shape or appearance.
 - [Jacques de Gheyn portrait, public-domain image record](https://commons.wikimedia.org/wiki/File:Jacques_de_Gheyn_Ii_-_Portrait_of_Tycho_Brahe,_astronomer_(without_a_hat)_-_Google_Art_Project.jpg). Verify archival visual shown in final and disclose illustrations. No other images are cleared by this entry.
 - Before any generation: verify schedule, current included credit balance, exact estimate and visual reuse. Review original 1080 × 1920 MP4 with audio, check opening and final payoff, no burned-in copy, and pick a verified separate cover. No render, credits for generation, or upload performed.
+
+## Revised creative cut: lead with the clue
+Requested by Halvor at 21:04 Oslo: it has to grab people and drive engagement. This section supersedes the earlier title, opening and voice cut. No change to production order, bookings or budget.
+
+**Title:** The Mystery of Tycho Brahe’s Missing Metal Nose
+
+**Voice cut (~35–38 seconds):**
+> Did you know a missing nose left a clue in a grave? In 1566, astronomer Tycho Brahe lost part of his nose in a duel. He wore a metal replacement. Some said gold. Others said silver. But when his grave was opened, the nose was gone. In its place, there was a green stain on the bone. In 2010, researchers tested that trace. Copper and zinc. That points to brass. They never found the nose. They found its fingerprint.
+
+**0–2 s:** Macro of a green mark on a pale surface, visibly an illustrative material sample, in motion immediately; cut into the original portrait as the opening line finishes. No generic room or night sky. **2–15 s:** Establish Tycho and the object with the archival engraving and an explicitly illustrative form; match-cut two metal reflections for the legend. **15–27 s:** Empty space where the object should be, then return to the green trace; quieten the audio briefly as the laboratory enters. **27–38 s:** Show copper and zinc samples then brass, return to the portrait and mark for the ending. No claim that a fingerprint or the original nose was physically found; the last line is a metaphor. No fake footage of the excavation, gore, burned-in text, or unresolved clickbait.
+
+**Engagement:** Don't delay the reveal for a subscribe prompt. Optional draft pinned comment, not posted: “What other historical legend should Bizarre Past fact-check next?” Judge against recent same-age Shorts on stayed-to-watch, percentage watched, and new subscribers per 1,000 engaged views, rather than asking for arbitrary comments before the payoff.
