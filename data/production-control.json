@@ -16868,5 +16868,19 @@
     },
     "qaLimitation": "Existing full AV QA records read, no new playback; separate Shorts cover activation remains unverified.",
     "action": "Checked next three bookings and destination; preserved all existing entries. No new generation, booking, upload or recovery possible within checkpoint and reserve constraints; no new material deviation from afternoon check."
+  },
+  "bizarrePastWeeklyCadence20261213": {
+    "decidedAt": "2026-12-13T20:52:00+01:00",
+    "status": "ACTIVE",
+    "channel": "Bizarre Past only",
+    "priority": "Organic subscriber growth towards 1,000. Use subscribers gained per 1,000 engaged YouTube views at equal age as primary diagnostic, together with total subscribers gained; keep TikTok separate and flag small denominators.",
+    "weeklyTarget": "Four distinct Shorts per Oslo calendar week, cross-posts do not count twice. Long-form occasionally when a story genuinely merits depth and fits the budget; no fixed long-form slot or quota. Preserve approved bookings, no duplicate or rushed video to hit volume.",
+    "start": "Keep the Dec 14–16 three verified 18:00 bookings. With 30.79 credits checked, plan a fourth but do not promise it. Verify actual included credit replenishment (expected Dec 19) and quote before generating; publish only after full QA in an available 18:00 Oslo slot. No purchases or ads. Later weeks: spread four distinct releases where practical.",
+    "production": "The former four-Short checkpoint no longer blocks continuing Shorts under this new direction. The performance review still stands. Approved channel voice, clean picture and no burned-in text, separate image-led rights-cleared cover, full audio/video QA; verify actual Shorts classification and cover placement. As a free editorial step prepare the Digervarden skis as potential next Short; confirm source/media rights and existing queue before production. For subscriber growth use a brief related-story reason to subscribe after payoff when natural, and link selected Shorts to a matching existing long video where useful. No artificial growth or changes to prior posts.",
+    "sourceMessages": [
+      "Sentinel_d37c3308b654819181ba87c17572c5e0",
+      "Sentinel_50f4c3bdd1348191a1fb37237b3ff031",
+      "Sentinel_16b26706b0688191ac36017350ae8e26"
+    ]
   }
 }
