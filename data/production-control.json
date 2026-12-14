@@ -17195,4 +17195,24 @@
     },
     "actions": "Verified publication and tomorrow booking, inspected two source assets, updated brief. No Higgsfield generation, purchases, ads, uploads, or booking changes."
   }
+,
+  "mayaTextFreeReplacement20261214": {
+    "status": "QA_VISUAL_AND_TECHNICAL_CHECK_PASSED_BOOKED_PENDING",
+    "approvedByOwnerMessage": "Sentinel_64bd978ddd608191ab0860141e7b0e7a",
+    "oldPostId": 464955032,
+    "postId": 468390360,
+    "uuid": "1542616058433063730",
+    "scheduledAtOslo": "2026-12-15T18:00:00+01:00",
+    "providers": {
+      "youtube": "PENDING",
+      "tiktok": "PENDING"
+    },
+    "media": "https://static.metricool.com/video/5657233/202612/28af6e7ea5504d91.mp4",
+    "textFree": true,
+    "masterSha256": "dc7c8c8f3f352cffa1e1ba61f5c781e76e397cdf6d73902c90a77a9e3a8deae4",
+    "audioMatchesPriorExport": true,
+    "durationSeconds": 37.1,
+    "creditsSpent": 0,
+    "notes": "Changed existing post media only; preserve the schedule and other posts. Published Elephant Clock is unchanged. Never restore the old captioned file. Check actual publication and Shorts classification after the scheduled time."
+  }
 }
