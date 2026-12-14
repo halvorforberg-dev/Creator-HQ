@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T16:39:37+01:00",
+  "updatedAt": "2026-12-14T18:36:06+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,18 +1151,18 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-14T16:39:37+01:00",
+      "lastCheckedAt": "2026-12-14T18:36:06+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Three assigned films Dec14–16 remain verified PENDING on both platforms. No unassigned fully AV-QA approved reserve found among 26 video placements or Editing Room. No active booking Dec17–21. Weekly four-Short goal now active; prior checkpoint hold superseded. Digervarden candidate has conditional 27.9-credit component quote within current 30.79 balance, but exact licensed media suitability, complete referenced quote, export and QA not yet verified; no release booking failure claimed.",
+      "summary": "Dec14 Elephant Clock PUBLISHED both platforms, YouTube confirmed Short. Dec15–16 pending verified; no Dec17–21 booking. No unallocated QA-passed reserve in checked archive. Digervarden photo and binding drawing retrieved and inspected; actual replica descent file 305343662 bytes exceeds connector 268435456-byte limit, direct DNS fails. Exact attribution, 2021 rights, complete referenced quote, final export and QA unresolved. Dec20 candidate only; export deadline Dec18 before expected Dec19 refill.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
       "action": "Preserve existing bookings. Continue fact/rights clearance and budget-conscious preproduction; confirm source assets and full cost before generating and inspect final MP4 and cover before booking. No purchases. Check actual refill, expected Dec19, and deadlines; do not rush or publish without QA.",
-      "latestControl": "data/production-control.json#publicationPreflight20261214",
+      "latestControl": "data/production-control.json#publicationPostflight20261214",
       "latestEvidence": {
         "metricoolDec14": 463571324,
         "metricoolDec15": 464955032,
@@ -1176,7 +1176,13 @@
         "completeQuote": false,
         "sourceFilesInspected": false,
         "noNewHiggsfieldSpend": true,
-        "controlCommit": "d8255dda393c7ca31fe5cff45914bdc405ab8cb4"
+        "controlCommit": "aa7a17a00c38fb34e2086270893455d365174f42",
+        "dec14Published": true,
+        "youtube": "7EQQvWaj2l0",
+        "tiktok": "7719206819813461270",
+        "sourceImagesInspected": 2,
+        "sourceVideoInspected": false,
+        "sourceVideoBlocker": "HTTP 413 size cap; direct DNS failure"
       }
     }
   ]
