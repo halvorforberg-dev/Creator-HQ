@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T18:31:11+01:00",
+  "updatedAt": "2026-12-14T16:39:37+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,20 +1151,19 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-13T18:31:11+01:00",
+      "lastCheckedAt": "2026-12-14T16:39:37+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Four-Short checkpoint completed this morning. Fresh Metricool brand 7296504 confirms Dec14, 15 and 16 active PENDING bookings on YouTube and TikTok. Dec13 contains only inactive duplicate Viking draft 452364124; no safe release or reserve verified. Fresh Higgsfield balance 30.79 credits, 26 historical video job placements across four accessible projects, none identified as an unassigned fully AV-QA-approved export; no Editing Room projects. No active booking Dec17–21. The canonical four-Short checkpoint explicitly holds additional production pending reassessment.",
+      "summary": "Three assigned films Dec14–16 remain verified PENDING on both platforms. No unassigned fully AV-QA approved reserve found among 26 video placements or Editing Room. No active booking Dec17–21. Weekly four-Short goal now active; prior checkpoint hold superseded. Digervarden candidate has conditional 27.9-credit component quote within current 30.79 balance, but exact licensed media suitability, complete referenced quote, export and QA not yet verified; no release booking failure claimed.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Preserve all active bookings and inactive duplicate draft. Do not initiate Short 5 or long-form contrary to checkpoint or buy credits. Reassess reserve and next production when authorized and budget allows; continue pre/postflight for assigned releases. No unreviewed or duplicate publication.",
-      "latestControl": "data/production-control.json#publicationPostflight20261213",
+      "action": "Preserve existing bookings. Continue fact/rights clearance and budget-conscious preproduction; confirm source assets and full cost before generating and inspect final MP4 and cover before booking. No purchases. Check actual refill, expected Dec19, and deadlines; do not rush or publish without QA.",
+      "latestControl": "data/production-control.json#publicationPreflight20261214",
       "latestEvidence": {
-        "metricoolDec13Inactive": 452364124,
         "metricoolDec14": 463571324,
         "metricoolDec15": 464955032,
         "metricoolDec16": 465997017,
@@ -1173,10 +1172,11 @@
         "higgsfieldCredits": 30.79,
         "projectVideoJobs": 26,
         "editingRoomProjects": 0,
-        "inventoryLimitation": "Unlinked uploads not exhaustive",
-        "checkpoint": "4/4; no new production pending reassessment",
-        "noNewSpend": true,
-        "controlCommit": "c68794a5f9df4736d93674fc68f2729c65dd74e3"
+        "conditionalQuoteCredits": 27.9,
+        "completeQuote": false,
+        "sourceFilesInspected": false,
+        "noNewHiggsfieldSpend": true,
+        "controlCommit": "d8255dda393c7ca31fe5cff45914bdc405ab8cb4"
       }
     }
   ]
