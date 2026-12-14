@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T16:39:37+01:00",
+  "updatedAt": "2026-12-14T18:36:06+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-14T16:39:37+01:00",
-      "evidence": "Fresh Higgsfield all four accessible projects, exhausted video asset pages: 26 placements, 25 completed, one ip_detected, no approved review status. Editing Room empty; known approved exports already assigned or published. Unlinked media not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-14T18:36:06+01:00",
+      "evidence": "Fresh 4 Higgsfield projects: 26 video placements, no approved review statuses; Editing Room empty. Known approved masters published or assigned. Unlinked media not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -17055,5 +17055,144 @@
       "vidiqCreditsUsed": 10
     },
     "action": "Verified correct connected destination, protected three existing bookings; no media, publication, generation or booking changes; editorial brief improved."
+  },
+  "publicationPostflight20261214": {
+    "checkedAtOslo": "2026-12-14T18:36:06+01:00",
+    "lookaheadThrough": "2026-12-21",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125; Bizarre Past sole active channel",
+    "today": {
+      "date": "2026-12-14",
+      "id": 463571324,
+      "uuid": "5316472741933302115",
+      "title": "This 1206 Elephant Clock Came Alive Every Half Hour",
+      "time": "18:00",
+      "timezone": "Europe/Oslo",
+      "providers": {
+        "youtube": {
+          "status": "PUBLISHED",
+          "id": "7EQQvWaj2l0",
+          "url": "https://www.youtube.com/watch?v=7EQQvWaj2l0",
+          "public": true,
+          "videoType": "short",
+          "publishedAtOslo": "2026-12-14T18:05:07+01:00",
+          "duration": "PT37S",
+          "evidence": "Authenticated vidIQ owned-channel list and Metricool provider"
+        },
+        "tiktok": {
+          "status": "PUBLISHED",
+          "id": "7719206819813461270",
+          "url": "https://www.tiktok.com/@bizzare.past/video/7719206819813461270",
+          "evidence": "Authenticated Metricool"
+        }
+      },
+      "autoPublish": true,
+      "draft": false,
+      "mediaPresent": true,
+      "youtubePrivacy": "public",
+      "youtubeType": "video",
+      "shortsClassification": "Confirmed by vidIQ owned video list",
+      "qa": "Prior documented AV PASS; not replayed this run",
+      "externalPlayback": "Web retrieval unavailable; no independent playback",
+      "exactTikTokPublicationTime": null
+    },
+    "future": [
+      {
+        "date": "2026-12-15",
+        "id": 464955032,
+        "uuid": "1542616058433063730",
+        "title": "This Maya Vessel Whistled When Water Moved",
+        "time": "18:00",
+        "timezone": "Europe/Oslo",
+        "providers": {
+          "youtube": "PENDING",
+          "tiktok": "PENDING"
+        },
+        "autoPublish": true,
+        "draft": false,
+        "mediaPresent": true,
+        "youtubePrivacy": "public",
+        "youtubeType": "video",
+        "shortsClassification": "Not yet independently verified; preserve booking",
+        "qa": "Previously documented AV PASS; not replayed this run"
+      },
+      {
+        "date": "2026-12-16",
+        "id": 465997017,
+        "uuid": "4061879141882741284",
+        "title": "This 3,400-Year-Old Dog Could Move Its Mouth",
+        "time": "18:00",
+        "timezone": "Europe/Oslo",
+        "providers": {
+          "youtube": "PENDING",
+          "tiktok": "PENDING"
+        },
+        "autoPublish": true,
+        "draft": false,
+        "mediaPresent": true,
+        "youtubePrivacy": "public",
+        "youtubeType": "video",
+        "shortsClassification": "Not yet independently verified; preserve booking",
+        "qa": "Previously documented AV PASS; not replayed this run"
+      }
+    ],
+    "weeklyTarget": {
+      "target": 4,
+      "publishedConfirmedShorts": 1,
+      "remainingVerifiedBookings": 2,
+      "unbookedTarget": 1
+    },
+    "openSlots": "Dec17–21 no active booking; Dec20 candidate only",
+    "reserve": {
+      "verifiedUnassignedQAPassed": 0,
+      "checkedAt": "2026-12-14T18:36:06+01:00",
+      "evidence": "Fresh 4 Higgsfield projects: 26 video placements, no approved review statuses; Editing Room empty. Known approved masters published or assigned. Unlinked media not exhaustive."
+    },
+    "budget": {
+      "higgsfieldCredits": 30.79,
+      "subscription": "ultra",
+      "ordinaryFreeVideoGenerations": 0,
+      "newHiggsfieldCreditsSpent": 0,
+      "purchases": 0,
+      "nextExpectedRefill": "2026-12-19 (not verified as received)"
+    },
+    "nextEditorial": {
+      "candidate": "Digervarden",
+      "brief": "data/bizarre-past-digervarden-short-brief-2026-12-13.md",
+      "briefCommit": "c4bb55e654a8002fd344b12e38a6574a56dc6b44",
+      "duplicates": {
+        "youtubeOwnedUploads": 41,
+        "metricoolEntries": 71,
+        "matches": 0
+      },
+      "rights": "Retrieved and inspected original ski photograph/technical drawing and binding technical drawing from 2018 folder; exact credits not returned, 2021 footage not cleared. Replica video 305343662 bytes exceeds 268435456 connector download cap (HTTP 413); direct retrieval DNS failure. No actual video inspection.",
+      "conditionalQuote": {
+        "magi2_10s": 25,
+        "callum": 2.9,
+        "total": 27.9,
+        "remainingIfUsed": 2.89,
+        "defaultSeedance10s": 70,
+        "completeReferenceQuote": false
+      },
+      "status": "EDITORIAL_ONLY_NOT_RENDERED_NOT_QA_NOT_BOOKED",
+      "nextAction": "Inspect source media and credits, confirm exact complete budget incl cover and audio, requote referenced assets before generation. No rushed production."
+    },
+    "batchEvaluation": {
+      "dragon": {
+        "youtubeViews": 129,
+        "engagedViews": null,
+        "subscribersGained": null,
+        "analyticsRows": 0,
+        "tiktokViews": 214,
+        "tiktokFullWatchedRate": null
+      },
+      "elephant": {
+        "youtubeViews": 0,
+        "viewCountSnapshot": "newly published; may lag",
+        "tiktokAnalytics": null
+      },
+      "comparison": "No valid age-matched comparison yet; first 48h Dragon has elapsed but whole-day analytics returned no rows; not zero. Other two films pending.",
+      "vidiqCreditsUsed": 10
+    },
+    "actions": "Verified publication and tomorrow booking, inspected two source assets, updated brief. No Higgsfield generation, purchases, ads, uploads, or booking changes."
   }
 }
