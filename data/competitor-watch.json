@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-15",
   "updatedTimezone": "Europe/Oslo",
   "mission": "Ongoing original, copyright-respecting competitive research for ACTIVE Bizarre Past and What If in 40 Seconds only. Little Wild paused indefinitely since Nov17; historical records retained but no new research. Organic views, retention and qualifying watch time.",
   "cadence": "Weekly two-active-channel research plus active channel agent micro-research; no Telegram.",
@@ -2965,20 +2965,195 @@
         "newAIProductionCreditsSpent": 0,
         "paidPromotionsStarted": false
       }
+    },
+    {
+      "id": "weekly-competitor-analysis-2026-12-15",
+      "researchedOn": "2026-12-15",
+      "evidenceStatus": "AUTHENTICATED_METRICOOL_AND_FRESH_PUBLIC_YOUTUBE_METADATA_NO_PLAYBACK",
+      "method": "Read latest production-control and competitor-watch first; free public search and institutional sources, authenticated Metricool brand 7296504 only. No paid credits, publication, comments, Telegram or changes to production rules.",
+      "sampleVideos": {
+        "bizarre": [
+          {
+            "channel": "Archaeology with Flint Dibble",
+            "subscribers": 104000,
+            "title": "The New Story of Göbekli Tepe. A documentary with Dr Lee Clare",
+            "publishedUTC": "2026-12-11",
+            "snapshotDate": "2026-12-15",
+            "daysSinceUploadCalendar": 4,
+            "views": 68648,
+            "viewsPerCalendarDayApprox": 17162,
+            "likes": 1700,
+            "format": "Long-form documentary, chapters extend beyond 1h38",
+            "youtube": "https://www.youtube.com/watch?v=_EDti5N-awE",
+            "observed": "Title promises a reinterpretation of known site. Description/chapter structure progresses from buildings and settlement to renovations and burial, and identifies excavator. Specific documented revision as a hook is worth testing in our much shorter format.",
+            "unknown": "No direct playback or thumbnail inspection: first 2 seconds, motion, tempo, actual arc/payoff, CTR and retention unverified."
+          },
+          {
+            "channel": "Deep Telugu",
+            "subscribers": 302000,
+            "title": "These 6 Ancient Artifacts Still Leave Scientists Searching for Real Answers Today",
+            "publishedUTC": "2026-12-14",
+            "snapshotDate": "2026-12-15",
+            "daysSinceUploadCalendar": 1,
+            "views": 155,
+            "viewsPerCalendarDayApprox": 155,
+            "likes": 12,
+            "format": "Documentary per description, duration not verified",
+            "youtube": "https://www.youtube.com/watch?v=Szf7_6iXn4E",
+            "observed": "Title promises six unresolved objects; description names examples and promises distinction between evidence and speculation. Low early count despite substantial channel size cautions against assuming familiar mystery keywords guarantee success. Not directly comparable by age, language, length or audience.",
+            "unknown": "No direct playback or thumbnail inspection: first 2 seconds, motion, tempo, actual arc/payoff, CTR and retention unverified."
+          }
+        ]
+      },
+      "rotationNote": "Smaller relative reference 104k and established 302k. Also screened History in a Minute (6 followers, Dec 6 compilation, zero views in search snapshot) https://www.youtube.com/watch?v=scNHNpBj4FY; not an established rising peer; no fresh small breakout with reliable metadata found. Prefer small rising Shorts peer in next rotation.",
+      "ownedChannelComparison": {
+        "asOf": "2026-12-15",
+        "source": "Authenticated Metricool YouTube brand 7296504, YTEV01/02/05/06 and YTVV01/05/06/07/08/09/17; date range 2026-11-17–2026-12-14",
+        "subscribers": {
+          "Dec7": 92,
+          "Dec14": 127,
+          "increase": 35
+        },
+        "windows": {
+          "last24h": "Dec14 daily views/gains missing; no exact rolling 24h",
+          "last7CalendarDays": {
+            "from": "2026-12-08",
+            "to": "2026-12-14",
+            "views": 45717,
+            "reportedDays": 5,
+            "missing": [
+              "2026-12-13",
+              "2026-12-14"
+            ],
+            "grossGains": 32,
+            "losses": 4,
+            "ordinaryViewsGrossSubsPer1000": 0.7
+          },
+          "last28CalendarDays": {
+            "from": "2026-11-17",
+            "to": "2026-12-14",
+            "views": 121185,
+            "reportedDays": 26,
+            "missing": [
+              "2026-12-13",
+              "2026-12-14"
+            ]
+          }
+        },
+        "videoSnapshots": [
+          {
+            "title": "This 3,000-Year-Old Toe Could Walk",
+            "id": "lGaLBLlhKEE",
+            "published": "2026-12-04",
+            "viewsInPeriod": 113661,
+            "avgViewDurationSeconds": 16,
+            "likes": 706
+          },
+          {
+            "title": "Roman Concrete Could Heal Its Own Cracks",
+            "id": "nC9APOm1W7g",
+            "published": "2026-12-07",
+            "viewsInPeriod": 2208,
+            "avgViewDurationSeconds": 21,
+            "likes": 49
+          },
+          {
+            "title": "This 1,700-Year-Old Sock Hid Three Dyes",
+            "id": "GqXbZaiV7Y0",
+            "published": "2026-12-09",
+            "viewsInPeriod": 427,
+            "avgViewDurationSeconds": 15,
+            "likes": 3
+          },
+          {
+            "title": "The Dragon That Pointed Toward Earthquakes",
+            "id": "E3S-Hqers-k",
+            "published": "2026-12-12",
+            "viewsInPeriod": 117,
+            "avgViewDurationSeconds": 9,
+            "likes": 4
+          },
+          {
+            "title": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+            "id": "RlPDwbNq-Yc",
+            "published": "2026-12-06",
+            "viewsInPeriod": 100,
+            "avgViewDurationSeconds": 23,
+            "likes": 2
+          }
+        ],
+        "limitations": "Unequal publication ages, calendar aggregates not lifetime or age-normalized; latest two days missing. No video-level engaged views, stayed/swiped, CTR, subscriber conversion on engaged views, organic/paid split or qualifying public watch hours from queried fields. Do not infer true retention from mean seconds. Do not count ordinary views toward eligibility. No paid vidIQ call."
+      },
+      "findings": [
+        "Toe breakout remains exceptional: object novelty alone not repeatable; sock and dragon substantially smaller, unequal ages. A concrete demonstration and clear payoff are the next variable to test.",
+        "Single specific correction of familiar history with visible evidence is promising; broad mystery list can underperform even on larger channel, but comparisons are not causal.",
+        "Subscriber growth is measurable (127 vs 92 previous comparable snapshot) yet remaining target requires conversion rather than raw views. Test the already approved two famous-person vs two objects/discoveries cohort in first fully open week, with 48h/7d matched engaged views, subscriber gains and stayed-to-watch; 28d follow-up as available."
+      ],
+      "recommendations": {
+        "bizarre": [
+          {
+            "rank": 1,
+            "title": "Benjamin Franklin Made Music With Spinning Glass",
+            "status": "EXISTING APPROVED PILOT CANDIDATE; editorial only",
+            "format": "35–40s Short",
+            "sources": [
+              "https://invention.si.edu/invention-stories/benjamin-franklins-inventions",
+              "https://wwws.loc.gov/exhibits/franklin/franklin-scientist.html"
+            ],
+            "fact": "1761 glass armonica used nested rotating glass bowls touched with wet fingers; Mozart and Beethoven composed for it.",
+            "hook": "Benjamin Franklin invented an instrument you play with wet fingers.",
+            "payoff": "Show the spinning glass actually producing notes; use authentic rights-cleared sound or clearly identified reconstruction.",
+            "test": "Recognizable person + unexpected documented invention; sound as evidence rather than fast edits.",
+            "effort": "Medium; exact mechanism and authentic instrument sound must be checked, rights and quotes before generation."
+          },
+          {
+            "rank": 2,
+            "title": "Abraham Lincoln Invented a Way to Lift Boats",
+            "status": "NEW RESEARCH CANDIDATE; editorial only",
+            "format": "35–40s Short",
+            "sources": [
+              "https://americanhistory.si.edu/collections/object/nmah_213141",
+              "https://www.uspto.gov/learning-and-resources/journeys-innovation/abraham-lincoln"
+            ],
+            "fact": "Patent 6469 granted May 22 1849; Smithsonian preserves model; patent office describes model test, not commercial adoption. Smithsonian 3D model is marked public domain.",
+            "hook": "Before he was president, Lincoln tried to lift a stranded boat.",
+            "payoff": "Show patent model and how inflatable buoyancy chambers were meant to raise it. No claim full-size system worked.",
+            "test": "Famous person plus physical proof; compare against unusual-object Shorts at equal age.",
+            "effort": "Medium; 3D model may reduce paid shot requirements; verify media and exact full quote before generating."
+          },
+          {
+            "rank": 3,
+            "title": "Galileo Built a Calculator Before Electricity",
+            "status": "NEW RESEARCH CANDIDATE; editorial only",
+            "format": "35–40s Short",
+            "sources": [
+              "https://www.museogalileo.it/en/galileo/instruments-en.html"
+            ],
+            "fact": "Galileo made geometric and military compasses from 1597; used proportional scales for arithmetic and geometry. Not the first calculator.",
+            "hook": "Galileo built a calculator that looked like a pair of metal rulers.",
+            "payoff": "Show original instrument and a verified simple proportional calculation in motion; no claim of being first.",
+            "test": "Older recognizable scientist with counterintuitive object; compare to pilot cohort.",
+            "effort": "Medium; precise working demonstration and rights-cleared reference needed."
+          }
+        ]
+      },
+      "existingEditorialProtection": "Digervarden remains next candidate; preserve existing approved Dec15–16 bookings, no additional booking. Four unique Shorts weekly target, occasional long-form, 18:00 Oslo, no burned-in text, separate rights-cleared image-led cover, end-to-end QA, included credits only; no change to production-control.",
+      "creditsUsed": 0,
+      "telegram": "NONE"
     }
   ],
   "latestRecommendations": {
     "bizarre": {
-      "dated": "2026-12-08",
-      "insight": "Bizarre Past breakout: 60253 toe-film views in requested period; 494 likes, 17s average viewing. Metricool subscribers 92 Dec7 vs 48 Nov30; independent Dec7 evening log 95. One artifact with modern relevance is a promising test, not proven causation; rotate away from repetitive Viking/Rome subjects.",
-      "action": "The 1,500-Year-Old Sock Made for Sandals",
-      "format": "existing sock candidate; format governed by its approved slot",
+      "dated": "2026-12-15",
+      "insight": "Toe breakout remains exceptional: object novelty alone not repeatable; sock and dragon substantially smaller, unequal ages. A concrete demonstration and clear payoff are the next variable to test.",
+      "action": "Benjamin Franklin Made Music With Spinning Glass",
+      "format": "35–40s Short",
+      "status": "PILOT CANDIDATE ONLY; Digervarden remains next; preserve bookings",
       "sourceLinks": [
-        "https://www.nms.ac.uk/discover-catalogue/the-lost-sock-restoring-an-ancient-egyptian-textile",
-        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6171845/"
+        "https://invention.si.edu/invention-stories/benjamin-franklins-inventions",
+        "https://wwws.loc.gov/exhibits/franklin/franklin-scientist.html"
       ],
-      "status": "EXISTING CANDIDATE; no new booking",
-      "competitorRunId": "weekly-competitor-analysis-2026-12-08"
+      "competitorRunId": "weekly-competitor-analysis-2026-12-15"
     },
     "whatif": {
       "dated": "2026-12-08",
@@ -3201,7 +3376,7 @@
     "releaseStatus": "NOT_GENERATED_NOT_BOOKED",
     "ownFreshAnalytics": "No retention or paid/organic breakdown available. Only 250 subscribers / 7,386 views / 17 public videos from free connected vidIQ on Nov9."
   },
-  "latestWeeklyResearchId": "weekly-competitor-analysis-2026-12-08",
+  "latestWeeklyResearchId": "weekly-competitor-analysis-2026-12-15",
   "bizarreResearchNote20261110Agent": {
     "checkedAt": "2026-11-10T16:08:43Z",
     "previousWeeklyResearch": "2026-11-10 weekly competitor analysis exists; not rerun or charged vidIQ for this concept",
@@ -4117,15 +4292,12 @@
     "operations": "Compared current provider-scheduled Air Short with own same-format cumulative results; checked scientific foundation and competitor topic overlap; created original answer-first 10-scene narration/visual/audio board; retained all existing bookings; no clips rendered, purchases, ads or Telegram."
   },
   "activeResearchScope": {
-    "decidedOn": "2026-11-17",
+    "decidedOn": "2026-12-12",
     "active": [
-      "bizarre",
-      "whatif"
+      "bizarre"
     ],
-    "paused": [
-      "wild"
-    ],
-    "telegram": "DISABLED_2026-11-18"
+    "telegram": "DISABLED_2026-11-18",
+    "precedence": "Only Bizarre Past; older multi-channel research entries retained as history, not current instructions."
   },
   "currentActionableHypotheses20261124": [
     {
@@ -4292,5 +4464,61 @@
     "briefCommit": "64ed447d70e671350a65cda18590ed4ca88536e2",
     "limitation": "Selected lifetime samples at unequal ages; no competitor retention or subscriber attribution.",
     "status": "SCRIPT_ONLY; verify media inventory/rights, duplicate gate and included credit balance before render; no booking."
+  },
+  "currentActionableHypotheses20261215": {
+    "channel": "bizarre",
+    "date": "2026-12-15",
+    "tests": [
+      "Toe breakout remains exceptional: object novelty alone not repeatable; sock and dragon substantially smaller, unequal ages. A concrete demonstration and clear payoff are the next variable to test.",
+      "Single specific correction of familiar history with visible evidence is promising; broad mystery list can underperform even on larger channel, but comparisons are not causal.",
+      "Subscriber growth is measurable (127 vs 92 previous comparable snapshot) yet remaining target requires conversion rather than raw views. Test the already approved two famous-person vs two objects/discoveries cohort in first fully open week, with 48h/7d matched engaged views, subscriber gains and stayed-to-watch; 28d follow-up as available."
+    ],
+    "candidates": [
+      {
+        "rank": 1,
+        "title": "Benjamin Franklin Made Music With Spinning Glass",
+        "status": "EXISTING APPROVED PILOT CANDIDATE; editorial only",
+        "format": "35–40s Short",
+        "sources": [
+          "https://invention.si.edu/invention-stories/benjamin-franklins-inventions",
+          "https://wwws.loc.gov/exhibits/franklin/franklin-scientist.html"
+        ],
+        "fact": "1761 glass armonica used nested rotating glass bowls touched with wet fingers; Mozart and Beethoven composed for it.",
+        "hook": "Benjamin Franklin invented an instrument you play with wet fingers.",
+        "payoff": "Show the spinning glass actually producing notes; use authentic rights-cleared sound or clearly identified reconstruction.",
+        "test": "Recognizable person + unexpected documented invention; sound as evidence rather than fast edits.",
+        "effort": "Medium; exact mechanism and authentic instrument sound must be checked, rights and quotes before generation."
+      },
+      {
+        "rank": 2,
+        "title": "Abraham Lincoln Invented a Way to Lift Boats",
+        "status": "NEW RESEARCH CANDIDATE; editorial only",
+        "format": "35–40s Short",
+        "sources": [
+          "https://americanhistory.si.edu/collections/object/nmah_213141",
+          "https://www.uspto.gov/learning-and-resources/journeys-innovation/abraham-lincoln"
+        ],
+        "fact": "Patent 6469 granted May 22 1849; Smithsonian preserves model; patent office describes model test, not commercial adoption. Smithsonian 3D model is marked public domain.",
+        "hook": "Before he was president, Lincoln tried to lift a stranded boat.",
+        "payoff": "Show patent model and how inflatable buoyancy chambers were meant to raise it. No claim full-size system worked.",
+        "test": "Famous person plus physical proof; compare against unusual-object Shorts at equal age.",
+        "effort": "Medium; 3D model may reduce paid shot requirements; verify media and exact full quote before generating."
+      },
+      {
+        "rank": 3,
+        "title": "Galileo Built a Calculator Before Electricity",
+        "status": "NEW RESEARCH CANDIDATE; editorial only",
+        "format": "35–40s Short",
+        "sources": [
+          "https://www.museogalileo.it/en/galileo/instruments-en.html"
+        ],
+        "fact": "Galileo made geometric and military compasses from 1597; used proportional scales for arithmetic and geometry. Not the first calculator.",
+        "hook": "Galileo built a calculator that looked like a pair of metal rulers.",
+        "payoff": "Show original instrument and a verified simple proportional calculation in motion; no claim of being first.",
+        "test": "Older recognizable scientist with counterintuitive object; compare to pilot cohort.",
+        "effort": "Medium; precise working demonstration and rights-cleared reference needed."
+      }
+    ],
+    "measure": "First 48h and seven days, matched age, subscribers per 1000 engaged views and absolute subscriber gains; 28d follow-up; no causal conclusion from small samples."
   }
 }
