@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T16:32:26+01:00",
+  "updatedAt": "2026-12-15T18:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,18 +1151,18 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-15T16:32:26+01:00",
+      "lastCheckedAt": "2026-12-15T18:35:00+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec15 text-free Maya replacement and Dec16 dog verified pending on both providers at 18:00 Oslo. No active Dec17–22 booking or verified unassigned QA-passed reserve. 30.79 credits. Digervarden image/drawing credits recovered from primary source; descent film inspection and exact video credit remain unresolved after prior HTTP 413. Complete referenced quote and final QA outstanding; Dec20 editorial candidate only.",
+      "summary": "Dec15 Maya text-free replacement PUBLISHED both networks; owned YouTube confirms public processed Short at 18:13:09 Oslo, 38 sec. Dec16 dog remains pending on both networks at 18:00. No active Dec17–22 booking or verified unassigned QA-passed reserve. 30.79 included credits, no refill. Digervarden source file metadata confirms 305343662 bytes; prior HTTP 413, descent not inspected and individual film credit unresolved; complete quote and QA outstanding. Dec20 editorial candidate only; export deadline Dec18 before expected Dec19 refill.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
       "action": "Preserve existing bookings. Continue fact/rights clearance and budget-conscious preproduction; confirm source assets and full cost before generating and inspect final MP4 and cover before booking. No purchases. Check actual refill, expected Dec19, and deadlines; do not rush or publish without QA.",
-      "latestControl": "data/production-control.json#publicationPreflight20261215",
+      "latestControl": "data/production-control.json#publicationPostflight20261215",
       "latestEvidence": {
         "metricoolDec15": 468390360,
         "metricoolDec16": 465997017,
@@ -1174,10 +1174,13 @@
         "conditionalQuoteCredits": 27.9,
         "completeQuote": false,
         "sourceVideoInspected": false,
-        "sourceVideoBlocker": "Prior HTTP 413 size cap",
+        "sourceVideoBlocker": "Fresh metadata 305343662 bytes; prior HTTP 413 cap; no playable footage or exact credit",
         "publishedImageCreditsRecovered": true,
         "noNewHiggsfieldSpend": true,
-        "controlCommit": "b7ea2fbd47c8f40a5b9cc032b0836e362beb067f"
+        "controlCommit": "6b57725e1c4bd439e6afb2052da2885f93b8ee01",
+        "metricoolDec15Status": "PUBLISHED both",
+        "youtubeId": "vgdyk12zUqk",
+        "tiktokId": "7719579980417469718"
       }
     }
   ]
