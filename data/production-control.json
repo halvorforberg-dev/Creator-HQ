@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T18:36:06+01:00",
+  "updatedAt": "2026-12-15T16:32:26+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-14T18:36:06+01:00",
-      "evidence": "Fresh 4 Higgsfield projects: 26 video placements, no approved review statuses; Editing Room empty. Known approved masters published or assigned. Unlinked media not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-15T16:32:26+01:00",
+      "evidence": "Fresh authenticated 4 Higgsfield projects, 26 video placements (25 completed, 1 ip_detected), zero approved review states, no more pages; Editing Room empty; known QA masters assigned/published; unlinked media not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-13T18:31:11+01:00",
+  "lastUpdatedAt": "2026-12-15T16:32:26+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -17194,8 +17194,7 @@
       "vidiqCreditsUsed": 10
     },
     "actions": "Verified publication and tomorrow booking, inspected two source assets, updated brief. No Higgsfield generation, purchases, ads, uploads, or booking changes."
-  }
-,
+  },
   "mayaTextFreeReplacement20261214": {
     "status": "QA_VISUAL_AND_TECHNICAL_CHECK_PASSED_BOOKED_PENDING",
     "approvedByOwnerMessage": "Sentinel_64bd978ddd608191ab0860141e7b0e7a",
@@ -17214,5 +17213,100 @@
     "durationSeconds": 37.1,
     "creditsSpent": 0,
     "notes": "Changed existing post media only; preserve the schedule and other posts. Published Elephant Clock is unchanged. Never restore the old captioned file. Check actual publication and Shorts classification after the scheduled time."
+  },
+  "publicationPreflight20261215": {
+    "checkedAtOslo": "2026-12-15T16:32:26+01:00",
+    "lookaheadThrough": "2026-12-22",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; bizarrePastFamousPeoplePilot20261213; productionReliability20261125",
+    "today": {
+      "id": 468390360,
+      "uuid": "1542616058433063730",
+      "title": "This Maya Vessel Whistled When Water Moved",
+      "date": "2026-12-15",
+      "time": "18:00",
+      "providers": {
+        "youtube": "PENDING",
+        "tiktok": "PENDING"
+      },
+      "media": "https://static.metricool.com/video/5657233/202612/28af6e7ea5504d91.mp4",
+      "autoPublish": true,
+      "draft": false,
+      "youtubePrivacy": "public",
+      "youtubeType": "video",
+      "qa": "Prior AV QA; owner-authorized text-free replacement on Dec14 documented visual/technical pass and matching audio; not replayed in this run. Preserve replacement."
+    },
+    "tomorrow": {
+      "id": 465997017,
+      "uuid": "4061879141882741284",
+      "date": "2026-12-16",
+      "time": "18:00",
+      "title": "This 3,400-Year-Old Dog Could Move Its Mouth",
+      "providers": {
+        "youtube": "PENDING",
+        "tiktok": "PENDING"
+      },
+      "autoPublish": true,
+      "draft": false,
+      "mediaPresent": true,
+      "youtubePrivacy": "public",
+      "youtubeType": "video",
+      "qa": "Prior documented PASS; not replayed"
+    },
+    "channel": {
+      "metricoolBrand": 7296504,
+      "youtube": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktok": "bizzare.past"
+    },
+    "weeklyTarget": {
+      "target": 4,
+      "confirmedPublishedPrior": 1,
+      "booked": 2,
+      "unbooked": 1
+    },
+    "openSlots": "Dec17–22 no active booking; Dec20 editorial candidate only",
+    "reserve": {
+      "verifiedUnassignedQAPassed": 0,
+      "evidence": "Fresh authenticated 4 Higgsfield projects, 26 video placements (25 completed, 1 ip_detected), zero approved review states, no more pages; Editing Room empty; known QA masters assigned/published; unlinked media not exhaustive."
+    },
+    "budget": {
+      "higgsfieldCredits": 30.79,
+      "plan": "ultra",
+      "ordinaryFreeVideoGenerations": 0,
+      "nextExpectedRefill": "2026-12-19 not received",
+      "newHiggsfieldCreditsSpent": 0,
+      "purchases": 0
+    },
+    "nextEditorial": {
+      "candidate": "Digervarden",
+      "status": "EDITORIAL_ONLY",
+      "briefCommit": "205c6e115bc436e8386948eaafa0a0e30e24ff59",
+      "newProgress": "Recovered exact published photo/drawing attribution, planned evidence-safe alternative payoff if real descent inaccessible",
+      "blocker": "Prior HTTP 413 on 305343662-byte replica video; exact video attribution and visual inspection unresolved; 2021 rights not assumed; complete referenced quote and QA outstanding. Dec20 candidate export due Dec18 before expected refill.",
+      "conditionalComponentQuote": 27.9
+    },
+    "batchEvaluation": {
+      "youtubeAnalytics": {
+        "period": "2026-12-12 through 2026-12-14 report",
+        "dragon": {
+          "views": 72,
+          "engagedViews": 37,
+          "subscribersGained": 0,
+          "subscribersPer1000Engaged": 0
+        },
+        "elephant": "No row; unavailable not zero"
+      },
+      "metricoolYouTube": {
+        "dragonViews": 117,
+        "elephant": "No row"
+      },
+      "tiktok": {
+        "dragonViews": 214,
+        "elephantViews": 249,
+        "fullWatchedRate": null
+      },
+      "comparison": "Not equal age, small denominator; no conclusion; first 48h and 7d exact conversion not available from whole-day report",
+      "vidiqCreditsUsed": 5
+    },
+    "actions": "Preserved all bookings; no new upload/render/purchase/advertising. Current provider booking verified, publication not yet due."
   }
 }
