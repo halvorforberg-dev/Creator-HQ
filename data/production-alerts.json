@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:32:05+01:00",
+  "updatedAt": "2026-12-16T18:37:45+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,17 +1151,17 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-16T16:32:05+01:00",
+      "lastCheckedAt": "2026-12-16T18:37:45+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec16 mechanical dog confirmed PENDING both networks 18:00, autoPublish=true, same UUID, provider ID now 469903529. Prior master QA PASS, current attached media hash could not be matched (DNS failure). No scheduled posts Dec17–23; zero verified unassigned approved reserves. Ultra balance 29.14, down 1.65 for unknown reason, no refill. Digervarden prior conditional 27.90 quote leaves 1.24 before unquoted components; source descent not inspected and full quote/QA outstanding. Dec20 editorial only; export due Dec18 before expected refill.",
+      "summary": "Dec16 mechanical dog PUBLISHED both networks, YouTube public processed Short (38s), ID hhZFBiYoZVE; no need for recovery. No posts Dec17–23, no verified unallocated QA-approved reserve. Ultra 29.14; no refill. Digervarden all three listed video files exceed prior download cap; 27.90 conditional quote leaves 1.24 before unquoted costs. No final master/cover QA or booking.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Preserve existing bookings. Continue fact/rights clearance and budget-conscious preproduction; confirm source assets and full cost before generating and inspect final MP4 and cover before booking. No purchases. Check actual refill, expected Dec19, and deadlines; do not rush or publish without QA.",
+      "action": "Preserve published posts and any future approved booking. Confirm smaller rights-cleared moving footage or an evidence-led alternate, exact cost and credits, full AV QA and cover before booking. Dec20 editorial only; Dec18 export deadline precedes expected Dec19 refill. No purchase or rushed release.",
       "latestControl": "data/production-control.json#publicationPreflight20261216",
       "latestEvidence": {
         "metricoolDec16": 469903529,
@@ -1179,6 +1179,13 @@
         "sourceVideoBlocker": "Prior 305343662-byte file exceeds download cap; descent not inspected",
         "noNewHiggsfieldSpend": true,
         "controlCommit": "b0d7c8d4ad56962ced35f4ede14fa882f5068acf"
+      },
+      "lastEvidence": {
+        "source": "Metricool + vidIQ + Higgsfield project/credit readback + Google Drive 2018 media folder list",
+        "youtube": "https://www.youtube.com/shorts/hhZFBiYoZVE",
+        "tiktok": "https://www.tiktok.com/@bizzare.past/video/7719950669947440406",
+        "verifiedUnassignedReserve": 0,
+        "credits": 29.14
       }
     }
   ]
