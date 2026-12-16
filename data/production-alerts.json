@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T18:35:00+01:00",
+  "updatedAt": "2026-12-16T16:32:05+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,36 +1151,34 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-15T18:35:00+01:00",
+      "lastCheckedAt": "2026-12-16T16:32:05+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec15 Maya text-free replacement PUBLISHED both networks; owned YouTube confirms public processed Short at 18:13:09 Oslo, 38 sec. Dec16 dog remains pending on both networks at 18:00. No active Dec17–22 booking or verified unassigned QA-passed reserve. 30.79 included credits, no refill. Digervarden source file metadata confirms 305343662 bytes; prior HTTP 413, descent not inspected and individual film credit unresolved; complete quote and QA outstanding. Dec20 editorial candidate only; export deadline Dec18 before expected Dec19 refill.",
+      "summary": "Dec16 mechanical dog confirmed PENDING both networks 18:00, autoPublish=true, same UUID, provider ID now 469903529. Prior master QA PASS, current attached media hash could not be matched (DNS failure). No scheduled posts Dec17–23; zero verified unassigned approved reserves. Ultra balance 29.14, down 1.65 for unknown reason, no refill. Digervarden prior conditional 27.90 quote leaves 1.24 before unquoted components; source descent not inspected and full quote/QA outstanding. Dec20 editorial only; export due Dec18 before expected refill.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
       "action": "Preserve existing bookings. Continue fact/rights clearance and budget-conscious preproduction; confirm source assets and full cost before generating and inspect final MP4 and cover before booking. No purchases. Check actual refill, expected Dec19, and deadlines; do not rush or publish without QA.",
-      "latestControl": "data/production-control.json#publicationPostflight20261215",
+      "latestControl": "data/production-control.json#publicationPreflight20261216",
       "latestEvidence": {
-        "metricoolDec15": 468390360,
-        "metricoolDec16": 465997017,
-        "lookaheadThrough": "2026-12-22",
+        "metricoolDec16": 469903529,
+        "uuid": "4061879141882741284",
+        "providers": "PENDING both",
+        "currentMediaHashVerified": false,
+        "lookaheadThrough": "2026-12-23",
         "reserveVerifiedCount": 0,
-        "higgsfieldCredits": 30.79,
+        "higgsfieldCredits": 29.14,
         "projectVideoJobs": 26,
         "editingRoomProjects": 0,
         "conditionalQuoteCredits": 27.9,
         "completeQuote": false,
         "sourceVideoInspected": false,
-        "sourceVideoBlocker": "Fresh metadata 305343662 bytes; prior HTTP 413 cap; no playable footage or exact credit",
-        "publishedImageCreditsRecovered": true,
+        "sourceVideoBlocker": "Prior 305343662-byte file exceeds download cap; descent not inspected",
         "noNewHiggsfieldSpend": true,
-        "controlCommit": "6b57725e1c4bd439e6afb2052da2885f93b8ee01",
-        "metricoolDec15Status": "PUBLISHED both",
-        "youtubeId": "vgdyk12zUqk",
-        "tiktokId": "7719579980417469718"
+        "controlCommit": "b0d7c8d4ad56962ced35f4ede14fa882f5068acf"
       }
     }
   ]
