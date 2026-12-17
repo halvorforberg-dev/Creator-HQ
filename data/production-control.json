@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-17T16:38:46+01:00",
-      "evidence": "26 project video placements, 25 completed, one ip_detected; no approved review; Editing Room empty; all 44 owned uploads public. No verified unassigned QA-approved master; unlinked media not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-17T18:33:28+01:00",
+      "evidence": "Fresh 4 accessible project inventories: 26 video placements, 25 completed, 1 ip_detected, no approved review, no further pages; Editing Room empty; all 44 owned YouTube uploads public. No verified unallocated full QA master. Unlinked media not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -17767,6 +17767,116 @@
         "https://www.metmuseum.org/art/collection/search/245431"
       ],
       "digervarden": "candidate only; no verified ready motion footage"
+    },
+    "weeklyPublishedDistinct": 3,
+    "weeklyTarget": 4,
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "purchases": 0,
+      "ads": 0,
+      "vidIQCredits": 15
+    },
+    "bookingChanges": 0
+  },
+  "publicationPostflight20261217": {
+    "checkedAtOslo": "2026-12-17T18:33:28+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": "No approved release due; no recovery upload warranted",
+    "tomorrow": "No confirmed booking",
+    "queue": {
+      "brandId": 7296504,
+      "youtube": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktok": "bizzare.past",
+      "from": "2026-12-17",
+      "through": "2026-12-24",
+      "scheduledCount": 0
+    },
+    "youtube": {
+      "subscriberCount": 127,
+      "viewCount": 134677,
+      "publicVideos": 44,
+      "ownedUploadsChecked": 44,
+      "nonpublicCount": 0,
+      "flexibleGlassOrDigervardenTitleMatches": 0,
+      "recent": [
+        {
+          "date": "2026-12-16",
+          "id": "hhZFBiYoZVE",
+          "views": 727,
+          "likes": 22,
+          "privacy": "public",
+          "uploadStatus": "processed"
+        },
+        {
+          "date": "2026-12-15",
+          "id": "vgdyk12zUqk",
+          "views": 677
+        },
+        {
+          "date": "2026-12-14",
+          "id": "7EQQvWaj2l0",
+          "views": 484
+        },
+        {
+          "date": "2026-12-12",
+          "id": "E3S-Hqers-k",
+          "views": 137
+        }
+      ],
+      "independentPublicPlayback": "Web retrieval of latest YouTube and TikTok public URLs unavailable; authenticated owned upload and TikTok analytics confirm existing entries."
+    },
+    "tiktok": {
+      "mechanicalDog": 260,
+      "maya": 266,
+      "elephant": 253,
+      "dragon": 214
+    },
+    "analytics": {
+      "period": "2026-12-12–17",
+      "toe": {
+        "engagedViews": 5375,
+        "subscribersGained": 6,
+        "per1000": 1.1162790697674418
+      },
+      "elephant": {
+        "engagedViews": 138,
+        "subscribersGained": 0,
+        "per1000": 0
+      },
+      "dragon": {
+        "engagedViews": 69,
+        "subscribersGained": 0,
+        "per1000": 0
+      },
+      "maya": null,
+      "dog": null,
+      "equalAgeComparison": "Unchanged. Report is whole days, two recent films lack rows; no valid exact 48h or 7d comparison yet."
+    },
+    "reserve": {
+      "verifiedCount": 0,
+      "projectVideoAssets": 26,
+      "completed": 25,
+      "ipDetected": 1,
+      "approvedReview": 0,
+      "editingRoomProjects": 0,
+      "unlinkedMediaNotExhaustive": true
+    },
+    "next": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "status": "PAPER_QA_PASS_CREDIT_HOLD_NOT_GENERATED_NOT_EXPORTED_NOT_BOOKED",
+      "includedBalance": 29.14,
+      "earlierExactQuote": 76.65,
+      "shortfall": 47.51,
+      "quoteFreshness": "17 Dec morning; re-quote entire locked request before generation",
+      "expectedRefill": "2026-12-19 unconfirmed",
+      "earliestReliableEditorialTarget": "2026-12-22T18:00:00+01:00",
+      "sourceRechecked": [
+        "https://www.attalus.org/pliny/hn36b.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12072811/",
+        "https://www.metmuseum.org/art/collection/search/245431"
+      ],
+      "editorialNote": "Pliny reports workshop destruction and doubts the rumor; execution belongs to literary/later versions, not a verified event. Met 81.10.279 ordinary Roman cup 1st–2nd century CE is explicitly public domain with unrestricted commercial use; cover must not imply this is the legendary cup. Final cover and MP4 not created or QA-passed in this check.",
+      "digervarden": "candidate only; no new verified motion material"
     },
     "weeklyPublishedDistinct": 3,
     "weeklyTarget": 4,
