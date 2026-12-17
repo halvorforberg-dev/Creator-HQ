@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T18:37:45+01:00",
+  "updatedAt": "2026-12-17T09:08:19+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -17622,5 +17622,57 @@
       }
     },
     "actions": "No generation, purchases, ads, uploads, rescheduling or duplicate posts. Preserve existing bookings."
+  },
+  "bizarrePastFlexibleGlassPreflight20261217": {
+    "checkedAtOslo": "2026-12-17T09:08:19+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; scriptFirstCreditEfficiency20261129; productionReliability20261125",
+    "latestUserFeedback": "The four most recent Shorts were judged weak; mechanical-dog Short specifically felt boring and insufficiently bizarre. Do not repeat an object-only museum treatment.",
+    "selectedConcept": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "topic": "Roman flexible glass / vitrum flexile",
+      "status": "PAPER_QA_PASS_CREDIT_HOLD_NOT_GENERATED_NOT_EXPORTED_NOT_BOOKED",
+      "brief": "data/bizarre-past-flexible-glass-short-brief-2026-12-17.md",
+      "briefCommit": "b754b9d431742898092ca43652751f17663142e9",
+      "question": "Did Rome really suppress glass that could dent like metal instead of shattering?",
+      "payoff": "Ancient authors told that story, but Pliny himself said it was more widespread than reliable and no flexible Roman cup survives.",
+      "evidenceBoundary": "Petronius is literary; Pliny explicitly doubts the story. Never present generated deformation, a modern material or an authentic ordinary Roman cup as archaeological proof of flexible glass."
+    },
+    "sources": {
+      "petronius": "https://en.wikisource.org/wiki/The_Satyricon_of_Petronius_Arbiter/Chapter_51",
+      "pliny": "https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/36*.html",
+      "modernReview": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12072811/",
+      "authenticCup": "Met 81.10.279, Roman 1st–2nd century CE, Public Domain/Open Access, https://www.metmuseum.org/art/collection/search/245431"
+    },
+    "script": {
+      "words": 91,
+      "measuredSecondsAt150WpmIncludingOneSecondNonSpeech": 37.4,
+      "vidiqSha256": "3b8277e97baada07f8896b28fe63c7b9a2e9d2241095c60bad0571f0de812f6e",
+      "voice": "Callum preset 858499d9-fef5-40e1-bc29-b4dc661dc283; no pitch shift"
+    },
+    "liveChecks": {
+      "metricoolQueue": "No scheduled posts returned Dec17–24 for Bizarre Past brand 7296504.",
+      "youtubeLatest": "Mechanical dog hhZFBiYoZVE public Short, 38s; 516 views and 15 likes at check. Prior four Shorts preserved; no duplicate flexible-glass title found in latest owned-video window.",
+      "higgsfieldJobs": "Latest 25 examined generations completed; no pending/in-progress job in examined page.",
+      "higgsfieldCredits": 29.14,
+      "plan": "ultra",
+      "ordinaryFreeVideoGenerations": 0,
+      "purchases": 0
+    },
+    "exactQuote": {
+      "video": "Three MAGI-2 10s 1080p 9:16 scenes at 25 credits each = 75 credits",
+      "voice": "Final exact 91-word Callum narration = 1.65 credits, quote:ytg9LbZr0NLqCT24scwwIA",
+      "totalCredits": 76.65,
+      "balanceShortfall": 47.51,
+      "zeroCost": "Met Open Access cup, local parallax/edit, cover composite, cleared room tone/SFX"
+    },
+    "decision": "No paid generation. Current included balance cannot complete the locked Short; spending on one partial clip would strand credits and violate script-first efficiency. Re-read balance and re-quote immediately before any generation.",
+    "timing": {
+      "expectedRefill": "2026-12-19 around 12:23 Oslo per prior account information; not provider-confirmed",
+      "dec20": "Do not rush for Dec20: the 48-hour export deadline is already incompatible with waiting for the unconfirmed Dec19 refill.",
+      "earliestReliableTarget": "Dec22 18:00 Oslo editorial target only, if refill is actually received, generation/export completes by Dec20 18:00, full AV/cover QA and provider booking complete by Dec21 18:00.",
+      "existingBookingsChanged": false
+    },
+    "reserve": "Digervarden remains source-checked reserve; rights-cleared motion footage remains inaccessible and no booking is changed.",
+    "actionRequired": false
   }
 }
