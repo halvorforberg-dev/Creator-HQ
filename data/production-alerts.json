@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T16:38:46+01:00",
+  "updatedAt": "2026-12-17T18:33:28+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,7 +1151,7 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-17T16:38:46+01:00",
+      "lastCheckedAt": "2026-12-17T18:33:28+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
@@ -1162,9 +1162,9 @@
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
       "action": "Preserve all existing releases. Recheck actual included refill and re-quote all scenes and approved voice before generating the new concept; full finished AV/cover QA and actual booking required. Keep Digervarden as unapproved candidate; no purchase, no rushed release.",
-      "latestControl": "data/production-control.json#publicationPreflight20261217",
+      "latestControl": "data/production-control.json#publicationPostflight20261217",
       "latestEvidence": {
-        "checkedAt": "2026-12-17T16:38:46+01:00",
+        "checkedAt": "2026-12-17T18:33:28+01:00",
         "metricoolScheduledCount": 0,
         "lookaheadThrough": "2026-12-24",
         "ownedUploadsChecked": 44,
@@ -1174,7 +1174,7 @@
         "higgsfieldCredits": 29.14,
         "earlierExactQuote": 76.65,
         "shortfall": 47.51,
-        "controlCommit": "cc0c190c1f41e3715e708644b074af590e383960"
+        "controlCommit": "110437baa702e5a1cf4d73652ad788cd1428f2b7"
       },
       "lastEvidence": {
         "source": "Metricool + vidIQ + Higgsfield project/credit readback + Google Drive 2018 media folder list",
