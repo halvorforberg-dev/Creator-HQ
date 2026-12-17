@@ -1,0 +1,132 @@
+# Bizarre Past Short — Rome's Flexible Glass
+
+**Prepared:** 2026-12-17, Europe/Oslo  
+**Status:** PAPER QA PASS / CREDIT HOLD / NOT GENERATED / NOT EXPORTED / NOT BOOKED  
+**Selected direction:** Recent Halvor approval of the “Liquid Glass” idea, replacing another low-impact object-only concept. Digervarden remains a documented reserve and no existing booking is changed.
+
+## Viewer promise and payoff
+
+- **Question:** Did Rome really suppress glass that could dent like metal instead of shattering?
+- **One-sentence payoff:** Ancient authors told that story, but Pliny himself warned it was more widespread than reliable, and no flexible Roman vessel survives.
+- **Why this is stronger than the last four Shorts:** The first shot contains a physically startling action, the middle adds a human consequence, and the ending reverses certainty without taking away the wonder.
+
+## Two truthful title options
+
+1. **Did Rome Kill the Inventor of Unbreakable Glass?** — selected
+2. **Rome's Lost Glass That Bent Like Metal**
+
+The selected title is a question because the execution and lost invention survive only as literary accounts, not as verified archaeology.
+
+## Hook options
+
+1. **Did you know a Roman writer claimed glass could bend?** — selected; precise and honest.
+2. Did you know Rome may have destroyed unbreakable glass?
+3. Did you know one glass cup supposedly terrified an emperor?
+4. Did you know a dented cup may have cost its inventor his life?
+5. Did you know Pliny recorded Rome's strangest lost invention?
+
+## Locked English narration
+
+> Did you know a Roman writer claimed glass could bend? Petronius tells of a craftsman who brought Caesar an unbreakable cup. He dropped it onto the floor. It dented like metal, but did not shatter. The craftsman hammered it back into shape. The story says the emperor killed him, fearing flexible glass would make gold and silver worthless. Pliny places the tale under Tiberius, then warns it was more widespread than reliable. No flexible Roman cup survives. Rome's lost wonder may have been an invention—or simply a brilliant ancient rumor.
+
+Measured by vidIQ: **91 spoken words**, approximately **37.4 seconds at 150 wpm including one second of deliberate non-speech**. Actual Callum audio must be timed after generation; the measurement is not a finished voice track.
+
+## Fact-check
+
+### Supported
+
+- Petronius, *Satyricon* 51, tells of an artisan presenting Caesar with a supposedly unbreakable glass vessel. It dents after hitting the floor and is hammered back into shape. The story ends with Caesar ordering the inventor killed after learning nobody else knows the method.
+- Pliny, *Natural History* 36.195, reports flexible glass during Tiberius's reign and the destruction of the workshop to protect the value of bronze, silver and gold.
+- Pliny immediately qualifies the claim: the story was more widespread than certain.
+- No surviving flexible Roman cup is used or implied as proof in this production.
+
+### Evidence boundary
+
+Petronius is literary, and Pliny explicitly signals doubt. The Short must never say archaeologists found flexible glass, never show generated reconstruction as archive or proof, and never claim a recipe survives.
+
+### Sources
+
+- Petronius, *Satyricon* 51: https://en.wikisource.org/wiki/The_Satyricon_of_Petronius_Arbiter/Chapter_51
+- Pliny, *Natural History* 36.195 (Latin): https://penelope.uchicago.edu/Thayer/L/Roman/Texts/Pliny_the_Elder/36*.html
+- Modern materials-history review: https://pmc.ncbi.nlm.nih.gov/articles/PMC12072811/
+- Authentic visual anchor: The Met, Roman glass cup 81.10.279, 1st–2nd century CE, Public Domain/Open Access: https://www.metmuseum.org/art/collection/search/245431
+- Direct public-domain image endpoint: https://collectionapi.metmuseum.org/api/collection/v1/iiif/245431/2052032/main-image
+
+## Locked shot-by-shot plan
+
+All new synthetic scenes are **illustrative reconstructions**. No burned-in text, captions, opening cards, labels or logos.
+
+| Time | Picture and concrete action | Voice / sound match | Source / cost |
+|---|---|---|---|
+| 0.0–3.6 | Extreme low-angle reconstruction: pale-blue cup hits stone and visibly dents instead of shattering; hand enters frame. Build a clean selectable opening frame. | “Did you know…” begins immediately. Sharp impact that sounds heavier than ordinary glass; no fake shatter. | Generated scene 1 |
+| 3.6–9.5 | Authentic Met Roman cup fills foreground. Slow local parallax/push only; no false deformation. | Petronius and Caesar setup. Quiet workshop fire and room tone. | Public-domain image; zero generation credits |
+| 9.5–15.5 | Continue reconstruction: craftsman lifts the dented cup and turns it so the deformation reads clearly. | Drop, dent and no-shatter lines. | Generated scene 1 |
+| 15.5–22.0 | Macro reconstruction: tiny bronze hammer taps the cup; dent gradually returns to round. | “The craftsman hammered it back…” Individual restrained metal taps. | Generated scene 2 |
+| 22.0–29.5 | Palace/workshop reconstruction: guards take the inventor without gore; officials seal the workshop; gold and silver vessels remain on a table. | The alleged execution and economic fear. Music tightens, no violent sound. | Generated scene 3 |
+| 29.5–34.0 | Authentic Met cup again, raking light reveals bubbles, wear and iridescence. | Pliny's warning that the story was not reliable. | Public-domain image; zero generation credits |
+| 34.0–37.4 | Pull back from the real cup into darkness; hold clean object frame for cover/Short selection. | “No flexible Roman cup survives… ancient rumor.” Music resolves on uncertainty, then clean end. | Same public-domain image |
+
+## Generation prompts
+
+### Scene 1 — fall and dent, 10 seconds
+
+`Vertical 9:16 cinematic historical reconstruction, early first-century Roman imperial workshop. In one continuous close low-angle shot, a translucent pale blue glass cup falls onto a stone floor, lands with a heavy metallic-sounding thud, and visibly dents instead of shattering. A startled glassmaker reaches into frame and lifts it. Historically plausible tunic, oil-lit workshop, natural physics except the explicitly illustrative flexible-glass claim, no text, no logos, no captions, no gore.`
+
+Quote: **25 credits**, ref `quote:K-PecPwlp-BdbeogLlXFkw`.
+
+### Scene 2 — hammer repair, 10 seconds
+
+`Vertical 9:16 cinematic historical reconstruction, early first-century Rome. Macro close-up of a glassmaker holding a visibly dented translucent glass cup and carefully tapping it with a tiny bronze hammer until the side returns to a round shape. Emperor Tiberius and courtiers watch in the soft-focus background. Slow push-in, hands and glass remain anatomically and physically coherent, no text, no captions, no logos, illustrative reconstruction.`
+
+Quote: **25 credits**, ref `quote:OwYyes3P96JJXXzNHwGETw`.
+
+### Scene 3 — suppression consequence, 10 seconds
+
+`Vertical 9:16 cinematic historical reconstruction, early first-century Roman palace and workshop. Guards seize the glassmaker without violence while imperial officials seal his workshop; cut within the same flowing shot to gold and silver vessels on a table as the flexible glass cup is removed from view. Ominous but restrained, historically plausible clothing and architecture, no execution shown, no text, no captions, no logos, illustrative reconstruction.`
+
+Quote: **25 credits**, ref `quote:spAlTfXnRv6KjadeZZcl5w`.
+
+## Voice and audio
+
+- Exact approved voice: **Callum**, preset `858499d9-fef5-40e1-bc29-b4dc661dc283`.
+- Model path: `text2speech_v2`, variant `elevenlabs`.
+- No pitch shift, no deeper documentary treatment.
+- Exact narration quote: **1.65 credits**, ref `quote:Fo8pN9tkspeYwQCBdGiZ8w` was for the immediately preceding draft; **re-quote the final 91-word copy before submission** because the attribution wording changed.
+- Zero-cost bed: restrained locally assembled workshop/fire room tone and individually cleared impact/tap effects. Do not use unlicensed music.
+
+## Cover plan
+
+Text-free image-led cover in the Roman-sock style:
+
+- Foreground: authentic public-domain Met cup 81.10.279, large and sharply lit.
+- Background: a still from the clearly illustrative Roman workshop reconstruction, with the craftsman's hammer visible but not covering the artifact.
+- No title text, labels or badges.
+- The cover cannot imply the Met cup is flexible; metadata/description must identify it only as an authentic Roman visual reference.
+
+## Cost and zero-cost alternatives
+
+- Three 10-second MAGI-2 1080p vertical scenes: **75 credits**.
+- Final Callum narration: expected around **1.65 credits**, but must be re-quoted exactly.
+- Authentic object imagery, local parallax, edit, cover composite, room tone and cleared SFX: **0 Higgsfield credits**.
+- Working total: **about 76.65 credits**, excluding any failed scene or retake.
+- Fresh balance on 17 Dec: **29.14 credits**; no ordinary free video generation.
+- Therefore: **do not submit any paid job now**. The full planned film cannot be completed inside the verified balance, and a single partial clip would strand credits.
+- Expected monthly replenishment 19 Dec is not provider proof. Re-read balance and re-quote all four jobs immediately before generation.
+
+## Paper QA
+
+- One clear question: PASS.
+- Visually surprising first two seconds: PASS on plan.
+- Every beat adds action, consequence or evidence boundary: PASS.
+- Unique memorable payoff: PASS.
+- No repeated information: PASS.
+- No unsupported archaeological claim: PASS.
+- Text-free master and cover policy: PASS on plan.
+- Rights-cleared authentic foreground: PASS, Met Open Access/Public Domain.
+- Voice identity documented: PASS.
+- Complete affordable production now: **FAIL — balance 29.14 < planned 76.65**.
+- Final MP4/cover/audio QA: NOT STARTED.
+
+## Release gate
+
+After the balance actually replenishes: re-check Higgsfield jobs and Metricool/YouTube/TikTok queue, verify no duplicate topic, re-quote final script and scenes, generate only if total fits included credits, assemble 1080×1920 clean master, inspect every frame and listen through the final word, validate the separate cover, then book the earliest genuinely open 18:00 Oslo slot. A brief, quotes or generated clips are not QA PASS and not a booking.
