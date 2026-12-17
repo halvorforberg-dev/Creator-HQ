@@ -91,7 +91,7 @@ Quote: **25 credits**, ref `quote:spAlTfXnRv6KjadeZZcl5w`.
 - Exact approved voice: **Callum**, preset `858499d9-fef5-40e1-bc29-b4dc661dc283`.
 - Model path: `text2speech_v2`, variant `elevenlabs`.
 - No pitch shift, no deeper documentary treatment.
-- Exact narration quote: **1.65 credits**, ref `quote:Fo8pN9tkspeYwQCBdGiZ8w` was for the immediately preceding draft; **re-quote the final 91-word copy before submission** because the attribution wording changed.
+- Exact final 91-word narration quote: **1.65 credits**, ref `quote:ytg9LbZr0NLqCT24scwwIA`. Re-quote again immediately before submission because provider pricing can change.
 - Zero-cost bed: restrained locally assembled workshop/fire room tone and individually cleared impact/tap effects. Do not use unlicensed music.
 
 ## Cover plan
