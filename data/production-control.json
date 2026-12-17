@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T09:08:19+01:00",
+  "updatedAt": "2026-12-17T16:38:46+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-16T18:37:45+01:00",
-      "evidence": "Fresh four accessible Higgsfield projects, 26 video placements (25 completed, one ip_detected), no approved review status and no further pages. Editing Room empty. All 44 owned YouTube uploads public. Existing documented approved masters assigned/published; unlinked media not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-17T16:38:46+01:00",
+      "evidence": "26 project video placements, 25 completed, one ip_detected; no approved review; Editing Room empty; all 44 owned uploads public. No verified unassigned QA-approved master; unlinked media not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -17674,5 +17674,108 @@
     },
     "reserve": "Digervarden remains source-checked reserve; rights-cleared motion footage remains inaccessible and no booking is changed.",
     "actionRequired": false
+  },
+  "publicationPreflight20261217": {
+    "checkedAtOslo": "2026-12-17T16:38:46+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125; bizarrePastFlexibleGlassPreflight20261217",
+    "today": "No approved release scheduled; no recovery upload",
+    "tomorrow": "No confirmed booking",
+    "queue": {
+      "brandId": 7296504,
+      "youtube": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktok": "bizzare.past",
+      "from": "2026-12-17",
+      "through": "2026-12-24",
+      "scheduledCount": 0
+    },
+    "youtube": {
+      "subscriberCount": 127,
+      "viewCount": 134677,
+      "publicVideos": 44,
+      "ownedUploadsChecked": 44,
+      "nonpublicCount": 0,
+      "duplicateTitleMatch": 0,
+      "recent": [
+        {
+          "date": "2026-12-16",
+          "id": "hhZFBiYoZVE",
+          "views": 599
+        },
+        {
+          "date": "2026-12-15",
+          "id": "vgdyk12zUqk",
+          "views": 674
+        },
+        {
+          "date": "2026-12-14",
+          "id": "7EQQvWaj2l0",
+          "views": 483
+        },
+        {
+          "date": "2026-12-12",
+          "id": "E3S-Hqers-k",
+          "views": 137
+        }
+      ]
+    },
+    "tiktok": {
+      "mechanicalDog": 260,
+      "maya": 266,
+      "elephant": 253,
+      "dragon": 214
+    },
+    "analytics": {
+      "period": "2026-12-12–17",
+      "toe": {
+        "engagedViews": 5375,
+        "subscribersGained": 6,
+        "per1000": 1.1162790697674418
+      },
+      "elephant": {
+        "engagedViews": 138,
+        "subscribersGained": 0,
+        "per1000": 0
+      },
+      "dragon": {
+        "engagedViews": 69,
+        "subscribersGained": 0,
+        "per1000": 0
+      },
+      "maya": null,
+      "dog": null,
+      "equalAgeComparison": "Not available; missing rows are not zeros, common calendar window is not equal age."
+    },
+    "reserve": {
+      "verifiedCount": 0,
+      "projectVideoAssets": 26,
+      "completed": 25,
+      "approvedReview": 0,
+      "editingRoomProjects": 0,
+      "unlinkedMediaNotExhaustive": true
+    },
+    "next": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "status": "PAPER_QA_PASS_CREDIT_HOLD_NOT_GENERATED_NOT_EXPORTED_NOT_BOOKED",
+      "includedBalance": 29.14,
+      "earlierExactQuote": 76.65,
+      "shortfall": 47.51,
+      "quoteFreshness": "17 Dec morning; re-quote before generation",
+      "expectedRefill": "2026-12-19 unconfirmed",
+      "earliestReliableEditorialTarget": "2026-12-22T18:00:00+01:00",
+      "sourceRechecked": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC12072811/",
+        "https://www.metmuseum.org/art/collection/search/245431"
+      ],
+      "digervarden": "candidate only; no verified ready motion footage"
+    },
+    "weeklyPublishedDistinct": 3,
+    "weeklyTarget": 4,
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "purchases": 0,
+      "ads": 0,
+      "vidIQCredits": 15
+    },
+    "bookingChanges": 0
   }
 }
