@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T09:08:11+01:00",
+  "updatedAt": "2026-12-18T16:38:19+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-17T18:33:28+01:00",
-      "evidence": "Fresh 4 accessible project inventories: 26 video placements, 25 completed, 1 ip_detected, no approved review, no further pages; Editing Room empty; all 44 owned YouTube uploads public. No verified unallocated full QA master. Unlinked media not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-18T16:38:19+01:00",
+      "evidence": "Fresh four project video inventories, 26 video assets, 25 completed, 1 ip_detected, none review approved; Editing Room empty; no verified unassigned fully QA-approved master. Unlinked media not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-16T18:37:45+01:00",
+  "lastUpdatedAt": "2026-12-18T16:38:19+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -17992,5 +17992,171 @@
     },
     "bookingChanges": 0,
     "actionRequired": false
+  },
+  "publicationPreflight20261218": {
+    "checkedAtOslo": "2026-12-18T16:38:19+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125; bizarrePastCaesarReservePreflight20261218",
+    "today": "No approved release due; no recovery upload",
+    "tomorrow": "No confirmed booking",
+    "queue": {
+      "brandId": 7296504,
+      "youtube": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktok": "bizzare.past",
+      "from": "2026-12-18",
+      "through": "2026-12-25",
+      "scheduledCount": 0
+    },
+    "youtube": {
+      "subscriberCount": 128,
+      "viewCount": 135370,
+      "publicVideos": 44,
+      "recent": [
+        {
+          "id": "hhZFBiYoZVE",
+          "views": 879,
+          "likes": 22,
+          "privacy": "public",
+          "uploadStatus": "processed"
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "views": 681
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "views": 484
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "views": 139
+        },
+        {
+          "id": "lGaLBLlhKEE",
+          "views": 115259
+        }
+      ],
+      "independentPublicPlayback": "Latest public YouTube and TikTok URLs not accessible in web retrieval; authenticated owned-upload and TikTok analytics entries confirm publication."
+    },
+    "tiktok": {
+      "mechanicalDog": 266,
+      "maya": 266,
+      "elephant": 253,
+      "dragon": 214
+    },
+    "analytics": {
+      "period": "2026-12-04–18",
+      "source": "Authenticated vidIQ YouTube video/day report, engagedViews and subscribersGained",
+      "cohort": [
+        {
+          "title": "Roman toe",
+          "id": "lGaLBLlhKEE",
+          "day0": "2026-12-04",
+          "engagedViews": 6759,
+          "subscribersGained": 8,
+          "per1000": 1.1836070424619027,
+          "firstTwoReportingDays": {
+            "engagedViews": 28292,
+            "subscribersGained": 35,
+            "per1000": 1.2370988265233989
+          }
+        },
+        {
+          "title": "Dragon cups",
+          "id": "E3S-Hqers-k",
+          "day0": "2026-12-12",
+          "engagedViews": 37,
+          "subscribersGained": 0,
+          "per1000": 0,
+          "firstTwoReportingDays": {
+            "engagedViews": 57,
+            "subscribersGained": 0,
+            "per1000": 0
+          }
+        },
+        {
+          "title": "Elephant clock",
+          "id": "7EQQvWaj2l0",
+          "day0": "2026-12-14",
+          "engagedViews": 138,
+          "subscribersGained": 0,
+          "per1000": 0,
+          "firstTwoReportingDays": {
+            "engagedViews": 253,
+            "subscribersGained": 0,
+            "per1000": 0
+          }
+        },
+        {
+          "title": "Maya vessel",
+          "id": "vgdyk12zUqk",
+          "day0": "2026-12-15",
+          "engagedViews": 312,
+          "subscribersGained": 0,
+          "per1000": 0,
+          "firstTwoReportingDays": null
+        },
+        {
+          "title": "Mechanical dog",
+          "id": "hhZFBiYoZVE",
+          "day0": "2026-12-16",
+          "engagedViews": null,
+          "subscribersGained": null,
+          "per1000": null,
+          "firstTwoReportingDays": null
+        }
+      ],
+      "comparisonBoundary": "First reporting day and first two reporting days are approximate comparable age buckets, NOT exact elapsed 24h/48h windows. Upload clock times within about eleven minutes. Missing rows are unknown, not zero. Exact 48h and seven-day comparisons not yet available for full cohort. Small denominators; no causal conclusion.",
+      "batchInterpretation": "Toe generated 35 subscribers on 28,292 engaged views in first two reporting dates; dragon and elephant each generated zero in much smaller samples. Maya day zero has 312 engaged views and zero gained; dog not yet reported. Supports testing more surprising human stakes and concrete visible payoff; do not infer a proven format winner."
+    },
+    "reserve": {
+      "verifiedCount": 0,
+      "projectVideoAssets": 26,
+      "completed": 25,
+      "ipDetected": 1,
+      "approvedReview": 0,
+      "editingRoomProjects": 0,
+      "unlinkedMediaNotExhaustive": true,
+      "caesar": "Paper QA only; no generated/exported master, not an operational reserve."
+    },
+    "next": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "status": "PAPER_QA_PASS_CREDIT_HOLD_NOT_GENERATED_NOT_EXPORTED_NOT_BOOKED",
+      "includedBalance": 29.14,
+      "exactQuote": 76.65,
+      "quoteDetails": {
+        "sceneCredits": [
+          25,
+          25,
+          25
+        ],
+        "voiceCredits": 1.65,
+        "quoteRefs": [
+          "quote:fRZolzeDHHFcYf8RhXBdJg",
+          "quote:2U2uF8O99Bie4r7_N89F-g",
+          "quote:vVreRsPVFt_MaPEMpF0OFg",
+          "quote:rsixSvtSa7REwbm_ViG99A"
+        ],
+        "note": "Quotes refreshed from locked script and prompts; video native audio off, separate voice and SFX; expire within two hours. Requote before generation."
+      },
+      "shortfall": 47.51,
+      "expectedRefill": "2026-12-19 unconfirmed",
+      "earliestReliableEditorialTarget": "2026-12-22T18:00:00+01:00",
+      "sourceRechecked": [
+        "https://www.attalus.org/pliny/hn36b.html",
+        "https://en.wikisource.org/wiki/The_Satyricon_of_Petronius_Arbiter/Chapter_51",
+        "https://www.metmuseum.org/art/collection/search/245431"
+      ],
+      "digervarden": "candidate only; Historical Museum confirms rare preserved bindings but rights-cleared original motion not established. No generation.",
+      "caesar": "Editorial reserve prepared Dec18, earlier quote 76.8, not generated or booked."
+    },
+    "weeklyPublishedDistinct": 3,
+    "weeklyTarget": 4,
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "purchases": 0,
+      "ads": 0,
+      "vidIQCredits": 10
+    },
+    "bookingChanges": 0
   }
 }
