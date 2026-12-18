@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T18:33:28+01:00",
+  "updatedAt": "2026-12-18T16:38:19+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,30 +1151,29 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-17T18:33:28+01:00",
+      "lastCheckedAt": "2026-12-18T16:38:19+01:00",
       "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "No scheduled Bizarre Past posts Dec17–24; three distinct Shorts published Dec14–16. No verified unassigned QA-approved reserve after project and owned-upload checks. New selected Roman flexible-glass editorial concept has paper QA only; confirmed Ultra balance 29.14, morning exact quote 76.65, shortfall 47.51. No new generation, export or booking. Dec20 not a verified release; earliest reliable editorial target Dec22 conditional on actual refill and QA.",
+      "summary": "No scheduled Bizarre Past posts Dec18–25; three distinct Shorts published Dec14–16. No verified unassigned QA-approved reserve in accessible Higgsfield project/Editing Room inventories. Refreshed complete flexible-glass quote 76.65 versus confirmed balance 29.14, shortfall 47.51. No generation/export/booking. Caesar paper reserve is not a QA-approved master. Dec20 export deadline not achievable under current budget/quality conditions; Dec22 remains conditional editorial target.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Preserve all existing releases. Recheck actual included refill and re-quote all scenes and approved voice before generating the new concept; full finished AV/cover QA and actual booking required. Keep Digervarden as unapproved candidate; no purchase, no rushed release.",
-      "latestControl": "data/production-control.json#publicationPostflight20261217",
+      "action": "Recheck actual included refill and fresh complete quote before submitting locked scenes and approved narration. Maintain full final AV/cover QA, no purchase, no partial spend, no duplicate, preserve releases. Digervarden candidate only; Caesar paper reserve only. Do not rush Dec20.",
+      "latestControl": "data/production-control.json#publicationPreflight20261218",
       "latestEvidence": {
-        "checkedAt": "2026-12-17T18:33:28+01:00",
+        "checkedAt": "2026-12-18T16:38:19+01:00",
         "metricoolScheduledCount": 0,
-        "lookaheadThrough": "2026-12-24",
-        "ownedUploadsChecked": 44,
+        "lookaheadThrough": "2026-12-25",
         "verifiedUnassignedReserve": 0,
         "projectVideoAssets": 26,
         "editingRoomProjects": 0,
         "higgsfieldCredits": 29.14,
-        "earlierExactQuote": 76.65,
+        "refreshedExactQuote": 76.65,
         "shortfall": 47.51,
-        "controlCommit": "110437baa702e5a1cf4d73652ad788cd1428f2b7"
+        "controlCommit": "8bee21aa0470556a1088d01ef58ef5950b2c0fc9"
       },
       "lastEvidence": {
         "source": "Metricool + vidIQ + Higgsfield project/credit readback + Google Drive 2018 media folder list",
