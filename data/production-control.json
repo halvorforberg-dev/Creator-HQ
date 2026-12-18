@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T16:38:46+01:00",
+  "updatedAt": "2026-12-18T09:08:11+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -17887,5 +17887,110 @@
       "vidIQCredits": 15
     },
     "bookingChanges": 0
+  },
+  "bizarrePastCaesarReservePreflight20261218": {
+    "checkedAtOslo": "2026-12-18T09:08:11+01:00",
+    "authority": "bizarrePastFamousPeoplePilot20261213; bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; scriptFirstCreditEfficiency20261129; productionReliability20261125",
+    "status": "PAPER_QA_PASS_CREDIT_HOLD_NOT_GENERATED_NOT_EXPORTED_NOT_BOOKED",
+    "role": "First fully prepared famous-person reserve for the next open-week two-person/two-object test. Liquid Glass remains the next selected production after actual refill. Digervarden and existing bookings are unchanged.",
+    "selectedTitle": "Why Did Julius Caesar Raise His Own Ransom?",
+    "alternateTitle": "Caesar Told His Kidnappers to Charge More",
+    "question": "Why would Julius Caesar tell pirates to demand more money for his release?",
+    "payoff": "Plutarch's later biography gives the twenty-to-fifty-talent price increase; Suetonius corroborates the kidnapping, fifty-talent payment and pursuit but not that increase, so the strangest detail is a later story that shaped Caesar's legend.",
+    "evidenceBoundary": "Always attribute the twenty-to-fifty increase to Plutarch. Do not present it as secure contemporary evidence or proven dialogue. The Met intaglio is a Caesar portrait object, not evidence of the kidnapping.",
+    "brief": "data/bizarre-past-caesar-ransom-short-brief-2026-12-18.md",
+    "briefCommit": "9fb37a666650b895e05b11e9b3bc13e42ddd4759",
+    "sources": {
+      "plutarch": "https://penelope.uchicago.edu/Thayer/e/roman/texts/plutarch/lives/caesar*.html",
+      "suetonius": "https://penelope.uchicago.edu/Thayer/e/roman/texts/suetonius/12caesars/julius*.html",
+      "metIntaglio": "https://www.metmuseum.org/art/collection/search/248572",
+      "metObject": "11.195.6, ca. 50–40 BCE, Public Domain; object page calls it a portrait bust of Julius Caesar, while Met educator material treats the identification as probable."
+    },
+    "script": {
+      "words": 93,
+      "measuredSecondsAt150WpmIncludingOneSecondNonSpeech": 38.2,
+      "vidiqSha256": "4423e012e3c153538cf9937b59dfceddd8c3d6d1098009cb85676198528c8302",
+      "voice": "Callum preset 858499d9-fef5-40e1-bc29-b4dc661dc283; no pitch shift",
+      "burnedText": false
+    },
+    "exactQuote": {
+      "scene1": {
+        "model": "MAGI-2",
+        "seconds": 10,
+        "resolution": "1080p",
+        "aspect": "9:16",
+        "credits": 25,
+        "quote": "quote:SrKsaSVDF9gz7WTFx_Y4fw"
+      },
+      "scene2": {
+        "model": "MAGI-2",
+        "seconds": 10,
+        "resolution": "1080p",
+        "aspect": "9:16",
+        "credits": 25,
+        "quote": "quote:SowmDDi2cpWj7AuH5NIwmw"
+      },
+      "scene3": {
+        "model": "MAGI-2",
+        "seconds": 10,
+        "resolution": "1080p",
+        "aspect": "9:16",
+        "credits": 25,
+        "quote": "quote:IYhqMtqK7C4gfvMhLCZH0A"
+      },
+      "voice": {
+        "credits": 1.8,
+        "quote": "quote:0vSjrpDlkzGcHlBCzj-jhA"
+      },
+      "totalCredits": 76.8,
+      "currentIncludedBalance": 29.14,
+      "shortfall": 47.66
+    },
+    "zeroCost": "Met Public Domain intaglio, local parallax/edit/cover composite, cleared sea/timber/silver/quill/sail/oar sound effects.",
+    "cover": "No text. Authentic Met intaglio prominent in foreground; clearly illustrative pirate-deck ransom action behind it. Do not imply the object proves or depicts the kidnapping.",
+    "liveChecks": {
+      "higgsfieldCredits": 29.14,
+      "plan": "ultra",
+      "ordinaryFreeVideoGenerations": 0,
+      "latestJobs": "No pending/in-progress jobs among the latest 30 examined earlier this run.",
+      "metricoolQueue": "No Bizarre Past scheduled posts returned Dec18–25 for brand 7296504.",
+      "recentUnequalAgePublicViews": {
+        "mechanicalDog": {
+          "youtubeId": "hhZFBiYoZVE",
+          "views": 866,
+          "likes": 22
+        },
+        "mayaVessel": {
+          "youtubeId": "vgdyk12zUqk",
+          "views": 681,
+          "likes": 7
+        },
+        "elephantClock": {
+          "youtubeId": "7EQQvWaj2l0",
+          "views": 484,
+          "likes": 5
+        },
+        "dragonCups": {
+          "youtubeId": "E3S-Hqers-k",
+          "views": 139,
+          "likes": 5
+        },
+        "romanToe": {
+          "youtubeId": "lGaLBLlhKEE",
+          "views": 115230,
+          "likes": 715
+        }
+      },
+      "analyticsBoundary": "These are unequal-age public snapshots, not a valid subscriber-conversion comparison. Continue equal-publication-age engaged-view and subscriber measurement when rows are available."
+    },
+    "decision": "No generation or partial spend. Balance is 47.66 credits below the complete locked quote. Re-read balance, jobs, queue and re-quote immediately before any generation.",
+    "priority": "Liquid Glass stays next selected concept after refill; Caesar is reserve and not a booking.",
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0,
+    "actionRequired": false
   }
 }
