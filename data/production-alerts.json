@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T18:35:41+01:00",
+  "updatedAt": "2026-12-19T16:36:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,30 +1151,39 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-18T18:35:41+01:00",
-      "notificationRevision": 2,
+      "lastCheckedAt": "2026-12-19T16:36:00+01:00",
+      "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "No scheduled Bizarre Past posts Dec18–25; three distinct Shorts published Dec14–16. No verified unassigned QA-approved reserve in accessible Higgsfield project/Editing Room inventories. Refreshed complete flexible-glass quote 76.65 versus confirmed balance 29.14, shortfall 47.51. No generation/export/booking. Caesar paper reserve is not a QA-approved master. Dec20 export deadline not achievable under current budget/quality conditions; Dec22 remains conditional editorial target.",
+      "summary": "Included Ultra refill now confirmed: 2990.29 before and 2913.64 after the exact 76.65-credit glass production submission. Three video jobs in progress, exact Callum audio completed, no finished MP4/cover QA or booking. No confirmed scheduled posts Dec19–27, no verified reserve; three Shorts published this week. Credit blocker cleared, export/QA/booking and reserve remain open.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Recheck actual included refill and fresh complete quote before submitting locked scenes and approved narration. Maintain full final AV/cover QA, no purchase, no partial spend, no duplicate, preserve releases. Digervarden candidate only; Caesar paper reserve only. Do not rush Dec20.",
-      "latestControl": "data/production-control.json#publicationPostflight20261218",
+      "action": "Poll exact job IDs recorded in publicationPreflight20261219; do not resubmit. Inspect and assemble, confirm cover, full AV and voice-match QA, then book only a verified open 18:00 slot. Preserve existing releases; no purchases or ads.",
+      "latestControl": "data/production-control.json#publicationPreflight20261219",
       "latestEvidence": {
-        "checkedAt": "2026-12-18T18:35:41+01:00",
+        "checkedAt": "2026-12-19T16:36:00+01:00",
+        "controlCommit": "65f79647ad9d61319961a15da48e6e0be3caa093",
         "metricoolScheduledCount": 0,
-        "lookaheadThrough": "2026-12-25",
+        "lookaheadThrough": "2026-12-27",
         "verifiedUnassignedReserve": 0,
         "projectVideoAssets": 26,
         "editingRoomProjects": 0,
-        "higgsfieldCredits": 29.14,
-        "earlierExactQuote": 76.65,
-        "quoteExpired": true,
-        "shortfallAgainstEarlierQuote": 47.51,
-        "controlCommit": "ea2408913782ef86b1920a22e80ee3198cadec4b"
+        "balanceBefore": 2990.29,
+        "balanceAfter": 2913.64,
+        "exactQuote": 76.65,
+        "creditHoldCleared": true,
+        "videoJobs": [
+          "2681c5fc-28fc-459a-bee5-dcdd47656b54",
+          "cba37df7-dee4-4a02-879a-27f394ebb528",
+          "8a34f4cb-a1bf-41f1-859c-36c17a7e159a"
+        ],
+        "audioJob": "79f2fa27-54b2-48cd-ab33-405a3ded39a5",
+        "exported": false,
+        "fullQa": false,
+        "booked": false
       },
       "lastEvidence": {
         "source": "Metricool + vidIQ + Higgsfield project/credit readback + Google Drive 2018 media folder list",
