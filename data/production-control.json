@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T18:35:41+01:00",
+  "updatedAt": "2026-12-19T08:58:50+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -18313,5 +18313,64 @@
       "vidIQTikTokFailedCallCharge": "not reported"
     },
     "bookingChanges": 0
+  },
+  "bizarrePastPreRefillCheck20261219": {
+    "checkedAtOslo": "2026-12-19T08:58:50+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastFamousPeoplePilot20261213; bizarrePastTextFreeCoverPolicy20261212; scriptFirstCreditEfficiency20261129; productionReliability20261125",
+    "status": "TRANSIENT_CREDIT_HOLD_NO_GENERATION_NO_BOOKING",
+    "liveChecks": {
+      "higgsfieldCredits": 29.14,
+      "plan": "ultra",
+      "ordinaryFreeVideoGenerations": 0,
+      "latestGenerationsChecked": 50,
+      "activeGenerationJobs": 0,
+      "metricoolBrandId": 7296504,
+      "metricoolScheduledCountDec19To27": 0
+    },
+    "refill": {
+      "priorExpectedAtOslo": "2026-12-19T12:23:00+01:00",
+      "confirmedReceived": false,
+      "note": "Balance remains 29.14 at 08:58:50, before the previously expected refill time. Recheck after the expected time before spending."
+    },
+    "nextProduction": {
+      "selected": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "brief": "data/bizarre-past-flexible-glass-short-brief-2026-12-17.md",
+      "briefAssetUpdateCommit": "fe0222c3c1e42b492baf50c7e0389e1a81b41691",
+      "status": "PAPER_QA_PASS_CREDIT_HOLD_NOT_GENERATED_NOT_EXPORTED_NOT_BOOKED",
+      "priorExactQuoteCredits": 76.65,
+      "balanceShortfall": 47.51,
+      "coverArtifact": {
+        "object": "The Met Roman glass cup 81.10.279, 1st–2nd century CE",
+        "rights": "Public Domain; Met Open Access unrestricted commercial/noncommercial use",
+        "objectPage": "https://www.metmuseum.org/art/collection/search/245431",
+        "directImage": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/245431/2052032/main-image",
+        "boundary": "Authentic ordinary Roman cup, not the legendary flexible vessel. Never animate or dent the artifact; reconstruction remains illustration."
+      },
+      "earliestReliableEditorialTarget": "2026-12-22T18:00:00+01:00",
+      "conditions": [
+        "Actual included-credit refill confirmed",
+        "Complete locked request re-quoted before submission",
+        "No active duplicate jobs or queue conflict",
+        "Generation and export complete by 2026-12-20 18:00 Oslo",
+        "Full MP4 and cover AV/visual QA plus provider booking complete by 2026-12-21 18:00 Oslo"
+      ]
+    },
+    "reserve": {
+      "famousPerson": "Caesar paper-QA reserve remains not booked",
+      "olderFind": "Digervarden remains candidate; no booking moved"
+    },
+    "weeklyCadence": {
+      "publishedDistinctThisWeek": 3,
+      "target": 4,
+      "recoveryDecision": "Do not force a Dec20 recovery upload: the 48-hour export deadline has passed and no completed QA-approved reserve exists."
+    },
+    "actions": "Locked exact public-domain cover artifact and direct image endpoint in the Liquid Glass brief. No credits, purchases, ads, uploads, generation, booking or rescheduling.",
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0,
+    "actionRequired": false
   }
 }
