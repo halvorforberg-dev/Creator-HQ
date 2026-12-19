@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T08:58:50+01:00",
+  "updatedAt": "2026-12-19T16:36:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-18T18:35:41+01:00",
-      "evidence": "Fresh four project video asset summaries: 26 total, none review approved; Editing Room empty; no unassigned fully QA-approved export verified. Unlinked media not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-19T16:36:00+01:00",
+      "evidence": "Four fresh project summaries total 26 videos, none review-approved; Editing Room empty; no verified unassigned final master; unlinked assets not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-18T18:35:41+01:00",
+  "lastUpdatedAt": "2026-12-19T16:36:00+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -18372,5 +18372,157 @@
     },
     "bookingChanges": 0,
     "actionRequired": false
+  },
+  "publicationPreflight20261219": {
+    "checkedAtOslo": "2026-12-19T16:36:00+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": "No confirmed release; no unverified recovery upload",
+    "tomorrow": "No confirmed booking",
+    "queue": {
+      "brandId": 7296504,
+      "from": "2026-12-19",
+      "through": "2026-12-27",
+      "scheduledCount": 0
+    },
+    "youtube": {
+      "subscriberCount": 128,
+      "viewCount": 135498,
+      "publicVideos": 44,
+      "ownedUploadsChecked": 44,
+      "latest": {
+        "id": "hhZFBiYoZVE",
+        "views": 898,
+        "likes": 22
+      },
+      "toeViews": 115303,
+      "duplicateTopicMatches": 0,
+      "independentPlayback": "Web YouTube URL inaccessible; authenticated uploads confirm existing publication."
+    },
+    "tiktok": {
+      "mechanicalDog": 267,
+      "maya": 267,
+      "elephant": 254,
+      "dragon": 215,
+      "source": "Metricool TKPO posts"
+    },
+    "analytics": {
+      "source": "Authenticated vidIQ day/video engagedViews and subscribersGained; first reporting date, not exact 24 hours; second reporting date where available, not exact 48 hours.",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "day0": [
+            6759,
+            8
+          ],
+          "firstTwo": [
+            28292,
+            35
+          ],
+          "per1000Day0": 1.1836,
+          "per1000FirstTwo": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "day0": [
+            37,
+            0
+          ],
+          "firstTwo": [
+            57,
+            0
+          ]
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "day0": [
+            138,
+            0
+          ],
+          "firstTwo": [
+            253,
+            0
+          ]
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "day0": [
+            312,
+            0
+          ],
+          "firstTwo": [
+            372,
+            0
+          ]
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "day0": [
+            368,
+            0
+          ],
+          "firstTwo": null
+        }
+      ],
+      "interpretation": "Toe outperformed recent batch on early subscriber yield; small samples and missing exact elapsed-age report limit inference."
+    },
+    "reserve": {
+      "verifiedCount": 0,
+      "projectVideoAssets": 26,
+      "reviewApproved": 0,
+      "editingRoomProjects": 0,
+      "unlinkedAssetsNotExhaustive": true
+    },
+    "next": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "brief": "data/bizarre-past-flexible-glass-short-brief-2026-12-17.md",
+      "status": "GENERATION_SUBMITTED_AUDIO_COMPLETED_3_VIDEO_JOBS_IN_PROGRESS_NOT_EXPORTED_NOT_QA_NOT_BOOKED",
+      "refillConfirmed": true,
+      "balanceBefore": 2990.29,
+      "balanceAfter": 2913.64,
+      "exactQuote": 76.65,
+      "quoteRefs": [
+        "quote:iT75zNZpBXKtT5zViXKUkg",
+        "quote:87JdAr0R6XjvkiI7NFtDgA",
+        "quote:hVVe0JxRcyw3NSsefRNxjA",
+        "quote:DqkK9miKT25VPz-1XfAcKA"
+      ],
+      "jobs": [
+        {
+          "scene": 1,
+          "id": "2681c5fc-28fc-459a-bee5-dcdd47656b54",
+          "status": "in_progress"
+        },
+        {
+          "scene": 2,
+          "id": "cba37df7-dee4-4a02-879a-27f394ebb528",
+          "status": "in_progress"
+        },
+        {
+          "scene": 3,
+          "id": "8a34f4cb-a1bf-41f1-859c-36c17a7e159a",
+          "status": "in_progress"
+        },
+        {
+          "scene": "Callum narration",
+          "id": "79f2fa27-54b2-48cd-ab33-405a3ded39a5",
+          "status": "completed",
+          "durationSeconds": 38.19102,
+          "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261219_153333_79f2fa27-54b2-48cd-ab33-405a3ded39a5.mp3"
+        }
+      ],
+      "coverSource": "https://www.metmuseum.org/art/collection/search/245431",
+      "localPrep": "Higgsfield sandbox /home/user/bizarre_glass_20261219 contains narration.mp3 and authentic cup.jpg; temporary files, re-download if needed. Voice preset matches documented ID; measured -0.6 dB peak, not perceptual audio QA.",
+      "nextAction": "Poll these exact four job IDs; never resubmit duplicates. Assemble only verified scenes into 1080x1920 MP4 with no text, match narration, check physical action, prepare separate cover, full AV QA including actual audio and voice match, then provider booking if cleared.",
+      "earliestEditorialTarget": "2026-12-22T18:00:00+01:00 conditional, not booking; export by Dec20 18:00, QA and booking by Dec21 18:00"
+    },
+    "weeklyPublishedDistinct": 3,
+    "weeklyTarget": 4,
+    "spend": {
+      "newHiggsfieldCredits": 76.65,
+      "purchases": 0,
+      "ads": 0,
+      "vidIQCredits": 10
+    },
+    "bookingChanges": 0
   }
 }
