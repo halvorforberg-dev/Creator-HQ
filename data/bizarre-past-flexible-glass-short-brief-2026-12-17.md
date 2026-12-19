@@ -130,3 +130,14 @@ Text-free image-led cover in the Roman-sock style:
 ## Release gate
 
 After the balance actually replenishes: re-check Higgsfield jobs and Metricool/YouTube/TikTok queue, verify no duplicate topic, re-quote final script and scenes, generate only if total fits included credits, assemble 1080×1920 clean master, inspect every frame and listen through the final word, validate the separate cover, then book the earliest genuinely open 18:00 Oslo slot. A brief, quotes or generated clips are not QA PASS and not a booking.
+
+
+## Locked authentic cover asset
+
+- **Artifact:** The Metropolitan Museum of Art, Roman glass cup, object 81.10.279, 1st–2nd century CE.
+- **Rights:** The object page marks the image Public Domain. The Met Open Access policy permits unrestricted commercial and noncommercial reuse at no cost.
+- **Object page:** https://www.metmuseum.org/art/collection/search/245431
+- **Direct IIIF image endpoint:** https://collectionapi.metmuseum.org/api/collection/v1/iiif/245431/2052032/main-image
+- **Visual QA:** Pale-blue intact Roman cup, centered against a neutral gray background; readable at Shorts-cover size with a tight crop.
+- **Use boundary:** This is an authentic ordinary Roman cup, not the legendary flexible vessel. Keep it sharp in the foreground; place an unmistakably illustrative emperor/workshop reconstruction behind it. Never bend, dent or animate the authentic artifact itself.
+- **No text:** No title, captions, labels or text graphics in the cover or MP4.
