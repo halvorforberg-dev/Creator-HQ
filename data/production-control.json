@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T16:36:00+01:00",
+  "updatedAt": "2026-12-19T18:37:42+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-19T16:36:00+01:00",
-      "evidence": "Four fresh project summaries total 26 videos, none review-approved; Editing Room empty; no verified unassigned final master; unlinked assets not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-19T18:37:42+01:00",
+      "evidence": "Fresh four projects total 26 video assets, zero approved, Editing Room empty; flexible-glass rough cut newly uploaded but not QA-approved. Unlinked assets not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -18519,6 +18519,196 @@
     "weeklyTarget": 4,
     "spend": {
       "newHiggsfieldCredits": 76.65,
+      "purchases": 0,
+      "ads": 0,
+      "vidIQCredits": 10
+    },
+    "bookingChanges": 0
+  },
+  "publicationPostflight20261219": {
+    "checkedAtOslo": "2026-12-19T18:37:42+01:00",
+    "publication": {
+      "title": "How Christmas Got Flying Reindeer",
+      "postId": 476056056,
+      "uuid": "-8611879591016314158",
+      "scheduled": "2026-12-19T18:00:00+01:00",
+      "youtube": {
+        "id": "QbUUgiXYdEo",
+        "url": "https://www.youtube.com/shorts/QbUUgiXYdEo",
+        "status": "PUBLISHED",
+        "publishedAt": "2026-12-19T17:04:22Z",
+        "durationSeconds": 33,
+        "privacy": "public",
+        "views": 0
+      },
+      "tiktok": {
+        "id": "7721062031046069526",
+        "url": "https://www.tiktok.com/@bizzare.past/video/7721062031046069526",
+        "status": "PUBLISHED"
+      },
+      "source": "Authenticated Metricool post with both provider statuses + owned vidIQ uploads",
+      "externalPlaybackVerified": false,
+      "qa": "Not independently verified in this run; provider post appeared since preflight; preserve, no duplicate."
+    },
+    "tomorrow": "No confirmed booking",
+    "queue": {
+      "brandId": 7296504,
+      "from": "2026-12-19",
+      "through": "2026-12-27",
+      "publishedCount": 1,
+      "futureScheduledCount": 0
+    },
+    "weeklyPublishedDistinct": 4,
+    "weeklyTarget": 4,
+    "youtube": {
+      "subscriberCount": 128,
+      "viewCount": 135511,
+      "publicVideos": 45,
+      "ownedUploadsChecked": 45,
+      "duplicateGlassTitleMatches": 0
+    },
+    "analytics": {
+      "source": "Authenticated vidIQ day/video engagedViews and subscribersGained; first reporting date, not exact 24 hours; second reporting date where available, not exact 48 hours.",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "day0": [
+            6759,
+            8
+          ],
+          "firstTwo": [
+            28292,
+            35
+          ],
+          "per1000Day0": 1.1836,
+          "per1000FirstTwo": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "day0": [
+            37,
+            0
+          ],
+          "firstTwo": [
+            57,
+            0
+          ]
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "day0": [
+            138,
+            0
+          ],
+          "firstTwo": [
+            253,
+            0
+          ]
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "day0": [
+            312,
+            0
+          ],
+          "firstTwo": [
+            372,
+            0
+          ]
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "day0": [
+            368,
+            0
+          ],
+          "firstTwo": null
+        }
+      ],
+      "interpretation": "Toe outperformed recent batch on early subscriber yield; small samples and missing exact elapsed-age report limit inference.",
+      "latestReportingDay": "2026-12-16",
+      "reindeer": "No row yet; do not treat missing analytics as zero"
+    },
+    "tiktok": {
+      "mechanicalDog": 267,
+      "maya": 267,
+      "elephant": 254,
+      "dragon": 215,
+      "reindeer": "Not yet reported"
+    },
+    "reserve": {
+      "verifiedCount": 0,
+      "projectVideoAssets": 26,
+      "reviewApproved": 0,
+      "editingRoomProjects": 0,
+      "unlinkedAssetsNotExhaustive": true
+    },
+    "next": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "brief": "data/bizarre-past-flexible-glass-short-brief-2026-12-17.md",
+      "status": "ALL_4_GENERATIONS_COMPLETED_ROUGH_CUT_AND_COVER_UPLOADED_FULL_QA_PENDING_NOT_BOOKED",
+      "refillConfirmed": true,
+      "balanceBefore": 2990.29,
+      "balanceAfter": 2913.64,
+      "exactQuote": 76.65,
+      "quoteRefs": [
+        "quote:iT75zNZpBXKtT5zViXKUkg",
+        "quote:87JdAr0R6XjvkiI7NFtDgA",
+        "quote:hVVe0JxRcyw3NSsefRNxjA",
+        "quote:DqkK9miKT25VPz-1XfAcKA"
+      ],
+      "jobs": [
+        {
+          "scene": 1,
+          "id": "2681c5fc-28fc-459a-bee5-dcdd47656b54",
+          "status": "completed"
+        },
+        {
+          "scene": 2,
+          "id": "cba37df7-dee4-4a02-879a-27f394ebb528",
+          "status": "completed"
+        },
+        {
+          "scene": 3,
+          "id": "8a34f4cb-a1bf-41f1-859c-36c17a7e159a",
+          "status": "completed"
+        },
+        {
+          "scene": "Callum narration",
+          "id": "79f2fa27-54b2-48cd-ab33-405a3ded39a5",
+          "status": "completed",
+          "durationSeconds": 38.19102,
+          "resultUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261219_153333_79f2fa27-54b2-48cd-ab33-405a3ded39a5.mp3"
+        }
+      ],
+      "coverSource": "https://www.metmuseum.org/art/collection/search/245431",
+      "localPrep": "Higgsfield sandbox /home/user/bizarre_glass_20261219 contains narration.mp3 and authentic cup.jpg; temporary files, re-download if needed. Voice preset matches documented ID; measured -0.6 dB peak, not perceptual audio QA.",
+      "nextAction": "Review real clips and roughcut in full with sound; verify timing, voice, motion and clean image; refine soundtrack and cover; only then book an available 18:00 slot. Do not resubmit completed jobs.",
+      "earliestEditorialTarget": "2026-12-22T18:00:00+01:00 conditional, not booking; export by Dec20 18:00, QA and booking by Dec21 18:00",
+      "draft": {
+        "mediaId": "775b1418-8609-41cb-be2e-333d2709a1e1",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/775b1418-8609-41cb-be2e-333d2709a1e1.mp4",
+        "sha256": "811244e20e62adde66af7388c36327a1a41edc31eb0a17e2f51350fee8634027",
+        "durationSeconds": 38.2,
+        "resolution": "1080x1920",
+        "codec": "H264/AAC",
+        "audioPeakDb": -0.6,
+        "meanVolumeDb": -17.3,
+        "decode": "PASS",
+        "upload": "HTTP 200 and media_confirm uploaded",
+        "status": "ROUGH CUT ONLY — voice only, approximate shot timing; not final master or full QA"
+      },
+      "cover": {
+        "mediaId": "6e76cf16-3ae9-43b0-9b54-d8befe0a488c",
+        "sha256": "8e44620d6b6a6a581308cfc41b773fa2d48b3a579b2fecc546176536c2fea262",
+        "status": "uploaded draft, not visually approved",
+        "source": "Met 81.10.279 public domain + generated workshop still"
+      },
+      "qaBlocker": "Sandbox contact sheets generated but native visual images not returned; local CDN fetch DNS failed. No actual audio listening, visual verification, precise narration timing, sound bed or cover visual approval. Technical decode alone is not QA PASS."
+    },
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "balance": 2913.64,
       "purchases": 0,
       "ads": 0,
       "vidIQCredits": 10
