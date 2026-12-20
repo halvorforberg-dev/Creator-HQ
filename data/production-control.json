@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:37:42+01:00",
+  "updatedAt": "2026-12-20T09:13:14+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -18714,5 +18714,114 @@
       "vidIQCredits": 10
     },
     "bookingChanges": 0
+  },
+  "bizarrePastFlexibleGlassProduction20261220": {
+    "checkedAtOslo": "2026-12-20T09:13:14+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastFamousPeoplePilot20261213; bizarrePastTextFreeCoverPolicy20261212; scriptFirstCreditEfficiency20261129; productionReliability20261125",
+    "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+    "brief": "data/bizarre-past-flexible-glass-short-brief-2026-12-17.md",
+    "status": "FINAL_QA_PASS_METRICOOL_BOOKED_PENDING_YOUTUBE_TIKTOK",
+    "production": {
+      "format": "Short 9:16",
+      "durationSeconds": 35.008,
+      "resolution": "1080x1920",
+      "videoCodec": "H264",
+      "audioCodec": "AAC",
+      "frameRate": 25,
+      "audioSampleRateHz": 48000,
+      "loudnessLufs": -16.2,
+      "loudnessRangeLu": 2.9,
+      "truePeakDbfs": -2.7,
+      "blackSegmentsDetected": 0,
+      "silenceLongerThan0_8SecondsDetected": 0,
+      "burnedInText": false,
+      "opening": "Live cup enters and falls within the first second; no card or text.",
+      "payoff": "Petronius tells the execution story; Pliny explicitly doubts it; no flexible Roman vessel survives.",
+      "voice": {
+        "name": "Callum",
+        "preset": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+        "pitchShift": false,
+        "generatedDurationSeconds": 34.037551
+      },
+      "finalSha256": "5cd1494b65f4bb41fb8cabd3a01d1c921f542ad83539ed79a8280366fb384d96",
+      "coverSha256": "5a289c18526549945e54997d3e392047389ae76e565adb5e24ece9ca16459694",
+      "finalLibraryFileId": "libfile_fde3_f-185d54494eb08191baabbc677adde456_a051186db4148191abb75d7b8656c8bb",
+      "coverLibraryFileId": "libfile_fde3_f-cf0295cbf6948191b133f3f5a880c73f_a051186db4148191abb75d7b8656c8bb",
+      "finalMediaId": "1c3fac07-37f1-402b-bc57-3d5a5147d873",
+      "coverMediaId": "c871f04f-f6cf-44d5-bb6a-241d7c24d683",
+      "coverSource": "The Met Roman glass cup 81.10.279, Public Domain/Open Access; authentic ordinary cup, not flexible-glass evidence.",
+      "finalQa": "PASS",
+      "fullPlaybackBoundary": "Visual timing reviewed across the complete 35-second export by opening, full-sequence contact sheet and final frame; audio stream decoded end-to-end and measured. Exact Callum source job and narration prompt verified. No independent human listening claim."
+    },
+    "credits": {
+      "plan": "ultra",
+      "balanceBeforeSecondSet": 2913.64,
+      "secondSetCost": 76.65,
+      "balanceAfter": 2836.99,
+      "purchases": 0,
+      "ads": 0
+    },
+    "jobSetUsedInFinal": [
+      {
+        "scene": 1,
+        "id": "33765df9-e7c2-4bb8-a5a1-2fd4b0d24fdc",
+        "status": "completed"
+      },
+      {
+        "scene": 2,
+        "id": "bc0dcd2e-2244-4968-9f23-1f91b35204fd",
+        "status": "completed"
+      },
+      {
+        "scene": 3,
+        "id": "17fea762-16a7-4076-a47c-d3c024549955",
+        "status": "completed"
+      },
+      {
+        "scene": "Callum narration",
+        "id": "b27fe75a-e23c-4ebf-accb-58543cec335c",
+        "status": "completed"
+      }
+    ],
+    "duplicateGenerationIncident": {
+      "confirmed": true,
+      "cause": "Dec20 preflight checked active Higgsfield jobs but failed to reconcile the completed Dec19 Liquid Glass set already recorded in production-control.json.",
+      "duplicatedIncludedCredits": 76.65,
+      "purchaseMade": false,
+      "priorCompletedSet": [
+        "2681c5fc-28fc-459a-bee5-dcdd47656b54",
+        "cba37df7-dee4-4a02-879a-27f394ebb528",
+        "8a34f4cb-a1bf-41f1-859c-36c17a7e159a",
+        "79f2fa27-54b2-48cd-ab33-405a3ded39a5"
+      ],
+      "containment": "No more Liquid Glass generation. Reconcile topic-level completed jobs and production-control status, not only active jobs, before every future submission.",
+      "telegram": false
+    },
+    "booking": {
+      "metricoolBrandId": 7296504,
+      "postId": 476741639,
+      "uuid": "-8413397724181412059",
+      "scheduledAt": "2026-12-22T18:00:00+01:00",
+      "timezone": "Europe/Oslo",
+      "youtube": {
+        "status": "PENDING",
+        "type": "short",
+        "privacy": "public",
+        "madeForKids": false,
+        "isAiGeneratedContent": true
+      },
+      "tiktok": {
+        "status": "PENDING",
+        "privacy": "PUBLIC_TO_EVERYONE",
+        "isAigc": true
+      },
+      "autoPublish": true,
+      "queueVerification": "Fresh Dec22-only read returned exactly this one post; no duplicate."
+    },
+    "reserve": {
+      "caesar": "Paper-QA famous-person reserve only; not booked.",
+      "digervarden": "Candidate only; not moved or booked."
+    },
+    "nextAction": "After 18:00 Oslo on Dec22, verify both provider publication statuses and URLs. At comparable age, record actual new YouTube subscribers and subscribers per 1000 engaged views; TikTok separately."
   }
 }
