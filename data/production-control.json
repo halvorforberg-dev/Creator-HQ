@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T16:36:14+01:00",
+  "updatedAt": "2026-12-20T18:39:14+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-20T16:36:14+01:00",
-      "evidence": "Four projects, 26 video assets with zero approved; Editing Room empty; newest finished glass master assigned Dec22. No unassigned approved reserve verified.",
+      "lastVerifiedAtOslo": "2026-12-20T18:39:14+01:00",
+      "evidence": "Four projects, 26 video assets, zero approved; Editing Room empty; 45 owned uploads and future Metricool queue checked. Glass is allocated Dec22. Caesar raw generation completed; no export/cover/full QA; no verified unallocated reserve. Unlinked assets not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-19T16:36:00+01:00",
+  "lastUpdatedAt": "2026-12-20T18:39:14+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -18959,7 +18959,7 @@
     "balanceAfter": 2760.19
   },
   "bizarrePastCaesarProduction20261220": {
-    "status": "GENERATION_SUBMITTED_AUDIO_COMPLETED_THREE_VIDEOS_IN_PROGRESS_NOT_EXPORTED_NOT_QA_NOT_BOOKED",
+    "status": "ALL_FOUR_SOURCE_JOBS_COMPLETED_NOT_EXPORTED_NOT_QA_NOT_BOOKED",
     "checkedAtOslo": "2026-12-20T16:36:14+01:00",
     "brief": "data/bizarre-past-caesar-ransom-short-brief-2026-12-18.md",
     "title": "Why Did Julius Caesar Raise His Own Ransom?",
@@ -18979,17 +18979,20 @@
       {
         "scene": 1,
         "id": "925c0b9d-c64b-4ec4-9a9f-7db768120d8a",
-        "status": "in_progress"
+        "status": "completed",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261220_153948_925c0b9d-c64b-4ec4-9a9f-7db768120d8a.mp4"
       },
       {
         "scene": 2,
         "id": "baae3490-eb34-4956-b08f-38f67e66b06f",
-        "status": "in_progress"
+        "status": "completed",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261220_153948_baae3490-eb34-4956-b08f-38f67e66b06f.mp4"
       },
       {
         "scene": 3,
         "id": "336522b4-4763-4f7d-b3c2-e8db6478fa58",
-        "status": "in_progress"
+        "status": "completed",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261220_153947_336522b4-4763-4f7d-b3c2-e8db6478fa58.mp4"
       },
       {
         "scene": "Callum narration",
@@ -19000,6 +19003,240 @@
     ],
     "balanceAfter": 2760.19,
     "actualCreditsSpent": 76.8,
-    "nextAction": "Poll existing exact job IDs, never resubmit; assemble with verified rights-cleared Met intaglio and separate cover, full perceptual AV QA and duplicate check before booking. Preserve glass booking."
+    "nextAction": "Reuse these exact completed source jobs; no new generation. Fetch actual media bytes and Met image; assemble and inspect full audiovisual master and separate cover. Do not book until full QA; Dec24 is only a target.",
+    "lastCheckedAtOslo": "2026-12-20T18:39:14+01:00",
+    "actualVoiceDurationSeconds": 37.12,
+    "exportBlocker": "Provider result URLs returned, but local DNS and download gateway could not retrieve video bytes; public web open also inaccessible. Met source visible and public domain, but image download failed. No actual cut, final cover or perceptual QA completed.",
+    "editRecoveryPlan": {
+      "durationTargetSeconds": 38,
+      "sourceVideoSeconds": 30,
+      "narrationSeconds": 37.12,
+      "workingCut": [
+        {
+          "from": 0,
+          "to": 3.8,
+          "source": "scene 1 opening"
+        },
+        {
+          "from": 3.8,
+          "to": 8.5,
+          "source": "Met intaglio, slow source-image movement"
+        },
+        {
+          "from": 8.5,
+          "to": 14.7,
+          "source": "scene 1 remaining action"
+        },
+        {
+          "from": 14.7,
+          "to": 24.7,
+          "source": "scene 2"
+        },
+        {
+          "from": 24.7,
+          "to": 34.7,
+          "source": "scene 3"
+        },
+        {
+          "from": 34.7,
+          "to": 38,
+          "source": "Met intaglio, source boundary"
+        }
+      ],
+      "note": "Provisional cut, not measured speech alignment; adjust to actual narration and clip action. Mute generated speech/scene sound until separately checked. Clean no-text 9:16 master, distinct no-text portrait foreground/illustrative ship backdrop cover. Met image source https://collectionapi.metmuseum.org/api/collection/v1/iiif/248572/531979/main-image (public domain, 11.195.6)."
+    }
+  },
+  "publicationPostflight20261220": {
+    "checkedAtOslo": "2026-12-20T18:39:14+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": "No planned/confirmed release; no new upload on owned channel today",
+    "tomorrow": "No confirmed booking",
+    "queue": {
+      "through": "2026-12-27",
+      "futureScheduledCount": 1,
+      "booking": {
+        "id": 476741639,
+        "uuid": "-8413397724181412059",
+        "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+        "scheduledAt": "2026-12-22T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "autoPublish": true
+      }
+    },
+    "weeklyPublishedDistinct": 4,
+    "weeklyTarget": 4,
+    "editorialTargets": [
+      {
+        "date": "2026-12-22",
+        "title": "Liquid Glass",
+        "status": "BOOKED"
+      },
+      {
+        "date": "2026-12-24",
+        "title": "Caesar ransom",
+        "status": "TARGET_ONLY"
+      },
+      {
+        "date": "2026-12-26",
+        "status": "OPEN_EDITORIAL_TARGET"
+      },
+      {
+        "date": "2026-12-27",
+        "status": "OPEN_EDITORIAL_TARGET"
+      }
+    ],
+    "youtube": {
+      "subscriberCount": 128,
+      "views": 135597,
+      "ownedUploadsChecked": 45,
+      "duplicateTitleMatches": 0,
+      "reindeer": {
+        "id": "QbUUgiXYdEo",
+        "views": 7,
+        "likes": 1,
+        "privacy": "public",
+        "publishedAt": "2026-12-19T17:04:22Z"
+      },
+      "dogViews": 899,
+      "mayaViews": 683
+    },
+    "tiktok": {
+      "reindeer": 257,
+      "mechanicalDog": 267,
+      "maya": 267,
+      "elephant": 254,
+      "dragon": 215
+    },
+    "analytics": {
+      "latestReportingDay": "2026-12-17",
+      "basis": "first two reporting dates; not exact elapsed 48h",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "day0": [
+            6759,
+            8
+          ],
+          "firstTwo": [
+            28292,
+            35
+          ],
+          "per1000FirstTwo": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "day0": [
+            37,
+            0
+          ],
+          "firstTwo": [
+            57,
+            0
+          ],
+          "per1000FirstTwo": 0
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "day0": [
+            138,
+            0
+          ],
+          "firstTwo": [
+            253,
+            0
+          ],
+          "per1000FirstTwo": 0
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "day0": [
+            312,
+            0
+          ],
+          "firstTwo": [
+            372,
+            0
+          ],
+          "per1000FirstTwo": 0
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "day0": [
+            368,
+            0
+          ],
+          "firstTwo": [
+            562,
+            1
+          ],
+          "per1000FirstTwo": 1.7794
+        }
+      ],
+      "reindeer": "No reporting row; unknown, not zero.",
+      "checkedFresh": true
+    },
+    "caesar": {
+      "status": "ALL_FOUR_SOURCE_JOBS_COMPLETED_NOT_EXPORTED_NOT_QA_NOT_BOOKED",
+      "completedJobs": 4,
+      "voice": "Callum",
+      "voiceDurationSeconds": 37.12,
+      "blocker": "Provider result URLs returned, but local DNS and download gateway could not retrieve video bytes; public web open also inaccessible. Met source visible and public domain, but image download failed. No actual cut, final cover or perceptual QA completed.",
+      "editPlan": {
+        "durationTargetSeconds": 38,
+        "sourceVideoSeconds": 30,
+        "narrationSeconds": 37.12,
+        "workingCut": [
+          {
+            "from": 0,
+            "to": 3.8,
+            "source": "scene 1 opening"
+          },
+          {
+            "from": 3.8,
+            "to": 8.5,
+            "source": "Met intaglio, slow source-image movement"
+          },
+          {
+            "from": 8.5,
+            "to": 14.7,
+            "source": "scene 1 remaining action"
+          },
+          {
+            "from": 14.7,
+            "to": 24.7,
+            "source": "scene 2"
+          },
+          {
+            "from": 24.7,
+            "to": 34.7,
+            "source": "scene 3"
+          },
+          {
+            "from": 34.7,
+            "to": 38,
+            "source": "Met intaglio, source boundary"
+          }
+        ],
+        "note": "Provisional cut, not measured speech alignment; adjust to actual narration and clip action. Mute generated speech/scene sound until separately checked. Clean no-text 9:16 master, distinct no-text portrait foreground/illustrative ship backdrop cover. Met image source https://collectionapi.metmuseum.org/api/collection/v1/iiif/248572/531979/main-image (public domain, 11.195.6)."
+      }
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projects": 4,
+      "videoAssets": 26,
+      "approved": 0,
+      "editingRoomProjects": 0,
+      "librarySearch": "No matching final Caesar or confirmed unassigned reserve found; not exhaustive"
+    },
+    "externalPlayback": "Both reindeer public URLs unavailable via web, authenticated owned YouTube upload and Metricool TikTok analytics corroborate prior publication.",
+    "balance": 2760.19,
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "vidIQCredits": 10,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0
   }
 }
