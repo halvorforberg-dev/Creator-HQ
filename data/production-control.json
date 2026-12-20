@@ -18950,15 +18950,16 @@
     },
     "externalPlayback": "Both public URLs inaccessible to web; authenticated Metricool and YouTube confirm publication.",
     "spend": {
-      "newHiggsfieldCredits": 0,
+      "newHiggsfieldCredits": 76.8,
       "vidIQCredits": 10,
       "purchases": 0,
       "ads": 0
     },
-    "bookingChanges": 0
+    "bookingChanges": 0,
+    "balanceAfter": 2760.19
   },
   "bizarrePastCaesarProduction20261220": {
-    "status": "QUOTE_VERIFIED_SUBMISSION_INTENT_NOT_YET_SUBMITTED_DO_NOT_DUPLICATE",
+    "status": "GENERATION_SUBMITTED_AUDIO_COMPLETED_THREE_VIDEOS_IN_PROGRESS_NOT_EXPORTED_NOT_QA_NOT_BOOKED",
     "checkedAtOslo": "2026-12-20T16:36:14+01:00",
     "brief": "data/bizarre-past-caesar-ransom-short-brief-2026-12-18.md",
     "title": "Why Did Julius Caesar Raise His Own Ransom?",
@@ -18973,6 +18974,32 @@
     ],
     "cover": "Met object 11.195.6 public domain verified today, illustrative background only.",
     "target": "Reserve first; Dec24 18:00 possible editorial slot, not booking; export by Dec22 18:00 and full QA/booking by Dec23 18:00",
-    "noPurchases": true
+    "noPurchases": true,
+    "jobs": [
+      {
+        "scene": 1,
+        "id": "925c0b9d-c64b-4ec4-9a9f-7db768120d8a",
+        "status": "in_progress"
+      },
+      {
+        "scene": 2,
+        "id": "baae3490-eb34-4956-b08f-38f67e66b06f",
+        "status": "in_progress"
+      },
+      {
+        "scene": 3,
+        "id": "336522b4-4763-4f7d-b3c2-e8db6478fa58",
+        "status": "in_progress"
+      },
+      {
+        "scene": "Callum narration",
+        "id": "f7f75c9a-7bc1-4ffe-a3b2-322eb2614d16",
+        "status": "completed",
+        "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261220_153958_f7f75c9a-7bc1-4ffe-a3b2-322eb2614d16.mp3"
+      }
+    ],
+    "balanceAfter": 2760.19,
+    "actualCreditsSpent": 76.8,
+    "nextAction": "Poll existing exact job IDs, never resubmit; assemble with verified rights-cleared Met intaglio and separate cover, full perceptual AV QA and duplicate check before booking. Preserve glass booking."
   }
 }
