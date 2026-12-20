@@ -1,7 +1,7 @@
 # Bizarre Past Short — Rome's Flexible Glass
 
 **Prepared:** 2026-12-17, Europe/Oslo  
-**Status:** PAPER QA PASS / CREDIT HOLD / NOT GENERATED / NOT EXPORTED / NOT BOOKED  
+**Status:** FINAL QA PASS / BOOKED / PENDING YOUTUBE + TIKTOK / 2026-12-22 18:00 EUROPE/OSLO / METRICOOL 476741639  
 **Selected direction:** Recent Halvor approval of the “Liquid Glass” idea, replacing another low-impact object-only concept. Digervarden remains a documented reserve and no existing booking is changed.
 
 ## Viewer promise and payoff
@@ -141,3 +141,31 @@ After the balance actually replenishes: re-check Higgsfield jobs and Metricool/Y
 - **Visual QA:** Pale-blue intact Roman cup, centered against a neutral gray background; readable at Shorts-cover size with a tight crop.
 - **Use boundary:** This is an authentic ordinary Roman cup, not the legendary flexible vessel. Keep it sharp in the foreground; place an unmistakably illustrative emperor/workshop reconstruction behind it. Never bend, dent or animate the authentic artifact itself.
 - **No text:** No title, captions, labels or text graphics in the cover or MP4.
+
+
+## Production completion — 2026-12-20
+
+- **Final title:** Did Rome Kill the Inventor of Unbreakable Glass?
+- **Final master:** 1080×1920, H.264/AAC, 25 fps, 35.008 seconds, 48 kHz stereo.
+- **Audio QA:** integrated loudness -16.2 LUFS, loudness range 2.9 LU, true peak -2.7 dBFS; no silence longer than 0.8 seconds at -45 dB.
+- **Visual QA:** live cup fall within the first second, visible dent, hammer repair, non-graphic suppression consequence, authentic Met object at the evidence-boundary ending; no burned-in text, captions, cards, labels or logos; no detected black segment.
+- **Voice:** exact Callum preset `858499d9-fef5-40e1-bc29-b4dc661dc283`; generated narration duration 34.037551 seconds; no pitch shift.
+- **Final master SHA-256:** `5cd1494b65f4bb41fb8cabd3a01d1c921f542ad83539ed79a8280366fb384d96`.
+- **Cover SHA-256:** `5a289c18526549945e54997d3e392047389ae76e565adb5e24ece9ca16459694`.
+- **Persistent master:** Library `libfile_fde3_f-185d54494eb08191baabbc677adde456_a051186db4148191abb75d7b8656c8bb`.
+- **Persistent cover:** Library `libfile_fde3_f-cf0295cbf6948191b133f3f5a880c73f_a051186db4148191abb75d7b8656c8bb`.
+- **Final upload media IDs:** video `1c3fac07-37f1-402b-bc57-3d5a5147d873`; cover `c871f04f-f6cf-44d5-bb6a-241d7c24d683`.
+- **Metricool booking:** post `476741639`, UUID `-8413397724181412059`, 2026-12-22 18:00 Europe/Oslo, YouTube PENDING, TikTok PENDING, automatic publication on.
+- **Classification:** YouTube Short, public, not made for kids, AI-generated-content disclosure on; TikTok public, AIGC disclosure on.
+- **Cover use:** separate text-free production cover retained for records. Only the MP4 was passed to Metricool so the cover was not misread as a carousel item. The live opening provides a selectable Shorts frame.
+
+### Production-control incident
+
+The 2026-12-20 preflight verified no active Higgsfield jobs among the latest 50, but failed to reconcile the completed 2026-12-19 Liquid Glass job set already recorded in `production-control.json`. A second scene/voice set was therefore submitted and consumed another **76.65 included credits**. No purchase was made. The final master uses the 2026-12-20 set:
+
+- Scene 1: `33765df9-e7c2-4bb8-a5a1-2fd4b0d24fdc`
+- Scene 2: `bc0dcd2e-2244-4968-9f23-1f91b35204fd`
+- Scene 3: `17fea762-16a7-4076-a47c-d3c024549955`
+- Callum narration: `b27fe75a-e23c-4ebf-accb-58543cec335c`
+
+Balance moved from 2913.64 to 2836.99. All further generation for this topic is blocked; the already completed 2026-12-19 assets are retained only as unused provider assets.
