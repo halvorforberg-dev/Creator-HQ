@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T09:13:14+01:00",
+  "updatedAt": "2026-12-20T16:36:14+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-19T18:37:42+01:00",
-      "evidence": "Fresh four projects total 26 video assets, zero approved, Editing Room empty; flexible-glass rough cut newly uploaded but not QA-approved. Unlinked assets not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-20T16:36:14+01:00",
+      "evidence": "Four projects, 26 video assets with zero approved; Editing Room empty; newest finished glass master assigned Dec22. No unassigned approved reserve verified.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -18823,5 +18823,156 @@
       "digervarden": "Candidate only; not moved or booked."
     },
     "nextAction": "After 18:00 Oslo on Dec22, verify both provider publication statuses and URLs. At comparable age, record actual new YouTube subscribers and subscribers per 1000 engaged views; TikTok separately."
+  },
+  "publicationPreflight20261220": {
+    "checkedAtOslo": "2026-12-20T16:36:14+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": "No confirmed release; weekly target already met",
+    "tomorrow": "No confirmed booking",
+    "queue": {
+      "brandId": 7296504,
+      "through": "2026-12-27",
+      "futureScheduledCount": 1,
+      "booking": {
+        "id": 476741639,
+        "uuid": "-8413397724181412059",
+        "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+        "scheduledAt": "2026-12-22T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "autoPublish": true,
+        "media": "https://static.metricool.com/planner/202612/7296504-file-12656288751829315077.mp4"
+      }
+    },
+    "weeklyPublishedDistinct": 4,
+    "weeklyTarget": 4,
+    "youtube": {
+      "subscriberCount": 128,
+      "views": 135573,
+      "ownedUploadsChecked": 45,
+      "glassOrCaesarRansomTitleMatches": 0,
+      "reindeer": {
+        "id": "QbUUgiXYdEo",
+        "views": 7,
+        "likes": 1,
+        "privacy": "public",
+        "publishedAt": "2026-12-19T17:04:22Z"
+      }
+    },
+    "tiktok": {
+      "reindeer": 257,
+      "mechanicalDog": 267,
+      "maya": 267,
+      "elephant": 254,
+      "dragon": 215
+    },
+    "analytics": {
+      "latestReportingDay": "2026-12-17",
+      "basis": "first two reporting dates; not exact elapsed 48h",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "day0": [
+            6759,
+            8
+          ],
+          "firstTwo": [
+            28292,
+            35
+          ],
+          "per1000FirstTwo": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "day0": [
+            37,
+            0
+          ],
+          "firstTwo": [
+            57,
+            0
+          ],
+          "per1000FirstTwo": 0
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "day0": [
+            138,
+            0
+          ],
+          "firstTwo": [
+            253,
+            0
+          ],
+          "per1000FirstTwo": 0
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "day0": [
+            312,
+            0
+          ],
+          "firstTwo": [
+            372,
+            0
+          ],
+          "per1000FirstTwo": 0
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "day0": [
+            368,
+            0
+          ],
+          "firstTwo": [
+            562,
+            1
+          ],
+          "per1000FirstTwo": 1.7794
+        }
+      ],
+      "reindeer": "No reporting row; unknown, not zero."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projects": 4,
+      "projectVideoAssets": 26,
+      "approved": 0,
+      "editingRoomProjects": 0,
+      "latestGenerationHistory": 50,
+      "active": 0,
+      "unlinkedAssetsNotExhaustive": true
+    },
+    "glass": {
+      "qa": "Morning production record PASS; visual sequence and technical sound/voice checks documented; actual listening not independently verified in this run; preserve booking.",
+      "duplicateIncludedCreditIncident": 76.65,
+      "balance": 2836.99
+    },
+    "externalPlayback": "Both public URLs inaccessible to web; authenticated Metricool and YouTube confirm publication.",
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "vidIQCredits": 10,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0
+  },
+  "bizarrePastCaesarProduction20261220": {
+    "status": "QUOTE_VERIFIED_SUBMISSION_INTENT_NOT_YET_SUBMITTED_DO_NOT_DUPLICATE",
+    "checkedAtOslo": "2026-12-20T16:36:14+01:00",
+    "brief": "data/bizarre-past-caesar-ransom-short-brief-2026-12-18.md",
+    "title": "Why Did Julius Caesar Raise His Own Ransom?",
+    "reason": "Reserve deficit, next free slot after booked glass; no Caesar-ransom jobs in latest 50 generation history or owned uploads/queue. No new Liquid Glass jobs.",
+    "balanceBefore": 2836.99,
+    "quoteTotal": 76.8,
+    "quotes": [
+      "quote:HWN6_RwjL-i7X35UpbPc9A",
+      "quote:F7XDsDeuPXZ6xTwuN43SNw",
+      "quote:kzXZiM7Vi3VdUCkDnAyrg",
+      "quote:_9uP9NY32w51v_bb3sISWg"
+    ],
+    "cover": "Met object 11.195.6 public domain verified today, illustrative background only.",
+    "target": "Reserve first; Dec24 18:00 possible editorial slot, not booking; export by Dec22 18:00 and full QA/booking by Dec23 18:00",
+    "noPurchases": true
   }
 }
