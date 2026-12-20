@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T18:37:42+01:00",
+  "updatedAt": "2026-12-20T16:36:14+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,70 +1151,31 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-19T18:37:42+01:00",
-      "notificationRevision": 4,
+      "lastCheckedAt": "2026-12-20T16:36:14+01:00",
+      "notificationRevision": 5,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Weekly target 4/4 reached with confirmed Dec19 Christmas reindeer Short on YouTube and TikTok. Glass scene and audio jobs all completed; rough cut and cover draft uploaded, technically decodable. Full AV/cover QA remains blocked; no future booking Dec20–27 and no verified reserve.",
+      "summary": "Weekly target Dec14–20 met 4/4. Liquid Glass booked Dec22 18:00, both providers PENDING verified. No unassigned QA-approved reserve; Caesar 3 scenes in progress and Callum narration completed, not exported or booked. Morning duplicate glass generation cost 76.65 included credits; no purchase.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Review actual rough cut audio and visuals, refine timing/sound bed and cover before booking. Preserve published reindeer post; no duplicates, extra purchases or ads.",
-      "latestControl": "data/production-control.json#publicationPostflight20261219",
+      "action": "Poll exact Caesar jobs from latest control, never resubmit; finish export/cover/full AV QA before using as reserve or booking. Preserve existing glass booking; reconcile completed and active job histories before any spend.",
+      "latestControl": "data/production-control.json#publicationPreflight20261220",
       "latestEvidence": {
-        "checkedAt": "2026-12-19T18:37:42+01:00",
-        "controlCommit": "3fd1ec93615ff0ed8aa69d75f9c616a0827fa914",
-        "publication": {
-          "title": "How Christmas Got Flying Reindeer",
-          "postId": 476056056,
-          "uuid": "-8611879591016314158",
-          "scheduled": "2026-12-19T18:00:00+01:00",
-          "youtube": {
-            "id": "QbUUgiXYdEo",
-            "url": "https://www.youtube.com/shorts/QbUUgiXYdEo",
-            "status": "PUBLISHED",
-            "publishedAt": "2026-12-19T17:04:22Z",
-            "durationSeconds": 33,
-            "privacy": "public",
-            "views": 0
-          },
-          "tiktok": {
-            "id": "7721062031046069526",
-            "url": "https://www.tiktok.com/@bizzare.past/video/7721062031046069526",
-            "status": "PUBLISHED"
-          },
-          "source": "Authenticated Metricool post with both provider statuses + owned vidIQ uploads",
-          "externalPlaybackVerified": false,
-          "qa": "Not independently verified in this run; provider post appeared since preflight; preserve, no duplicate."
-        },
+        "checkedAt": "2026-12-20T16:36:14+01:00",
+        "controlCommit": "cceccb9b689637952d76f9c826602304e4a4cab1",
         "weeklyPublishedDistinct": 4,
-        "metricoolFutureScheduledCount": 0,
-        "lookaheadThrough": "2026-12-27",
         "verifiedUnassignedReserve": 0,
-        "credits": 2913.64,
-        "draft": {
-          "mediaId": "775b1418-8609-41cb-be2e-333d2709a1e1",
-          "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/775b1418-8609-41cb-be2e-333d2709a1e1.mp4",
-          "sha256": "811244e20e62adde66af7388c36327a1a41edc31eb0a17e2f51350fee8634027",
-          "durationSeconds": 38.2,
-          "resolution": "1080x1920",
-          "codec": "H264/AAC",
-          "audioPeakDb": -0.6,
-          "meanVolumeDb": -17.3,
-          "decode": "PASS",
-          "upload": "HTTP 200 and media_confirm uploaded",
-          "status": "ROUGH CUT ONLY — voice only, approximate shot timing; not final master or full QA"
-        },
-        "cover": {
-          "mediaId": "6e76cf16-3ae9-43b0-9b54-d8befe0a488c",
-          "sha256": "8e44620d6b6a6a581308cfc41b773fa2d48b3a579b2fecc546176536c2fea262",
-          "status": "uploaded draft, not visually approved",
-          "source": "Met 81.10.279 public domain + generated workshop still"
-        },
-        "fullQa": false,
-        "booked": false
+        "glassBookingId": 476741639,
+        "glassScheduledAt": "2026-12-22T18:00:00+01:00",
+        "glassProviderStatus": "PENDING both",
+        "caesarStatus": "Three video jobs active, narration completed, no export or QA",
+        "newCaesarCredits": 76.8,
+        "duplicateGlassCreditsEarlierToday": 76.65,
+        "balance": 2760.19,
+        "purchases": 0
       },
       "lastEvidence": {
         "source": "Metricool + vidIQ + Higgsfield project/credit readback + Google Drive 2018 media folder list",
@@ -1223,6 +1184,27 @@
         "verifiedUnassignedReserve": 0,
         "credits": 29.14
       }
+    },
+    {
+      "id": "bizarre-glass-duplicate-generation-2026-12-20",
+      "channel": "Bizarre Past",
+      "category": "production_reliability",
+      "state": "resolved",
+      "severity": "warning",
+      "confirmed": true,
+      "confirmedAt": "2026-12-20T16:36:14+01:00",
+      "lastCheckedAt": "2026-12-20T16:36:14+01:00",
+      "resolvedAt": "2026-12-20T16:36:14+01:00",
+      "notificationRevision": 1,
+      "ownerActionRequired": false,
+      "notificationPolicy": "NO TELEGRAM",
+      "summary": "Morning duplicate generation of completed Liquid Glass scenes/narration used 76.65 included credits unnecessarily; confirmed by production record and both completed job sets in fresh generation history. No extra purchase. No duplicate provider booking.",
+      "action": "Do not generate Liquid Glass again. Check topic, exact completed and active job IDs, GitHub state and provider queue before any generation; reserve job IDs recorded.",
+      "source": {
+        "type": "authenticated Higgsfield history, balance, Metricool queue and GitHub",
+        "control": "data/production-control.json#bizarrePastFlexibleGlassProduction20261220"
+      },
+      "latestControl": "data/production-control.json#publicationPreflight20261220"
     }
   ]
 }
