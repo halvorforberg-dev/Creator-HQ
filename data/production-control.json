@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T16:35:29+01:00",
+  "updatedAt": "2026-12-21T18:46:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-21T16:35:29+01:00",
-      "evidence": "Fresh four projects, 26 video assets, no approved; editing room empty; 45 owned uploads; one future booking. Caesar four completed sources, downloads failed again. No verified unassigned reserve, not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-21T18:46:00+01:00",
+      "evidence": "4 projects, 26 video assets, no approved; editing room empty; 45 owned uploads; one future booking. Caesar sources recovered and review MP4 and cover uploaded, full AV QA remains; not a verified reserve.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-21T16:35:29+01:00",
+  "lastUpdatedAt": "2026-12-21T18:46:00+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -18959,7 +18959,7 @@
     "balanceAfter": 2760.19
   },
   "bizarrePastCaesarProduction20261220": {
-    "status": "ALL_FOUR_SOURCE_JOBS_COMPLETED_NOT_EXPORTED_NOT_QA_NOT_BOOKED",
+    "status": "REVIEW_DRAFT_EXPORTED_AND_UPLOADED_NOT_FULL_QA_NOT_BOOKED",
     "checkedAtOslo": "2026-12-20T16:36:14+01:00",
     "brief": "data/bizarre-past-caesar-ransom-short-brief-2026-12-18.md",
     "title": "Why Did Julius Caesar Raise His Own Ransom?",
@@ -19003,10 +19003,10 @@
     ],
     "balanceAfter": 2760.19,
     "actualCreditsSpent": 76.8,
-    "nextAction": "Reuse these exact completed source jobs; no new generation. Fetch actual media bytes and Met image; assemble and inspect full audiovisual master and separate cover. Do not book until full QA; Dec24 is only a target.",
-    "lastCheckedAtOslo": "2026-12-21T16:35:29+01:00",
+    "nextAction": "Check complete audiovisual playback, actual Callum speech alignment and cover; refine music if necessary using cleared material, then schedule only if passed and no conflict. Do not regenerate existing sources.",
+    "lastCheckedAtOslo": "2026-12-21T18:46:00+01:00",
     "actualVoiceDurationSeconds": 37.12,
-    "exportBlocker": "Fresh provider job status confirms four completed. Existing URLs reused. Local DNS failed for scene1 and Met image; web cannot open scene1; download gateway failed for Met image and scene1. No source bytes or finished MP4. Met public-domain status independently reconfirmed.",
+    "exportBlocker": "Source access resolved in hosted sandbox; full AV QA and booking remain.",
     "editRecoveryPlan": {
       "durationTargetSeconds": 38,
       "sourceVideoSeconds": 30,
@@ -19044,6 +19044,28 @@
         }
       ],
       "note": "Provisional cut, not measured speech alignment; adjust to actual narration and clip action. Mute generated speech/scene sound until separately checked. Clean no-text 9:16 master, distinct no-text portrait foreground/illustrative ship backdrop cover. Met image source https://collectionapi.metmuseum.org/api/collection/v1/iiif/248572/531979/main-image (public domain, 11.195.6)."
+    },
+    "reviewDraft": {
+      "mediaId": "00b79d51-6857-4827-80b2-a65e9c4cf916",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/00b79d51-6857-4827-80b2-a65e9c4cf916.mp4",
+      "durationSeconds": 37.48,
+      "width": 1080,
+      "height": 1920,
+      "fps": 25,
+      "sizeBytes": 75376190,
+      "sha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "lufs": -16.4,
+      "peakDbfs": -2.8,
+      "fullDecode": true,
+      "blackDetection": "No reported >=0.15s",
+      "silenceDetection": "No reported >=0.8s at -42dB",
+      "visual": "Sampled source and final frames plus 36.8s final portrait reviewed; no text observed in sampled frames. 30s moving reconstruction plus 7.48s source-image inserts with zoom. Narrative-only mix: muted source audio, no music added. Actual audio listening, speech alignment and complete frame/motion QA remain."
+    },
+    "reviewCover": {
+      "mediaId": "36d0b8e0-07f2-4b23-a199-0ec3268c8e74",
+      "sha256": "2db1e9bd014bb59fb9cccabaa74975300a1de9c89e0d0cd4b04bdd9f744706a7",
+      "source": "Met 11.195.6 public domain, actual portrait foreground, illustrative blurred ship scene; distinct text-free 1080x1920 cover visually sampled.",
+      "status": "uploaded_review_draft"
     }
   },
   "publicationPostflight20261220": {
@@ -19396,5 +19418,212 @@
     },
     "bookingChangesByThisRun": 0,
     "publicPlayback": "Reindeer public pages inaccessible to web; authenticated owned YouTube and Metricool TikTok analytics verify publication."
+  },
+  "publicationPostflight20261221": {
+    "checkedAtOslo": "2026-12-21T18:46:00+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": "No planned or confirmed release; no new owned YouTube upload or TikTok report.",
+    "tomorrow": "One existing dual-provider booking, pending, autoPublish true; substantive current visual-media difference confirmed; preserve.",
+    "queue": {
+      "brandId": 7296504,
+      "through": "2026-12-28",
+      "futureScheduledCount": 1,
+      "booking": {
+        "id": 478507096,
+        "uuid": "-8413397724181412059",
+        "previousId": 476741639,
+        "scheduledAt": "2026-12-22T18:00:00+01:00",
+        "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "autoPublish": true,
+        "draft": false,
+        "media": "https://static.metricool.com/video/5657233/202612/cf821eb1567344c5.mp4",
+        "thumbnail": "https://static.metricool.com/common/202612/7296504-mtr_14308799842376788130.jpg",
+        "coverMilliseconds": 440,
+        "previousMedia": "https://static.metricool.com/planner/202612/7296504-file-12656288751829315077.mp4",
+        "boundary": "Same stable UUID, one booking, updated id and media/cover URLs. No evidence of duplicate. Current media inaccessible to web and local DNS; cannot verify byte identity with prior QA master, not proof content differs. Preserve existing booking per user.",
+        "actualMediaSha256": "fd2ca555ed21813f439843b263d0ebf19413f414179d3dd0e20f855797c6ee17",
+        "previousMediaSha256": "5cd1494b65f4bb41fb8cabd3a01d1c921f542ad83539ed79a8280366fb384d96",
+        "sameDecodedAudio": true,
+        "decodedAudioSha256": "8fee3fbe3a6d8db19933c8af64dbc142ca4b186c495a6a8a3c77b6262275a5d8",
+        "sameDecodedVideo": false,
+        "ssim": 0.862795,
+        "psnrDb": 16.123984,
+        "duration": 35.008,
+        "decodedFull": true,
+        "lufs": -16.2,
+        "coverSha256": "1c7e1400d44dfe0192283a269d605d0cef4f90f0a6e619e85fa17221b35ca17d",
+        "coverVisual": "Actual glass object-led cover sampled; no text visible.",
+        "visualComparison": "Sampled paired frames at 3-second intervals show different placements of the authentic cup image and reconstructed scenes, notably around 3s and late sequence; more than byte re-encoding. Current file retains visible cup image, no text in sampled frames. Not equivalent to original reviewed video. No independent full AV signoff; preserve explicit existing booking; no silent changes."
+      }
+    },
+    "weekly": {
+      "priorDec14To20Distinct": 4,
+      "currentDec21To27Published": 0,
+      "target": 4,
+      "editorialTargets": [
+        {
+          "date": "2026-12-22",
+          "status": "BOOKED",
+          "title": "Did Rome Kill the Inventor of Unbreakable Glass?"
+        },
+        {
+          "date": "2026-12-24",
+          "status": "TARGET_ONLY",
+          "title": "Caesar ransom"
+        },
+        {
+          "date": "2026-12-26",
+          "status": "CANDIDATE_ONLY",
+          "title": "Why Did Roman Surgeons Carry Tools Like These?"
+        },
+        {
+          "date": "2026-12-27",
+          "status": "EDITORIAL_CANDIDATE_ONLY",
+          "title": "The Astronomer Who Wore a Metal Nose"
+        }
+      ]
+    },
+    "youtube": {
+      "subscriberCount": 128,
+      "views": 135641,
+      "ownedUploadsChecked": 45,
+      "duplicateGlassOrCaesarRansomTitleMatches": 0,
+      "reindeer": {
+        "id": "QbUUgiXYdEo",
+        "views": 8,
+        "privacy": "public"
+      },
+      "dogViews": 900,
+      "mayaViews": 684
+    },
+    "tiktok": {
+      "reindeer": 259,
+      "mechanicalDog": 267,
+      "maya": 267,
+      "elephant": 254,
+      "dragon": 215
+    },
+    "analytics": {
+      "latestReportingDay": "2026-12-18",
+      "basis": "first two reporting dates; not exact 48 hours",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "engagedViews": 28292,
+          "subscribers": 35,
+          "per1000": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "engagedViews": 57,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "engagedViews": 253,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "engagedViews": 372,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "engagedViews": 562,
+          "subscribers": 1,
+          "per1000": 1.7794
+        }
+      ],
+      "reindeer": "No reporting row; unknown, not zero.",
+      "checkedFresh": true
+    },
+    "caesar": {
+      "status": "REVIEW_DRAFT_EXPORTED_AND_UPLOADED_NOT_FULL_QA_NOT_BOOKED",
+      "completedJobs": 4,
+      "sourceRecovery": "Higgsfield hosted media sandbox recovered all three completed clips, existing narration and Met source image; local and public web access still failed. No regeneration.",
+      "draft": {
+        "mediaId": "00b79d51-6857-4827-80b2-a65e9c4cf916",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/00b79d51-6857-4827-80b2-a65e9c4cf916.mp4",
+        "durationSeconds": 37.48,
+        "width": 1080,
+        "height": 1920,
+        "fps": 25,
+        "sizeBytes": 75376190,
+        "sha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+        "lufs": -16.4,
+        "peakDbfs": -2.8,
+        "fullDecode": true,
+        "blackDetection": "No reported >=0.15s",
+        "silenceDetection": "No reported >=0.8s at -42dB",
+        "visual": "Sampled source and final frames plus 36.8s final portrait reviewed; no text observed in sampled frames. 30s moving reconstruction plus 7.48s source-image inserts with zoom. Narrative-only mix: muted source audio, no music added. Actual audio listening, speech alignment and complete frame/motion QA remain."
+      },
+      "cover": {
+        "mediaId": "36d0b8e0-07f2-4b23-a199-0ec3268c8e74",
+        "sha256": "2db1e9bd014bb59fb9cccabaa74975300a1de9c89e0d0cd4b04bdd9f744706a7",
+        "source": "Met 11.195.6 public domain, actual portrait foreground, illustrative blurred ship scene; distinct text-free 1080x1920 cover visually sampled.",
+        "status": "uploaded_review_draft"
+      },
+      "target": "2026-12-24T18:00:00+01:00 editorial only",
+      "exportDeadline": "2026-12-22T18:00:00+01:00",
+      "bookingDeadline": "2026-12-23T18:00:00+01:00",
+      "next": "Check complete audiovisual playback, actual Callum speech alignment and cover; refine music if necessary using cleared material, then schedule only if passed and no conflict. Do not regenerate existing sources."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projects": 4,
+      "videoAssets": 26,
+      "approved": 0,
+      "editingRoomProjects": 0,
+      "librarySearch": "No verified unassigned approved reserve; Caesar draft now recovered but not QA-passed."
+    },
+    "editorial": {
+      "romanSurgery": {
+        "title": "Why Did Roman Surgeons Carry Tools Like These?",
+        "status": "EDITORIAL_DRAFT_ONLY_NOT_GENERATED_NOT_BOOKED",
+        "target": "Dec26 18:00 tentative, subject to priority, duplicate check, exact quote and QA",
+        "sources": [
+          {
+            "url": "https://www.metmuseum.org/art/collection/search/244206",
+            "object": "74.51.5327, Roman bronze scalpel, 1st–2nd century CE, Public Domain"
+          },
+          {
+            "url": "https://museum.wa.gov.au/pompeii/daily-life/medicine/index.html",
+            "fact": "40 surgical instruments found at House of the Surgeon; forceps and hooks, scalpels"
+          }
+        ],
+        "script": "This looks like something from a modern operating room. But Roman surgeons were using bronze scalpels nearly two thousand years ago. At Pompeii, archaeologists found forty surgical instruments in a building now called the House of the Surgeon. There were tools for cutting, exploring wounds, and removing fragments of bone. Here is the unsettling part: the instruments could look surprisingly familiar, but Roman medicine lacked modern knowledge of infection and sterile surgery. The tools survived. Their patients did not have the protection we take for granted today.",
+        "scenePlan": [
+          "0–2s: living macro match cut from authentic bronze scalpel to reconstructed Roman instrument on linen; spoken hook",
+          "2–13s: reconstructed workshop and doctor's kit opens, hands move bronze tools, no gore",
+          "13–26s: Pompeii house reconstruction, reveal varied instruments and archaeologist's discovery in illustrative motion",
+          "26–38s: contrast gleaming tool with ancient doctor's room, return to authentic object for payoff; no medical procedure instructions or on-screen text"
+        ],
+        "cover": "Public-domain Met bronze scalpel prominent; historically plausible Roman doctor's workroom behind, clearly illustrative. Source image access and final rights/QA still to verify.",
+        "boundary": "Object is not claimed to be from Pompeii. No specific surgery reconstructed as proven, no burned text. Candidate requires full duplication check including past scripts, no cost or booking yet.",
+        "rightsAdditional": "https://commons.wikimedia.org/wiki/File:Bronze_scalpel_MET_DP9053.jpg confirms CC0"
+      },
+      "tycho": {
+        "status": "EXISTING_EDITORIAL_BRIEF_RECHECKED_NOT_GENERATED_NOT_BOOKED",
+        "brief": "data/bizarre-past-tycho-brahe-brass-nose-short-brief-2026-12-13.md",
+        "source": "https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death/",
+        "alternateRights": "https://commons.wikimedia.org/wiki/File:Portret_van_Tycho_Brahe_op_veertigjarige_leeftijd_(met_muts),_RP-P-1909-2761.jpg CC0",
+        "reason": "second famous-person pilot; subject not found in current 45 owned titles or upcoming queue; no generation before complete duplicate/quote/QA path."
+      }
+    },
+    "balance": 2760.19,
+    "spend": {
+      "newHiggsfieldCredits": 0,
+      "vidIQCredits": 15,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0,
+    "publicPlayback": "Public pages inaccessible via web; authenticated owned channel and TikTok analytics verify reindeer."
   }
 }
