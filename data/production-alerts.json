@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:39:14+01:00",
+  "updatedAt": "2026-12-21T16:35:29+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,28 +1151,27 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-20T18:39:14+01:00",
+      "lastCheckedAt": "2026-12-21T16:35:29+01:00",
       "notificationRevision": 6,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Caesar all three video jobs and Callum narration completed; source media downloads failed in evening run, so no final MP4, cover or full QA. No verified unassigned QA-approved reserve. Glass Dec22 18:00 remains PENDING both providers, no duplicate. Weekly Dec14–20 target met 4/4.",
+      "summary": "Caesar four source jobs complete; fresh DNS/download gateway failure prevents export, distinct cover and QA. No verified unassigned reserve. Glass Dec22 remains pending both providers; same stable UUID with updated ID and media URL; no duplicate.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
       "action": "Reuse exact completed jobs; resolve media-byte access and assemble, inspect final video with sound and distinct cover before booking. No regeneration, purchases, or changes to approved glass booking. Dec24 18:00 is target only; export deadline Dec22 18:00, QA/booking Dec23 18:00.",
-      "latestControl": "data/production-control.json#publicationPostflight20261220",
+      "latestControl": "data/production-control.json#publicationPreflight20261221",
       "latestEvidence": {
-        "checkedAt": "2026-12-20T18:39:14+01:00",
-        "controlCommit": "2f8d5784c6b1ddde7c4bdee08b5998176a562de2",
+        "checkedAt": "2026-12-21T16:35:29+01:00",
+        "controlCommit": "994ceea4bf2245d5a26b03489cc441eb52eb798f",
         "completedCaesarJobs": 4,
-        "sourceMediaDownload": "failed: DNS and download gateway unavailable",
-        "coverSource": "Met object 11.195.6 public domain verified; image download failed",
+        "sourceMediaDownload": "failed again; local DNS, web and gateway",
         "finalExport": false,
         "fullAvQa": false,
         "verifiedUnassignedReserve": 0,
-        "glassBookingId": 476741639,
+        "glassBookingId": 478507096,
         "glassProviderStatus": "PENDING both",
         "balance": 2760.19,
         "newHiggsfieldCredits": 0,
@@ -1207,6 +1206,25 @@
         "control": "data/production-control.json#bizarrePastFlexibleGlassProduction20261220"
       },
       "latestControl": "data/production-control.json#publicationPreflight20261220"
+    },
+    {
+      "id": "bizarre-glass-booked-media-verification-2026-12-21",
+      "channel": "Bizarre Past",
+      "category": "quality_gate_blocker",
+      "state": "open",
+      "severity": "blocker",
+      "confirmed": true,
+      "confirmedAt": "2026-12-21T16:35:29+01:00",
+      "lastCheckedAt": "2026-12-21T16:35:29+01:00",
+      "notificationRevision": 1,
+      "ownerActionRequired": false,
+      "notificationPolicy": "NO TELEGRAM",
+      "summary": "Metricool confirms one pending auto-publish dual-provider booking Dec22 18:00, stable UUID -8413397724181412059; current ID 478507096 and video/cover URLs differ from prior record. Actual booked bytes and cover inaccessible in current run, so equivalence to previously reviewed master cannot be verified. Not a confirmed content change or publication failure.",
+      "source": {
+        "type": "Authenticated Metricool queue and prior GitHub QA record plus fresh download attempts",
+        "control": "data/production-control.json#publicationPreflight20261221"
+      },
+      "action": "Preserve booking as explicitly instructed; reconcile current booked media with prior QA master, inspect actual audio/video and cover if access returns; no duplicate upload or regeneration. Recheck provider status on release date."
     }
   ]
 }
