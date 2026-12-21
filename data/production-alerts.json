@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T16:35:29+01:00",
+  "updatedAt": "2026-12-21T18:46:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,31 +1151,29 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-21T16:35:29+01:00",
-      "notificationRevision": 6,
+      "lastCheckedAt": "2026-12-21T18:46:00+01:00",
+      "notificationRevision": 7,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Caesar four source jobs complete; fresh DNS/download gateway failure prevents export, distinct cover and QA. No verified unassigned reserve. Glass Dec22 remains pending both providers; same stable UUID with updated ID and media URL; no duplicate.",
+      "summary": "Caesar source-download blocker resolved using hosted media sandbox. Review MP4 and distinct cover uploaded, 37.48 seconds, 1080x1920, full decode passed, sampled frames checked; not full AV QA, not booked, no QA-approved reserve. Glass actual visual difference confirmed separately.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Reuse exact completed jobs; resolve media-byte access and assemble, inspect final video with sound and distinct cover before booking. No regeneration, purchases, or changes to approved glass booking. Dec24 18:00 is target only; export deadline Dec22 18:00, QA/booking Dec23 18:00.",
-      "latestControl": "data/production-control.json#publicationPreflight20261221",
+      "action": "Use uploaded review draft and cover, finish actual AV and voice alignment review; no regeneration or booking before QA. December 24 is target only.",
+      "latestControl": "data/production-control.json#publicationPostflight20261221",
       "latestEvidence": {
-        "checkedAt": "2026-12-21T16:35:29+01:00",
-        "controlCommit": "994ceea4bf2245d5a26b03489cc441eb52eb798f",
-        "completedCaesarJobs": 4,
-        "sourceMediaDownload": "failed again; local DNS, web and gateway",
-        "finalExport": false,
+        "checkedAt": "2026-12-21T18:46:00+01:00",
+        "controlCommit": "a252ab1e116831d918536ae2ad86becc19c97249",
+        "sourceMediaDownload": "succeeded hosted sandbox",
+        "reviewMediaId": "00b79d51-6857-4827-80b2-a65e9c4cf916",
+        "coverId": "36d0b8e0-07f2-4b23-a199-0ec3268c8e74",
         "fullAvQa": false,
         "verifiedUnassignedReserve": 0,
-        "glassBookingId": 478507096,
-        "glassProviderStatus": "PENDING both",
         "balance": 2760.19,
         "newHiggsfieldCredits": 0,
-        "vidIQCredits": 10,
+        "vidIQCredits": 15,
         "purchases": 0
       },
       "lastEvidence": {
@@ -1215,16 +1213,28 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-21T16:35:29+01:00",
-      "lastCheckedAt": "2026-12-21T16:35:29+01:00",
-      "notificationRevision": 1,
+      "lastCheckedAt": "2026-12-21T18:46:00+01:00",
+      "notificationRevision": 2,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Metricool confirms one pending auto-publish dual-provider booking Dec22 18:00, stable UUID -8413397724181412059; current ID 478507096 and video/cover URLs differ from prior record. Actual booked bytes and cover inaccessible in current run, so equivalence to previously reviewed master cannot be verified. Not a confirmed content change or publication failure.",
+      "summary": "Confirmed changed visual master in same pending Dec22 18:00 dual-provider booking 478507096. Hosted sandbox retrieved both files; prior file matches QA SHA, current file differs, decoded audio identical but decoded video differs; sampled scenes have changed source-image placement. Cover viewed, no text observed. Current master not independently full AV QA-approved. Existing booking preserved.",
       "source": {
         "type": "Authenticated Metricool queue and prior GitHub QA record plus fresh download attempts",
         "control": "data/production-control.json#publicationPreflight20261221"
       },
-      "action": "Preserve booking as explicitly instructed; reconcile current booked media with prior QA master, inspect actual audio/video and cover if access returns; no duplicate upload or regeneration. Recheck provider status on release date."
+      "action": "Preserve existing booking per user. Full review of actual current media and resolve discrepancy before release if possible without changing approved booking; notify now that visual difference is confirmed. No duplicate or regeneration.",
+      "latestControl": "data/production-control.json#publicationPostflight20261221",
+      "latestEvidence": {
+        "controlCommit": "a252ab1e116831d918536ae2ad86becc19c97249",
+        "oldSha": "5cd1494b65f4bb41fb8cabd3a01d1c921f542ad83539ed79a8280366fb384d96",
+        "currentSha": "fd2ca555ed21813f439843b263d0ebf19413f414179d3dd0e20f855797c6ee17",
+        "sameDecodedAudio": true,
+        "sameDecodedVideo": false,
+        "ssim": 0.862795,
+        "psnrDb": 16.123984,
+        "providerStatus": "PENDING both",
+        "bookingChangedByRun": false
+      }
     }
   ]
 }
