@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T18:46:00+01:00",
+  "updatedAt": "2026-12-22T16:39:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,29 +1151,26 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-21T18:46:00+01:00",
+      "lastCheckedAt": "2026-12-22T16:39:00+01:00",
       "notificationRevision": 7,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Caesar source-download blocker resolved using hosted media sandbox. Review MP4 and distinct cover uploaded, 37.48 seconds, 1080x1920, full decode passed, sampled frames checked; not full AV QA, not booked, no QA-approved reserve. Glass actual visual difference confirmed separately.",
+      "summary": "Caesar exported review file recovered and actual hash confirmed; full decode, loudness and machine transcript checked. Full AV review not available and Dec24 target not booked; no QA-approved reserve found across 26 project video assets, empty Editing Room and current queue.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
       "action": "Use uploaded review draft and cover, finish actual AV and voice alignment review; no regeneration or booking before QA. December 24 is target only.",
-      "latestControl": "data/production-control.json#publicationPostflight20261221",
+      "latestControl": "data/production-control.json#publicationPreflight20261222",
       "latestEvidence": {
-        "checkedAt": "2026-12-21T18:46:00+01:00",
-        "controlCommit": "a252ab1e116831d918536ae2ad86becc19c97249",
-        "sourceMediaDownload": "succeeded hosted sandbox",
+        "controlCommit": "96f5c38b38edc4904d43100acfeedb6c6369bc8c",
         "reviewMediaId": "00b79d51-6857-4827-80b2-a65e9c4cf916",
-        "coverId": "36d0b8e0-07f2-4b23-a199-0ec3268c8e74",
         "fullAvQa": false,
         "verifiedUnassignedReserve": 0,
         "balance": 2760.19,
         "newHiggsfieldCredits": 0,
-        "vidIQCredits": 15,
+        "vidIQCredits": 10,
         "purchases": 0
       },
       "lastEvidence": {
@@ -1213,26 +1210,26 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-21T16:35:29+01:00",
-      "lastCheckedAt": "2026-12-21T18:46:00+01:00",
-      "notificationRevision": 2,
+      "lastCheckedAt": "2026-12-22T16:39:00+01:00",
+      "notificationRevision": 3,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Confirmed changed visual master in same pending Dec22 18:00 dual-provider booking 478507096. Hosted sandbox retrieved both files; prior file matches QA SHA, current file differs, decoded audio identical but decoded video differs; sampled scenes have changed source-image placement. Cover viewed, no text observed. Current master not independently full AV QA-approved. Existing booking preserved.",
+      "summary": "Dec22 16:35 preflight: same stable dual-provider booking UUID, new ID 480382470, both PENDING autoPublish true. Actual booked MP4 downloaded and hash confirmed identical to Dec21 changed visual master (not prior QA master). Technical decode and machine audio transcription passed; current cover hash changed again. Native visual review and direct audio listening not available; existing booking preserved, no new posting.",
       "source": {
         "type": "Authenticated Metricool queue and prior GitHub QA record plus fresh download attempts",
         "control": "data/production-control.json#publicationPreflight20261221"
       },
       "action": "Preserve existing booking per user. Full review of actual current media and resolve discrepancy before release if possible without changing approved booking; notify now that visual difference is confirmed. No duplicate or regeneration.",
-      "latestControl": "data/production-control.json#publicationPostflight20261221",
+      "latestControl": "data/production-control.json#publicationPreflight20261222",
       "latestEvidence": {
-        "controlCommit": "a252ab1e116831d918536ae2ad86becc19c97249",
-        "oldSha": "5cd1494b65f4bb41fb8cabd3a01d1c921f542ad83539ed79a8280366fb384d96",
-        "currentSha": "fd2ca555ed21813f439843b263d0ebf19413f414179d3dd0e20f855797c6ee17",
-        "sameDecodedAudio": true,
-        "sameDecodedVideo": false,
-        "ssim": 0.862795,
-        "psnrDb": 16.123984,
-        "providerStatus": "PENDING both",
+        "controlCommit": "96f5c38b38edc4904d43100acfeedb6c6369bc8c",
+        "bookingId": 480382470,
+        "uuid": "-8413397724181412059",
+        "mediaSha256": "fd2ca555ed21813f439843b263d0ebf19413f414179d3dd0e20f855797c6ee17",
+        "coverSha256": "c4e6a40516c00d64a0a3154e8fc9838539973c07aa031672e7cb7c3a0cca7bed",
+        "fullDecode": true,
+        "transcriptVerified": true,
+        "fullAvQa": false,
         "bookingChangedByRun": false
       }
     }
