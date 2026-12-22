@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T16:39:00+01:00",
+  "updatedAt": "2026-12-22T18:36:25+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,18 +1151,18 @@
       "severity": "warning",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-22T16:39:00+01:00",
+      "lastCheckedAt": "2026-12-22T18:36:25+01:00",
       "notificationRevision": 7,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Caesar exported review file recovered and actual hash confirmed; full decode, loudness and machine transcript checked. Full AV review not available and Dec24 target not booked; no QA-approved reserve found across 26 project video assets, empty Editing Room and current queue.",
+      "summary": "Dec22 evening: Caesar export downloaded and hash matches reviewed draft; contact sheet generated but native images not returned; no independent listening or full audiovisual QA. Dec24 not booked, booking deadline Dec23 18:00; no verified reserve among 26 project video assets and empty Editing Room.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Use uploaded review draft and cover, finish actual AV and voice alignment review; no regeneration or booking before QA. December 24 is target only.",
-      "latestControl": "data/production-control.json#publicationPreflight20261222",
+      "action": "Reuse existing Caesar export; complete direct audiovisual and cover review, no regeneration or booking without QA; no duplicate.",
+      "latestControl": "data/production-control.json#publicationPostflight20261222",
       "latestEvidence": {
         "controlCommit": "96f5c38b38edc4904d43100acfeedb6c6369bc8c",
         "reviewMediaId": "00b79d51-6857-4827-80b2-a65e9c4cf916",
@@ -1210,19 +1210,19 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-21T16:35:29+01:00",
-      "lastCheckedAt": "2026-12-22T16:39:00+01:00",
-      "notificationRevision": 3,
+      "lastCheckedAt": "2026-12-22T18:36:25+01:00",
+      "notificationRevision": 4,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec22 16:35 preflight: same stable dual-provider booking UUID, new ID 480382470, both PENDING autoPublish true. Actual booked MP4 downloaded and hash confirmed identical to Dec21 changed visual master (not prior QA master). Technical decode and machine audio transcription passed; current cover hash changed again. Native visual review and direct audio listening not available; existing booking preserved, no new posting.",
+      "summary": "Dec22 postflight: existing booking 480382470 PUBLISHED on both networks; YouTube processed public Short 5I7cCtSaSEY, TikTok provider ID 7722177540630105366. Prior actual media/cover QA discrepancy remains, no retroactive QA signoff, no new upload or change.",
       "source": {
         "type": "Authenticated Metricool queue and prior GitHub QA record plus fresh download attempts",
         "control": "data/production-control.json#publicationPreflight20261221"
       },
-      "action": "Preserve existing booking per user. Full review of actual current media and resolve discrepancy before release if possible without changing approved booking; notify now that visual difference is confirmed. No duplicate or regeneration.",
-      "latestControl": "data/production-control.json#publicationPreflight20261222",
+      "action": "Preserve published video, no duplicate. Keep QA discrepancy documented and enforce exact-master/cover check for new uploads.",
+      "latestControl": "data/production-control.json#publicationPostflight20261222",
       "latestEvidence": {
-        "controlCommit": "96f5c38b38edc4904d43100acfeedb6c6369bc8c",
+        "controlCommit": "3a57d4113bdaa38aec45ff11d9a13a5bc86eabc0",
         "bookingId": 480382470,
         "uuid": "-8413397724181412059",
         "mediaSha256": "fd2ca555ed21813f439843b263d0ebf19413f414179d3dd0e20f855797c6ee17",
@@ -1230,7 +1230,11 @@
         "fullDecode": true,
         "transcriptVerified": true,
         "fullAvQa": false,
-        "bookingChangedByRun": false
+        "bookingChangedByRun": false,
+        "youtube": "PUBLISHED",
+        "tiktok": "PUBLISHED",
+        "youtubeId": "5I7cCtSaSEY",
+        "tiktokId": "7722177540630105366"
       }
     }
   ]
