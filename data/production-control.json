@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T18:46:00+01:00",
+  "updatedAt": "2026-12-22T16:39:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-21T18:46:00+01:00",
-      "evidence": "4 projects, 26 video assets, no approved; editing room empty; 45 owned uploads; one future booking. Caesar sources recovered and review MP4 and cover uploaded, full AV QA remains; not a verified reserve.",
+      "lastVerifiedAtOslo": "2026-12-22T16:39:00+01:00",
+      "evidence": "Fresh 4 projects 26 video assets none approved, editing room empty, 45 owned uploads, one existing booking. Caesar downloaded and audio transcript checked; full AV remains unverified, no reserve.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -19625,5 +19625,160 @@
     },
     "bookingChanges": 0,
     "publicPlayback": "Public pages inaccessible via web; authenticated owned channel and TikTok analytics verify reindeer."
+  },
+  "publicationPreflight20261222": {
+    "checkedAtOslo": "2026-12-22T16:39:00+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "provider": "Metricool",
+      "brandId": 7296504,
+      "id": 480382470,
+      "uuid": "-8413397724181412059",
+      "scheduledAt": "2026-12-22T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "draft": false,
+      "format": "short",
+      "privacy": "public",
+      "media": "https://static.metricool.com/video/5657233/202612/cf821eb1567344c5.mp4",
+      "mediaSha256": "fd2ca555ed21813f439843b263d0ebf19413f414179d3dd0e20f855797c6ee17",
+      "cover": "https://static.metricool.com/common/202612/7296504-mtr_9203724920436878836.jpg",
+      "coverSha256": "c4e6a40516c00d64a0a3154e8fc9838539973c07aa031672e7cb7c3a0cca7bed",
+      "duration": 35.008,
+      "resolution": "1080x1920",
+      "fullDecode": true,
+      "lufs": -16.2,
+      "truePeakDbfs": -2.7,
+      "endingSilenceSeconds": 1.1189,
+      "transcription": "Actual audio machine transcription confirms Petronius story, Pliny doubts, no surviving flexible cup and complete payoff; not independent audible listening.",
+      "mediaComparison": "Same SHA as Dec21 changed master; prior approved original SHA differs. Current cover changed SHA from Dec21. Contact sheets created but native image return unavailable; no fresh visual cover approval or full AV playback. Preserve existing booking; no duplicate or new publication.",
+      "publicSearch": "No matching public result before slot; TikTok crawl blocked; authenticated owned list has no glass upload. Not proof of failure before scheduled time."
+    },
+    "queue": {
+      "through": "2026-12-29",
+      "scheduledCount": 1,
+      "tomorrow": "No planned or actual Dec23 booking",
+      "duplicateGlassOrCaesar": false,
+      "ownedVideosChecked": 45
+    },
+    "caesar": {
+      "status": "EXPORTED_NOT_FULL_QA_NOT_BOOKED",
+      "target": "2026-12-24T18:00:00+01:00",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/00b79d51-6857-4827-80b2-a65e9c4cf916.mp4",
+      "sha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "duration": 37.48,
+      "resolution": "1080x1920",
+      "fullDecode": true,
+      "lufs": -16.4,
+      "truePeakDbfs": -2.8,
+      "transcription": "Actual machine transcript confirms twenty/fifty talents, 38 days, later-source attribution and conclusion. Some ASR uncertainty (ships/chips). Not direct listening or full visual verification. No generation or booking.",
+      "bookingDeadline": "2026-12-23T18:00:00+01:00"
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projects": 4,
+      "videoAssets": 26,
+      "approved": 0,
+      "editingRoomProjects": 0
+    },
+    "weekly": {
+      "priorDec14To20Distinct": 4,
+      "currentDec21To27Published": 0,
+      "target": 4,
+      "targets": [
+        [
+          "2026-12-22",
+          "Glass",
+          "BOOKED_PENDING"
+        ],
+        [
+          "2026-12-24",
+          "Caesar",
+          "EXPORTED_NOT_FULL_QA"
+        ],
+        [
+          "2026-12-26",
+          "Roman Surgery",
+          "EDITORIAL_ONLY"
+        ],
+        [
+          "2026-12-27",
+          "Tycho Brahe",
+          "EDITORIAL_ONLY"
+        ]
+      ]
+    },
+    "youtube": {
+      "subscribers": 128,
+      "views": 135667,
+      "reindeerViews": 10,
+      "dogViews": 902,
+      "mayaViews": 685
+    },
+    "analytics": {
+      "source": "vidIQ daily video report checked fresh; first two reporting dates not precise 48 hours; toe Dec4 from previous record because current query started Dec5; Dec5 confirmed",
+      "latestReportingDay": "2026-12-19",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "engagedViews": 28292,
+          "subscribers": 35,
+          "per1000": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "engagedViews": 57,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "engagedViews": 253,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "engagedViews": 372,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "engagedViews": 562,
+          "subscribers": 1,
+          "per1000": 1.7794
+        }
+      ],
+      "reindeer": {
+        "firstReportingDay": "2026-12-19",
+        "engagedViews": 4,
+        "subscribers": 0,
+        "secondDay": "not yet reported",
+        "comparable": false
+      }
+    },
+    "tiktok": {
+      "reindeer": 259,
+      "mechanicalDog": 267,
+      "maya": 267,
+      "elephant": 254,
+      "source": "Metricool fresh analytics"
+    },
+    "editorial": {
+      "romanSurgery": "Reconfirmed Met 74.51.5327 Public Domain https://www.metmuseum.org/art/collection/search/244206; existing script remains next object candidate; no quote or generation initiated.",
+      "tycho": "Reconfirmed Aarhus University copper/zinc traces support brass, no surviving prosthesis; https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death/; no generation.",
+      "digervarden": "Candidate only. Historical Museum https://www.historiskmuseum.no/english/exhibitions/exhibitions-archive/off-piste-viking-age/ confirms 1300-year skis and surviving binding. Photos credited to Secrets of the Ice, exact commercial reuse permission not verified; no asset used."
+    },
+    "credits": {
+      "higgsfieldBalance": 2760.19,
+      "newHiggsfieldCredits": 0,
+      "vidIQCredits": 10,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0
   }
 }
