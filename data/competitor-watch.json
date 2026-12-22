@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-22",
   "updatedTimezone": "Europe/Oslo",
   "mission": "Ongoing original, copyright-respecting competitive research for ACTIVE Bizarre Past and What If in 40 Seconds only. Little Wild paused indefinitely since Nov17; historical records retained but no new research. Organic views, retention and qualifying watch time.",
   "cadence": "Weekly two-active-channel research plus active channel agent micro-research; no Telegram.",
@@ -3140,6 +3140,66 @@
       "existingEditorialProtection": "Digervarden remains next candidate; preserve existing approved Dec15–16 bookings, no additional booking. Four unique Shorts weekly target, occasional long-form, 18:00 Oslo, no burned-in text, separate rights-cleared image-led cover, end-to-end QA, included credits only; no change to production-control.",
       "creditsUsed": 0,
       "telegram": "NONE"
+    },
+    {
+      "id": "weekly-competitor-analysis-2026-12-22",
+      "researchedOn": "2026-12-22",
+      "evidenceStatus": "PUBLIC_SHORTS_METADATA_ONLY_NO_PLAYBACK",
+      "method": "Free public vidIQ tracker and YouTube listings; no paid calls. Only public research is added to this public repository.",
+      "sampleVideos": {
+        "bizarre": [
+          {
+            "channel": "Squire Explains",
+            "title": "Why Was The Gate Closed to Rome's Hero?",
+            "publishedUTC": "2026-12-14",
+            "snapshotDate": "2026-12-22",
+            "ageCalendarDays": 8,
+            "views": 173544,
+            "viewsPerCalendarDayApprox": 21693,
+            "duration": "1:14",
+            "format": "Short",
+            "youtube": "https://www.youtube.com/shorts/up2J6AVptBU",
+            "source": "https://vidiq.com/youtube-stats/channel/@squireexplains/videos/",
+            "observed": "Title poses a conflict between hero status and exclusion."
+          },
+          {
+            "channel": "Squire Explains",
+            "title": "Why Couldn't Scotland's King Outrun This Man?",
+            "publishedUTC": "2026-12-18",
+            "snapshotDate": "2026-12-22",
+            "ageCalendarDays": 4,
+            "views": 5047,
+            "viewsPerCalendarDayApprox": 1262,
+            "duration": "1:11",
+            "format": "Short",
+            "youtube": "https://www.youtube.com/shorts/yXnXplwD7zM",
+            "source": "https://vidiq.com/youtube-stats/channel/@squireexplains/videos/",
+            "observed": "Title also uses a royal figure and unanswered question; markedly lower reach in this snapshot."
+          },
+          {
+            "channel": "Kings and Generals",
+            "title": "The King Who Tried To Erase A Religion",
+            "publishedUTC": "2026-12-18",
+            "snapshotDate": "2026-12-21",
+            "ageCalendarDays": 3,
+            "views": 42378,
+            "viewsPerCalendarDayApprox": 14126,
+            "duration": "1:52",
+            "format": "Short",
+            "youtube": "https://www.youtube.com/shorts/h9rJ0GzsmBw",
+            "source": "https://vidiq.com/youtube-stats/channel/@kingsandgenerals/videos/",
+            "observed": "Public description identifies Antiochus IV and the ensuing revolt; this is description evidence, not a verified final scene."
+          }
+        ]
+      },
+      "limitations": "No direct playback or visible cover inspection; first two seconds, rhythm, motion, actual narrative payoff, retention and per-video subscriber gains unknown. Public tracker counts have different snapshot dates and may differ across pages. Calendar-day averages are descriptive, not matched-age reach or causal evidence. Channel sizes differ; all examples are longer than a 35–40s Short.",
+      "hypothesis": "A concrete contradiction that can be resolved through a visible demonstration is worth testing against a purely verbal curiosity question. This is not proof that any title or cover caused reach.",
+      "test": "Research-only candidate: a historic programmable writing automaton. Demonstrate its function before explaining the mechanism, then deliver a precise evidence-backed answer; no copied materials. Museum reports the Writer is currently out of order; do not imply a current demonstration.",
+      "sources": [
+        "https://www.mahn.ch/en/expositions/automates-jaquet-droz",
+        "https://aahs.org.au/the-writer/"
+      ],
+      "noProduction": true
     }
   ],
   "latestRecommendations": {
@@ -3376,7 +3436,7 @@
     "releaseStatus": "NOT_GENERATED_NOT_BOOKED",
     "ownFreshAnalytics": "No retention or paid/organic breakdown available. Only 250 subscribers / 7,386 views / 17 public videos from free connected vidIQ on Nov9."
   },
-  "latestWeeklyResearchId": "weekly-competitor-analysis-2026-12-15",
+  "latestWeeklyResearchId": "weekly-competitor-analysis-2026-12-22",
   "bizarreResearchNote20261110Agent": {
     "checkedAt": "2026-11-10T16:08:43Z",
     "previousWeeklyResearch": "2026-11-10 weekly competitor analysis exists; not rerun or charged vidIQ for this concept",
@@ -4520,5 +4580,11 @@
       }
     ],
     "measure": "First 48h and seven days, matched age, subscribers per 1000 engaged views and absolute subscriber gains; 28d follow-up; no causal conclusion from small samples."
+  },
+  "currentActionableHypotheses20261222": {
+    "channel": "bizarre",
+    "date": "2026-12-22",
+    "hypothesis": "A concrete contradiction that can be resolved through a visible demonstration is worth testing against a purely verbal curiosity question. This is not proof that any title or cover caused reach.",
+    "scope": "Public research only; not a production or booking decision."
   }
 }
