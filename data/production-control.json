@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T16:39:00+01:00",
+  "updatedAt": "2026-12-22T18:36:25+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-22T16:39:00+01:00",
-      "evidence": "Fresh 4 projects 26 video assets none approved, editing room empty, 45 owned uploads, one existing booking. Caesar downloaded and audio transcript checked; full AV remains unverified, no reserve.",
+      "lastVerifiedAtOslo": "2026-12-22T18:36:25+01:00",
+      "evidence": "Fresh 4 projects, 26 video assets, no approved; Editing Room empty, no future queue; existing Caesar export hash verified, full AV QA unavailable.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-21T18:46:00+01:00",
+  "lastUpdatedAt": "2026-12-22T18:36:25+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -19776,6 +19776,161 @@
       "higgsfieldBalance": 2760.19,
       "newHiggsfieldCredits": 0,
       "vidIQCredits": 10,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0
+  },
+  "publicationPostflight20261222": {
+    "checkedAtOslo": "2026-12-22T18:36:25+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "id": 480382470,
+      "uuid": "-8413397724181412059",
+      "scheduledAt": "2026-12-22T18:00:00+01:00",
+      "youtube": {
+        "status": "PUBLISHED",
+        "id": "5I7cCtSaSEY",
+        "url": "https://www.youtube.com/shorts/5I7cCtSaSEY",
+        "privacy": "public",
+        "format": "short",
+        "uploadStatus": "processed",
+        "publishedAt": "2026-12-22T17:12:58Z",
+        "views": 1
+      },
+      "tiktok": {
+        "status": "PUBLISHED",
+        "id": "7722177540630105366",
+        "url": "https://www.tiktok.com/@bizzare.past/video/7722177540630105366",
+        "views": null
+      },
+      "evidence": "Fresh authenticated Metricool provider statuses and URLs, YouTube owned upload cross-check; web direct links inaccessible, TikTok analytics not yet reporting this video.",
+      "qa": "Prior media/cover discrepancy remains; no retroactive full AV QA; preserve published video."
+    },
+    "queue": {
+      "through": "2026-12-29",
+      "futureBookings": 0,
+      "tomorrow": "No planned or actual booking Dec23",
+      "duplicateGlass": false,
+      "caesarMatch": false
+    },
+    "weekly": {
+      "priorDec14To20Distinct": 4,
+      "currentDec21To27Published": 1,
+      "target": 4,
+      "targets": [
+        [
+          "2026-12-22",
+          "Glass",
+          "PUBLISHED"
+        ],
+        [
+          "2026-12-24",
+          "Caesar",
+          "EXPORTED_NOT_FULL_QA_NOT_BOOKED"
+        ],
+        [
+          "2026-12-26",
+          "Roman Surgery",
+          "EDITORIAL_ONLY"
+        ],
+        [
+          "2026-12-27",
+          "Tycho Brahe",
+          "EDITORIAL_ONLY"
+        ]
+      ]
+    },
+    "caesar": {
+      "status": "EXPORTED_NOT_FULL_QA_NOT_BOOKED",
+      "target": "2026-12-24T18:00:00+01:00",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/00b79d51-6857-4827-80b2-a65e9c4cf916.mp4",
+      "sha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "duration": 37.48,
+      "resolution": "1080x1920",
+      "fullDecode": true,
+      "lufs": -16.4,
+      "truePeakDbfs": -2.8,
+      "transcription": "Actual machine transcript confirms twenty/fifty talents, 38 days, later-source attribution and conclusion. Some ASR uncertainty (ships/chips). Not direct listening or full visual verification. No generation or booking.",
+      "bookingDeadline": "2026-12-23T18:00:00+01:00",
+      "checkedAtOslo": "2026-12-22T18:36:25+01:00",
+      "actualSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "recovery": "Downloaded actual export in hosted sandbox; matching SHA; generated 2 fps contact sheet, native image data not returned in connector response. No independent audible listening or full motion QA; not booked. Existing export deadline met, booking deadline Dec23 18:00."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projects": 4,
+      "videoAssets": 26,
+      "approved": 0,
+      "editingRoomProjects": 0
+    },
+    "youtube": {
+      "subscribers": 128,
+      "views": 135667,
+      "aggregateReportingLag": "Channel stats 45 videos may lag new public upload; owned listing confirms glass",
+      "glassViews": 1,
+      "reindeerViews": 10,
+      "dogViews": 903,
+      "mayaViews": 685,
+      "toeViews": 115433
+    },
+    "analytics": {
+      "source": "Fresh vidIQ daily video report Dec4–22 confirms all five first two reporting-date cohorts; not exact 48 hours; latest reporting day Dec19.",
+      "latestReportingDay": "2026-12-19",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "engagedViews": 28292,
+          "subscribers": 35,
+          "per1000": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "engagedViews": 57,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "engagedViews": 253,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "engagedViews": 372,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "engagedViews": 562,
+          "subscribers": 1,
+          "per1000": 1.7794
+        }
+      ],
+      "reindeer": {
+        "firstReportingDay": "2026-12-19",
+        "engagedViews": 4,
+        "subscribers": 0,
+        "secondDay": "not yet reported",
+        "comparable": false
+      }
+    },
+    "tiktok": {
+      "reindeer": 259,
+      "glass": "not yet reported; provider publication confirmed"
+    },
+    "editorial": {
+      "romanSurgery": "Reconfirmed Western Australian Museum source https://museum.wa.gov.au/pompeii2010/daily-life/medicine/index.html; prioritize concrete visual hook: 'These are not modern surgical tools. They are Roman.' Show authentic Met scalpel and illustrative tool kit, explicitly not claiming Met object from Pompeii. No extra generation until QA path and quote are verified.",
+      "tycho": "Reconfirmed Aarhus University copper/zinc traces support brass, no surviving prosthesis; https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death/; no generation.",
+      "digervarden": "Candidate only. Historical Museum https://www.historiskmuseum.no/english/exhibitions/exhibitions-archive/off-piste-viking-age/ confirms 1300-year skis and surviving binding. Photos credited to Secrets of the Ice, exact commercial reuse permission not verified; no asset used."
+    },
+    "credits": {
+      "higgsfieldBalance": 2760.19,
+      "newHiggsfieldCredits": 0,
+      "vidIQCredits": 20,
       "purchases": 0,
       "ads": 0
     },
