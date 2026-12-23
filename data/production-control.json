@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T18:36:25+01:00",
+  "updatedAt": "2026-12-23T16:39:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-22T18:36:25+01:00",
-      "evidence": "Fresh 4 projects, 26 video assets, no approved; Editing Room empty, no future queue; existing Caesar export hash verified, full AV QA unavailable.",
+      "lastVerifiedAtOslo": "2026-12-23T16:39:00+01:00",
+      "evidence": "Fresh four projects, 26 video assets, zero approved, Editing Room empty and Metricool future queue empty. Caesar draft not full QA.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -19935,5 +19935,147 @@
       "ads": 0
     },
     "bookingChanges": 0
+  },
+  "publicationPreflight20261223": {
+    "checkedAtOslo": "2026-12-23T16:39:00+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": "No planned release and no actual booking or owned upload Dec23.",
+    "queue": {
+      "brandId": 7296504,
+      "through": "2026-12-30",
+      "futureBookings": 0,
+      "tomorrow": "Dec24 Caesar target only, no confirmed booking",
+      "ownedUploadsChecked": 46,
+      "duplicateCandidateTitleMatches": 0
+    },
+    "weekly": {
+      "currentDec21To27Published": 1,
+      "target": 4,
+      "targets": [
+        [
+          "2026-12-22",
+          "Glass",
+          "PUBLISHED"
+        ],
+        [
+          "2026-12-24",
+          "Caesar",
+          "EXPORTED_NOT_FULL_QA_NOT_BOOKED"
+        ],
+        [
+          "2026-12-26",
+          "Roman Surgery",
+          "EDITORIAL_ONLY"
+        ],
+        [
+          "2026-12-27",
+          "Tycho Brahe",
+          "EDITORIAL_ONLY"
+        ]
+      ]
+    },
+    "youtube": {
+      "subscribers": 127,
+      "views": 135886,
+      "videos": 46,
+      "glass": {
+        "id": "5I7cCtSaSEY",
+        "views": 300,
+        "privacy": "public",
+        "format": "short",
+        "publishedAt": "2026-12-22T17:12:58Z"
+      },
+      "reindeerViews": 10,
+      "source": "fresh vidIQ channel stats and owned uploads; counts have different refresh times"
+    },
+    "tiktok": {
+      "glass": {
+        "id": "7722177540630105366",
+        "views": 250,
+        "source": "fresh Metricool TikTok video report"
+      },
+      "reindeerViews": 259
+    },
+    "analytics": {
+      "latestReportingDay": "2026-12-20",
+      "basis": "first two reporting dates, not exact 48h",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "engagedViews": 28292,
+          "subscribers": 35,
+          "per1000": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "engagedViews": 57,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "engagedViews": 253,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "engagedViews": 372,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "engagedViews": 562,
+          "subscribers": 1,
+          "per1000": 1.7794
+        },
+        {
+          "id": "QbUUgiXYdEo",
+          "engagedViews": 5,
+          "subscribers": 0,
+          "per1000": 0
+        }
+      ],
+      "glass": "No reporting row yet; unknown."
+    },
+    "caesar": {
+      "status": "EXPORTED_NOT_FULL_QA_NOT_BOOKED",
+      "target": "2026-12-24T18:00:00+01:00",
+      "bookingDeadline": "2026-12-23T18:00:00+01:00",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/00b79d51-6857-4827-80b2-a65e9c4cf916.mp4",
+      "actualSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "recovery": "Fresh sandbox download succeeded; exact draft hash matched. Generated 2fps contact sheet (132370 bytes) but connector did not return native image data. No direct audible listening or full motion/cover signoff. Prior full decode and audio metrics remain evidence, not AV approval. No booking or regeneration."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projects": 4,
+      "videoAssets": 26,
+      "approved": 0,
+      "editingRoomProjects": 0
+    },
+    "editorial": {
+      "romanSurgery": {
+        "hook": "Did you know Roman doctors used tools that look surprisingly modern?",
+        "payoff": "Forty instruments found in Pompeii's House of the Surgeon; familiar tools did not mean modern infection control.",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/244206",
+          "https://museum.wa.gov.au/pompeii2010/daily-life/medicine/index.html"
+        ],
+        "cover": "Met bronze scalpel 74.51.5327 public domain, not a Pompeii find; illustrative reconstructed setting. No text.",
+        "status": "Editorial refined, no new generation; full QA path remains unresolved and no fresh quote obtained."
+      },
+      "tycho": "Existing editorial brief preserved; no new production.",
+      "digervarden": "Candidate only; no additional rights clearance."
+    },
+    "credits": {
+      "higgsfieldBalance": 2760.19,
+      "newHiggsfieldCredits": 0,
+      "vidIQCredits": 15,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0,
+    "publicPlayback": "Public direct web URLs inaccessible; current YouTube owned list and Metricool TikTok analytics independently confirm published identities."
   }
 }
