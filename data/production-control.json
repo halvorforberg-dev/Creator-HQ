@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T16:39:00+01:00",
+  "updatedAt": "2026-12-23T18:30:14+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-23T16:39:00+01:00",
-      "evidence": "Fresh four projects, 26 video assets, zero approved, Editing Room empty and Metricool future queue empty. Caesar draft not full QA.",
+      "lastVerifiedAtOslo": "2026-12-23T18:30:14+01:00",
+      "evidence": "Fresh 4 projects, 26 video assets, no approved placements, Editing Room empty; queue empty through Dec30, no QA-approved reserve confirmed.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-22T18:36:25+01:00",
+  "lastUpdatedAt": "2026-12-23T18:30:14+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -20077,5 +20077,154 @@
     },
     "bookingChanges": 0,
     "publicPlayback": "Public direct web URLs inaccessible; current YouTube owned list and Metricool TikTok analytics independently confirm published identities."
+  },
+  "publicationPostflight20261223": {
+    "checkedAtOslo": "2026-12-23T18:30:14+01:00",
+    "authority": "bizarrePastWeeklyCadence20261213; bizarrePastTextFreeCoverPolicy20261212; productionReliability20261125",
+    "today": "No planned Dec23 release; no Dec23 owned upload or TikTok video; no scheduled posts Dec23–30.",
+    "queue": {
+      "brandId": 7296504,
+      "through": "2026-12-30",
+      "futureBookings": 0,
+      "ownedUploadsChecked": 46,
+      "duplicateCandidateTitleMatches": 0,
+      "tomorrow": "Dec24 Caesar target only; booking deadline missed at 18:00 Oslo"
+    },
+    "weekly": {
+      "currentDec21To27Published": 1,
+      "target": 4,
+      "targets": [
+        [
+          "2026-12-22",
+          "Glass",
+          "PUBLISHED"
+        ],
+        [
+          "2026-12-24",
+          "Caesar",
+          "EXPORTED_NOT_FULL_QA_NOT_BOOKED_DEADLINE_MISSED"
+        ],
+        [
+          "2026-12-26",
+          "Roman Surgery",
+          "EDITORIAL_ONLY"
+        ],
+        [
+          "2026-12-27",
+          "Tycho Brahe",
+          "EDITORIAL_ONLY"
+        ]
+      ],
+      "lookahead": "Dec28–30 no confirmed booking; prioritize oldest incomplete QA-safe slot and reserve before adding dates."
+    },
+    "youtube": {
+      "subscribers": 127,
+      "views": 135982,
+      "videos": 46,
+      "glass": {
+        "id": "5I7cCtSaSEY",
+        "views": 316,
+        "privacy": "public",
+        "format": "short",
+        "publishedAt": "2026-12-22T17:12:58Z"
+      },
+      "source": "fresh owned uploads and channel stats"
+    },
+    "tiktok": {
+      "glass": {
+        "id": "7722177540630105366",
+        "views": 250,
+        "source": "fresh Metricool TikTok video report"
+      }
+    },
+    "analytics": {
+      "latestReportingDay": "2026-12-20",
+      "basis": "first two reporting dates, not exact 48h; fresh daily breakdown matches prior cohort",
+      "cohort": [
+        {
+          "id": "lGaLBLlhKEE",
+          "engagedViews": 28292,
+          "subscribers": 35,
+          "per1000": 1.2371
+        },
+        {
+          "id": "E3S-Hqers-k",
+          "engagedViews": 57,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "engagedViews": 253,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "engagedViews": 372,
+          "subscribers": 0,
+          "per1000": 0
+        },
+        {
+          "id": "hhZFBiYoZVE",
+          "engagedViews": 562,
+          "subscribers": 1,
+          "per1000": 1.7794
+        },
+        {
+          "id": "QbUUgiXYdEo",
+          "engagedViews": 5,
+          "subscribers": 0,
+          "per1000": 0
+        }
+      ],
+      "glass": "No reporting row yet; unknown."
+    },
+    "caesar": {
+      "status": "EXPORTED_NOT_FULL_QA_NOT_BOOKED_DEADLINE_MISSED",
+      "target": "2026-12-24T18:00:00+01:00",
+      "bookingDeadline": "2026-12-23T18:00:00+01:00",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/00b79d51-6857-4827-80b2-a65e9c4cf916.mp4",
+      "priorVerifiedSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "recovery": "Fresh direct container download failed DNS; web open and mediated download inaccessible. Prior verified master hash, technical decode and transcript are not full perceptual AV/cover QA. Do not regenerate or publish; no reserve qualified."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projects": 4,
+      "videoAssets": 26,
+      "approved": 0,
+      "editingRoomProjects": 0
+    },
+    "editorial": {
+      "romanSurgery": {
+        "status": "Rechecked facts and public-domain asset; tightened paper edit only",
+        "title": "Why Did Roman Surgeons Carry Tools Like These?",
+        "hook": "This Roman scalpel looks almost modern. But it is nearly two thousand years old.",
+        "script": "This Roman scalpel looks almost modern. But it is nearly two thousand years old. At Pompeii, archaeologists found forty surgical instruments in a building now called the House of the Surgeon. Roman doctors used scalpels to cut, hooks to probe and forceps to remove fragments of bone. Some tools look surprisingly familiar. But familiar instruments did not mean modern medicine: the Romans did not understand infection as we do today. The remarkable part is how much the tools resemble our own.",
+        "shots": [
+          "0–3s actual bronze scalpel with moving macro camera",
+          "3–13s illustrative Pompeii workshop/doctor opens instrument roll",
+          "13–25s historically plausible non-graphic hook and forceps demonstration",
+          "25–37s genuine scalpel close-up and reconstructed room; no on-screen text"
+        ],
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/244206",
+          "https://museum.wa.gov.au/pompeii2010/daily-life/medicine/index.html"
+        ],
+        "cover": "Met bronze scalpel 74.51.5327 Public Domain; illustrative setting, not claimed to be Pompeii artifact. No text.",
+        "generation": "Not started; no fresh generation quote; perceptual QA route unresolved."
+      },
+      "tycho": "Existing candidate preserved.",
+      "digervarden": "Candidate only; no added rights clearance."
+    },
+    "credits": {
+      "higgsfieldBalance": 2760.19,
+      "newHiggsfieldCredits": 0,
+      "vidIQCredits": 15,
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0,
+    "publicPlayback": "Public direct links inaccessible; authenticated YouTube and Metricool data confirm Glass."
   }
 }
