@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T16:39:00+01:00",
+  "updatedAt": "2026-12-23T18:30:14+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1148,23 +1148,23 @@
       "channel": "Bizarre Past",
       "category": "production_deadline_blocker",
       "state": "open",
-      "severity": "warning",
+      "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-23T16:39:00+01:00",
-      "notificationRevision": 8,
+      "lastCheckedAt": "2026-12-23T18:30:14+01:00",
+      "notificationRevision": 9,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec23 preflight: Dec24 Caesar booking deadline today 18:00 Oslo; Metricool queue empty through Dec30, 46 owned YouTube uploads contain no Caesar ransom duplicate. Fresh exported draft download and hash match; visual contact sheet generated but connector exposes no image payload, local DNS fails, no direct listening or full AV signoff. No QA-approved reserve among 26 assets and empty Editing Room. No new booking.",
+      "summary": "Dec23 evening: Dec24 Caesar 18:00 booking deadline missed. Metricool empty Dec23–30; 46 owned YouTube uploads, no matching candidate. Exact draft was previously hash-verified; fresh download unavailable (DNS/web access). Full perceptual AV and cover QA still absent. Four projects, 26 video assets, zero approved placements, empty Editing Room. No verified reserve or new booking.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Reuse existing Caesar export; complete direct audiovisual and cover review, no regeneration or booking without QA; no duplicate.",
-      "latestControl": "data/production-control.json#publicationPreflight20261223",
+      "action": "Reuse existing Caesar export; obtain full audiovisual and cover review before any safe booking; do not regenerate or duplicate. Roman Surgery paper edit and source clearance refined independently; no new generation until quote, duplicate and QA route are confirmed.",
+      "latestControl": "data/production-control.json#publicationPostflight20261223",
       "latestEvidence": {
-        "controlCommit": "4a7b7473a7c4ec06b97652efaf4f9c8fe0a814d9",
+        "controlCommit": "0e6c4b7bfb5cc59e6235c3bc55623db9028994b3",
         "reviewMediaId": "00b79d51-6857-4827-80b2-a65e9c4cf916",
         "fullAvQa": false,
         "verifiedUnassignedReserve": 0,
@@ -1173,6 +1173,7 @@
         "vidIQCredits": 15,
         "purchases": 0,
         "bookingDeadline": "2026-12-23T18:00:00+01:00",
+        "deadlineMissed": true,
         "futureBookings": 0
       },
       "lastEvidence": {
