@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-24",
+  "title": "Why Did Julius Caesar Raise His Own Ransom?",
+  "status": "REVISED_EXPORT_AVAILABLE_REVIEW_ONLY_NOT_BOOKED",
+  "supersedesForReview": "Bizarre-Past-Caesar-utkast.mp4",
+  "sourceOriginalSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+  "revised": {
+    "filename": "Bizarre-Past-Caesar-Ransom-Review-2026-12-24.mp4",
+    "libraryFileId": "libfile_fde3_f-35a4c1846fb48191b48b823bc81be533_a051186db4148191abb75d7b8656c8bb",
+    "fileId": "file_00000000cba491f4aa73334f0009a9b9",
+    "version": 0,
+    "mediaId": "bf723bf6-45e0-44a7-9f2b-75b6b123bdf9",
+    "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/bf723bf6-45e0-44a7-9f2b-75b6b123bdf9.mp4",
+    "sha256": "d577d37f28e324cca63123709bca24b0b6103284718ce4490faf5f96707ebdbf",
+    "durationSeconds": 37.48,
+    "width": 1080,
+    "height": 1920,
+    "bytes": 25964338
+  },
+  "insert": {
+    "jobId": "ef4f9923-1e34-48ab-bea5-826ce00d07c9",
+    "model": "seedance_2_6",
+    "quotedCredits": 35,
+    "seconds": 5.04,
+    "positionSeconds": [
+      7.72,
+      12.76
+    ],
+    "visual": "Actual sampled frames show silver placed in first tray, then additional silver placed in a second tray, not literal historical counts. Text free."
+  },
+  "checks": {
+    "technical": "Full decode succeeded, H.264 with AAC, exact original AAC stream hash matched, exported and locally downloaded SHA256 matched.",
+    "audioSha256": "ef77b7f86f65f247f4de6fd140beaf7e6275f4db909f8a53b503aad3fdd756b1",
+    "transcript": "Original speech transcribed with twenty at 8.26s and fifty at 11.90s; insert aligned with these words. Audio tool reports audio present but current session cannot listen perceptually; full AV and voice match are not claimed.",
+    "visual": "2-second frame overview and target reveal/ending inspected; no burned captions. Portrait zoom and pursuit timing improved. New scene generated at 720p, final exported 1080p.",
+    "cover": "Previously selected text-free chest cover remains unverified in native publisher.",
+    "booking": "No scheduling or publication performed. Retain existing hold until full AV and cover review then verify duplicate and destination queue before booking."
+  }
+}
