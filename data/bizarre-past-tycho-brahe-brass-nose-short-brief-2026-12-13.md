@@ -58,3 +58,38 @@ This replaces the “Did you know” opening above for the pilot, not the underl
 **First two seconds:** A gloved hand rotates a visibly reconstructed metal nose piece in close-up; match cut to the authentic engraved portrait. Move on the very first shot. Save the green stain and copper-plus-zinc reveal for later; use a clearly illustrative sample. Do not imply the actual object was recovered, depict injury, or claim there could not have been other prostheses. Use the previously cleared portrait, with no burned-in text. Read the actual finished take before booking. [Aarhus University research team's findings](https://arts.au.dk/en/news-and-events/news/show/artikel/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death-1/).
 
 **Growth experiment:** Pair one recognizable person with a tangible, surprising mystery and a separate answer. This complements Caesar’s choice-driven story while testing the visually intuitive body-object theme. If Tycho is published and passes QA, propose adding it as the toe-prosthesis Short’s YouTube related video once the exact target is approved. Do not change the existing Short, description or booking as part of this brief.
+
+## December 24 — growth-checklist editorial revision
+
+**State:** Editorial preproduction, not cleared to spend, no render, no booking. Prefer Tycho for the next uncommitted person-story candidate after Caesar recovery; leave Digervarden and all bookings as they are.
+
+**Viewer promise:** How did researchers identify what a missing metal nose was probably made of? **Payoff:** The green mark yielded traces of copper and zinc, pointing to brass; no prosthesis was recovered.
+
+| Title direction | Matching text-free cover direction |
+|---|---|
+| **The Astronomer Who Wore a Metal Nose** — selected | Authentic engraved Tycho face large in the foreground. A hand turning a small, obviously illustrative metal model under warm raking light at the edge. Distinct print/model layers; no fake historic photograph. |
+| Tycho Brahe’s Nose Was Missing. The Clue Was Green. | Tight face crop beside a gloved hand turning a pale illustrative sample so a small green mark catches the light. |
+| What Was Tycho Brahe’s Metal Nose Made Of? | Authentic portrait foreground, with the illustrative metal model halfway out of an unmarked display cradle in the background. |
+
+Other truthful hook options: “Tycho’s metal nose vanished. A green stain survived.” / “They opened Tycho Brahe’s grave. His metal nose was missing.” Selected: “Tycho Brahe wore a metal nose.” Root the recognizable person in the frame early; do not wait for the reveal to show action.
+
+**Spoken cut:** Tycho Brahe wore a metal nose. But when his grave was opened, it was missing. A duel had cost him part of his nose in 1566, and stories said his replacement was gold or silver. What the researchers found was a green stain on the bone. They tested a small sample. It contained copper and zinc, the metals in brass. They never found the prosthesis, and we don’t know exactly what it looked like. But the stain was enough to point to brass.
+
+83 words; estimated 34.0 seconds at 150 wpm including a 0.8-second closing beat; not a timed recording. Use only the approved Callum preset `858499d9-fef5-40e1-bc29-b4dc661dc283`, unpitched. No burned-in graphics, captions or text. Keep the film useful with no artificial music or unlicensed soundtrack.
+
+| Approx. time | Narration beat | Required picture and transition |
+|---|---|---|
+| 0–2s | “Tycho Brahe wore a metal nose.” | Immediate moving close-up: a hand rotates a small metal study model on a workbench; catch a clear profile by 1 second. No gore, no claim it is original. |
+| 2–6s | “But when his grave was opened, it was missing.” | Match the model's outline to the face in the real engraving, then cut to fingers sliding a now-empty neutral display cradle into frame; no fabricated excavation. |
+| 6–15s | “A duel had cost him part of his nose in 1566, and stories said his replacement was gold or silver.” | Do not stage the injury. Illuminate the archival portrait, then move through two separate swatches with warm versus cool reflections, not two claimed prostheses. |
+| 15–20s | “What the researchers found was a green stain on the bone.” | Gloved fingers rotate a clearly illustrative pale sample toward the lens; pause on the visible green mark. No real remains. |
+| 20–27s | “They tested a small sample. It contained copper and zinc, the metals in brass.” | Cut on finger movement from the mock sample to a single analytical pass, then copper and zinc swatches flanking a brass swatch. Match the brass swatch to the opening model's finish; no demonstration of an invented chemical test or a claim elements visibly came out of the bone. |
+| 27–34s | “They never found the prosthesis, and we don’t know exactly what it looked like. But the stain was enough to point to brass.” | Return to the empty cradle beside the real engraving, then the green mark; leave room for the complete audible final word. |
+
+**Evidence:** [Aarhus research team's report](https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death/) distinguishes the first grave opening in 1901 and the 2010 sampling. The traces point to brass; no verified original prosthesis or exact design was recovered. No quote, elk story or fabricated archive. [Rijksmuseum RP-P-OB-9945, Jacques de Gheyn II](https://www.rijksmuseum.nl/en/collection/object/Portret-van-Tycho-Brahe-op-veertigjarige-leeftijd-zonder-muts--3b64e8e22973adacd356d0603de93036), marked Public Domain. Crop out inscriptions and check exact downloaded image before production. Museum still and simple camera moves are zero-generation-credit assets; motion reveal and model manipulation require either usable existing footage or a verified asset-specific motion quote. Spec for illustrative moving shots: vertical 9:16, plain unbranded materials, continuous natural hand action, precise metal/sample silhouette, no visible lettering, no audio reliance. Reject a still-heavy substitute. Sound: silence under speech unless a matching, verified cleared movement sound is available; no added music.
+
+**Description draft:** Tycho Brahe’s metal nose disappeared, but a green stain gave researchers a clue to the prosthesis. Aarhus University reports that copper and zinc traces point to brass. Portrait: Jacques de Gheyn II, Rijksmuseum, RP-P-OB-9945 (public domain). The model and sample are illustrative reconstructions. #BizarrePast #TychoBrahe #HistoryShorts
+
+**Test one variable:** show the object in physical motion before the explanation. Keep release time at 18:00 Oslo. Compare 24h/7d engaged views, stayed-to-watch/retention and actual gained subscribers per 1,000 engaged YouTube views against typical Shorts at like age; toe outlier separately, TikTok and raw views separately. If only calendar-day reporting is available, label it as such. No public comment or reply.
+
+**Open gates:** Reconcile completed and active Higgsfield assets and queue again before credits; no new purchase. Verify reusable media, get exact shot/voice quote, and confirm an actual end-to-end AV review and native cover route before rendering. Prioritize the required visual reveal and reserve rather than promising a date. No credit spend for this editorial revision.
