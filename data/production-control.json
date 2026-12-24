@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T12:05:29+01:00",
+  "updatedAt": "2026-12-24T16:35:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-23T18:30:14+01:00",
-      "evidence": "Fresh 4 projects, 26 video assets, no approved placements, Editing Room empty; queue empty through Dec30, no QA-approved reserve confirmed.",
+      "lastVerifiedAtOslo": "2026-12-24T16:35:00+01:00",
+      "evidence": "Latest 35 Higgsfield uploaded video resources, 46 owned YouTube uploads, actual empty Metricool queue through Dec31; no new approved reserve identified. Prior project review zero approved; unlinked media coverage not exhaustive.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -20313,5 +20313,174 @@
       "purchases": 0,
       "ads": 0
     }
+  },
+  "publicationPreflight20261224": {
+    "checkedAtOslo": "2026-12-24T16:35:00+01:00",
+    "authority": "December 23 21:23 user decision; weekly cadence, text-free cover and reliability controls",
+    "notes": {
+      "handoff": "Read full Library copy dated Dec22; physical function before explanation is one test variable",
+      "checklist": "Exact note unavailable in runtime and title search; explicit user instructions applied; no new paid production"
+    },
+    "queue": {
+      "brandId": 7296504,
+      "from": "2026-12-24",
+      "through": "2026-12-31",
+      "futureBookings": 0,
+      "ownedUploadsChecked": 46,
+      "duplicateCandidateTitleMatches": 0,
+      "tomorrow": "No verified booking Dec25"
+    },
+    "weekly": {
+      "publishedUnique": 1,
+      "target": 4,
+      "targets": [
+        [
+          "2026-12-22",
+          "Liquid Glass",
+          "PUBLISHED"
+        ],
+        [
+          "2026-12-24",
+          "Caesar",
+          "HOLD_UNBOOKED"
+        ],
+        [
+          "2026-12-26",
+          "Roman Surgery",
+          "EDITORIAL_ONLY"
+        ],
+        [
+          "2026-12-27",
+          "Tycho Brahe",
+          "EDITORIAL_ONLY"
+        ]
+      ]
+    },
+    "caesar": {
+      "status": "HOLD_NO_BOOKING_VISUAL_DEFECT_CONFIRMED",
+      "deadline": "2026-12-23T18:00:00+01:00",
+      "master": "Bizarre-Past-Caesar-utkast.mp4",
+      "sha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "duration": 37.48,
+      "width": 1080,
+      "height": 1920,
+      "actualReview": "Materialized exact master and preview from Library successfully; verified matching original master SHA256; directly inspected a 1fps contact sheet across the entire master and the selected chest illustration cover. Visual samples confirm portrait insert ~4–8s and ~35–37s, repeated similar closed chests on deck ~0–3s and ~9–14s; no visually distinct 20-to-50 increase evident. Scroll/hand gesture and pursuit scenes evident. No visible burned text in sampled frames. This is sampled visual review, not full AV playback or actual voice-match approval.",
+      "cover": "Caesar-skattekister.png directly inspected: clear foreground open silver chests and illustrated Caesar/pirates, text-free; not historical evidence, native selection unverified.",
+      "repair": "Keep exact Callum take and original clips. Re-edit to start on the existing active chest gesture, trim early portrait insert, then require distinct visible before/after silver or chest increase aligned to the actual words (do not assert visually unsupported exact count); retain later source boundary/portrait only as needed and finish actual speech. Current source samples do not establish a distinct increase; no redundant generation or speculative edit was made. New export/hash and full perceptual AV/cover review required before any booking. No new slot assumed."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "evidence": "Latest 35 Higgsfield video resources, owned uploads and actual queue; prior project review zero approved; unlinked media coverage not exhaustive"
+    },
+    "youtube": {
+      "subscribers": 127,
+      "views": 136021,
+      "videos": 46,
+      "glass": {
+        "id": "5I7cCtSaSEY",
+        "views": 344,
+        "likes": 14,
+        "comments": 0,
+        "privacy": "public",
+        "uploadStatus": "processed",
+        "format": "short",
+        "publishedAt": "2026-12-22T17:12:58Z"
+      }
+    },
+    "tiktok": {
+      "glass": {
+        "id": "7722177540630105366",
+        "views": 252,
+        "source": "Metricool video report"
+      }
+    },
+    "analytics": {
+      "latestReportingDay": "2026-12-21",
+      "basis": "First two reporting dates, not exact 24h or 48h; first seven reporting dates only for mature videos",
+      "glass": {
+        "engagedViews": null,
+        "subscribersGained": null,
+        "retention": null,
+        "stayedToWatch": null,
+        "reason": "No daily reporting row yet; vidIQ extension not connected for stayed-to-watch."
+      },
+      "typicalRecentCohort": {
+        "engagedViews": 1249,
+        "subscribersGained": 1,
+        "per1000": 0.80064,
+        "n": 5
+      },
+      "toe": {
+        "firstTwoReportingDates": {
+          "engagedViews": 28292,
+          "subscribersGained": 35,
+          "per1000": 1.2371
+        },
+        "firstSevenReportingDates": {
+          "engagedViews": 57204,
+          "subscribersGained": 69,
+          "per1000": 1.2062
+        }
+      },
+      "otherSevenReportingDateCohort": [
+        {
+          "id": "E3S-Hqers-k",
+          "engagedViews": 70,
+          "subscribersGained": 0
+        },
+        {
+          "id": "7EQQvWaj2l0",
+          "engagedViews": 286,
+          "subscribersGained": 0
+        },
+        {
+          "id": "vgdyk12zUqk",
+          "engagedViews": 377,
+          "subscribersGained": 0
+        }
+      ],
+      "note": "Missing reporting days within mature windows not imputed as zero; sums of reported rows only. Small denominators; no causal claim."
+    },
+    "nextEditorial": {
+      "romanSurgery": {
+        "status": "PAPER_EDIT_REFINED_NOT_BOOKED_NOT_GENERATED",
+        "selected": "Why Did Roman Surgeons Carry Tools Like These?",
+        "titlesAndCovers": [
+          [
+            "Why Did Roman Surgeons Carry Tools Like These?",
+            "Actual public-domain bronze scalpel foreground, reconstruction of a doctor's hand holding tool over a non-graphic model behind."
+          ],
+          [
+            "This 2,000-Year-Old Scalpel Looks Almost Modern",
+            "Macro actual blade, plausible reconstructed use behind."
+          ],
+          [
+            "40 Surgical Tools Were Found in One Roman House",
+            "One authentic Roman instrument foreground, illustrated open tool roll behind; no claim the depicted Met object came from Pompeii."
+          ]
+        ],
+        "script": "This Roman scalpel looks almost modern. But it is nearly two thousand years old. At Pompeii, archaeologists found forty surgical instruments in a building now called the House of the Surgeon. Roman doctors used scalpels to cut, hooks to probe and forceps to remove fragments of bone. Some tools look surprisingly familiar. But familiar instruments did not mean modern medicine: the Romans did not understand infection as we do today. The remarkable part is how much the tools resemble our own.",
+        "shots": "0–2s reconstruction hand uses scalpel on a non-graphic practice model; 2–7s actual Met artifact macro (not from Pompeii); 7–15s animated opening of reconstructed tool roll; 15–25s distinct physical action of hook and forceps on model; 25–37s return to genuine object, close on familiar form and spoken payoff. No text. Clearly label reconstruction in narration or description, not as evidence.",
+        "description": "Roman surgery used remarkably familiar instruments. Pompeii's House of the Surgeon contained forty tools. The bronze scalpel shown is a separate Roman artifact in the Metropolitan Museum of Art (74.51.5327, public domain); scenes of use are illustrative reconstructions. Sources: The Met https://www.metmuseum.org/art/collection/search/244206 and Western Australian Museum https://museum.wa.gov.au/pompeii2010/daily-life/medicine/index.html. #RomanHistory #AncientMedicine #BizarrePast",
+        "sources": [
+          "https://www.metmuseum.org/art/collection/search/244206",
+          "https://museum.wa.gov.au/pompeii2010/daily-life/medicine/index.html"
+        ],
+        "testVariable": "Physical tool action before explanation; exact Callum and all other settings retained",
+        "price": "No new quote or generation; full AV review route and actual checklist still missing."
+      },
+      "tycho": "Existing revised paper brief unchanged",
+      "digervarden": "Candidate only"
+    },
+    "credits": {
+      "higgsfieldBalance": 2760.19,
+      "newHiggsfieldCredits": 0,
+      "vidIQReadCreditsConfirmed": 10,
+      "extensionReportCharge": "unconfirmed; extension not connected",
+      "purchases": 0,
+      "ads": 0
+    },
+    "bookingChanges": 0,
+    "publicCheck": "Public search did not locate exact channel upload; direct public URLs inaccessible through search. Authenticated owned uploads and TikTok report verify Glass."
   }
 }
