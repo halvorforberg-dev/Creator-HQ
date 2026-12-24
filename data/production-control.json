@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T16:35:00+01:00",
+  "updatedAt": "2026-12-24T18:39:00+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-24T16:35:00+01:00",
-      "evidence": "Latest 35 Higgsfield uploaded video resources, 46 owned YouTube uploads, actual empty Metricool queue through Dec31; no new approved reserve identified. Prior project review zero approved; unlinked media coverage not exhaustive.",
+      "lastVerifiedAtOslo": "2026-12-24T18:39:00+01:00",
+      "evidence": "50 latest Higgsfield uploaded video resources, 46 owner uploads, empty actual queue and prior approved project inventory; unlinked media not exhaustive",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -20482,5 +20482,118 @@
     },
     "bookingChanges": 0,
     "publicCheck": "Public search did not locate exact channel upload; direct public URLs inaccessible through search. Authenticated owned uploads and TikTok report verify Glass."
+  },
+  "publicationPostflight20261224": {
+    "checkedAtOslo": "2026-12-24T18:39:00+01:00",
+    "authority": "2026-12-23 21:23 checklist and existing cadence/reliability/cover controls",
+    "status": "MISSED_18_00_NO_BOOKING_NO_PUBLICATION_VERIFIED",
+    "queue": {
+      "brandId": 7296504,
+      "range": "2026-12-24 through 2026-12-31",
+      "futureBookings": 0,
+      "tomorrowDec25": "no verified booking",
+      "ownedUploadsChecked": 46,
+      "caesarRomanSurgeryTychoTitleMatches": 0,
+      "tiktokTodayRows": 0
+    },
+    "weekly": {
+      "publishedUnique": 1,
+      "target": 4,
+      "dec26RomanSurgery": "editorial only; 48h export deadline missed at 18:00 Dec24",
+      "dec27Tycho": "editorial only; not booked"
+    },
+    "caesar": {
+      "status": "HOLD_VISUAL_PAYOFF_AND_FULL_AV",
+      "masterSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "freshMasterMaterialized": true,
+      "duration": 37.48,
+      "dimensions": "1080x1920",
+      "freshVisualReview": "2-second frame samples of actual master confirm repeated three closed chests at start and around 8–14s; still portrait at 4–8s and end. No visually clear ransom increase. Sampled review only; audible playback/voice-match and full motion not verified.",
+      "repair": {
+        "scope": "One 5s moving insert, two equal silver piles followed by three additional piles, no overlay numbers or text; illustrative, aligned to actual Callum narration. Retain original take and other clips; no new full film generation.",
+        "quote": {
+          "model": "seedance_2_6",
+          "duration": 5,
+          "credits": 35,
+          "quoteRef": "quote:Imc-f-GeRBbfAad5tstVzg",
+          "status": "PRICE_ONLY_NOT_SUBMITTED"
+        },
+        "decision": "No generation pending actual speech alignment and full AV QA route; no original overwritten; no duplicate. Native cover still unverified."
+      }
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "evidence": "50 latest Higgsfield uploaded video resources, 46 owner uploads, empty actual queue and prior approved project inventory; unlinked media not exhaustive"
+    },
+    "youtube": {
+      "subscribers": 127,
+      "views": 136021,
+      "videoCount": 46,
+      "glass": {
+        "id": "5I7cCtSaSEY",
+        "status": "public processed",
+        "views": 344,
+        "likes": 14,
+        "comments": 0,
+        "url": "https://www.youtube.com/shorts/5I7cCtSaSEY"
+      }
+    },
+    "tiktok": {
+      "glass": {
+        "id": "7722177540630105366",
+        "views": 252,
+        "url": "https://www.tiktok.com/@bizzare.past/video/7722177540630105366"
+      }
+    },
+    "analytics": {
+      "glassDailyRows": 0,
+      "glassEngagedViews": null,
+      "glassSubscribersGained": null,
+      "glassRetention": null,
+      "glassStayedToWatch": null,
+      "matchedAge": "Previous preflight first two reporting dates: toe 35/28292=1.24 per thousand; five recent Shorts 1/1249=0.80; not exact 24h, no new values."
+    },
+    "nextEditorial": {
+      "romanSurgery": "Rechecked public domain Met scalpel 74.51.5327, Western Australian Museum's 40-tool claim and distinct functions. No copyrighted Pompeii images used. Preserve approved paper edit; use the actual Met object as separate evidence, illustrative practice model in action. No generated media, no booking.",
+      "writerCandidate": {
+        "status": "FACT_CHECKED_CANDIDATE_NOT_RIGHTS_CLEARED_NOT_BOOKED",
+        "titleOptions": [
+          "This 250-Year-Old Machine Could Write Its Own Letters",
+          "The Mechanical Boy You Could Program in 1774",
+          "A Clockwork Writer That Could Change Its Message"
+        ],
+        "script": "Did you know a mechanical boy could write its own message in 1774? Its quill moves across the paper, but nobody is holding its hand. Swiss watchmakers built the Writer using clockwork. Inside, a mechanism controls the movement of its arm and the position of the paper. And the surprising part? It could be programmed to write up to forty characters. Long before electronics, this little figure could turn mechanical instructions into handwriting. The original is now on display in Neuchâtel, awaiting repair.",
+        "coverDirections": [
+          "Quill physically moving on paper with historically accurate illustrated figure behind",
+          "Close mechanical hand and quill with gear mechanism behind",
+          "Two-part view of mechanical figure and programmable mechanism, no text"
+        ],
+        "description": "The Writer is a programmable clockwork automaton completed in 1774. It could write up to forty characters. The original is currently out of working order; any moving reconstruction is illustrative. Sources: Musée d’art et d’histoire de Neuchâtel object AA 2 and its automata exhibition page. #Automata #HistoryOfTechnology #BizarrePast",
+        "sources": [
+          "https://collections.mahn.ch/de/notice/aa-2-automate-l-ecrivain-4c56a476-8b6e-431f-aa2a-b90ed1abd7a5",
+          "https://www.mahn.ch/en/expositions/automates-jaquet-droz"
+        ],
+        "rights": "Museum images not verified for commercial reuse; no image copied or generation started. Confirm project/backlog duplicate check and rights before producing.",
+        "test": "Physical function before explanation; hold other variables steady. No line-count claim because museum sources differ."
+      }
+    },
+    "notes": {
+      "handoff": "Library copy read",
+      "checklist": "Exact file not located in /agent_notes or Library title search; applied explicit latest user prompt"
+    },
+    "credits": {
+      "higgsfieldBalance": 2760.19,
+      "newHiggsfield": 0,
+      "quoteOnly": 35,
+      "vidIQReadCredits": 10,
+      "purchases": 0,
+      "ads": 0
+    },
+    "publicVerification": "Search found no matching Caesar upload, direct YouTube/TikTok URLs inaccessible through web; authenticated provider evidence used.",
+    "changes": {
+      "bookings": 0,
+      "published": 0,
+      "publicComments": 0
+    }
   }
 }
