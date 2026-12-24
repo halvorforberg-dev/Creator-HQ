@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T18:30:14+01:00",
+  "updatedAt": "2026-12-24T16:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1155,13 +1155,13 @@
       "notificationRevision": 9,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec23 evening: Dec24 Caesar 18:00 booking deadline missed. Metricool empty Dec23–30; 46 owned YouTube uploads, no matching candidate. Exact draft was previously hash-verified; fresh download unavailable (DNS/web access). Full perceptual AV and cover QA still absent. Four projects, 26 video assets, zero approved placements, empty Editing Room. No verified reserve or new booking.",
+      "summary": "Dec24: exact Caesar draft recovered from Library, hash matched and sampled visually; central increase not clearly depicted. No confirmed booking through Dec31; no verified reserve. See linked Dec24 alert for specific visual blocker.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Reuse existing Caesar export; obtain full audiovisual and cover review before any safe booking; do not regenerate or duplicate. Roman Surgery paper edit and source clearance refined independently; no new generation until quote, duplicate and QA route are confirmed.",
+      "action": "Follow Dec24 actual-master repair and full AV/cover review; do not publish unchecked material or duplicate.",
       "latestControl": "data/production-control.json#publicationPostflight20261223",
       "latestEvidence": {
         "controlCommit": "0e6c4b7bfb5cc59e6235c3bc55623db9028994b3",
@@ -1182,7 +1182,11 @@
         "tiktok": "https://www.tiktok.com/@bizzare.past/video/7719950669947440406",
         "verifiedUnassignedReserve": 0,
         "credits": 29.14
-      }
+      },
+      "latestProgressAt": "2026-12-24T16:35:00+01:00",
+      "relatedLinks": [
+        "https://github.com/halvorforberg-dev/Creator-HQ/commit/1eb471e6dca6bc8508005d84fea83f5dfe214af9"
+      ]
     },
     {
       "id": "bizarre-glass-duplicate-generation-2026-12-20",
@@ -1239,6 +1243,26 @@
         "youtubeId": "5I7cCtSaSEY",
         "tiktokId": "7722177540630105366"
       }
+    },
+    {
+      "id": "bizarre-dec24-caesar-visual-payoff-blocker-2026-12-24",
+      "channel": "Bizarre Past",
+      "category": "quality_gate_blocker",
+      "state": "open",
+      "severity": "blocker",
+      "confirmed": true,
+      "confirmedAt": "2026-12-24T16:35:00+01:00",
+      "notificationRevision": 1,
+      "source": {
+        "type": "actual_library_master_hash_and_sampled_visual_review_plus_authenticated_queue",
+        "control": "data/production-control.json#publicationPreflight20261224",
+        "controlCommit": "1eb471e6dca6bc8508005d84fea83f5dfe214af9",
+        "masterSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+        "metricoolBrandId": 7296504
+      },
+      "summary": "Dec24 16:35: Caesar not booked for 18:00; exact 37.48s master recovered from Library and visually sampled directly. Repeated similar closed chests do not visibly establish the central ransom increase; portrait inserts interrupt motion. Selected chest cover was visually inspected, but not natively selected. Actual audible listening and full motion QA remain unavailable. No approved reserve or new booking identified.",
+      "action": "Keep original clips and exact Callum narration. Recut around a genuinely distinct visual ransom increase and actual speech, reduce early static portrait, verify new export/hash, full perceptual AV and native cover before a fresh 18:00 slot. Do not publish or spend on duplicate or unquoted generation. Roman Surgery paper edit refined independently.",
+      "ownerActionRequired": false
     }
   ]
 }
