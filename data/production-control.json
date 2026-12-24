@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T18:30:14+01:00",
+  "updatedAt": "2026-12-24T12:05:29+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -20226,5 +20226,92 @@
     },
     "bookingChanges": 0,
     "publicPlayback": "Public direct links inaccessible; authenticated YouTube and Metricool data confirm Glass."
+  },
+  "bizarrePastProductionPreflight20261224": {
+    "checkedAtOslo": "2026-12-24T12:05:29+01:00",
+    "scope": "Bizarre Past only. User decision 2026-12-23 21:23 Oslo controls future productions; existing bookings and approved settings unchanged.",
+    "sources": {
+      "handoff": "/agent_notes/bizarre-past-editorial-handoff.md read from its Library copy",
+      "checklist": "Exact /agent_notes/bizarre-past-shorts-growth-checklist.md not present in the accessible folder; applied the explicit December 23 decision in chat for editorial work. Restore/read the actual checklist before paid production.",
+      "controls": "productionReliability20261125, scriptFirstCreditEfficiency20261129, bizarrePastTextFreeCoverPolicy20261212, bizarrePastWeeklyCadence20261213, bizarrePastFamousPeoplePilot20261213, bizarrePastOlderFinds20261213"
+    },
+    "queue": {
+      "metricoolBrandId": 7296504,
+      "checkedThrough": "2026-12-31",
+      "futureBookingsFound": 0,
+      "ownedYouTubeVideosChecked": 46,
+      "noFurtherPage": true,
+      "titleMatchesForNextCandidates": 0,
+      "existingBookingsChanged": 0
+    },
+    "caesar": {
+      "status": "HOLD_UNBOOKED_DEC24_DEADLINE_MISSED",
+      "targetWas": "2026-12-24T18:00:00+01:00",
+      "bookingDeadlineMissed": "2026-12-23T18:00:00+01:00",
+      "existingDraftLibraryId": "libfile_fde3_f-f878c0fec87881918409f1218396213b_a051186db4148191abb75d7b8656c8bb",
+      "previewLibraryId": "libfile_fde3_f-a6d8595142948191946eb93798bb3870_a051186db4148191abb75d7b8656c8bb",
+      "selectedCoverConcept": {
+        "name": "Caesar-skattekister.png",
+        "libraryId": "libfile_fde3_f-d298570acfe88191b7a340e621402d1d_a051186db4148191abb75d7b8656c8bb",
+        "status": "approved visual direction, not verified as native cover; modern illustration, not evidence"
+      },
+      "recovery": "Keep all original clips and Callum take. Existing master and lightweight preview now located, but the held master cannot pass unchanged. Recut against actual speech: a moving ransom/coin action immediately; the 20-to-50 change clearly visual and explicitly attributed to Plutarch in sound and metadata, not a documented contemporary payment; hold audible final line. Use the approved chest concept only if verified within the native cover path, leaving video art and recording unchanged unless materially improved in the recut. Require a distinct new export/hash and full played AV before any new slot. No new generation or uploads."
+    },
+    "reserve": {
+      "lastVerifiedApprovedUnassigned": 0,
+      "lastVerifiedAt": "2026-12-23T18:30:14+01:00",
+      "currentRun": "No new approved reserve identified; queue/owned-list/job-list don't exhaust unlinked media."
+    },
+    "nextEditorial": {
+      "tycho": {
+        "brief": "data/bizarre-past-tycho-brahe-brass-nose-short-brief-2026-12-13.md",
+        "commit": "1f43f41d4added835a8dafc036d08f5df3d95dea",
+        "status": "REVISED_PREPRODUCTION_NOT_PRICED_NOT_GENERATED_NOT_BOOKED",
+        "selectedTitle": "The Astronomer Who Wore a Metal Nose",
+        "paperDurationSecondsAt150wpm": 34,
+        "primarySources": [
+          "https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death/",
+          "https://www.rijksmuseum.nl/en/collection/object/Portret-van-Tycho-Brahe-op-veertigjarige-leeftijd-zonder-muts--3b64e8e22973adacd356d0603de93036"
+        ],
+        "testVariable": "Show physical function/action before explanation."
+      },
+      "digervarden": "Existing candidate retained; verified 2018 photo/credits and publisher terms previously documented. Descent source still not actually reviewed; don't add 2021 visuals as evidence or reuse unclear audio. No date moved.",
+      "olderReserve": "Syltholm birch pitch remains first older reserve, not production-cleared: verify exact figure/third-party credit, commercial use, and living reveal; wooden wells next.",
+      "week": "Dec21–27: one verified unique Short so far. Dec26 Roman Surgery and Dec27 Tycho were editorial possibilities, not bookings. Any slot subject to export 48h before and full actual AV plus native cover and booking by 18:00 previous day."
+    },
+    "postflightGlass": {
+      "metricoolId": 480382470,
+      "status": "PUBLISHED_BOTH",
+      "scheduledAt": "2026-12-22T18:00:00+01:00",
+      "youtube": {
+        "url": "https://www.youtube.com/shorts/5I7cCtSaSEY",
+        "publishedAtOslo": "2026-12-22T18:12:58+01:00",
+        "rawViews": 335
+      },
+      "tiktok": {
+        "url": "https://www.tiktok.com/@bizzare.past/video/7722177540630105366",
+        "rawViews": 252
+      },
+      "matchedAgeMetrics": {
+        "latestReportingDay": "2026-12-21",
+        "glassRow": false,
+        "engagedViews": null,
+        "subscribersGained": null,
+        "subscribersPer1000Engaged": null,
+        "stayedToWatch": null,
+        "retention": null,
+        "sevenDaysMature": false
+      },
+      "note": "Raw counts at check time, not exact 24h or 7d; do not mix platforms or classify missing as zero. Preserve published media; no retroactive QA pass."
+    },
+    "credits": {
+      "higgsfieldIncludedBalance": 2760.19,
+      "higgsfieldNewSpend": 0,
+      "recentHiggsfieldJobsChecked": 50,
+      "activeRecentHiggsfieldJobs": 0,
+      "vidIQReadCreditsConfirmed": 10,
+      "purchases": 0,
+      "ads": 0
+    }
   }
 }
