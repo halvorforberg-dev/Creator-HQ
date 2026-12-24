@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T16:35:00+01:00",
+  "updatedAt": "2026-12-24T18:39:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1252,7 +1252,7 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-24T16:35:00+01:00",
-      "notificationRevision": 1,
+      "notificationRevision": 2,
       "source": {
         "type": "actual_library_master_hash_and_sampled_visual_review_plus_authenticated_queue",
         "control": "data/production-control.json#publicationPreflight20261224",
@@ -1260,9 +1260,20 @@
         "masterSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
         "metricoolBrandId": 7296504
       },
-      "summary": "Dec24 16:35: Caesar not booked for 18:00; exact 37.48s master recovered from Library and visually sampled directly. Repeated similar closed chests do not visibly establish the central ransom increase; portrait inserts interrupt motion. Selected chest cover was visually inspected, but not natively selected. Actual audible listening and full motion QA remain unavailable. No approved reserve or new booking identified.",
-      "action": "Keep original clips and exact Callum narration. Recut around a genuinely distinct visual ransom increase and actual speech, reduce early static portrait, verify new export/hash, full perceptual AV and native cover before a fresh 18:00 slot. Do not publish or spend on duplicate or unquoted generation. Roman Surgery paper edit refined independently.",
-      "ownerActionRequired": false
+      "summary": "Dec24 18:39: planned 18:00 Caesar release missed. Actual Metricool queue empty through Dec31, no matching upload among 46 owned YouTube videos, no Dec24 TikTok video in provider report. Same exact master inspected again; no clear visual ransom increase. No approved reserve identified.",
+      "action": "Use original Callum take and source clips; one targeted five-second insert priced at 35 included credits, not submitted. Verify speech alignment, full actual audiovisual QA and native cover before booking a future 18:00 slot. Roman Surgery Dec26 export deadline also missed; keep editorial preparation without assuming booking.",
+      "ownerActionRequired": false,
+      "lastCheckedAt": "2026-12-24T18:39:00+01:00",
+      "latestEvidence": {
+        "controlCommit": "3bf22939ec59033fd086b7dca0529d55b7aec59b",
+        "masterSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+        "fullAvQa": false,
+        "bookings": 0,
+        "reserve": 0,
+        "repairQuoteCredits": 35,
+        "repairSubmitted": false,
+        "higgsfieldBalance": 2760.19
+      }
     }
   ]
 }
