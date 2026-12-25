@@ -20915,6 +20915,36 @@
     "writes": {
       "providerChanges": 0,
       "publicComments": 0
+    },
+    "leadershipFollowup": {
+      "checkedAtOslo": "2026-12-25T19:06:00+01:00",
+      "source": "Native YouTube Shorts grid and TikTok public video plus Metricool",
+      "youtube": {
+        "gridCoverConfirmed": true,
+        "cover": "Actual first Shorts grid card shows approved text-free Caesar holding two open treasure chests with pirates in background.",
+        "gridRawViewsDisplayed": 0,
+        "channelSubscribers": 127,
+        "publicVideoCount": 47,
+        "aiLabelVisible": true,
+        "playback": "Short page and title loaded, but cloud player stayed buffering after one reload. Other prior native provider status processed/public. Not verified full native playback; no evidence the video is unavailable to all viewers."
+      },
+      "tiktok": {
+        "publicPageConfirmed": true,
+        "aiLabelVisible": true,
+        "videoFramesChanged": true,
+        "likesShown": 2,
+        "commentsShown": 0,
+        "rawViews": null,
+        "previousRawViews95At": "2026-12-25T18:37:36+01:00"
+      },
+      "metricool": {
+        "bothPublished": true,
+        "futureBookingsThrough20270101": 0,
+        "analyticsRowsYoutube": 0,
+        "analyticsRowsTiktok": 0,
+        "missingMetricsNotZero": true
+      },
+      "decision": "No upload, edit, or booking. Continue routine 24h/7d measurement and check YouTube playback/early distribution in next scheduled review. User already notified both links 18:22; report cover verification, available preliminary metrics and playback limitation."
     }
   }
 }
