@@ -20677,5 +20677,60 @@
       "purchases": 0,
       "ads": 0
     }
+  },
+  "bizarrePastCaesarFinalRelease20261225": {
+    "checkedAtOslo": "2026-12-25T12:42:00+01:00",
+    "status": "QA_PASS_PROVIDER_BOOKED_BOTH_PENDING_NOT_YET_PUBLISHED",
+    "userAuthority": "25 December 10:15 Oslo explicit same-day release; timing exception only, not QA",
+    "title": "Why Did Julius Caesar Raise His Own Ransom?",
+    "master": {
+      "libraryId": "libfile_fde3_f-fc50f95d43008191a3af515219963c04_a051186db4148191abb75d7b8656c8bb",
+      "higgsfieldMediaId": "f2206e64-459c-479c-b16f-162914d559a2",
+      "sha256": "eab9c535cc12e9d37d5a4fa89c9580697e9938be53c5fcbbc111f20448d57564",
+      "seconds": 37.48,
+      "dimensions": "1080x1920",
+      "fps": 25,
+      "frames": 937,
+      "decodedPCM": "ea10174adc57157ed27b2450dc95261d786030cff568777d3826210b31aafffb",
+      "audio": "Original Callum exactly unchanged, no source-generated audio",
+      "fullDecode": true
+    },
+    "repair": {
+      "silverJob": "ef4f9923-1e34-48ab-bea5-826ce00d07c9",
+      "captureJob": "e16289a1-3217-48b7-a79f-3b9d51b82e8f",
+      "change": "Eliminate early static cameo; moving chest gesture through 7.72, retain silver comparison; show surrender 27.52–32.52, shorten final public-domain intaglio to one second."
+    },
+    "qa": {
+      "first": "1a8a9bdc-acff-4772-ac7a-932aed0b8e58 HOLD only static repetition/capture not shown, voice/source/20→50 passed",
+      "final": "22b0738d-263a-44a3-895d-d6efabffb100 PASS all seven gates on exact final video, full AV provider analysis corroborated by local temporal frames and identical decoded original audio; no material blockers"
+    },
+    "booking": {
+      "metricoolId": 485445486,
+      "uuid": "3998875401940454936",
+      "date": "2026-12-25T18:00:00+01:00",
+      "brand": 7296504,
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "draft": false,
+      "mediaUrl": "https://static.metricool.com/video/5657233/202612/fef8a3c31c9d4c5b.mp4",
+      "mediaSHAVerified": true,
+      "thumbnailUrl": "https://static.metricool.com/common/202612/7296504-mtr_1576184542845635153.jpg",
+      "thumbnail": "Approved Caesar holding two open silver chests; provider JPEG 720x1280 visually verified, SSIM 0.98852 vs uploaded original; actual Shorts display verify after publication",
+      "tiktokFrameMs": 5070,
+      "AIFlagsBoth": true,
+      "notifySubscribersCheckedInUI": true,
+      "notifySubscribersReadbackOmitted": true,
+      "description": "Source attribution and explicit AI-assisted reconstruction, three hashtags, no added music."
+    },
+    "credits": {
+      "balanceBefore": 2725.19,
+      "balanceAfter": 2688.63,
+      "repairQuote": 35,
+      "actualTotalIncludedDelta": 36.56,
+      "extraPurchases": 0,
+      "ads": 0
+    },
+    "next": "16:35 Oslo verify same single booking and exact assets, do not rebook; 18:00 release; 19:00 native postflight both links, cover and first-hour figures. Measure matched age 24h and 7d. Notify Halvor only verified live or real blocker."
   }
 }
