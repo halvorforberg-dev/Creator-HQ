@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-24T18:39:00+01:00",
-      "evidence": "50 latest Higgsfield uploaded video resources, 46 owner uploads, empty actual queue and prior approved project inventory; unlinked media not exhaustive",
+      "lastVerifiedAtOslo": "2026-12-25T16:35:00+01:00",
+      "evidence": "Current provider project inventory and owner uploads/queue, not exhaustive of unlinked media. Caesar assigned today, not a reserve.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -20732,5 +20732,95 @@
       "ads": 0
     },
     "next": "16:35 Oslo verify same single booking and exact assets, do not rebook; 18:00 release; 19:00 native postflight both links, cover and first-hour figures. Measure matched age 24h and 7d. Notify Halvor only verified live or real blocker."
+  },
+  "publicationPreflight20261225": {
+    "checkedAtOslo": "2026-12-25T16:35:00+01:00",
+    "status": "QA_PASS_BOOKED_BOTH_PENDING_NOT_YET_PUBLISHED",
+    "today": {
+      "title": "Why Did Julius Caesar Raise His Own Ransom?",
+      "bookingId": 485445486,
+      "uuid": "3998875401940454936",
+      "brandId": 7296504,
+      "youtubeChannelId": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "date": "2026-12-25T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "draft": false,
+      "privacy": "public",
+      "mediaUrl": "https://static.metricool.com/video/5657233/202612/fef8a3c31c9d4c5b.mp4",
+      "sha256": "eab9c535cc12e9d37d5a4fa89c9580697e9938be53c5fcbbc111f20448d57564",
+      "freshDownloadHashMatch": true,
+      "qa": "Re-read completed deep actual audiovisual review 22b0738d-263a-44a3-895d-d6efabffb100, PASS all seven gates. Exact booked bytes match the documented final approved master. Original Callum audio retained per earlier verified PCM match.",
+      "cover": {
+        "url": "https://static.metricool.com/common/202612/7296504-mtr_1576184542845635153.jpg",
+        "sha256": "2135553946991a8e4870609c7e888955f793e543aa76f21e5f1c17142fd05937",
+        "dimensions": "720x1280",
+        "providerFrameMs": 5070,
+        "previousVisualApproval": true,
+        "freshVisualInspection": "Fresh JPEG downloaded and resized; connector did not return native image in this run. Actual native published thumbnail remains to be verified."
+      },
+      "metadata": "Current queue title, English source attribution, public domain portrait credit, reconstruction disclosure, three hashtags, YouTube short/public/education/not for kids and AI label on both match booking.",
+      "ownedUploadsChecked": 46,
+      "duplicateMatches": 0,
+      "publicVideoIds": null
+    },
+    "queue": {
+      "through": "2027-01-02",
+      "confirmedBookingCount": 1,
+      "tomorrow": "No actual booking Dec26; Roman Surgery is editorial only, export deadline missed; no ready reserve. Tycho Dec27 editorial only. No speculative new booking or change."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "checkedFourProjects": true,
+      "approvedProjectVideoAssets": 0,
+      "editingRoomProjects": 0,
+      "scope": "Current provider project inventory and owner uploads/queue, not exhaustive of unlinked media. Caesar assigned today, not a reserve."
+    },
+    "weekly": {
+      "publishedUnique": 1,
+      "bookedUnique": 1,
+      "target": 4
+    },
+    "growth": {
+      "glass": {
+        "youtubeId": "5I7cCtSaSEY",
+        "rawViews": 347,
+        "engagedViews": 158,
+        "subscribersGained": 1,
+        "averageViewPercentage": 84.15,
+        "per1000": 6.3291,
+        "reportingDate": "2026-12-22",
+        "window": "Only one reporting date, not exact 24h or 7d",
+        "stayedToWatch": null,
+        "tiktokViews": 253,
+        "tiktokId": "7722177540630105366"
+      },
+      "toeAndTypical": "Retain previously documented first-two-reporting-date benchmark, not comparable to one reporting date; no new matched 24h/7d window."
+    },
+    "editorial": {
+      "romanSurgery": "Reverified Met public domain Roman bronze scalpel 74.51.5327, first–second century, 8.71 cm; Western Australian Museum confirms 40 instruments in Pompeii House of Surgeon and functions of scalpels/hooks/forceps. Preserve three title directions, paper edit, action-first single test variable and source separation. No new generation or booking in publication watch.",
+      "sources": [
+        "https://www.metmuseum.org/art/collection/search/244206",
+        "https://museum.wa.gov.au/pompeii2010/daily-life/medicine/index.html"
+      ]
+    },
+    "notes": {
+      "handoff": "Read complete Library search snippet dated Dec22.",
+      "checklist": "Exact note not found at /agent_notes or in Library title search; explicit latest rules used."
+    },
+    "credits": {
+      "higgsfieldBalance": 2688.63,
+      "newGenerationCredits": 0,
+      "vidIQReadCredits": 10,
+      "purchases": 0,
+      "ads": 0
+    },
+    "publicCheck": "Public search returned a different similarly named channel; exact connected channel public web open inaccessible. Authenticated owner/Metricool used instead.",
+    "changes": {
+      "bookings": 0,
+      "published": 0,
+      "publicComments": 0
+    }
   }
 }
