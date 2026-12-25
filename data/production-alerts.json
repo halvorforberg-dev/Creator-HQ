@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T18:39:00+01:00",
+  "updatedAt": "2026-12-25T16:35:00+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1248,7 +1248,7 @@
       "id": "bizarre-dec24-caesar-visual-payoff-blocker-2026-12-24",
       "channel": "Bizarre Past",
       "category": "quality_gate_blocker",
-      "state": "open",
+      "state": "resolved",
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-24T16:35:00+01:00",
@@ -1263,7 +1263,7 @@
       "summary": "Dec24 18:39: planned 18:00 Caesar release missed. Actual Metricool queue empty through Dec31, no matching upload among 46 owned YouTube videos, no Dec24 TikTok video in provider report. Same exact master inspected again; no clear visual ransom increase. No approved reserve identified.",
       "action": "Use original Callum take and source clips; one targeted five-second insert priced at 35 included credits, not submitted. Verify speech alignment, full actual audiovisual QA and native cover before booking a future 18:00 slot. Roman Surgery Dec26 export deadline also missed; keep editorial preparation without assuming booking.",
       "ownerActionRequired": false,
-      "lastCheckedAt": "2026-12-24T18:39:00+01:00",
+      "lastCheckedAt": "2026-12-25T16:35:00+01:00",
       "latestEvidence": {
         "controlCommit": "3bf22939ec59033fd086b7dca0529d55b7aec59b",
         "masterSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
@@ -1273,6 +1273,14 @@
         "repairQuoteCredits": 35,
         "repairSubmitted": false,
         "higgsfieldBalance": 2760.19
+      },
+      "resolvedAt": "2026-12-25T16:35:00+01:00",
+      "resolution": {
+        "source": "Completed Higgsfield deep AV QA 22b0738d-263a-44a3-895d-d6efabffb100 plus authenticated Metricool booking and fresh exact media hash",
+        "controlCommit": "8f63d8d8f3ff17f02d322a88e86e79c0e93ad4b2",
+        "bookingId": 485445486,
+        "masterSha256": "eab9c535cc12e9d37d5a4fa89c9580697e9938be53c5fcbbc111f20448d57564",
+        "status": "Both pending for 18:00; no publication claim; December 24 missed release retained as historical fact."
       }
     }
   ]
