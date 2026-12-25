@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T18:39:00+01:00",
+  "updatedAt": "2026-12-25T10:20:09+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -20594,6 +20594,88 @@
       "bookings": 0,
       "published": 0,
       "publicComments": 0
+    }
+  },
+  "bizarrePastCaesarRevisionPreflight20261225": {
+    "checkedAtOslo": "2026-12-25T10:20:09+01:00",
+    "authority": "December 23 21:23 checklist and existing cadence, reliability and native cover controls; December 25 request to publish today considered without treating it as completed QA.",
+    "status": "REVISED_CUT_VERIFIED_TECHNICALLY_NOT_FULL_AV_NOT_BOOKED",
+    "queue": {
+      "metricoolBrandId": 7296504,
+      "checkedThrough": "2027-01-02",
+      "confirmedPostsFound": 0,
+      "ownedYouTubeUploadsChecked": 46,
+      "caesarMatch": false,
+      "newBookings": 0
+    },
+    "review": {
+      "filename": "Bizarre-Past-Caesar-Ransom-Review-2026-12-24.mp4",
+      "libraryId": "libfile_fde3_f-35a4c1846fb48191b48b823bc81be533_a051186db4148191abb75d7b8656c8bb",
+      "version": 0,
+      "sha256": "d577d37f28e324cca63123709bca24b0b6103284718ce4490faf5f96707ebdbf",
+      "bytes": 25964338,
+      "width": 1080,
+      "height": 1920,
+      "fps": 25,
+      "durationSeconds": 37.48,
+      "technicalDecode": "PASS",
+      "lufs": -16.4,
+      "truePeakDbfs": -2.8,
+      "priorHeldExportSha256": "e8afce4ae16fd35ab42e6c88e6dab231e1ecb594b9ea18b545cc268fdb9defc1",
+      "exactAudioMatch": {
+        "aacEncodedSha256": "ef77b7f86f65f247f4de6fd140beaf7e6275f4db909f8a53b503aad3fdd756b1",
+        "decodedPcmSha256": "ea10174adc57157ed27b2450dc95261d786030cff568777d3826210b31aafffb",
+        "note": "Both original held export and revised MP4 match, no regenerated narration. Prior technical transcript documented Plutarch and 20/50, not direct listening."
+      },
+      "visuals": "Inspected full-timeline 1fps samples plus 3fps on 7.8s to 13.3s. New moving insert displays a second tray receiving more silver; legible before/after, not a literal count or historical reenactment of denominations. Preserve caveat in narration and description. No burned-in text observed in samples. No claim of full perceptual AV.",
+      "priorInsert": {
+        "id": "ef4f9923-1e34-48ab-bea5-826ce00d07c9",
+        "model": "seedance_2_6",
+        "durationSeconds": 5,
+        "reportedDec24Credits": 35,
+        "status": "completed in previous work; reconciles verified balance change from 2760.19 to 2725.19; no new generation December 25."
+      },
+      "cover": {
+        "name": "Caesar-skattekister.png",
+        "role": "Approved concept; modern illustration only; actual cover selection/readback on target YouTube Short not verified."
+      },
+      "remaining": "Full audible and visual playback of this exact SHA through final word, verify revised insert sync and readability without overclaiming exact represented count, and verify native cover/metadata on the correct target. December 25 slot not booked; December 24 is export date of this revision, so Dec25 cannot satisfy 48h; earliest ordinary editorial possibility Dec27 18:00 provided QA and booking by Dec26 18:00, not a booking."
+    },
+    "metadataDraft": {
+      "selectedTitle": "Why Did Julius Caesar Raise His Own Ransom?",
+      "alternatives": [
+        "Caesar Told His Kidnappers to Charge More",
+        "Why Pirates Asked Too Little for Julius Caesar"
+      ],
+      "coverSelected": "Caesar beside open silver chests, image-led and clearly illustrative, not evidence.",
+      "description": "Julius Caesar’s ransom was already high. In Plutarch’s later telling, Caesar insisted the pirates raise it from twenty talents of silver to fifty. Suetonius reports the kidnapping and fifty-talent payment but does not give the price increase. Sources: Plutarch, Life of Caesar 2; Suetonius, Julius 4. Scenes are illustrative reconstructions. #BizarrePast #JuliusCaesar #RomanHistory"
+    },
+    "otherProduction": {
+      "reserve": "No full QA-approved unassigned release found from current owned uploads/queue and recent material; not exhaustive of unlinked assets.",
+      "dec26": "Roman Surgery cannot meet Dec26 48h export deadline; no booking.",
+      "tycho": "Distinct fact-checked candidate unchanged; no approval to skip missing preproduction or QA.",
+      "digervarden": "Preserve status and queue; no new asset rights asserted."
+    },
+    "notes": {
+      "handoff": "Full note read in Library",
+      "checklist": "Exact named note still absent from accessible /agent_notes; apply explicit user instructions and do not pretend it was read."
+    },
+    "glassReporting": {
+      "youtubeId": "5I7cCtSaSEY",
+      "rawViewsAtCheck": 347,
+      "reportingDate": "2026-12-22",
+      "engagedViews": 158,
+      "gainedSubscribers": 1,
+      "averageViewPercentage": 84.15,
+      "gainedPer1000Engaged": 6.33,
+      "sampleBoundary": "One reporting date only, not elapsed 24h or 7 days. Stayed-to-watch unknown. Small denominator, not comparable to prior first-two-day totals. TikTok separate."
+    },
+    "credits": {
+      "higgsfieldBalance": 2725.19,
+      "higgsfieldNewSpendOnDec25": 0,
+      "vidIQReadCreditsConfirmed": 10,
+      "purchases": 0,
+      "ads": 0
     }
   }
 }
