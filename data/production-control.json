@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T10:20:09+01:00",
+  "updatedAt": "2026-12-25T18:37:36+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7640,8 +7640,8 @@
       "minimumPerActiveChannel": 1,
       "definition": "Unpublished, fully QA-approved export, metadata ready, correct channel, appropriate format; prefer matching long-form/Short, never publish wrong format silently or duplicate. Maintain as budget allows; no credit purchases. Replenish after use.",
       "currentVerifiedCount": 0,
-      "lastVerifiedAtOslo": "2026-12-25T16:35:00+01:00",
-      "evidence": "Current provider project inventory and owner uploads/queue, not exhaustive of unlinked media. Caesar assigned today, not a reserve.",
+      "lastVerifiedAtOslo": "2026-12-25T18:37:36+01:00",
+      "evidence": "Four current projects, 26 video assets, no approved placements, no Editing Room projects; no verified unassigned QA-approved complete export; not exhaustive of unlinked media.",
       "whatIfVerifiedCount": 0,
       "whatIfLastVerifiedAtOslo": "2026-12-10T18:33:18+01:00",
       "whatIfEvidence": "Fresh Metricool both brands Dec10–18; AI Tuber 61 catalog rows, no new entries; 4 Higgsfield projects with 26 historical video job assets (one ip_detected, others completed), no Editing Room projects. Known new masters assigned Dec11 and Dec12; no verified unallocated fully QA-approved export. Global AI Tuber queue not exposed, unlinked media not exhaustive.",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-23T18:30:14+01:00",
+  "lastUpdatedAt": "2026-12-25T18:37:36+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -20820,6 +20820,100 @@
     "changes": {
       "bookings": 0,
       "published": 0,
+      "publicComments": 0
+    }
+  },
+  "publicationPostflight20261225": {
+    "checkedAtOslo": "2026-12-25T18:37:36+01:00",
+    "status": "PUBLISHED_BOTH_VERIFIED",
+    "title": "Why Did Julius Caesar Raise His Own Ransom?",
+    "bookingId": 485445486,
+    "uuid": "3998875401940454936",
+    "qaReference": "bizarrePastCaesarFinalRelease20261225",
+    "youtube": {
+      "id": "EcxsjmYBkmA",
+      "url": "https://www.youtube.com/shorts/EcxsjmYBkmA",
+      "public": true,
+      "processed": true,
+      "short": true,
+      "publishedAtOslo": "2026-12-25T18:03:59+01:00",
+      "rawViews": 0,
+      "likes": 0,
+      "comments": 0,
+      "metadataMatches": true,
+      "cover": "Actual YouTube thumbnail inspected: Caesar with two open silver chests, text-free, matches approved motif; returned 640x360 preview with central portrait.",
+      "engagedViews": null,
+      "subscribersGained": null,
+      "retention": null,
+      "stayedToWatch": null
+    },
+    "tiktok": {
+      "id": "7723288426442706198",
+      "url": "https://www.tiktok.com/@bizzare.past/video/7723288426442706198",
+      "providerPublished": true,
+      "publicFeedConfirmed": true,
+      "rawViews": 95,
+      "likes": 2,
+      "comments": 0,
+      "cover": "Booked frame 5070ms confirmed in Metricool; actual native cover not independently visually verified."
+    },
+    "publicWeb": "Exact URLs attempted, not accessible via web tool; connected owner and public TikTok feed corroborate provider statuses.",
+    "channel": {
+      "subscribers": 127,
+      "lifetimeViews": 136053,
+      "publicVideos": 47
+    },
+    "weekly": {
+      "uniquePublished": 2,
+      "target": 4
+    },
+    "queue": {
+      "through": "2027-01-02",
+      "futureBookings": 0,
+      "tomorrow": "Roman Surgery not booked; export and booking deadlines missed; no verified QA-approved reserve."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projectCount": 4,
+      "videoAssets": 26,
+      "approvedPlacements": 0,
+      "editingRoomProjects": 0,
+      "scope": "Provider project inventory and current queue, not exhaustive of unlinked media."
+    },
+    "growth": {
+      "caesar": "First-hour counts preliminary; no 24h/7d window yet.",
+      "glass": {
+        "id": "5I7cCtSaSEY",
+        "rawLifetimeViews": 347,
+        "reportingDay": "2026-12-22",
+        "rawViews": 291,
+        "engagedViews": 158,
+        "subscribersGained": 1,
+        "averageViewPercentage": 84.15,
+        "subscribersPer1000Engaged": 6.3291,
+        "stayedToWatch": null,
+        "tiktokRawViews": 253
+      },
+      "comparison": "Glass first reporting day is not comparable with toe/typical first two reporting dates; no new matched 24h/7d figures."
+    },
+    "editorial": {
+      "romanSurgery": "Met object 74.51.5327 rechecked, 8.71 cm bronze scalpel, first–second century CE. Preserve prior script; distinguish general Roman tools from Pompeii provenance. No generation until checklist and cost/QA workflow secured.",
+      "sources": [
+        "https://www.metmuseum.org/art/collection/search/244206",
+        "https://museum.wa.gov.au/pompeii/daily-life/medicine/index.html"
+      ],
+      "handoff": "Library copy read",
+      "checklist": "Exact file not found; latest explicit user rules applied."
+    },
+    "credits": {
+      "higgsfieldBalance": 2688.63,
+      "newHiggsfieldCredits": 0,
+      "vidIQReadCredits": 20,
+      "purchases": 0,
+      "ads": 0
+    },
+    "writes": {
+      "providerChanges": 0,
       "publicComments": 0
     }
   }
