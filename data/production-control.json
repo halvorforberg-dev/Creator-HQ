@@ -20954,5 +20954,85 @@
     "design": "Small, polished, high-contrast visual signature, placed consistently in a safe corner and readable at phone size. Strong cinematic physical action and recognizable historical subject remain the dominant focus. No other text on the cover.",
     "supersedes": "The text-free cover-only portion of bizarrePastTextFreeCoverPolicy20261212 and later text-free thumbnail guidance. The no-burned-in-text rule for the video itself remains unchanged.",
     "qa": "Inspect actual native cover, preserve clean video master; use separate cover where supported. If cover-only text cannot be set on a platform, do not burn it into the video or weaken the opening. Report a genuine limitation. No duplicate uploads, no additional credit purchase, no changes to existing approved bookings, voice, QA or schedule."
+  },
+  "bizarrePastProductionPreflight20261226": {
+    "checkedAtOslo": "2026-12-26T09:07:00+01:00",
+    "scope": "Bizarre Past only. Cover signature applies to new separate native covers; no changes to already published/booked posts, no paid regeneration solely for label.",
+    "status": "TYCHO_EDITORIAL_PREPRODUCTION_COST_AND_CHECKLIST_HOLD",
+    "queue": {
+      "brandId": 7296504,
+      "checkedFrom": "2026-12-25",
+      "checkedThrough": "2027-01-04",
+      "futureBookingsReturned": 0,
+      "caesar": {
+        "postId": 485445486,
+        "status": "PUBLISHED_BOTH_2026-12-25",
+        "youtube": "https://www.youtube.com/shorts/EcxsjmYBkmA",
+        "tiktok": "https://www.tiktok.com/@bizzare.past/video/7723288426442706198",
+        "note": "Published and approved; do not regenerate or modify."
+      },
+      "ownedVideosChecked": 47,
+      "duplicateMatchesForNextCandidates": 0,
+      "activeRecentHiggsfieldJobs": 0,
+      "latestHiggsfieldRowsChecked": 50,
+      "earliestTheoreticalNewRelease": "2026-12-28T18:00:00+01:00",
+      "conditions": "48h finished export, full actual AV QA and native cover plus booking no later than Dec27 18:00; no booking made. Dec26/27 deadlines missed. No verified ready unassigned reserve; checks not exhaustive of unlinked assets."
+    },
+    "weekly": {
+      "publishedUniqueThisWeek": 2,
+      "topics": [
+        "Flexible Glass",
+        "Caesar"
+      ],
+      "target": 4,
+      "note": "Target not quota; no rush or duplicate."
+    },
+    "tycho": {
+      "brief": "data/bizarre-past-tycho-brahe-brass-nose-short-brief-2026-12-13.md",
+      "briefCommit": "922490aa06f1bce25714e310742c9e52c5623009",
+      "title": "The Astronomer Who Wore a Metal Nose",
+      "source": "https://open.smk.dk/artwork/image/KKSgb7084",
+      "primaryEvidence": "https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death/",
+      "voice": "text2speech_v2 ElevenLabs exact Callum preset 858499d9-fef5-40e1-bc29-b4dc661dc283 from completed job f7f75c9a-7bc1-4ffe-a3b2-322eb2614d16",
+      "cover": {
+        "signatureLibraryId": "libfile_fde3_f-488affb1da6c8191ac6f2ca6a72972e9_a051186db4148191abb75d7b8656c8bb",
+        "placementPreviewLibraryId": "libfile_fde3_f-ea2afa9eb11481918d2b464cdea301e1_a051186db4148191abb75d7b8656c8bb",
+        "sourcePortraitLibraryId": "libfile_fde3_f-c7af5bf3b9f08191bd888911668c2ca5_a051186db4148191abb75d7b8656c8bb",
+        "cleanCropLibraryId": "libfile_fde3_f-b959c109505881918f57df71a90f83fa_a051186db4148191abb75d7b8656c8bb",
+        "status": "Signature and placement preview made without generation; visually checked at mobile size. NOT an approved native cover: final needs separate physical action image and real native check. No text in clean video."
+      },
+      "price": {
+        "balanceIncluded": 2688.63,
+        "plan": "Ultra",
+        "defaultModel": "seedance_2_6",
+        "threeClipsCredits": 480,
+        "voiceCredits": 1.35,
+        "total": 481.35,
+        "target": 95,
+        "disposition": "Default route exceeds target; no generation. Re-quote eligible established lower-cost method and confirm actual checklist and native cover before spending."
+      }
+    },
+    "checklist": {
+      "handoffRead": true,
+      "exactGrowthChecklistAvailable": false,
+      "appliedUserRules": "Dec23 and Dec26 explicit instructions applied to editorial and zero-credit asset prep; prior HQ requires exact checklist before paid production."
+    },
+    "metrics": {
+      "ownedSubscribers": 127,
+      "publicCount": 47,
+      "caesarRawViews": 113,
+      "caesarLikes": 4,
+      "glassRawViews": 347,
+      "glassLikes": 14,
+      "ageMatched24hOr7d": "Unavailable at check; raw snapshots not conversion data. Keep TikTok separate and do not infer missing as zero."
+    },
+    "olderFinds": "Digervarden unchanged; no verified 2021 full media review. Syltholm remains first older reserve then wooden wells.",
+    "spend": {
+      "generationCredits": 0,
+      "purchases": 0,
+      "ads": 0,
+      "bookingChanges": 0
+    },
+    "next": "Reconcile subsequent live queue/reserve/balance. Read actual checklist and confirm native cover before generation, re-quote low-cost approved route, full AV-QA and booking only when gates meet."
   }
 }
