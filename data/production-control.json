@@ -21034,5 +21034,81 @@
       "bookingChanges": 0
     },
     "next": "Reconcile subsequent live queue/reserve/balance. Read actual checklist and confirm native cover before generation, re-quote low-cost approved route, full AV-QA and booking only when gates meet."
+  },
+  "jarvisNoonOversight20261226": {
+    "checkedAtOslo": "2026-12-26T12:00:00+01:00",
+    "status": "TYCHO_LOWER_COST_ROUTE_VERIFIED_NOT_STARTED_OR_BOOKED",
+    "queue": {
+      "confirmedFutureBookings": 0,
+      "checkedThrough": "2027-01-04",
+      "productionAutomationActive": true,
+      "nextProductionCheckOslo": "2026-12-27T09:00:00+01:00",
+      "activeRecentGenerationJobs": 0,
+      "weeklyUniquePublished": 2
+    },
+    "tycho": {
+      "brief": "data/bizarre-past-tycho-brahe-brass-nose-short-brief-2026-12-13.md",
+      "checklist": "Exact current December 23/26 growth checklist now read successfully, including separate Did you know? cover-only label, no film text, full AV QA and native verification; preserve established factual script and actual source portrait. Prior checklist-access hold resolved in leadership.",
+      "quoteOnly": {
+        "model": "magi_2",
+        "durationEachSeconds": 10,
+        "aspect": "9:16",
+        "resolution": "1080p",
+        "generateAudio": false,
+        "enhancePrompt": false,
+        "clips": 3,
+        "creditsPerClip": 25,
+        "videoTotal": 75,
+        "priorVoiceQuote": 1.35,
+        "totalWithVoice": 76.35,
+        "qualityReviewCreditsNotIncluded": true,
+        "quoteRefs": [
+          "quote:GejWb2Lf5mDiANsTVyz1rg",
+          "quote:CyPRlNe9Xf64YCOtqP5GDA",
+          "quote:-xnv_Hm4GRJP_3Jy7smSHA"
+        ],
+        "note": "Three exact December 26 clip prompts from Tycho brief; established MAGI-2 route, not submitted. Requote if refs expired. Reject 481.35 default premium route; stay within prior 80–95 target, no new purchase. Final cover needs physical-action image; prior Cæsar and Glass native YouTube custom cover route worked; TikTok separate covers remain conditional. Same prior verified end-to-end QA route available; verify current actual native controls and asset quality. Production role owns generation; no parallel jobs or calendar promise."
+      }
+    },
+    "metrics": {
+      "youtubeCaesar": {
+        "rawViews": 113,
+        "likes": 4,
+        "viewsAsOfOslo": "2026-12-26T09:07:00+01:00",
+        "latestNativeLikes": 4,
+        "latestNativeComments": 0,
+        "metricoolVideoRow": null,
+        "playback": "Exact native page HTTP 200; title, AI flag, four likes and zero comments visible, player remained buffering in cloud browser. Not evidence of universal outage. Do not repost; check at ordinary evening review."
+      },
+      "tiktokCaesar": {
+        "rawViews": 255,
+        "likes": 2,
+        "comments": 0,
+        "source": "Metricool snapshot before 24h"
+      },
+      "glass": {
+        "youtubeViews": 349,
+        "likes": 14,
+        "metricoolWatchMinutes": 90.5730333333333,
+        "metricoolAverageViewDurationSeconds": 15,
+        "tiktokViews": 253,
+        "tiktokLikes": 1,
+        "source": "Metricool snapshot, not matched-age comparison"
+      },
+      "matched24hCaesar": "not yet mature before 18:04 Oslo; retained data, no conclusion, evening check",
+      "engagedViews": null,
+      "attributedSubscribers": null,
+      "stayedToWatch": null
+    },
+    "credits": {
+      "higgsfieldIncluded": 2688.63,
+      "vidIQTotal": 317,
+      "vidIQRenewewable": 15,
+      "vidIQAddOn": 302,
+      "spentInThisCheck": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "next": "Use existing production job to confirm and render low-cost plan if all gates met; no new bookings today. Verify 24h Cæsar after 18:04 Oslo; compare mature cohorts only. No extra routine chat until evening."
   }
 }
