@@ -20946,5 +20946,13 @@
       },
       "decision": "No upload, edit, or booking. Continue routine 24h/7d measurement and check YouTube playback/early distribution in next scheduled review. User already notified both links 18:22; report cover verification, available preliminary metrics and playback limitation."
     }
+  },
+  "bizarrePastCoverSignature20261226": {
+    "effectiveAt": "2026-12-26T08:11:37+01:00",
+    "scope": "Every new Bizarre Past Short and longform cover, including matching cross-posts where separate cover artwork is supported. Existing published and booked posts stay unchanged.",
+    "exactText": "Did you know?",
+    "design": "Small, polished, high-contrast visual signature, placed consistently in a safe corner and readable at phone size. Strong cinematic physical action and recognizable historical subject remain the dominant focus. No other text on the cover.",
+    "supersedes": "The text-free cover-only portion of bizarrePastTextFreeCoverPolicy20261212 and later text-free thumbnail guidance. The no-burned-in-text rule for the video itself remains unchanged.",
+    "qa": "Inspect actual native cover, preserve clean video master; use separate cover where supported. If cover-only text cannot be set on a platform, do not burn it into the video or weaken the opening. Report a genuine limitation. No duplicate uploads, no additional credit purchase, no changes to existing approved bookings, voice, QA or schedule."
   }
 }
