@@ -21181,5 +21181,61 @@
       "comments": 0
     },
     "publicWeb": "Search returned a different similarly named channel; exact connected YouTube and TikTok URLs inaccessible. Connected owner and Metricool data used."
+  },
+  "jarvisEveningOversight20261226": {
+    "checkedAtOslo": "2026-12-26 19:02:12",
+    "status": "NO_NEW_RELEASE_OR_FUTURE_BOOKING",
+    "queue": {
+      "confirmedFutureBookings": 0,
+      "checkedThrough": "2027-01-03",
+      "weeklyUniquePublished": 2,
+      "weeklyTarget": 4,
+      "qualityBeforeQuota": true
+    },
+    "caesar": {
+      "youtubeId": "EcxsjmYBkmA",
+      "rawViews": 149,
+      "likes": 4,
+      "comments": 0,
+      "measurementSource": "Existing owner postflight 18:37 Oslo, approximately 24h34m after native publication, not exact 24h",
+      "nativeCover": "19:00 independent browser confirmed approved chests cover, exact title and AI label, 4 likes and 0 comments. Normal play click did not start in cloud browser; HTTP 200, issue reported. No universal outage established; do not repeat, repost or change.",
+      "tiktokRawViews": 255,
+      "tiktokLikes": 2,
+      "tiktokComments": 0,
+      "tiktokDataFreshness": "Metricool 19:00 same as prior snapshot; unknown refresh age",
+      "engagedViews": null,
+      "subscribersGained": null,
+      "stayedToWatch": null,
+      "retention": null,
+      "conclusion": "Insufficient matched-age engaged or subscriber data; modest raw views alone, no causal conclusion. Next normal 7d review after Jan 1 18:04 Oslo."
+    },
+    "glass": {
+      "youtubeRawViews": 349,
+      "youtubeLikes": 14,
+      "watchMinutes": 90.5730333333333,
+      "avgViewDurationSeconds": 15,
+      "tiktokRawViews": 253,
+      "tiktokLikes": 1,
+      "source": "Metricool; not matched age"
+    },
+    "channel": {
+      "youtubeSubscribers": 127,
+      "target": 1000,
+      "source": "Metricool Dec26 daily snapshot; no film-level attribution"
+    },
+    "tycho": {
+      "state": "Script and lower cost MAGI-2 76.35 credit quote before QA, not generated or booked",
+      "next": "Existing production run Dec27 09 Oslo; re-quote and verify visual action, sources including actual original portrait and qualified brass evidence, exact Callum, no in-film text, separate Did you know? cover and full AV review. Do not commit release date before quality gate. No parallel queue."
+    },
+    "credits": {
+      "higgsfield": 2688.63,
+      "vidIQTotal": 312,
+      "vidIQRenewewable": 10,
+      "vidIQAddOn": 302,
+      "spentInThisCheck": 0,
+      "extraPurchases": 0,
+      "ads": 0
+    },
+    "notes": "Existing publicationPostflight20261226 retained. No source publication modifications."
   }
 }
