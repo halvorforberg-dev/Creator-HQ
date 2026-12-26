@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T18:37:36+01:00",
+  "updatedAt": "2026-12-26T18:37:39+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -21110,5 +21110,76 @@
       "ads": 0
     },
     "next": "Use existing production job to confirm and render low-cost plan if all gates met; no new bookings today. Verify 24h Cæsar after 18:04 Oslo; compare mature cohorts only. No extra routine chat until evening."
+  },
+  "publicationPostflight20261226": {
+    "checkedAtOslo": "2026-12-26T18:37:39+01:00",
+    "status": "NO_VERIFIED_RELEASE_TODAY_OR_BOOKING_TOMORROW_RESERVE_UNVERIFIED",
+    "today": {
+      "editorial": "Roman Surgery; not booked, missed export/booking deadlines",
+      "newYouTubeOwnedUploads": 0,
+      "newTikTokRows": 0,
+      "metricoolYouTubeRows": 0,
+      "metricoolYouTubeRowsInterpretation": "No report rows, not proof of no publication; owned upload listing corroborates no new YouTube upload."
+    },
+    "queue": {
+      "brandId": 7296504,
+      "checkedThrough": "2027-01-02",
+      "futureBookings": 0,
+      "ownedVideoCount": 47,
+      "ownedScheduledCount": 0,
+      "tomorrow": "No verified booking; no speculative upload."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projectsChecked": 4,
+      "projectVideoAssets": 26,
+      "approvedPlacements": 0,
+      "editingRoomProjects": 0,
+      "scope": "Provider project inventory, owned uploads and queue; not exhaustive of unlinked media."
+    },
+    "caesar": {
+      "youtubeId": "EcxsjmYBkmA",
+      "youtubeUrl": "https://www.youtube.com/shorts/EcxsjmYBkmA",
+      "public": true,
+      "processed": true,
+      "publishedAtOslo": "2026-12-25T18:03:59+01:00",
+      "rawViews": 149,
+      "likes": 4,
+      "comments": 0,
+      "age": "approximately 24h34m, not exact 24h",
+      "tiktokId": "7723288426442706198",
+      "tiktokUrl": "https://www.tiktok.com/@bizzare.past/video/7723288426442706198",
+      "tiktokRawViews": 255,
+      "tiktokLikes": 2,
+      "tiktokComments": 0,
+      "tiktokDataFreshness": "unknown; same as earlier snapshot",
+      "engagedViews": null,
+      "subscribersGained": null,
+      "retention": null,
+      "stayedToWatch": null,
+      "analytics": "vidIQ daily report Dec25–26 empty; no matched-age conversion comparison or 7d figures",
+      "nativeCover": "No new native inspection; public web URLs inaccessible; existing Dec25 cover preserved."
+    },
+    "weekly": {
+      "uniquePublished": 2,
+      "target": 4
+    },
+    "next": {
+      "tycho": "Noon record verified quote-only MAGI-2 route 76.35 included credits plus QA, not submitted; production role owns generation. No finished reserve or new booking. Requote before production and require exact Callum, separate cover label and full AV QA.",
+      "notes": "Editorial handoff read from Library. Exact growth checklist not returned from GitHub or Library this run; noon leadership records prior successful read. Apply explicit Dec23/26 user rules; do not claim fresh checklist read."
+    },
+    "credits": {
+      "higgsfieldBalance": 2688.63,
+      "purchases": 0,
+      "ads": 0,
+      "newHiggsfieldSpend": 0,
+      "vidIQUploadReadCostQuoted": 5,
+      "vidIQDailyAnalyticsReportedUsed": 0
+    },
+    "writes": {
+      "providerChanges": 0,
+      "comments": 0
+    },
+    "publicWeb": "Search returned a different similarly named channel; exact connected YouTube and TikTok URLs inaccessible. Connected owner and Metricool data used."
   }
 }
