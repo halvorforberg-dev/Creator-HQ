@@ -226,5 +226,66 @@
     "shorts": "Compose one compelling in-video frame, preferably in the moving opening, that can be selected as the Shorts cover in the YouTube mobile app; no frozen title card, no claim that Metricool set a separate YouTube Shorts thumbnail. Verify actual selected frame when supported; report any platform limitation.",
     "longForm": "Export a matching 16:9 thumbnail and verify it where uploaded.",
     "qa": "Inspect final MP4 with sound for no burned-in overlay text and source transparency. Inspect distinct cover on a small screen before scheduling. Existing budgets, channel focus, timestamps, anti-duplicate controls and schedules unchanged."
+  },
+  "bizarrePastYouTube20261227": {
+    "scope": "Bruk de tilpassede rådene fra Halvors fire skjermbilder 27.12.2026 i de fire aktive Bizarre Past-oppgavene. Tekstalternativer og skisser er redaksjonelt arbeid. Velg én løsning til eksisterende kø, uten prøveproduksjon, nye kostnader eller endringer i publiserte, bookede eller godkjente filmer. Denne rutinen gir ingen nye fullmakter. Behold kanalvalg, stemme, rettigheter, tidsplan, kredittgrenser og krav til full lyd- og bildekontroll. Nyere eksplisitte brukerbeslutninger går foran eldre eksempler.",
+    "methods": [
+      {
+        "id": 1,
+        "owner": "Filmanalyse",
+        "name": "Undersøk hvorfor en film gjorde det svakt",
+        "use": "Velg én svak egen film og én relevant referanse ved lik alder og format når tallene tillater det. Skill lav eksponering, svak start og frafall. Vurder idé, tittel, åpning (Shorts 0–2 s, langfilm første 30 s), tempo og avsløring fra 1 til 10 som redaksjonell vurdering. Underbygg hver med en konkret replikk, scene eller tidskode. Skriv «ukjent» for det du ikke kan se. Koble inntil fem faktiske fall i seerkurven til original linje eller bilde og en bedre engelsk variant. Uten kurve er svakhetene hypoteser, også når det finnes en tydelig svak replikk. Ranger én sannsynlig hovedgrunn med usikkerhet og foreslå ett første grep. Velg ny tittel eller forside, omarbeiding i en fremtidig film, legg vinkelen bort eller avvent mer data. Aldri slett eller last opp på nytt."
+      },
+      {
+        "id": 2,
+        "owner": "Filmanalyse",
+        "name": "Finn en original historie",
+        "use": "Bygg videre på de siste 15–20 unike, relevante eksemplene fra mindre historiekanaler over flere runder. Sammenlign lignende alder og samme format. Ranger inntil fem etter observerte visninger delt på kjent positivt offentlig abonnenttall ved måling. Noter kilde, tidspunkt, alder, avrunding og små nevnere. Vis manglende data separat. Forholdstallet er et spor, ikke en forklaring eller våre egne abonnenttall. Beskriv hva publikum kan ha ønsket å oppleve. Når utvalget gir nye funn, lag inntil ti originale ideer internt med målgruppe, klikkgrunn, grunn til å fortsette, synlig svar, kilder og innsats. Velg én etter dokumentasjon, særpreg, produksjonskostnad og sannsynlig interesse for flere historier. Ikke kopier eller fyll opp kvoten."
+      },
+      {
+        "id": 3,
+        "owner": "Filmanalyse og produksjon",
+        "name": "Velg en sann engelsk tittel",
+        "use": "For en ny vinkel kan du vurdere inntil 15 engelske titler under 60 tegn, inntil tre hver om et åpent spørsmål, dyr feil, overraskende funn, utfordring eller høy innsats der kildene gir dekning. Gi 1–10 for umiddelbar klarhet, nysgjerrighet og sannferdighet. Forkast villedende varianter uansett sum, særlig påstander som gjør myter til fakta. Unngå standardfraser. Behold tre ulike kandidater og velg én som første bilde og slutt faktisk innfrir. Sammenlign med opprinnelig tittel når den finnes. Gjenbruk arbeidet mellom rollene."
+      },
+      {
+        "id": 4,
+        "owner": "Filmanalyse og produksjon",
+        "name": "Gjør forsiden lett å forstå på mobil",
+        "use": "Koble de tre titlene til tre enkle bildeskisser basert på følelse, kontrast og et ubesvart spørsmål. Hver skisse beskriver ett blikkfang, handling, bakgrunn, farger, plassering, hva man forstår på ett sekund og én fallgruve. Bildet skal tilføre noe. Hold nedre høyre hjørne fritt. Velg én og beskriv kort hvordan den bygges av klarerte elementer. Behold tå-/sokkfilmstilen og kun det lille, leselige «Did you know?» på selve forsiden. Aldri ekstra ord eller innbrent tekst i video. Shorts må også ha en sterk, bevegelig første ramme uten tekst. Langfilm får eget 16:9-bilde. Kontroller faktisk valgt forside der det er mulig og noter tekniske begrensninger."
+      },
+      {
+        "id": 5,
+        "owner": "Produksjon",
+        "name": "Velg første replikk og bilde",
+        "use": "Skriv tre åpninger med samme løfte. Start midt i handlingen, med en påstand støttet av et synlig spor, eller med en konkret gåte seeren selv kan prøve å løse. Første setning skal bekrefte tittelen. Ingen hilsen, kanalintro eller fyll. Shorts viser fysisk handling innen 0–2 sekunder. For langfilm kan hver variant dekke inntil 30 sekunder og under 80 talte ord med naturlig tempo. Angi bilde per replikk. Pek på svake linjer i utkastet, kutt dem og begrunn valget av én åpning kort. Gjør dette før generering."
+      },
+      {
+        "id": 6,
+        "owner": "Produksjon",
+        "name": "La hvert spor føre videre",
+        "use": "Skriv svaret først. Par engelsk tale med tid, levende bilde og lyd. La hvert avsnitt besvare et spørsmål og gi en grunn til å se videre gjennom en motsetning eller konsekvens. Sjekk hver påstand, skill funn fra tolkning og illustrasjon. Fjern repetisjon. Shorts får én tydelig gåte og en separat avsløring som også kan forstås uten lyd. Ingen påtvunget outro. I langfilm kan du vurdere et rytmeskift omtrent hvert 40. sekund og den største avsløringen rundt 70 % når det styrker historien. Gi svaret tid til å lande. Bruk eventuelt siste 5–10 sekunder til en konkret, relevant, verifisert eksisterende Bizarre Past-film. Ingen kunstig forlengelse eller avskjedsfrase."
+      },
+      {
+        "id": 7,
+        "owner": "Produksjon og publiseringskontroll",
+        "name": "Ta seerens perspektiv før publisering",
+        "use": "Vurder først om du ville stoppet eller klikket, hvor du kan miste interessen (eksakt replikk eller tidskode og begrunnelse som hypotese), og hvor filmen viser det tittelen lover. Sjekk idé, tittel, forside, åpning, tempo, avsløring og naturlig vei til neste film hver for seg. Merk hvert punkt KLAR, RETT eller STOPP med belegg og konkret tiltak ved avvik. En selvstendig slutt kan være KLAR uten lenke. Gi én samlet dom og ranger inntil tre reelle rettelser. Rett før ny booking og kontroller endringene i riktig versjon. STOPP ved alvorlige eller uavklarte mangler. Dette erstatter aldri faktisk gjennomgang av hele eksporten med lyd. Ikke åpne godkjente bookinger igjen på grunn av nye smaksvurderinger."
+      },
+      {
+        "id": 8,
+        "owner": "Publiseringskontroll og vekstrapport",
+        "name": "Les de første 48 timene",
+        "use": "Bruk faktisk publiseringstid, video-ID, tidspunkt for måling og kilde. Registrer tall ved nærmeste ordinære kontroll etter 24 timer, 48 timer og 7 dager. Oppgi observert alder, ikke gi et senere totalantall merkelappen 48 t. Første time er foreløpig. Sammenlign mot egen median ved samme alder, format, lignende lengde og trafikkilde. Hold tåfilmen separat. For Shorts i feeden måler du andelen som valgte å se kontra sveipet, så seertid og sett andel blant dem som ble. For langfilm bruker du eksponeringer, CTR per kilde, seere igjen ved 30 s og gjennomsnittlig seertid. Hold trafikkilder fra hverandre. Les kurven når den finnes. Registrer faktiske nye abonnenter, for Shorts også per 1 000 engasjerte visninger. Oppgi tallgrunnlag og mangler. Råvisninger alene gir ingen diagnose."
+      }
+    ],
+    "verdicts": {
+      "insufficient": "Ukjent, lite eller skjevt grunnlag på én akse gir AVVENT. Oppgi hva som mangler og neste mulige kontroll. Ikke bruk universelle terskler.",
+      "strongStrong": "God start og god seertid. La filmen stå. Vurder å gjenta grepet hvis også rekkevidde og abonnentvekst støtter det.",
+      "strongWeak": "God start og svak seertid. Finn første tydelige fall, skriv om scenen eller flytt beviset frem i neste manus.",
+      "weakStrong": "Svak start og god seertid. Foreslå én konkret ny tittel eller forside på klikkflater. I Shorts-feeden foreslår du heller en ny åpningshandling til neste film.",
+      "weakWeak": "Svak start og svak seertid. Revurder grunnideen og prioriter en annen vinkel ved tilstrekkelig data. Ingen automatisk omproduksjon."
+    },
+    "handoff": "Bruk eksisterende Creator-HQ-logg. Samle én beslutning per video og målevindu, med belegg, usikkerhet, inntil tre læringspunkter og én prioritert test. Noter film, endringen, hva som holdes fast, forventet mål, ansvar og ny kontrolldato. Skill forslag fra faktisk utførelse. Vurder utfallet ved neste sammenlignbare vindu før grepet gjentas som en dokumentert forbedring. Ingen rutinevarsler eller parallelle køer."
   }
 }
