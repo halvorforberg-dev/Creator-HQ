@@ -291,7 +291,7 @@
       "date": "2026-12-27",
       "intent": "Flere Shorts som tåfilmen. Vis gjenstanden i bruk, still ett menneskelig spørsmål og la et konkret spor gi svaret. Sammenlign med egne vanlige Shorts ved lik alder. Vurder tåfilmen separat.",
       "reference": "This 3,000-Year-Old Toe Could Walk",
-      "status": "Tre originale manusutkast til vurdering for ledige plasser etter avtalte filmer. Verifiser rettigheter, kostnad, kø, kilder og hele kvalitetskontrollen før produksjon. Ingen mediegenerering, booking, ny kvote eller endrede godkjenninger følger av denne listen.",
+      "status": "Turfan er valgt til neste ledige Short etter Flight 914. De andre to er reserveideer. Se selected for oppdatert manus og plan. Ingen av de tre er booket gjennom dette valget.",
       "catalogCheck": "Ingen åpenbare treff på disse tre i de 47 radene fra Metricool 27.12.2026 eller ved emnesøk i Creator-HQ sin produksjons- og konkurrentlogg. Kontroller fersk katalog før produksjon.",
       "candidates": [
         {
@@ -329,7 +329,34 @@
           "extra": "https://arpi.unipi.it/handle/11568/827420",
           "test": "La et hverdagslig spor gi det siste svaret etter gullfunnet. Sjekk seerkurven frem mot avsløringen når data finnes."
         }
-      ]
+      ],
+      "selected": {
+        "decidedAt": "2026-12-27T20:02:42.747Z",
+        "status": "EDITORIAL_SELECTION",
+        "title": "Why Did a Man With Two Legs Need a Wooden One?",
+        "topic": "Trebeinet fra Turfan",
+        "queue": "Første nye Short etter Flight 914. Behold Tycho og det betingede målet for skattefilmen. Ingen dato er satt. Jernhånden og tennene er reserveideer. Prioriteringen utløser ingen ny parallell produksjon.",
+        "authority": "Halvor overlot valget til redaksjonen 27.12.2026. Dette er et redaksjonelt valg, ingen godkjent slutteksport eller bekreftet booking.",
+        "voiceOver": "This man had a wooden leg. He still had both of his own. More than two thousand years ago, in western China, his left knee was stuck in a deep bend. So someone strapped a wooden support to his thigh. An animal’s hoof near the bottom probably kept it from sinking into soft ground. See those leather loops? The wood underneath had split. Someone had repaired his wooden leg so he could keep using it.",
+        "timing": "75 talte ord, anslått 33 sekunder inkludert 3 sekunder bildepauser ved 150 ord i minuttet. Tilpass klipp til den faktiske godkjente Callum-stemmen.",
+        "beats": [
+          "0–5 s · Vis en spiss som trykkes ned i løs jord og det bredere hovstykket som bremser den. Følg treet oppover til begge menneskebeina blir tydelige. Lyd av sand under ett steg.",
+          "5–12 s · Vis i en nøktern modell fra siden at venstre kne er fast i dyp bøy, så foten holdes bak mannen. Høyre bein bærer vekten. Ikke vis amputasjon.",
+          "12–17 s · Fingre fører en lærrem gjennom et hull i den flate treplaten langs utsiden av venstre lår. Overgangen til det runde skaftet må være synlig. Ingen metallspenner eller påstått eksakt festemåte.",
+          "17–24 s · La spissen av dyrehorn synes under hoven når støtten settes i myk jord. Unngå en vanlig hestehov med hestesko. Vis funksjonen som en sannsynlig forklaring.",
+          "24–33 s · Stryk sidelys over de separate lærviklingene ved overgangen mellom plate og skaft. Vis sprekken under viklingene i et tydelig modellutsnitt. Avslutt med samme reparerte støtte som tar et nytt steg. La siste bilde vare til svaret har landet."
+        ],
+        "proof": "Figur 7B i publikasjonen fra Deutsches Archäologisches Institut markerer reparasjonen. Figur 8 viser detaljer ved festet og hovstykket. Hold reparasjonsviklingene og festene ved låret visuelt adskilt. Omfanget av slitasjen tyder på lang bruk. Ikke tilskriv en bestemt person reparasjonen eller fastslå sykdom, dyreart eller antall år.",
+        "sources": [
+          "https://publications.dainst.org/books/dai/catalog/view/2114/3141/6023#page=6",
+          "https://www.sciencedirect.com/science/article/pii/S1040618212003370",
+          "https://doi.org/10.34780/a2egh146"
+        ],
+        "rights": "Kun kildegrunnlag. Lag egne historisk troverdige demonstrasjoner. Ingen gjenbruk av publiserte figurer eller bilder uten klarering. Skill rekonstruert bevegelse fra dokumentert gjenstand.",
+        "packaging": "Vertikalt bilde i 9:16. Nært, lett leselig sidebilde av det bøyde kneet og trestøtten som bærer vekten i sanden. Liten «Did you know?» øverst til venstre på forsiden der mulig. Ingen tekst i filmen.",
+        "test": "Åpne med hovstykket i bevegelse før helheten vises. Mål hvor mange som blir værende i feeden etter 24 og 48 timer og 7 dager. Sammenlign med egen typisk Short, bruk tåfilmen som separat referanse. Følg også abonnenter per 1 000 engasjerte visninger. Ikke konkluder om årsak ut fra én utgivelse.",
+        "qa": "Bruk denne tekstversjonen foran tidligere utkast. Sjekk anatomien, at samme støtte følger venstre lår, at spissen kommer under hovstykket, og at reparasjonen kan forstås uten lyd. Alle ordinære krav til sjekk før mediebruk, kostnader, rettigheter, stemme, avspilling og godkjenning gjelder."
+      }
     }
   }
 }
