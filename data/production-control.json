@@ -21549,5 +21549,75 @@
       "providerChanges": 0,
       "comments": 0
     }
+  },
+  "jarvisEveningOversight20261227": {
+    "checkedAtOslo": "2026-12-27 19:05:16",
+    "status": "NO_RELEASE_TODAY_TYCHO_CONFIRMED_HOLD_FORMAT_DECISION_PENDING_MATCHED_AGE",
+    "sources": [
+      "publicationPostflight20261227 (18:36 Oslo authenticated owned upload check)",
+      "Metricool queue verified independently through Jan 3",
+      "Metricool evolution daily snapshots Dec 25–27",
+      "Higgsfield balance and free vidIQ balance"
+    ],
+    "channel": {
+      "subscribers": 127,
+      "firstSprintGoal": 150,
+      "gap": 23,
+      "ultimateGoal": 1000
+    },
+    "queue": {
+      "confirmedFutureUnique": 1,
+      "checkedThrough": "2027-01-03",
+      "tycho": {
+        "bookingId": 487877661,
+        "date": "2026-12-29T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "coverSelectionUnchanged": true,
+        "nativeCoverNotYetObservable": true
+      },
+      "weeklyUnique2of4": 2
+    },
+    "results": {
+      "caesar": {
+        "rawYouTube": 168,
+        "likes": 4,
+        "comments": 0,
+        "source": "18:36 authenticated postflight, ~48h32m; not matched 24h or 7d",
+        "previousRawAt24h34m": 149,
+        "tiktokRaw": 256,
+        "engagedViews": null,
+        "stayed": null,
+        "attributedSubs": null
+      },
+      "glass": {
+        "rawYouTube": 347,
+        "metricoolRaw": 349,
+        "tiktokRaw": 253,
+        "source": "18:36 postflight, unequal age; conflicting raw counts retained",
+        "engagedViews": null,
+        "stayed": null,
+        "attributedSubs": null
+      }
+    },
+    "decision": {
+      "action": "HOLD verdict; neither repeat nor stop based on incomplete unequal-age raw views. No additional bookings or credits. Tycho unchanged.",
+      "owner": "Filmanalyse / manus / eksisterende produksjon",
+      "due": "2026-12-31",
+      "test": "Flight 914: storm-obscured aircraft enters frame immediately; explicitly frame alleged flight as legend, resolve with contrasting republished story evidence and distinct portraits; no fabricated archive. Single visual-opening hypothesis; no causal claim, themes differ.",
+      "brief": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
+      "comparison": "Glass 7d Dec 29, Caesar 7d Jan 1, Tycho at actual 24h/7d and Flight at actual 24h/7d, report known raw/engaged/subscriber data separately. If unavailable remain unknown; compare to own common Shorts at same age, toe separate.",
+      "review": "2027-01-10",
+      "longform": "Conditional Jan 3 18:00; factual visual preflight complete, no booked production or delivery promise."
+    },
+    "credits": {
+      "higgsfield": 2611.46,
+      "vidIQTotal": 302,
+      "vidIQRenewable": 0,
+      "vidIQAddOn": 302,
+      "incrementalCostThisReview": 0,
+      "extraPurchases": 0,
+      "ads": 0
+    }
   }
 }
