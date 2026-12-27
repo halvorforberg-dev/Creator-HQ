@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T18:37:39+01:00",
+  "updatedAt": "2026-12-27T18:36:08+01:00",
   "timezone": "Europe/Oslo",
   "governingRules": {
     "publishTime": "18:00",
@@ -7893,7 +7893,7 @@
     "userActionRequired": null,
     "telegram": "DISABLED_NO_MESSAGES_SENT"
   },
-  "lastUpdatedAt": "2026-12-25T18:37:36+01:00",
+  "lastUpdatedAt": "2026-12-27T18:36:08+01:00",
   "whatIfAgentCheck20261126": {
     "checkedAtOslo": "2026-11-26T08:41:00+01:00",
     "earliestSlot": "Exceptional Thu Nov26 18:00 Gravity catch-up, export done but QA failure",
@@ -21465,6 +21465,86 @@
       "ads": 0
     },
     "notes": "Editorial handoff retrieved from Library; growth checklist path returned 404 and exact Library search did not locate it. Applied explicit latest user requirements. Next candidate production owned by existing production workflow; no parallel generation or booking. Native cover and public IDs remain for postflight after scheduled release.",
+    "writes": {
+      "providerChanges": 0,
+      "comments": 0
+    }
+  },
+  "publicationPostflight20261227": {
+    "checkedAtOslo": "2026-12-27T18:36:08+01:00",
+    "status": "NO_RELEASE_TODAY_TYCHO_BOOKING_REVERIFIED_WEEKLY_TARGET_MISSED",
+    "source": "Authenticated Metricool queue and analytics, vidIQ owned uploads and channel, Higgsfield balance and project inventory; public web results irrelevant/direct URLs inaccessible.",
+    "today": {
+      "booking": false,
+      "ownedYouTubeUploads": 0,
+      "tiktokReportedRows": 0,
+      "note": "No new owned upload since Dec25; no TikTok Dec27 row, not definitive proof of no unreported upload. No approved release due today."
+    },
+    "tomorrow": {
+      "booking": false
+    },
+    "next": {
+      "title": "The Astronomer Who Wore a Metal Nose",
+      "date": "2026-12-29T18:00:00+01:00",
+      "id": 487877661,
+      "uuid": "-9221202700239288082",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "draft": false,
+      "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-4627522591981455882.jpeg",
+      "cover": "Selected URL unchanged from prior exact-hash and visual inspection; actual native cover not yet observable. TikTok uses 1200ms frame; label not confirmed. No fresh visual verification via web.",
+      "qa": "Prior documented exact-export AV QA in bizarrePastTychoProductionRelease20261227, no new review or changes."
+    },
+    "queue": {
+      "checkedThrough": "2027-01-03",
+      "futureUnique": 1,
+      "weeklyUniquePublished": 2,
+      "target": 4,
+      "week": "2026-12-21–27",
+      "note": "Two public distinct releases, target not quota. Preserve Tycho and do not rush."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "ownedUploadsChecked": 47,
+      "unpublishedOwnedUploads": 0,
+      "projectVideoAssets": 26,
+      "projectsChecked": 3,
+      "approvedPlacements": 0,
+      "editingRoomProjects": 0,
+      "scope": "Named Bizarre Past project inventory and current queue, not exhaustive of unlinked assets."
+    },
+    "metrics": {
+      "subscriberCount": 127,
+      "caesar": {
+        "youtubeId": "EcxsjmYBkmA",
+        "youtubeRawViews": 168,
+        "youtubeLikes": 4,
+        "youtubeComments": 0,
+        "youtubeStatus": "public/processed",
+        "tiktokRawViews": 256,
+        "tiktokLikes": 2,
+        "tiktokComments": 0,
+        "tiktokUrl": "https://www.tiktok.com/@bizzare.past/video/7723288426442706198"
+      },
+      "glass": {
+        "youtubeId": "5I7cCtSaSEY",
+        "youtubeRawViews": 347,
+        "metricoolRawViews": 349,
+        "tiktokRawViews": 253
+      },
+      "engagedViews": null,
+      "stayedToWatch": null,
+      "attributedSubscribers": null,
+      "note": "Raw snapshots at unequal ages; do not infer conversion. Metricool omitted Caesar YouTube row; owned vidIQ confirms public."
+    },
+    "credits": {
+      "included": 2611.46,
+      "higgsfieldSpendThisRun": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "notes": "Editorial handoff found in Library, exact growth checklist not located in GitHub or Library. Latest explicit requirements applied. No additional booking, regeneration, comments or external publication. Production role owns next independent candidate; reserve remains unverified.",
     "writes": {
       "providerChanges": 0,
       "comments": 0
