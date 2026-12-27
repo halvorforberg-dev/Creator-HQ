@@ -21237,5 +21237,114 @@
       "ads": 0
     },
     "notes": "Existing publicationPostflight20261226 retained. No source publication modifications."
+  },
+  "bizarrePastTychoProductionRelease20261227": {
+    "checkedAtOslo": "2026-12-27T09:24:19+01:00",
+    "status": "QA_PASS_PROVIDER_BOOKED_BOTH_PENDING_NOT_YET_PUBLISHED",
+    "scope": "Bizarre Past only; Dec 23 growth checklist and Dec 26 separate cover signature; preserve all prior booking and published assets, no Runway or new purchases.",
+    "authority": "Existing Halvor approval to book quality-approved Bizarre Past videos without new approval, 18:00 Oslo. JARVIS Dec26 midday successfully read exact growth checklist; current run read full editorial handoff and explicit latest user instructions; exact note path unavailable in current runtime, no claim of fresh direct file read.",
+    "brief": "data/bizarre-past-tycho-brahe-brass-nose-short-brief-2026-12-13.md",
+    "title": "The Astronomer Who Wore a Metal Nose",
+    "sourceEvidence": [
+      "https://projekter.au.dk/en/tycho-brahe/pressreleases/mercury-poisoning-ruled-out-as-cause-of-tycho-brahes-death/",
+      "https://www.mdpi.com/2624-8174/4/2/33",
+      "https://open.smk.dk/artwork/image/KKSgb7084"
+    ],
+    "generation": {
+      "model": "magi_2",
+      "clipIds": [
+        "2ecc6a37-f000-4e19-9493-df78f4899661",
+        "66ec01e2-5f8a-422a-a382-4e7b59df00e0",
+        "ab19058d-308e-475e-8350-708bcee20282"
+      ],
+      "clipEachCredits": 25,
+      "clipSeconds": 10,
+      "voice": {
+        "jobId": "334cf05a-2080-4553-b075-80b4ee75e19a",
+        "exactApprovedPreset": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+        "engine": "text2speech_v2 ElevenLabs",
+        "priorReference": "f7f75c9a-7bc1-4ffe-a3b2-322eb2614d16",
+        "credits": 1.35,
+        "durationSeconds": 29.23102,
+        "pitchUnchanged": true
+      },
+      "generationCredits": 76.35
+    },
+    "master": {
+      "libraryId": "libfile_fde3_f-0b487025ad248191bc138f7edcdef778_a051186db4148191abb75d7b8656c8bb",
+      "filename": "bizarre-past-tycho-brahe-draft.mp4",
+      "sha256": "09a90618af288808dc14ad6406ca0d3b4ecf15cc87dfb42835b5d151b8e5fa04",
+      "higgsfieldMediaId": "9310fe59-f06c-45f1-8c52-1edf3d536d01",
+      "durationSeconds": 30.4,
+      "dimensions": "1080x1920",
+      "fps": 25,
+      "bytes": 15749231,
+      "exportAtOslo": "2026-12-27T09:16:00+01:00",
+      "audio": "AAC 48kHz mono, exact Callum, no music or unlicensed source audio",
+      "lufs": -18.59,
+      "truePeakDbTP": -2.16,
+      "fullDecode": true
+    },
+    "qa": {
+      "id": "3353b33d-7545-43f6-9916-257b453739ab",
+      "status": "completed PASS",
+      "actualAnalysis": "**Verdict: PASS** (minor note on repeated B-roll)\n\n### Verbatim Narration & Timings\n* **00:00–00:02:** \"Tycho Brahe wore a metal nose.\"\n* **00:02–00:05:** \"But when his grave was opened, it was missing.\"\n* **00:05–00:13:** \"A duel had cost him part of his nose in 1566, and stories said his replacement was gold or silver.\"\n* **00:13–00:17:** \"What the researchers found was a green stain on the bone.\"\n* **00:17–00:19:** \"They tested a small sample.\"\n* **00:19–00:22:** \"It contained copper and zinc, the metals in brass.\"\n* **00:22–00:26:** \"They never found the prosthesis, and we don't know exactly what it looked like.\"\n* **00:26–00:29.5:** \"But the stain was enough to point to brass.\" (Video ends cleanly at ~00:30).\n\n### Visual Beats\n* **00:00–00:02:** Blue-gloved hand slowly holds and tilts a small metal nose mock-up above two foam blocks.\n* **00:02–00:05:** Top-down shot of blue-gloved hands moving away from gold and silver metal bars below an open box.\n* **00:05–00:09:** Historical engraved portrait of Tycho Brahe with a slight zoom.\n* **00:09–00:13:** Repeat of the gold and silver bars shot.\n* **00:13–00:18:** White-gloved hands rotate a small pale ceramic-like proxy object with a green stain patch.\n* **00:18–00:22:** Three distinct metal swatches (copper, zinc, brass); a gloved finger touches the brass swatch.\n* **00:22–00:24:** Repeat of the gold and silver bars shot.\n* **00:24–00:26:** Repeat of the blue-gloved hand holding the metal nose mock-up.\n* **00:26–00:30:** Close-up of the three swatches; white-gloved finger tilts the brass swatch up to catch the light.\n\n### QA Observations\n* **Opening (0–2s):** Immediate, believable hand movement.\n* **Audio:** Warm, clear, natural English narration matching the expected script. No audible artifacts, glitches, or abrupt ending.\n* **On-screen graphics:** No text, logos, or subtitles anywhere.\n* **Physics & Clarity:** Hand and object physics look realistic. The portrait is sharp. The metal nose mock-up is presented in a clean studio setting and paired with narration clarifying it was never found.\n* **Proxy & Payoff:** The green-stained object reads clearly as an illustrative proxy rather than real bone. The copper, zinc, and brass swatches are distinctly colored, and the final brass turn (00:26–00:30) is obvious.\n* **Note/Correction:** The gold/silver bar clip is used three times and the nose mock-up twice, making the mid-section feel slightly repetitive, though it remains clear and functional.",
+      "localReview": "All source clips and full exported video sampled at 2fps, technical decode and audio level check; actual full dialogue/visual match checked by provider deep analysis. Direct audio not supported by current model, no false claim of own audition. Minor repeated comparison B-roll functional; no material failure.",
+      "exactFileVerified": true
+    },
+    "cover": {
+      "libraryId": "libfile_fde3_f-2dc8debb45048191bf4cb654c4cf9f5b_a051186db4148191abb75d7b8656c8bb",
+      "filename": "bizarre-past-tycho-brahe-cover-draft.jpg",
+      "higgsfieldMediaId": "077ea1eb-2963-4837-8e3a-23b44226d93b",
+      "sha256": "e17eb6c004f9ff0805fe40462a8ebf68ee874526f12b799435c67efc08c43d79",
+      "dimensions": "1080x1920",
+      "description": "Actual public-domain Jacques de Gheyn II SMK portrait and separate gloved hypothetical metal mock-up composition, only small Did you know? label in safe upper-left; exact selected thumbnail downloaded from Metricool before booking, visual mobile-size inspection and identical SHA; no text in film.",
+      "youtube": "Custom separate videoThumbnailUrl set and verified in provider draft/readback; actual native display postflight pending publication.",
+      "tiktok": "Metricool allows videoCoverMilliseconds 1200 frame; separate labeled cover not independently supported for TikTok video in current verified route. Do not burn label in master. Verify actual native display after publication."
+    },
+    "booking": {
+      "metricoolId": 487877661,
+      "uuid": "-9221202700239288082",
+      "brand": 7296504,
+      "date": "2026-12-29T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "draft": false,
+      "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5917839750460843541.mp4",
+      "mediaSHA256Verified": true,
+      "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-4627522591981455882.jpeg",
+      "thumbnailSHA256Verified": true,
+      "tiktokCoverMs": 1200,
+      "aiFlagsBoth": true,
+      "notifySubscribers": true,
+      "privacy": "public",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=-9221202700239288082",
+      "preflight": "Draft ID 487876731 created autoPublish false; exact media and selected cover readback downloaded and verified; same UUID activated after QA and cover; fresh queue shows one confirmed future booking, both pending. Browser native session sign-in unavailable; no additional connection created. No duplicate or changes to prior posts."
+    },
+    "credits": {
+      "before": 2688.63,
+      "after": 2611.46,
+      "actualTotalIncludedDelta": 77.17,
+      "generation": 76.35,
+      "analysis": 0.82,
+      "cover": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "queue": {
+      "checkedThrough": "2027-01-05",
+      "futureUnique": 1,
+      "unassignedApprovedReserve": 0,
+      "weeklyUniquePublishedDec21to27": 2,
+      "target": 4,
+      "weekNote": "Tycho next week; no rush to fill missed Dec27/28, 48h export and day-before booking satisfied Dec29."
+    },
+    "metrics": {
+      "experiment": "Object in physical action before explanation (known person + tactile documented mystery); keep format/time. Record 24h and 7d engaged views, stayed-to-watch/retention and actual gained subscribers per 1000 engaged views, compare same age vs typical Shorts, toe separately, raw and TikTok separately; missing unknown."
+    },
+    "next": "Existing daily preflight Dec28 16:35/Dec29 16:35 verify same UUID, no new booking; native postflight after Dec29 18:00 both public URLs, selected cover/metadata (do not claim published before provider proof). Capture 24h Dec30 and 7d Jan5 after actual timestamp, not calendar-day equivalent. Prioritize next independent QA-ready production and one unassigned reserve within balance; no new purchase and no changes to prior bookings."
   }
 }
