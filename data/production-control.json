@@ -21346,5 +21346,69 @@
       "experiment": "Object in physical action before explanation (known person + tactile documented mystery); keep format/time. Record 24h and 7d engaged views, stayed-to-watch/retention and actual gained subscribers per 1000 engaged views, compare same age vs typical Shorts, toe separately, raw and TikTok separately; missing unknown."
     },
     "next": "Existing daily preflight Dec28 16:35/Dec29 16:35 verify same UUID, no new booking; native postflight after Dec29 18:00 both public URLs, selected cover/metadata (do not claim published before provider proof). Capture 24h Dec30 and 7d Jan5 after actual timestamp, not calendar-day equivalent. Prioritize next independent QA-ready production and one unassigned reserve within balance; no new purchase and no changes to prior bookings."
+  },
+  "jarvisNoonOversight20261227": {
+    "checkedAtUtc": "2026-12-27T11:02:57.502Z",
+    "status": "TYCHO_PROVIDER_BOOKING_VERIFIED_PENDING",
+    "queue": {
+      "confirmedFutureBookings": 1,
+      "checkedThrough": "2027-01-03",
+      "uniquePublishedThisWeek": 2,
+      "target": 4,
+      "qualityBeforeQuota": true,
+      "nextProductionRunOslo": "2026-12-31T09:00:00+01:00"
+    },
+    "tycho": {
+      "title": "The Astronomer Who Wore a Metal Nose",
+      "bookingId": 487877661,
+      "uuid": "-9221202700239288082",
+      "slot": "2026-12-29T18:00:00+01:00",
+      "providers": {
+        "youtube": "PENDING",
+        "tiktok": "PENDING"
+      },
+      "autoPublish": true,
+      "draft": false,
+      "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5917839750460843541.mp4",
+      "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-4627522591981455882.jpeg",
+      "tiktokCoverMs": 1200,
+      "masterSHA256": "09a90618af288808dc14ad6406ca0d3b4ecf15cc87dfb42835b5d151b8e5fa04",
+      "coverSHA256": "e17eb6c004f9ff0805fe40462a8ebf68ee874526f12b799435c67efc08c43d79",
+      "qualityReview": "Production report for exact file: full provider AV analysis PASS, local visual and decode checks, exact Callum and no in-film text. Direct normal-speed listening not available in that runtime; do not claim human audition. Repeated gold/silver B-roll noted but reveal clear. Native cover postflight pending, separate YouTube Did you know? JPG read back; TikTok frame-only limitation documented.",
+      "sourceBoundary": "Illustrative model only; actual prosthesis never recovered. Copper/zinc suggest brass; partial nose loss."
+    },
+    "metrics": {
+      "caesar24h": {
+        "youtubeId": "EcxsjmYBkmA",
+        "rawViews": 149,
+        "likes": 4,
+        "comments": 0,
+        "measurementSource": "Existing owner postflight 18:37 Oslo, approximately 24h34m after native publication, not exact 24h",
+        "nativeCover": "19:00 independent browser confirmed approved chests cover, exact title and AI label, 4 likes and 0 comments. Normal play click did not start in cloud browser; HTTP 200, issue reported. No universal outage established; do not repeat, repost or change.",
+        "tiktokRawViews": 255,
+        "tiktokLikes": 2,
+        "tiktokComments": 0,
+        "tiktokDataFreshness": "Metricool 19:00 same as prior snapshot; unknown refresh age",
+        "engagedViews": null,
+        "subscribersGained": null,
+        "stayedToWatch": null,
+        "retention": null,
+        "conclusion": "Insufficient matched-age engaged or subscriber data; modest raw views alone, no causal conclusion. Next normal 7d review after Jan 1 18:04 Oslo."
+      },
+      "glass7dDueOslo": "2026-12-29T18:13:00+01:00",
+      "caesar7dDueOslo": "2027-01-01T18:04:00+01:00",
+      "tychoMeasureFromActualPublication": true
+    },
+    "credits": {
+      "higgsfieldIncluded": 2611.46,
+      "tychoProductionDelta": 77.17,
+      "vidIQTotal": 307,
+      "vidIQRenewewable": 5,
+      "vidIQAddOn": 302,
+      "spentInThisCheck": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "next": "Preserve exact existing booking. Dec29 ordinary native postflight verify public/processed both and actual cover, 24h/7d from actual release. If a supported direct playback context is available before publishing, inspect exact master with sound without new credit spend; report genuine failures only. No second generation or booking. Reserve Viking Ship remains editorial only for manuscript review."
   }
 }
