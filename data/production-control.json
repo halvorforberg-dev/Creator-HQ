@@ -21410,5 +21410,64 @@
       "ads": 0
     },
     "next": "Preserve exact existing booking. Dec29 ordinary native postflight verify public/processed both and actual cover, 24h/7d from actual release. If a supported direct playback context is available before publishing, inspect exact master with sound without new credit spend; report genuine failures only. No second generation or booking. Reserve Viking Ship remains editorial only for manuscript review."
+  },
+  "publicationPreflight20261227": {
+    "checkedAtOslo": "2026-12-27T16:30:28+01:00",
+    "status": "TYCHO_BOOKING_VERIFIED_NO_TODAY_OR_TOMORROW_BOOKING",
+    "source": "Fresh authenticated Metricool brand 7296504 queue Dec27–Jan3; Higgsfield balance and project inventory; prior exact-master production QA; separate Library cover visually inspected.",
+    "today": "No scheduled publication in fresh queue; editorial goal is not booking.",
+    "tomorrow": "No scheduled publication.",
+    "next": {
+      "date": "2026-12-29T18:00:00+01:00",
+      "title": "The Astronomer Who Wore a Metal Nose",
+      "id": 487877661,
+      "uuid": "-9221202700239288082",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "draft": false,
+      "autoPublish": true,
+      "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5917839750460843541.mp4",
+      "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-4627522591981455882.jpeg",
+      "cover": "Fresh queue thumbnail URL matches morning exact-hash verification. Library master cover visually checked, Did you know? legible in upper-left, no other text, historical portrait and illustrative brass nose. Native platform cover not yet observable; TikTok frame-only route at 1200ms cannot confirm separate label.",
+      "qa": "Morning exact-file provider AV PASS; repeated B-roll minor; direct independent audio audition not available in this run. No duplicate, keep booking."
+    },
+    "queue": {
+      "checkedThrough": "2027-01-03",
+      "futureUnique": 1,
+      "weeklyUniquePublished": 2,
+      "target": 4
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "projectsChecked": 4,
+      "videoAssets": 26,
+      "approvedPlacements": 0,
+      "editingRoomProjects": 0,
+      "scope": "Project inventory and current queue; no unassigned QA-passed master evidenced. Unlinked media not exhaustive."
+    },
+    "metrics": {
+      "youtubeRowsDec25to27": 0,
+      "interpretation": "No report rows, not proof of no upload; public web search surfaced unrelated channels.",
+      "tiktokCaesar": {
+        "rawViews": 256,
+        "likes": 2,
+        "comments": 0,
+        "source": "Metricool snapshot; refresh age unknown"
+      },
+      "engagedViews": null,
+      "stayedToWatch": null,
+      "attributedSubscribers": null
+    },
+    "credits": {
+      "included": 2611.46,
+      "newSpendThisRun": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "notes": "Editorial handoff retrieved from Library; growth checklist path returned 404 and exact Library search did not locate it. Applied explicit latest user requirements. Next candidate production owned by existing production workflow; no parallel generation or booking. Native cover and public IDs remain for postflight after scheduled release.",
+    "writes": {
+      "providerChanges": 0,
+      "comments": 0
+    }
   }
 }
