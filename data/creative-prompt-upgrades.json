@@ -286,6 +286,50 @@
       "weakStrong": "Svak start og god seertid. Foreslå én konkret ny tittel eller forside på klikkflater. I Shorts-feeden foreslår du heller en ny åpningshandling til neste film.",
       "weakWeak": "Svak start og svak seertid. Revurder grunnideen og prioriter en annen vinkel ved tilstrekkelig data. Ingen automatisk omproduksjon."
     },
-    "handoff": "Bruk eksisterende Creator-HQ-logg. Samle én beslutning per video og målevindu, med belegg, usikkerhet, inntil tre læringspunkter og én prioritert test. Noter film, endringen, hva som holdes fast, forventet mål, ansvar og ny kontrolldato. Skill forslag fra faktisk utførelse. Vurder utfallet ved neste sammenlignbare vindu før grepet gjentas som en dokumentert forbedring. Ingen rutinevarsler eller parallelle køer."
+    "handoff": "Bruk eksisterende Creator-HQ-logg. Samle én beslutning per video og målevindu, med belegg, usikkerhet, inntil tre læringspunkter og én prioritert test. Noter film, endringen, hva som holdes fast, forventet mål, ansvar og ny kontrolldato. Skill forslag fra faktisk utførelse. Vurder utfallet ved neste sammenlignbare vindu før grepet gjentas som en dokumentert forbedring. Ingen rutinevarsler eller parallelle køer.",
+    "toeFollowUps": {
+      "date": "2026-12-27",
+      "intent": "Flere Shorts som tåfilmen. Vis gjenstanden i bruk, still ett menneskelig spørsmål og la et konkret spor gi svaret. Sammenlign med egne vanlige Shorts ved lik alder. Vurder tåfilmen separat.",
+      "reference": "This 3,000-Year-Old Toe Could Walk",
+      "status": "Tre originale manusutkast til vurdering for ledige plasser etter avtalte filmer. Verifiser rettigheter, kostnad, kø, kilder og hele kvalitetskontrollen før produksjon. Ingen mediegenerering, booking, ny kvote eller endrede godkjenninger følger av denne listen.",
+      "catalogCheck": "Ingen åpenbare treff på disse tre i de 47 radene fra Metricool 27.12.2026 eller ved emnesøk i Creator-HQ sin produksjons- og konkurrentlogg. Kontroller fersk katalog før produksjon.",
+      "candidates": [
+        {
+          "title": "Why Did a Man With Two Legs Need a Wooden One?",
+          "url": "https://publications.dainst.org/books/dai/catalog/view/2114/3141/6023#page=6",
+          "topic": "Trebeinet fra Turfan",
+          "rank": 1,
+          "voice": "This man had a wooden leg. He still had both of his own. In a grave in western China, archaeologists found his left knee locked in a deep bend. So how did he walk? Leather straps held a wooden support against his thigh. At the bottom was an animal’s hoof, probably to keep the peg from sinking into soft ground. And the wood was so worn that researchers think he used it for a long time.",
+          "shots": "0–2 s · En hov treffer myk jord. Kameraet følger trestøtten oppover.\n2–12 s · Vis med en modell at kneet er bøyd bakover. Begge beina er bevart.\n12–24 s · En hånd strammer lærremmene rundt låret. Vis støtten helt fra siden og hvordan hoven fordeler vekten.\n24–34 s · Vri en rekonstruksjon av trestykket i sidelys. La slitasjen bli synlig. Avslutt med et skritt.",
+          "checks": "Shengjindian ved Turfan, trolig 300–200 f.Kr. Hoven kan ha tilhørt hest eller asiatisk villesel. Ikke vis amputasjon, fastslå sykdom eller angi eksakt brukstid. Bruk figur 7–8 til kontroll av formen, ikke som filmklipp uten rettigheter.",
+          "source": "Li mfl., Quaternary International og Deutsches Archäologisches Institut, figur 7–8.",
+          "extra": "https://www.sciencedirect.com/science/article/pii/S1040618212003370",
+          "test": "Vis hoven før hele gjenstanden. Mål hvor mange som blir værende i Shorts-feeden."
+        },
+        {
+          "title": "Why Did This Iron Hand Have Only Four Fingers?",
+          "url": "https://www.blfd.bayern.de/mam/blfd/presse/2023_faszinierender_fund_in_freising_eiserne_hand_mittelalter_pm.pdf",
+          "topic": "Jernhånden fra Freising",
+          "rank": 2,
+          "voice": "Count the fingers on this iron hand. One, two, three, four. So where’s the thumb? Archaeologists found this hand in a grave in Freising, Germany. Each metal finger was made separately, but none could bend. Inside, there were scraps of cloth, probably padding. And stuck to the metal was the clue that explained the missing thumb. A bone from the man’s own thumb. He still had it when he wore the hand.",
+          "shots": "0–2 s · Lys glir over de fire metallfingrene mens en hånd snur en modell.\n2–12 s · Følg konturen mot tommelsiden. Vis venstrehånden og de fire stive fingrene.\n12–22 s · Snu modellen og vis sporene etter stoff i hulrommet.\n22–32 s · Vis i et nøkternt anatomisk snitt hvor tommelbeinet satt. Avslutt med hvordan mannens egen tommel passet ved siden av de fire metallfingrene.",
+          "checks": "Mannen døde mellom 1450 og 1620. Ingen kjent skadeårsak. Hånden hadde ingen bevegelige metallfingre. Ikke animer et aktivt grep eller spekuler i krigsskade. Bildene i pressemeldingen krever separat klarering.",
+          "source": "Bayerisches Landesamt für Denkmalpflege, 27. oktober 2023, s. 1–2.",
+          "test": "Bruk opptelling for å invitere seeren til å oppdage hva som mangler. Mål andelen som blir værende."
+        },
+        {
+          "title": "What Held These Five Teeth Together?",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/27804261/",
+          "topic": "De fem tennene fra Lucca",
+          "rank": 3,
+          "voice": "Pick up one of these teeth and all five come with it. Archaeologists found them in a family tomb in Lucca, Italy. A scan revealed a strip of gold hidden inside the roots. Two tiny gold pins went through each tooth to hold it in place. But did anyone actually wear this thing? The best clue was something most of us try to get rid of. Tartar. Enough had built up to suggest someone wore it for a long time.",
+          "shots": "0–2 s · En pinsett løfter en modell av tannrekken. Alle fem følger med.\n2–13 s · Drei den og gå over til et tydelig illustrert snitt av gullbåndet i røttene.\n13–22 s · Vis de to små stiftene gjennom én rot før hele konstruksjonen vises.\n22–33 s · Flytt fokus fra gullet til tannsteinen på overflaten. La seeren se brukssporet i makro.",
+          "checks": "Trolig tidlig 1600-tall. Nøyaktig alder og bruker er ukjent. Ikke oppgi hvor mange år. Båndet er en gulllegering. Vis en modell og merk rekonstruksjon i beskrivelsen. Ikke presenter et konstruert snitt som den originale skanningen.",
+          "source": "A Dental Prosthesis from the Early Modern Age in Tuscany (Italy), PubMed 27804261.",
+          "extra": "https://arpi.unipi.it/handle/11568/827420",
+          "test": "La et hverdagslig spor gi det siste svaret etter gullfunnet. Sjekk seerkurven frem mot avsløringen når data finnes."
+        }
+      ]
+    }
   }
 }
