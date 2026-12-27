@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T18:37:39+01:00",
+  "updatedAt": "2026-12-27T18:36:08+01:00",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1151,27 +1151,28 @@
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2026-12-09T18:35:00+01:00",
-      "lastCheckedAt": "2026-12-26T18:37:39+01:00",
+      "lastCheckedAt": "2026-12-27T18:36:08+01:00",
       "notificationRevision": 9,
       "ownerActionRequired": false,
       "notificationPolicy": "NO TELEGRAM",
-      "summary": "Dec26 postflight: no new owned YouTube upload or TikTok publication row today; no actual Metricool booking Dec27 or through Jan2. Roman Surgery missed export/booking deadlines. No QA-approved unassigned reserve verified in current inventory; Tycho low-cost route quote-only, not submitted. Existing Caesar release preserved. No duplicate or rush.",
+      "summary": "Dec27 postflight: Tycho release confirmed booked Dec29 18:00 Oslo on both providers, pending. No release due Dec27 or booked Dec28; 2 of 4 distinct Shorts this week. No approved unassigned reserve verified; next production remains outstanding. No rushed or duplicate release.",
       "source": {
         "type": "authenticated Metricool and Higgsfield project/balance",
         "control": "data/production-control.json#publicationPostflight20261209",
         "brief": "data/bizarre-past-seismoscope-short-brief-2026-12-09.md"
       },
-      "action": "Preserve existing posts. Production role owns next Tycho generation after re-quote, checklist and source/cover gate; verify final exact Callum, clean master, actual AV QA and native cover with Did you know? before booking a later available 18:00 slot. No extra purchase or duplicate. No unverified substitute.",
-      "latestControl": "data/production-control.json#publicationPreflight20261226",
+      "action": "Preserve Tycho booking and existing publications. Production role should prepare independent next Short and one QA-approved unassigned reserve within included credits; exact checklist inaccessible, follow explicit latest requirements and verify native cover, AV QA and deadlines before release. No new purchases, duplicates or ads.",
+      "latestControl": "data/production-control.json#publicationPostflight20261227",
       "latestEvidence": {
-        "controlCommit": "5c94f10f3c2ac2fcf877c3d41e93b24ebb1542fb",
-        "control": "data/production-control.json#publicationPostflight20261226",
-        "metricoolFutureBookings": 0,
+        "controlCommit": "c895d07ffa2338585d55d6ea1e5bff4a4585b154",
+        "futureBookings": 1,
+        "bookingId": 487877661,
         "ownedUploadsChecked": 47,
         "projectVideoAssets": 26,
         "approvedPlacements": 0,
         "editingRoomProjects": 0,
-        "higgsfieldBalance": 2688.63
+        "verifiedUnassignedReserve": 0,
+        "higgsfieldBalance": 2611.46
       },
       "lastEvidence": {
         "source": "Metricool + vidIQ + Higgsfield project/credit readback + Google Drive 2018 media folder list",
