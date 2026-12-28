@@ -21889,5 +21889,100 @@
       "publicComments": 0,
       "alertsChanged": 0
     }
+  },
+  "jarvisEveningOversight20261228": {
+    "checkedAtOslo": "2026-12-28T18:03:38.975Z",
+    "status": "TYCHO_PENDING_WEEKLY_GROWTH_AVVENT",
+    "source": "Metricool scheduled posts and YTEV01/02/05/06 Dec14–28, YTVP02/04/05/06/07/08/09/11/12/17 Dec14–27; publicationPostflight20261228 (18:37 Oslo) and jarvisNoonOversight20261228",
+    "channel": {
+      "subscribers": 127,
+      "priorSundayDec20": 128,
+      "latestSundayDec27": 127,
+      "netChange": -1,
+      "firstGoal": 150,
+      "gap": 23,
+      "ultimate": 1000,
+      "weeklyViews": {
+        "priorMonFri": 4244,
+        "currentMonFri": 543,
+        "changePct": -87.2,
+        "priorFullWeek": 4398,
+        "currentFullWeek": null,
+        "missing": "Dec26–27 daily views/gains/losses null; compare only equal Mon–Fri coverage. Counts calendar snapshots, not exact matched video age or attribution."
+      },
+      "knownGainedLostMonFri": {
+        "prior": {
+          "gained": 2,
+          "lost": 1
+        },
+        "current": {
+          "gained": 1,
+          "lost": 2
+        }
+      },
+      "attributedNewSubscribers": null,
+      "engagedViews": null,
+      "stayedToWatch": null
+    },
+    "published": {
+      "currentWeekUnique": 2,
+      "previousWeekUnique": 4,
+      "source": "prior postflight release evidence; Metricool video range omits Caesar, not zero",
+      "glass": {
+        "rawMetricool": 349,
+        "watchMinutes": 90.5730333333333,
+        "avgViewDurationSec": 15,
+        "likes": 14,
+        "comments": 0,
+        "shares": 1,
+        "age": "~6d, not 7d",
+        "tiktok": 253
+      },
+      "caesar": {
+        "lastRawYoutubeVerified": 168,
+        "asOf": "Dec27 ~48h32m",
+        "tiktok": 257,
+        "tiktokAsOf": "Dec28 18:37 Oslo",
+        "currentYoutubeRaw": null
+      },
+      "decision": "AVVENT repeat/stop; raw totals and unequal ages do not identify a winner. No new matched 7-day window; Glass Dec29 18:12:58, Caesar Jan1 18:03:59. Do not diagnose retention or subscriber conversion from raw views. Toe remains separate breakout."
+    },
+    "queue": {
+      "today": "No approved release due; postflight checked earlier today; no extra upload.",
+      "tycho": {
+        "id": 487877661,
+        "slot": "2026-12-29T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "unchangedMedia": true
+      },
+      "through": "2027-01-04",
+      "confirmedUnique": 1,
+      "reserve": "No verified approved unassigned reserve; production role handles Dec31.",
+      "flight914": "Approved editorial candidate, not booked; existing production Dec31. Test physical storm-obscured aircraft entering immediately, explicitly frame as urban legend; compare 24h/7d on next eligible checks.",
+      "turfan": "Selected after Flight 914; intact bent left leg, separate external wooden peg, animal hoof, worn straps reveal; no new booking.",
+      "longform": "Jan3 18:00 conditional quality goal only."
+    },
+    "growthDecision": {
+      "repeat": "No evidence of winner combining reach and attributed subscribers; continue person-driven historical proof hypothesis, not proven format.",
+      "next": "Keep noon Related video experiment pending exact public Tycho ID and explicit approval; check native related field and eligibility postflight. Single link change only if approved. No new test before outcome.",
+      "owner": "JARVIS YouTube-ledelse and existing manuscript/production roles",
+      "nextReview": "Dec29 postflight Glass 7d and Tycho release; Jan1 Caesar 7d; sprint Jan10. Flight914 opening experiment already documented.",
+      "measure": "Actual raw and engaged separately, new subs per 1,000 engaged only when known, matched 24h/7d; related traffic if observable."
+    },
+    "credits": {
+      "higgsfield": 2611.46,
+      "vidIQTotal": 302,
+      "renewable": 0,
+      "newSpend": 0
+    },
+    "changes": {
+      "publish": 0,
+      "bookings": 0,
+      "metadata": 0,
+      "comments": 0,
+      "extraPurchases": 0
+    },
+    "report": "combined Monday weekly and daily evening; send once after persist and verify."
   }
 }
