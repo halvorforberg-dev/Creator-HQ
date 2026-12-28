@@ -21996,6 +21996,62 @@
       "comments": 0,
       "extraPurchases": 0
     },
+    "growthEvidenceReconciliation": {
+      "checkedAtOslo": "2026-12-28T19:35:21+01:00",
+      "status": "AVVENT_EXISTING_WEEKLY_DECISION_REVERIFIED_NO_NEW_TEST",
+      "sources": [
+        "Fresh free vidIQ user_channels UCBO7keO3jYYoXbc_TtkXiTA (127 subs, 136255 lifetime raw views, 47 public videos)",
+        "Fresh Metricool YTEV01/02/04/05/06 and YTVP02/04/06/07/08/09/11/17 Dec14–27; Tycho booking 487877661 still PENDING both",
+        "Existing publicationPostflight20261220/21/23/24/25/26/27/28, competitor-watch.currentActionableHypotheses20261222, creative-prompt-upgrades.bizarrePastYouTube20261227, Dec22 Library editorial handoff and YouTube-kanalplan.md; growth checklist exact path not found"
+      ],
+      "correction": "Whole-channel video-attributed gains for the current week are unknown, not all zero: prior Dec25 postflight recorded Glass on its first YouTube reporting date Dec22: 291 raw, 158 engaged views, 1 gained subscriber, 84.15% avg viewed, 6.33 gained/1000 engaged; tiny one-date sample, not exact 24h or comparable to two-date cohort. Caesar 24h34m Dec26 149 raw, 4 likes, 0 comments; Dec27 48h32m 168 raw, 4 likes, 0 comments; gains, engaged views and feed stayed-to-watch unavailable. No new same-age window since earlier review.",
+      "previousFour": {
+        "basis": "Previously measured first two YouTube reporting dates, not 48 elapsed hours; no new comparable exact-age data. All four released publicly as Shorts; prepared text-free masters/cover status differs or is not independently verified; no text/cover causal comparison.",
+        "rows": [
+          {
+            "film": "Earthquake dragon",
+            "id": "E3S-Hqers-k",
+            "date": "2026-12-12",
+            "engaged": 57,
+            "gained": 0,
+            "per1000": 0
+          },
+          {
+            "film": "Elephant clock",
+            "id": "7EQQvWaj2l0",
+            "date": "2026-12-14",
+            "engaged": 253,
+            "gained": 0,
+            "per1000": 0
+          },
+          {
+            "film": "Maya vessel",
+            "id": "vgdyk12zUqk",
+            "date": "2026-12-15",
+            "engaged": 372,
+            "gained": 0,
+            "per1000": 0
+          },
+          {
+            "film": "Mechanical dog",
+            "id": "hhZFBiYoZVE",
+            "date": "2026-12-16",
+            "engaged": 562,
+            "gained": 1,
+            "per1000": 1.7794
+          }
+        ],
+        "totalEngaged": 1244,
+        "totalGained": 1,
+        "per1000": 0.8039,
+        "reportedProductionCredits": 372.6,
+        "organicCostPer1000": null,
+        "note": "Dog has the highest reach and only attributed gain in this four-film sample, but one gain and missing stayed-to-watch, exact 48h and traffic split do not establish a repeatable winner. Toe separate: 35/28292=1.24 per 1000, first two reporting dates. No fresh exact 48h data or verified native covers for all four; do not repeat finished analysis."
+      },
+      "traffic": "Fresh Metricool traffic-source requests returned identical rows for both five-day periods, including 120823 SHORTS, incompatible with weekly raw totals; coverage not verified, excluded. Organic/paid split, qualifying public watch hours, replays, completion and per-video feed source remain unknown; no new ads or purchases.",
+      "handoff": "Preserve existing priority and single opening hypothesis already in Flight 914: physical aircraft emerges through storm in first 0–2s, spoken opening frames it as a legend, separate visible tabloid evidence reveal; do not claim a real disappearance. Hold exact Callum, clean 9:16, no burned text, approved brief/cover rules, 18:00 Oslo and budget. No new test before reviewing existing tests; Tycho untouched, related-video idea pending separate explicit approval. Target higher stayed-to-watch than typical same-age Shorts without lower average viewed or gained subscribers/1000 engaged; no numerical guarantee or claimed causal lift. Manus and production use current brief only, no production or queue change from growth role. Check Glass Dec29 after 18:12:58 Oslo, Caesar Jan1 after 18:03:59, Flight 914 at nearest ordinary 24h/48h/7d after verified publication. Turfan remains next after Flight 914; treasure Jan3 conditional, Giza unpublished.",
+      "spend": "0 new credits; no paid calls repeated, no changes to bookings, videos, channel or budgets."
+    },
     "report": "combined Monday weekly and daily evening; send once after persist and verify."
   }
 }
