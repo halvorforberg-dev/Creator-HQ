@@ -21785,5 +21785,109 @@
       "publicComments": 0,
       "alertsChanged": 0
     }
+  },
+  "publicationPostflight20261228": {
+    "checkedAtOslo": "2026-12-28T18:37:05+01:00",
+    "status": "NO_RELEASE_DUE_TYCHO_BOTH_PENDING_REVERIFIED_NO_NEW_WINDOW",
+    "sources": [
+      "Fresh Metricool brand settings, scheduled posts Dec28–Jan4, empty library; authenticated YouTube and TikTok report Dec21–28",
+      "Fresh Higgsfield workspace, four project video inventories and Editing Room; free vidIQ user_channels",
+      "Current production-control.json, creative-prompt-upgrades.bizarrePastYouTube20261227, Dec28 preflight and leadership result log; Library editorial handoff Dec22"
+    ],
+    "today": {
+      "date": "2026-12-28",
+      "approvedReleaseDue": false,
+      "booking": false,
+      "publicVerification": "No new TikTok or YouTube publication row reported today; provider reports may lag. Free channel count 47 unchanged; direct public YouTube links inaccessible. No scheduled release due; no recovery or upload."
+    },
+    "tomorrow": {
+      "title": "The Astronomer Who Wore a Metal Nose",
+      "id": 487877661,
+      "uuid": "-9221202700239288082",
+      "slot": "2026-12-29T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "youtubeChannelId": "UCBO7keO3jYYoXbc_TtkXiTA",
+      "tiktokAccount": "bizzare.past",
+      "autoPublish": true,
+      "draft": false,
+      "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5917839750460843541.mp4",
+      "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-4627522591981455882.jpeg",
+      "tiktokCoverMs": 1200,
+      "metadata": "Matches prior booked title, sourced English description, 3 hashtags, public, education, not for kids, AI flags both, first comment empty.",
+      "qa": "Same selected media and thumbnail URLs and UUID as documented prior provider AV PASS and SHA verification. No fresh full-file playback or direct independent listening; no new QA claim. Preserve existing booking.",
+      "cover": "Same selected labeled cover URL and TikTok 1200ms frame as preflight and prior visual inspection; actual native display not yet verified. Metadata and AI flags unchanged.",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=-9221202700239288082"
+    },
+    "queue": {
+      "checkedThrough": "2027-01-04T23:59:59+01:00",
+      "confirmedUnique": 1,
+      "flight914": "Approved editorial candidate only; existing production role Dec31 as leadership log, not booked.",
+      "turfan": "Selected after Flight 914, not booked.",
+      "treasures": "Conditional Jan3 only, no booking; Jan1 18:00 export gate if firm."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "metricoolLibraryPosts": 0,
+      "projectsChecked": 4,
+      "videoAssets": 26,
+      "approvedPlacements": 0,
+      "editingRoomProjects": 0,
+      "scope": "All accessible named project placements and Editing Room, not exhaustive of unlinked uploads. Existing warning remains, no new confirmed blocker or alert mutation.",
+      "action": "Existing production role to prepare Flight 914 and at least one independently approved unassigned reserve; no generation or booking changes in publication-watch run."
+    },
+    "results": {
+      "channel": {
+        "subscribers": 127,
+        "publicVideos": 47,
+        "lifetimeRawViews": 136255,
+        "source": "Free vidIQ user_channels; not video attribution"
+      },
+      "windows": {
+        "decision": "SKIP; earlier Caesar 24h and 48h covered, glass 7d due Dec29 18:12:58 Oslo; Caesar 7d Jan1 18:03:59. No new comparable measurement window since preflight. Next ordinary eligible check Dec29 evening. No new paid analytics.",
+        "glass": {
+          "youtubeId": "5I7cCtSaSEY",
+          "publishedAt": "2026-12-22T17:12:58Z",
+          "observedAge": "6d 24m 7s at check (not 7d)",
+          "metricoolRawViews": 349,
+          "watchMinutes": 90.5730333333333,
+          "avgViewDurationSeconds": 15,
+          "likes": 14,
+          "tiktokRawViews": 253,
+          "engagedViews": null,
+          "stayedToWatch": null,
+          "attributedSubscribers": null
+        },
+        "caesar": {
+          "youtubeId": "EcxsjmYBkmA",
+          "publishedAt": "2026-12-25T18:03:59+01:00",
+          "observedAge": "3d 33m 6s at check (not 7d)",
+          "youtubeRawViews": null,
+          "tiktokRawViews": 257,
+          "tiktokLikes": 2,
+          "engagedViews": null,
+          "stayedToWatch": null,
+          "attributedSubscribers": null
+        },
+        "interpretation": "AVVENT remains; provider raw data unchanged from preflight, reporting latency unknown. No new measurement or causal conclusion; no duplicate decision."
+      }
+    },
+    "notes": {
+      "editorialHandoff": "Library Dec22 text retrieved; use latest rules over older text.",
+      "growthChecklist": "Exact repository path 404 and Library search did not locate exact file; explicit latest task and creative-prompt-upgrades applied.",
+      "web": "Fresh search did not identify correct channel; direct YouTube channel and prior video URLs inaccessible via web. Authenticated provider queue used."
+    },
+    "credits": {
+      "higgsfield": 2611.46,
+      "spentThisRun": 0,
+      "vidIQCreditsUsed": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "writes": {
+      "providerChanges": 0,
+      "publicComments": 0,
+      "alertsChanged": 0
+    }
   }
 }
