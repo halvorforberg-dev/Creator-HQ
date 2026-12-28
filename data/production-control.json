@@ -21619,5 +21619,66 @@
       "extraPurchases": 0,
       "ads": 0
     }
+  },
+  "jarvisNoonOversight20261228": {
+    "checkedAtOslo": "2026-12-28T12:00:00+01:00",
+    "status": "TYCHO_BOOKING_VERIFIED_RELATED_VIDEO_TEST_PREPARED_NOT_APPLIED",
+    "channel": {
+      "metricoolDailySubscriberCount": 127,
+      "latestRow": "2026-12-28",
+      "latestDailyViewsAndGainedLost": null,
+      "firstSprintGoal": 150,
+      "gap": 23,
+      "ultimateGoal": 1000,
+      "source": "Metricool YTEV01/02/05/06 Dec21–28: Dec21=128; Dec22=128 with 1 gained and 2 lost; Dec23–28=127; recent view/gain/loss fields missing Dec26–28. Calendar snapshots, not attribution."
+    },
+    "queue": {
+      "verifiedThrough": "2027-01-04",
+      "confirmedFutureUnique": 1,
+      "todayBooking": false,
+      "tycho": {
+        "id": 487877661,
+        "uuid": "-9221202700239288082",
+        "slot": "2026-12-29T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "autoPublish": true,
+        "draft": false,
+        "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5917839750460843541.mp4",
+        "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-4627522591981455882.jpeg",
+        "videoCoverMilliseconds": 1200,
+        "qa": "Prior exact-master provider AV PASS; direct normal-speed independent listening not verified. No new version or booking."
+      },
+      "flight914": "Approved editorial brief data/bizarre-past-flight-914-short-brief-2026-12-27.md; no booking. Owner existing manuscript and production, next production Dec31 09:00.",
+      "longform": "Three treasures, conditional Jan3 18:00 only; copied chart refinement in growth sprint note, no production confirmed."
+    },
+    "growthExperiment": {
+      "owner": "JARVIS YouTube-ledelse / ordinary Tycho postflight",
+      "due": "2026-12-29 after native release",
+      "hypothesis": "A person who watched the proven ancient toe prosthesis story may choose the metal-nose story next, since both concern historical prostheses and physical evidence; native related-video link is a no-production-cost test, not an algorithm guarantee.",
+      "proposal": {
+        "source": "https://www.youtube.com/shorts/lGaLBLlhKEE (toe; 60,253 raw views reported Dec8, separate breakout)",
+        "target": "The Astronomer Who Wore a Metal Nose, exact owned native ID to be verified after public release on Dec29",
+        "singleChange": "Only the native Related video field on the original toe Short, if advanced features available, target public/eligible, existing related-video value checked, and Halvor approves exact target and replacement. Preserve all other metadata, creative, schedule and cover. Do not disturb an existing related video without recording it and approval.",
+        "optionalCopyDraft": "Another historical prosthesis, another surprising clue. Watch Tycho Brahe's metal nose.",
+        "copyNotForPosting": true
+      },
+      "verification": "Official YouTube Help https://support.google.com/youtube/answer/14075157?hl=en-bd confirms advanced features, owned public/unlisted target and clickable link below channel handle. Check target visibility, field availability and current relation before asking for approval; if blocked, do not apply or replace any booking.",
+      "measurement": "At actual Tycho release record time, native ID, available pre-link source and target raw/engaged views, retention, subscribers and traffic sources. After an approved link, record exact change time; inspect Tycho 24h/7d and matched 7-day before/after toe traffic where available. Check specific related-video traffic only if YouTube supplies it, otherwise attribution unknown; no causal conclusion from increased views or channel-level subscriber totals. Goal 150 channel subs; exploratory target >=1 clearly attributed related-video visit if observable, and actual new subs; no fabricated counters. Jan10 review. Existing Flight 914 opening experiment unchanged."
+    },
+    "credits": {
+      "higgsfield": 2611.46,
+      "vidIQTotal": 302,
+      "vidIQRenewable": 0,
+      "vidIQAddOn": 302,
+      "newCreditsSpent": 0,
+      "newPurchases": 0,
+      "ads": 0
+    },
+    "writes": {
+      "metadata": 0,
+      "providerChanges": 0,
+      "externalComments": 0
+    }
   }
 }
