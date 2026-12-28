@@ -21664,7 +21664,20 @@
         "copyNotForPosting": true
       },
       "verification": "Official YouTube Help https://support.google.com/youtube/answer/14075157?hl=en-bd confirms advanced features, owned public/unlisted target and clickable link below channel handle. Check target visibility, field availability and current relation before asking for approval; if blocked, do not apply or replace any booking.",
-      "measurement": "At actual Tycho release record time, native ID, available pre-link source and target raw/engaged views, retention, subscribers and traffic sources. After an approved link, record exact change time; inspect Tycho 24h/7d and matched 7-day before/after toe traffic where available. Check specific related-video traffic only if YouTube supplies it, otherwise attribution unknown; no causal conclusion from increased views or channel-level subscriber totals. Goal 150 channel subs; exploratory target >=1 clearly attributed related-video visit if observable, and actual new subs; no fabricated counters. Jan10 review. Existing Flight 914 opening experiment unchanged."
+      "measurement": "At actual Tycho release record time, native ID, available pre-link source and target raw/engaged views, retention, subscribers and traffic sources. After an approved link, record exact change time; inspect Tycho 24h/7d and matched 7-day before/after toe traffic where available. Check specific related-video traffic only if YouTube supplies it, otherwise attribution unknown; no causal conclusion from increased views or channel-level subscriber totals. Goal 150 channel subs; exploratory target >=1 clearly attributed related-video visit if observable, and actual new subs; no fabricated counters. Jan10 review. Existing Flight 914 opening experiment unchanged.",
+      "referralMeasurement": {
+        "asOf": "2026-12-28",
+        "status": "DOCUMENTATION_VERIFIED_ACCESS_NOT_VERIFIED",
+        "primary": "After actual public Tycho ID confirmed, existing related-video value recorded, and exact approval received for the contemplated one-field link change, start in authenticated Tycho Studio Reach/Advanced Mode for the source breakdown. SHORTS_CONTENT_LINKS is distinct from SHORTS (vertical swipes) and RELATED_VIDEO (watch-page suggestions). Source type alone establishes Shorts-related-link traffic, not which source Short.",
+        "fallback": "Only if an existing authorized channel_traffic_source_a3 report is already available, filter rows to destination video_id=verified native Tycho ID, traffic_source_type=32, traffic_source_detail=lGaLBLlhKEE; sum views and engaged_views over non-overlapping report days, no subscriptions in this report. These Pacific day buckets are not exact 24h after edit. Separate partial change-date and complete post-change days; preserve exact publish/edit UTC timestamps and 24h/7d age-matched snapshots. Referred views are not unique people or causal lift; video-attributed subscriptions measured separately. Unknown/hidden rows are unobservable, not zero. No new reporting job, login, permissions, scheduling, spending or metadata change now.",
+        "sources": [
+          "https://developers.google.com/youtube/analytics/revision_history#december-3-2026",
+          "https://developers.google.com/youtube/reporting/v1/reports/dimensions#traffic_source_type",
+          "https://developers.google.com/youtube/reporting/v1/reports/channel_reports",
+          "https://developers.google.com/youtube/reporting/v1/reports/",
+          "https://support.google.com/youtube/answer/9101241"
+        ]
+      }
     },
     "credits": {
       "higgsfield": 2611.46,
