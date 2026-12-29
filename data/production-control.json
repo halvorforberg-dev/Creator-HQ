@@ -22053,5 +22053,69 @@
       "spend": "0 new credits; no paid calls repeated, no changes to bookings, videos, channel or budgets."
     },
     "report": "combined Monday weekly and daily evening; send once after persist and verify."
+  },
+  "jarvisNoonOversight20261229": {
+    "checkedAt": "2026-12-29T11:01:41.222Z",
+    "status": "TYCHO_PENDING_FLIGHT914_OPENING_VISUAL_REFINEMENT_READY",
+    "channel": {
+      "subscribers": 128,
+      "priorVerified": 127,
+      "firstGoal": 150,
+      "gap": 22,
+      "ultimateGoal": 1000,
+      "publicVideos": 47,
+      "lifetimeRawViews": 136266,
+      "source": "Free vidIQ owned-channel read and Metricool YTEV01/02/05/06 Dec22–29 agree on 128; net +1 since yesterday, attribution unknown. Dec26 now backfilled 45 raw views; Dec27–29 daily views/gained/lost still null. Not a qualified watch-time or video-level conversion result."
+    },
+    "queue": {
+      "verifiedThrough": "2027-01-05",
+      "confirmedUnique": 1,
+      "tycho": {
+        "id": 487877661,
+        "uuid": "-9221202700239288082",
+        "slot": "2026-12-29T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "autoPublish": true,
+        "draft": false,
+        "aiFlagsBoth": true,
+        "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5917839750460843541.mp4",
+        "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-4627522591981455882.jpeg",
+        "videoCoverMilliseconds": 1200,
+        "qa": "Existing exact-master provider AV PASS; no new full direct audition or native cover proof. Do not regenerate or edit."
+      },
+      "flight914": "Existing approved editorial brief, not booked; Dec31 09 normal production.",
+      "longform": "Jan3 18 conditional, not booked; Jan1 export QA gate. No verified additional future slot or approved reserve."
+    },
+    "growthAction": {
+      "owner": "Bizarre Past manus-agent (Dec30 09) and existing production agent (Dec31 09); JARVIS lead measures",
+      "due": "2026-12-31T09:00:00+01:00 before any production credits",
+      "status": "PROPOSED refinement of existing Flight914 opening experiment; no new script, queue or separate render",
+      "brief": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
+      "evidence": [
+        "https://factcheck.afp.com/story-american-plane-reappearing-after-37-years-myth",
+        "https://leadstories.com/hoax-alert/2024/06/fact-check-new-york-to-florida-flight-did-not-disappear-then-land-37-years-later.html"
+      ],
+      "proposal": "Preserve approved words, exact Callum and initial moving storm aircraft. At the spoken legend disclaimer (~2–5s), match-cut the moving aircraft silhouette to the same silhouette printed on a generic paper being physically pulled from a rolling 1980s press. The paper remains visibly an illustration, not a faux archival photograph, with no legible text or airline markings. Continue into the already planned press sequence. This reuses the two existing shot beats (aircraft and press), rather than adding an expensive standalone scene or showing the same airplane three times. If source footage cannot support a clean match, use an honest hard cut when the disclaimer lands; no new standalone generation solely for this refinement. Keep two distinct generic portrait tokens as later proof beat, not invented documentary faces. Do not copy the AFP/tabloid images. The 1985 tabloid provenance is verified, not a real vanished plane. No change to title, runtime goal, cover-only small Did you know?, other beats, or 18:00 slot.",
+      "hypothesis": "Moving aircraft gives instant curiosity while the immediate printed-image transition visually locates the story in a legend, even muted; a separate two-witness contradiction supplies a stronger surprise without misleading. Refinement of the already selected single opening mechanism, not an additional independent experiment.",
+      "measurement": "Before release: visual check in first 2s action; by 5s visible move from aircraft to physical print; later separate two-portrait reveal; full normal-speed AV QA. After actual verified release: target stayed-to-watch above median of comparable owned Shorts at same 24h/7d age if available, without lower avg % viewed or actual subs/1000 engaged. Report all denominators, absolute gained subs and raw views separately, TikTok separately, unknown missing. No causal or viral guarantee. Compare to established cohort; toe outlier separate; Jan10 sprint decision."
+    },
+    "pendingReferral": "Yesterday's related-video experiment remains unchanged and pending public Tycho ID, exact current toe link and channel eligibility, then explicit approval. Do not change anything in Studio now. Glass 7d only after 18:12:58 Oslo today; Caesar Jan1 after18:03:59. Daily competitor run last reported 09:50 UTC; no new competitor-watch.json entry observed, no claim of completed research.",
+    "credits": {
+      "higgsfield": 2611.46,
+      "vidIQTotal": 302,
+      "renewable": 0,
+      "addOn": 302,
+      "newCreditsSpent": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "changes": {
+      "metadata": 0,
+      "bookings": 0,
+      "production": 0,
+      "comments": 0
+    },
+    "next": "Ordinary preflight and postflight then combined 19 report; no midday routine ping."
   }
 }
