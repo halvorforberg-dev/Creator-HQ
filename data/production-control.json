@@ -22361,5 +22361,101 @@
       "publicComments": 0,
       "alertsChanged": 0
     }
+  },
+  "jarvisEveningOversight20261229": {
+    "checkedAt": "2026-12-29T18:07:37.244Z",
+    "status": "TYCHO_PUBLIC_NATIVE_YOUTUBE_COVER_AI_VERIFIED_GLASS_7D_AVVENT",
+    "sources": [
+      "Metricool brand 7296504 provider records and YTEV01/02/05/06, YTVP02/03/04/05/06/07/08/09/11/12/17, TKPO02/03/04/06/07/08/09/10/13/14 at evening review",
+      "Free vidIQ owned channel",
+      "Native signed-in YouTube Studio read-only Details pages for toe and Tycho, screenshot and AI setting",
+      "publicationPostflight20261229 at 18:30 Oslo and jarvisNoonOversight20261229"
+    ],
+    "channel": {
+      "subscribers": 128,
+      "netChangeSinceYesterday": 1,
+      "gapTo150": 22,
+      "lifetimeRawViews": 136360,
+      "publicVideos": 48,
+      "attribution": null,
+      "dailyViewsDec27_29": null
+    },
+    "tycho": {
+      "bookingId": 487877661,
+      "youtube": {
+        "status": "PUBLISHED",
+        "id": "6yKQu7JW88c",
+        "url": "https://www.youtube.com/shorts/6yKQu7JW88c",
+        "nativePublic": true,
+        "nativeSdHdProcessed": true,
+        "nativeCoverVerified": true,
+        "cover": "Studio thumbnail and player poster visibly show exact portrait, gloved metal nose and small Did you know? label",
+        "nativeAiDisclosure": true,
+        "actualPublishedAt": null,
+        "analytics": "Studio analytics requested reauthentication; no new analytics row in Metricool. Not zero."
+      },
+      "tiktok": {
+        "status": "PUBLISHED",
+        "id": "7724775437867535638",
+        "url": "https://www.tiktok.com/@bizzare.past/video/7724775437867535638",
+        "schedulerAiFlag": true,
+        "nativeCoverVerified": false,
+        "analytics": null
+      },
+      "unchanged": true
+    },
+    "glass7d": {
+      "observedAt": "2026-12-29T18:30:37+01:00",
+      "age": "7d 17m 39s YouTube; first ordinary observation after seven days, not exact 7d historical export",
+      "youtubeRaw": 347,
+      "likes": 14,
+      "comments": 0,
+      "shares": 1,
+      "avgSeconds": 15,
+      "engaged": null,
+      "stayed": null,
+      "gainedSubscribers": null,
+      "subsPer1000Engaged": null,
+      "tiktokRaw": 253,
+      "decision": "AVVENT; prior 349 vs current 347 report discrepancy not proven loss; no matched-age conversions, do not infer format failure or success"
+    },
+    "caesar": {
+      "youtubeRaw": 168,
+      "likes": 4,
+      "tiktokRaw": 257,
+      "age": "~4d, not 7d",
+      "next": "Jan1 after 18:03:59 Oslo"
+    },
+    "queue": {
+      "futureConfirmedUnique": 0,
+      "checkedThrough": "2027-01-05",
+      "flight914": "Dec30 manuscript and Dec31 production, approved editorial candidate only; moving aircraft→illustrated print disclaimer refinement in existing brief",
+      "turfan": "Next candidate, no date",
+      "longform": "Jan3 18 conditional; Jan1 export quality gate"
+    },
+    "referral": {
+      "sourceId": "lGaLBLlhKEE",
+      "sourceTitle": "This 3,000-Year-Old Toe Could Walk",
+      "sourceExistingRelatedTitle": "They Buried a 42-Metre Ship Beside the Great Pyramid—Why?",
+      "sourceExistingRelatedId": null,
+      "sourceNativePublic": true,
+      "proposedTargetId": "6yKQu7JW88c",
+      "proposedTargetTitle": "The Astronomer Who Wore a Metal Nose",
+      "targetNativePublic": true,
+      "featureVisible": true,
+      "status": "DO NOT REPLACE: existing related-video link is serving a longform documentary; no current source-link traffic baseline or authenticated analytics read, exact current target ID not shown by Details. User must explicitly approve replacement after tradeoff. Keep link unchanged; revisit in normal review when traffic evidence is accessible.",
+      "measure": "24h/7d as available, precise toe referral only when supported; do not interpret generic content-link traffic as toe or raw views as new subs.",
+      "nativeSettingsChanges": 0
+    },
+    "credits": {
+      "higgsfield": 2611.46,
+      "vidIQTotal": 302,
+      "renewable": 0,
+      "spentThisRun": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "decision": "No mature evidence to repeat or stop. Preserve the existing Flight914 single opening test, next ordinary review tomorrow; no duplicate generation or schedule. Native cover and AI disclosure on YouTube pass; TikTok display and exact publication timestamps not proven.",
+    "report": "One evening message with release links, subscribers, Glass results, next concrete work and existing related video tradeoff."
   }
 }
