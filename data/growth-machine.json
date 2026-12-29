@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:13:26.619Z",
+  "updatedAt": "2026-12-29T20:37:42.349Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -82,7 +82,7 @@
     "cover": "Small Did you know? on cover only; exact Callum; no burned-in text; first 2 seconds physical action; separate visual reveal; full AV QA."
   },
   "firstTest": {
-    "status": "CANDIDATE — read-only verification, no change made",
+    "status": "READY FOR EXACT OWNER APPROVAL; no edit made",
     "target": {
       "title": "The Astronomer Who Wore a Metal Nose",
       "id": "6yKQu7JW88c",
@@ -98,17 +98,79 @@
       "url": "https://www.youtube.com/shorts/GqXbZaiV7Y0",
       "reportedRawViews": 429,
       "nativeCurrentRelated": null,
-      "sourceStatus": "Metricool YTVP Dec29 19:12 Oslo; actual native link/eligibility and recent traffic unverified; cumulative views not age-matched."
+      "sourceStatus": "Metricool YTVP Dec29 19:12 Oslo; actual native link/eligibility and recent traffic unverified; cumulative views not age-matched.",
+      "status": "REJECTED: native Studio classifies this as ordinary public 2:02 video, youtu.be link and End screen/Cards, not a Short. Original /shorts URL was inferred incorrectly."
     },
     "backupCandidate": {
       "title": "Roman Concrete Could Heal Its Own Cracks",
       "id": "nC9APOm1W7g",
       "reportedRawViews": 2215,
-      "reason": "Materials-science angle, but less directly connected than laboratory evidence about dyes; verify own short, recent audience and existing referral, not just historical views."
+      "reason": "Materials-science angle, but less directly connected than laboratory evidence about dyes; verify own short, recent audience and existing referral, not just historical views.",
+      "status": "REJECTED FOR CURRENT TEST: exact native Short 0:38, public, Related video None, but native 48h realtime 0 views at 21:36 Oslo; lifetime 2.2k raw, 12.9 hours, 0 gained displayed, no recent audience."
     },
     "hypothesis": "A thematically relevant existing artifact-science Short may send viewers to another evidence-led history Short without disrupting the toe-to-longfilm link. Test only one source, only if empty existing link and live recent traffic/eligibility support it, and ask exact approval before a native edit.",
     "measure": "Record current source and target 24h/7d where available. Use actual destination SHORTS_CONTENT_LINKS source detail when possible; generic Shorts link traffic is not source-specific. Compare raw vs engaged separately; no subscriber attribution to source without data. Low traffic or inaccessible analytics = unresolved, not success or failure. No automatic swap.",
-    "next": "First evening run around 21:30 verifies this candidate or supplies a different concrete candidate; native Studio identity check on Analytics at 19:00 was a blocker, don't reauth just for routine; only if details can be read legitimately, otherwise mark missing."
+    "next": "Ask exact approval for Glass→Tycho only; source is currently receiving views, target selectable. If not approved, no edit. Recheck actual current field and recent dashboard immediately before applying approved change. Do not duplicate request.",
+    "selectedSource": {
+      "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+      "id": "5I7cCtSaSEY",
+      "url": "https://www.youtube.com/shorts/5I7cCtSaSEY",
+      "duration": "0:36",
+      "publicVerified": true,
+      "recentRaw48h": 112,
+      "lifetimeRawNativeDashboard": 458,
+      "likes": 15,
+      "comments": 0,
+      "sourceRelatedFieldBefore": "None",
+      "targetVisibleInNativePicker": true,
+      "why": "Both address unusual historical objects and uncertainty/evidence; active 48-hour traffic, native field empty, no existing referral displaced."
+    },
+    "baseline": {
+      "observedAt": "2026-12-29T20:37:42.349Z",
+      "nativeChannelDashboard": {
+        "subscribers": 129,
+        "netVsPriorEvening128": 1,
+        "gapTo150": 21,
+        "attribution": null,
+        "tycho": {
+          "rawViews": 373,
+          "age": "first 3h22min",
+          "rankInLast10": 4,
+          "typicalRawRange": [
+            50,
+            260
+          ],
+          "avgPercentageViewed": 51.7,
+          "typicalAvgPctRange": [
+            54.3,
+            58.7
+          ],
+          "likes": 4,
+          "comments": 0,
+          "engaged": null,
+          "stayed": null,
+          "gainedSubscribers": null,
+          "actualPublishedAt": null
+        },
+        "glass": {
+          "recentRaw48h": 112,
+          "lifetimeRaw": 458,
+          "likes": 15,
+          "comments": 0
+        },
+        "source": "Verified native Studio channel dashboard around 21:37 Oslo; Metricool 347 at 7d observation earlier is a separate snapshot; native raw lifetime cannot be subtracted from different provider to infer precise recent traffic."
+      }
+    },
+    "proposedChange": {
+      "field": "Related video",
+      "from": "None",
+      "to": "The Astronomer Who Wore a Metal Nose (6yKQu7JW88c)",
+      "onlySourceId": "5I7cCtSaSEY",
+      "approval": "Exact user approval required before any edit. Check current source field still None and target still public/eligible immediately before edit. Save, read back, log actual change timestamp.",
+      "hold": "Toe existing link untouched. No cover/title/comment changes.",
+      "decision": "One test; check actual source traffic and destination content-link traffic 24h and 7d after change. At least one source-attributable view is exploratory positive signal; if no source detail, report generic shorts link traffic, not attributed. If insufficient exposure/no detail, inconclusive. Reassess Jan10; no automatic change.",
+      "owner": "Vekstmaskin/JARVIS YouTube-ledelse"
+    }
   },
   "pipeline": {
     "flight914": "Approved editorial candidate with manuscript check 30 Dec and normal production from 31 Dec when ready",
@@ -123,6 +185,13 @@
     {
       "at": "2026-12-29T18:13:26.619Z",
       "action": "Created workflow and one source candidate from freshly queried owned video records; no rendering, publishing, credit spend or external edits."
+    },
+    {
+      "at": "2026-12-29T20:37:42.349Z",
+      "role": "Vekstmaskin",
+      "window": "21:30 Oslo",
+      "action": "Corrected sock classification, rejected inactive Roman Concrete source, selected Glass because 112 actual native raw views last 48h and no existing related video; verified Tycho visible in native picker. Native Tycho 373 raw at 3h22, 51.7% avg viewed vs typical 54.3–58.7%, rank 4/10, 129 channel subs. Native analytics available without reauth in this run. Preserve existing toe link. No edits, credits or external communications.",
+      "handoff": "Keep Flight 914 opening experiment and later Turfan/conditional Jan3 longform unchanged. Native early Tycho view count is above typical but retention slightly lower; prioritize crisp reveal/visual evidence in existing manuscript, no premature winner claim. Next ordinary check 24h native lifespan if available; no duplicate report."
     }
   ]
 }
