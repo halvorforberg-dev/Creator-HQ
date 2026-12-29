@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T18:13:26.619Z",
+  "role": "Bizarre Past – Vekstmaskin",
+  "automationId": "6b33f7e34f348191b3127b42a0506b0b",
+  "objective": {
+    "firstMilestone": 150,
+    "nextMilestone": 1000,
+    "baseline": {
+      "observedDate": "2026-12-29",
+      "subscribers": 128,
+      "publicVideos": 48,
+      "lifetimeRawYoutubeViews": 136360,
+      "gap": 22,
+      "source": "vidIQ free owner channel + Metricool YTEV01 and 19:00 HQ review"
+    }
+  },
+  "workWindowsOslo": [
+    {
+      "time": "02:30",
+      "owner": "Vekstmaskin",
+      "deliverable": "Read-only research on one actionable organic distribution path in own library and source verification."
+    },
+    {
+      "time": "07:30",
+      "owner": "Filmanalyse",
+      "deliverable": "Daily comparative editorial observation; deep research Tue Thu Sat."
+    },
+    {
+      "time": "09:00",
+      "owner": "Manus",
+      "deliverable": "Complete verified script/scene/cover handoff, no parallel queue."
+    },
+    {
+      "time": "10:30",
+      "owner": "Produksjon",
+      "deliverable": "Preflight and continue only approved necessary job, budget gate."
+    },
+    {
+      "time": "12:00",
+      "owner": "JARVIS-ledelse",
+      "deliverable": "Choose one prioritized action and owner."
+    },
+    {
+      "time": "13:30",
+      "owner": "Vekstmaskin",
+      "deliverable": "Conversion/referral hypothesis with exact before-and-after target; comments as drafts only."
+    },
+    {
+      "time": "15:30",
+      "owner": "Produksjon",
+      "deliverable": "Continue same job through edit/QA, preserve reserve."
+    },
+    {
+      "time": "16:35",
+      "owner": "Publiseringskontroll",
+      "deliverable": "Preflight actual booked release."
+    },
+    {
+      "time": "18:35",
+      "owner": "Publiseringskontroll",
+      "deliverable": "Postflight and newly elapsed video-age windows."
+    },
+    {
+      "time": "19:00",
+      "owner": "JARVIS-ledelse",
+      "deliverable": "Single concise evening report, actual results and next work."
+    },
+    {
+      "time": "21:30",
+      "owner": "Vekstmaskin",
+      "deliverable": "Evening review and one next-day actionable handoff."
+    }
+  ],
+  "guardrails": {
+    "noExtraPurchases": true,
+    "noAds": true,
+    "noNewPaidCallsForGrowth": true,
+    "noPublicChangesWithoutSpecificApproval": true,
+    "oneHypothesisPerFilm": true,
+    "existingPublicationsPreserved": true,
+    "cover": "Small Did you know? on cover only; exact Callum; no burned-in text; first 2 seconds physical action; separate visual reveal; full AV QA."
+  },
+  "firstTest": {
+    "status": "CANDIDATE — read-only verification, no change made",
+    "target": {
+      "title": "The Astronomer Who Wore a Metal Nose",
+      "id": "6yKQu7JW88c",
+      "nativePublicVerified": true
+    },
+    "excludeSource": {
+      "id": "lGaLBLlhKEE",
+      "reason": "Verified existing related video They Buried a 42-Metre Ship Beside the Great Pyramid—Why?; preserve longform referral."
+    },
+    "candidateSource": {
+      "title": "This 1,700-Year-Old Sock Hid Three Dyes",
+      "id": "GqXbZaiV7Y0",
+      "url": "https://www.youtube.com/shorts/GqXbZaiV7Y0",
+      "reportedRawViews": 429,
+      "nativeCurrentRelated": null,
+      "sourceStatus": "Metricool YTVP Dec29 19:12 Oslo; actual native link/eligibility and recent traffic unverified; cumulative views not age-matched."
+    },
+    "backupCandidate": {
+      "title": "Roman Concrete Could Heal Its Own Cracks",
+      "id": "nC9APOm1W7g",
+      "reportedRawViews": 2215,
+      "reason": "Materials-science angle, but less directly connected than laboratory evidence about dyes; verify own short, recent audience and existing referral, not just historical views."
+    },
+    "hypothesis": "A thematically relevant existing artifact-science Short may send viewers to another evidence-led history Short without disrupting the toe-to-longfilm link. Test only one source, only if empty existing link and live recent traffic/eligibility support it, and ask exact approval before a native edit.",
+    "measure": "Record current source and target 24h/7d where available. Use actual destination SHORTS_CONTENT_LINKS source detail when possible; generic Shorts link traffic is not source-specific. Compare raw vs engaged separately; no subscriber attribution to source without data. Low traffic or inaccessible analytics = unresolved, not success or failure. No automatic swap.",
+    "next": "First evening run around 21:30 verifies this candidate or supplies a different concrete candidate; native Studio identity check on Analytics at 19:00 was a blocker, don't reauth just for routine; only if details can be read legitimately, otherwise mark missing."
+  },
+  "pipeline": {
+    "flight914": "Approved editorial candidate with manuscript check 30 Dec and normal production from 31 Dec when ready",
+    "turfan": "Next after Flight 914",
+    "treasures": "Conditional Jan 3 18:00; Jan 1 QA, not booked"
+  },
+  "review": {
+    "date": "2027-01-10",
+    "decision": "Continue high quality working hypotheses; based on same-age engaged views, stayed, gains and subs per 1000; keep toe outlier separate; no promises."
+  },
+  "log": [
+    {
+      "at": "2026-12-29T18:13:26.619Z",
+      "action": "Created workflow and one source candidate from freshly queried owned video records; no rendering, publishing, credit spend or external edits."
+    }
+  ]
+}
