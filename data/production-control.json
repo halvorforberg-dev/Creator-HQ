@@ -22207,5 +22207,159 @@
       "publicComments": 0,
       "alertsChanged": 0
     }
+  },
+  "publicationPostflight20261229": {
+    "checkedAtOslo": "2026-12-29T18:30:37+01:00",
+    "status": "TYCHO_BOTH_PROVIDER_PUBLISHED_NATIVE_COVER_UNVERIFIED_GLASS_7D_OBSERVED_AVVENT",
+    "sources": [
+      "Fresh authenticated Metricool brand 7296504 settings, queue Dec29–Jan5 and empty library",
+      "Metricool YTVP02–17, YTVV02–17 and TKPO02–21 selected fields Dec22–29, fresh at evening check; reports may lag",
+      "Free vidIQ user_channels: @bizarrepast69, 128 subscribers, 48 public videos",
+      "Higgsfield workspace and four project video inventories, Editing Room; current production-control and creative-prompt-upgrades, Dec29 editorial handoff and midday log"
+    ],
+    "today": {
+      "title": "The Astronomer Who Wore a Metal Nose",
+      "bookingId": 487877661,
+      "uuid": "-9221202700239288082",
+      "scheduledAtOslo": "2026-12-29T18:00:00+01:00",
+      "actualPublishedAt": null,
+      "youtube": {
+        "status": "PUBLISHED",
+        "id": "6yKQu7JW88c",
+        "url": "https://www.youtube.com/shorts/6yKQu7JW88c",
+        "channelId": "UCBO7keO3jYYoXbc_TtkXiTA",
+        "format": "short",
+        "privacy": "public (provider setting)",
+        "processingStatus": "Provider reports Published; independent native playback/processed state not verified",
+        "nativeCoverVerified": false
+      },
+      "tiktok": {
+        "status": "PUBLISHED",
+        "id": "7724775437867535638",
+        "url": "https://www.tiktok.com/@bizzare.past/video/7724775437867535638",
+        "account": "bizzare.past",
+        "privacy": "PUBLIC_TO_EVERYONE (provider setting)",
+        "processingStatus": "Provider reports Published; independent native playback/processed state not verified",
+        "nativeCoverVerified": false
+      },
+      "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-5917839750460843541.mp4",
+      "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-4627522591981455882.jpeg",
+      "tiktokCoverMs": 1200,
+      "metadata": "Same title and source-linked English description, three hashtags, education, not made for kids, both AI flags true, public settings, no first comment; verified in provider record, not native page.",
+      "qa": "Preserve exact prior approved booking; matching UUID/media/cover URLs. Prior documented provider AV PASS and SHA, no fresh independent direct playback.",
+      "cover": "Provider selected same previously inspected separate labeled cover; TikTok 1200ms video frame. Direct native links inaccessible in web lookup; no claim of actual displayed label or processing. No new analytics rows yet; not a publication failure.",
+      "action": "No reupload, edit, comments or change. Actual timestamp and native cover remain to be checked with next ordinary read-only check. First 24h from verified actual timestamp, not assumed slot."
+    },
+    "tomorrow": {
+      "date": "2026-12-30",
+      "approvedReleaseDue": false,
+      "booking": false,
+      "action": "No confirmed release; not an incident."
+    },
+    "queue": {
+      "checkedThrough": "2027-01-05T23:59:59+01:00",
+      "publishedRows": 1,
+      "futureConfirmedUnique": 0,
+      "flight914": "Approved editorial candidate only; existing production role Dec31, not booked. Preserve current opening refinement.",
+      "turfan": "Selected after Flight914; no booking or date.",
+      "treasures": "Jan3 conditional only; no booking; Jan1 18:00 export gate if confirmed."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "metricoolLibraryPosts": 0,
+      "projectsChecked": 4,
+      "videoAssets": 26,
+      "approvedPlacements": 0,
+      "editingRoomProjects": 0,
+      "scope": "Accessible project placements and Editing Room, not exhaustive of unlinked media.",
+      "action": "Existing reserve gap unchanged; no new alert, no generation. Existing production role owns approved reserve."
+    },
+    "results": {
+      "channel": {
+        "subscribers": 128,
+        "publicVideos": 48,
+        "lifetimeRawViews": 136360,
+        "source": "Free vidIQ owned-channel read; channel total not video-level attribution."
+      },
+      "windows": {
+        "glass": {
+          "window": "first ordinary observation after 7d",
+          "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
+          "youtubeId": "5I7cCtSaSEY",
+          "youtubeUrl": "https://www.youtube.com/shorts/5I7cCtSaSEY",
+          "publishedAt": "2026-12-22T17:12:58Z",
+          "observedAtOslo": "2026-12-29T18:30:37+01:00",
+          "observedAge": "7d 17m 39s",
+          "youtube": {
+            "rawViews": 347,
+            "watchMinutes": 89.97136666666664,
+            "avgViewDurationSeconds": 15,
+            "likes": 14,
+            "comments": 0,
+            "engagedViews": null,
+            "stayedToWatch": null,
+            "avgPercentageViewed": null,
+            "attributedSubscribers": null,
+            "subsPer1000Engaged": null,
+            "trafficSource": null,
+            "organicPaidSplit": null
+          },
+          "tiktok": {
+            "id": "7722177540630105366",
+            "url": "https://www.tiktok.com/@bizzare.past/video/7722177540630105366",
+            "publishedAt": "2026-12-22T17:12:35Z",
+            "observedAge": "7d 18m 2s",
+            "rawViews": 253,
+            "likes": 1,
+            "comments": 0,
+            "completionRate": null,
+            "watchTime": null,
+            "trafficSource": null
+          },
+          "source": "Metricool published-in-range and all-videos reports Dec22–29, observation not exact 7d historical export. Prior Dec28 YouTube 349 views/90.573 watch minutes, present report 347/89.971, discrepancy/report scope or revision unknown; no inferred negative growth.",
+          "decision": "AVVENT",
+          "uncertainty": "Stayed-to-watch, engaged views, matched-age attributed subscribers, average percent, traffic source and comparable median unavailable. Cannot distinguish weak exposure, swipe or retention; no toe comparison on unequal windows.",
+          "learning": [
+            "Raw views alone cannot diagnose; report discrepancy is not a measured decline.",
+            "Do not repeat or change the live video based on this observation."
+          ],
+          "prioritizedTest": {
+            "status": "Existing proposed test only, no new parallel test or execution",
+            "film": "Flight 914",
+            "change": "Match-cut moving aircraft silhouette to physical generic printed illustration at disclaimer, as existing midday proposal.",
+            "heldConstant": "Approved words, Callum, length, later reveal, format, time, cover-only label",
+            "target": "Stayed-to-watch versus own same-age organic Shorts median without weaker average percent or subs/1000 engaged",
+            "owner": "Existing manuscript and production roles",
+            "nextReview": "Dec31 09 before production; outcome at first actual 24h/48h/7d windows after verified release."
+          },
+          "nextCheck": "Next ordinary check for backfill; do not duplicate 7d decision without new data."
+        },
+        "caesar": {
+          "youtubeId": "EcxsjmYBkmA",
+          "publishedAt": "2026-12-25T18:03:59+01:00",
+          "decision": "SKIP already recorded 24h/48h; 7d Jan1 after 18:03:59."
+        },
+        "tycho": {
+          "decision": "First-hour preliminary; no matching analytics row; not zero. Actual native published time unknown, next check for 24h once timestamp established."
+        }
+      }
+    },
+    "notes": {
+      "editorialHandoff": "Read current Library Dec29 handoff in full; latest source distinctions and Turfan repair proof retained.",
+      "growthChecklist": "Exact repo note paths 404; Library search did not locate checklist; use explicit latest task, creative upgrades and current handoff.",
+      "web": "Fresh public search no correct result; direct YouTube/TikTok URLs inaccessible via web. Authenticated Metricool reports both PUBLISHED and gives IDs/URLs; free vidIQ confirms channel public-video count increased from 47 to 48. No independent actual cover/processed confirmation."
+    },
+    "credits": {
+      "higgsfield": 2611.46,
+      "spentThisRun": 0,
+      "vidIQCreditsUsed": 0,
+      "purchases": 0,
+      "ads": 0
+    },
+    "writes": {
+      "providerChanges": 0,
+      "publicComments": 0,
+      "alertsChanged": 0
+    }
   }
 }
