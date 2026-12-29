@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:37:42.349Z",
+  "updatedAt": "2026-12-29T20:40:31.006Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -76,13 +76,13 @@
     "noExtraPurchases": true,
     "noAds": true,
     "noNewPaidCallsForGrowth": true,
-    "noPublicChangesWithoutSpecificApproval": true,
+    "noPublicChangesWithoutSpecificApproval": "Except owner-standing authorization of adding a relevant owned public video link to an empty native related-video field, or an eligible unobtrusive native end-screen on a new ordinary longfilm. Preserve existing links/end screens and do not replace without exact approval. No other channel/public changes.",
     "oneHypothesisPerFilm": true,
     "existingPublicationsPreserved": true,
     "cover": "Small Did you know? on cover only; exact Callum; no burned-in text; first 2 seconds physical action; separate visual reveal; full AV QA."
   },
   "firstTest": {
-    "status": "READY FOR EXACT OWNER APPROVAL; no edit made",
+    "status": "APPLIED — native Related video saved and verified after reload",
     "target": {
       "title": "The Astronomer Who Wore a Metal Nose",
       "id": "6yKQu7JW88c",
@@ -110,7 +110,7 @@
     },
     "hypothesis": "A thematically relevant existing artifact-science Short may send viewers to another evidence-led history Short without disrupting the toe-to-longfilm link. Test only one source, only if empty existing link and live recent traffic/eligibility support it, and ask exact approval before a native edit.",
     "measure": "Record current source and target 24h/7d where available. Use actual destination SHORTS_CONTENT_LINKS source detail when possible; generic Shorts link traffic is not source-specific. Compare raw vs engaged separately; no subscriber attribution to source without data. Low traffic or inaccessible analytics = unresolved, not success or failure. No automatic swap.",
-    "next": "Ask exact approval for Glass→Tycho only; source is currently receiving views, target selectable. If not approved, no edit. Recheck actual current field and recent dashboard immediately before applying approved change. Do not duplicate request.",
+    "next": "Measure first available comparable post-change 24h and 7d data, separately from Tycho's publication-age report; do not claim causal attribution absent source detail. Do not repeat the approval question.",
     "selectedSource": {
       "title": "Did Rome Kill the Inventor of Unbreakable Glass?",
       "id": "5I7cCtSaSEY",
@@ -166,10 +166,24 @@
       "from": "None",
       "to": "The Astronomer Who Wore a Metal Nose (6yKQu7JW88c)",
       "onlySourceId": "5I7cCtSaSEY",
-      "approval": "Exact user approval required before any edit. Check current source field still None and target still public/eligible immediately before edit. Save, read back, log actual change timestamp.",
+      "approval": "Halvor explicitly approved at 2026-12-29 21:38:43 Oslo (Sentinel_4b0d0f0d17248191af7865ec4f619b87). He then requested always linking films (Sentinel_4a51e23d0c348191b0d471fc0138f2cc).",
       "hold": "Toe existing link untouched. No cover/title/comment changes.",
       "decision": "One test; check actual source traffic and destination content-link traffic 24h and 7d after change. At least one source-attributable view is exploratory positive signal; if no source detail, report generic shorts link traffic, not attributed. If insufficient exposure/no detail, inconclusive. Reassess Jan10; no automatic change.",
       "owner": "Vekstmaskin/JARVIS YouTube-ledelse"
+    },
+    "applied": {
+      "sourceId": "5I7cCtSaSEY",
+      "field": "Related video",
+      "before": "None",
+      "afterId": "6yKQu7JW88c",
+      "afterTitle": "The Astronomer Who Wore a Metal Nose",
+      "observedSavedAt": "2026-12-29T20:40:00Z",
+      "timestampPrecision": "approximate minute of observed saved confirmation and reload verification",
+      "verified": "YouTube Studio success 'Alle endringene er lagret.'; reload confirmed public source and exact title with disabled Save. Target selected from native same-channel picker after prior verified public target.",
+      "next24hAfter": "2026-12-30T20:40:00Z",
+      "next7dAfter": "2027-01-05T20:40:00Z",
+      "cost": 0,
+      "otherChanges": 0
     }
   },
   "pipeline": {
@@ -192,6 +206,17 @@
       "window": "21:30 Oslo",
       "action": "Corrected sock classification, rejected inactive Roman Concrete source, selected Glass because 112 actual native raw views last 48h and no existing related video; verified Tycho visible in native picker. Native Tycho 373 raw at 3h22, 51.7% avg viewed vs typical 54.3–58.7%, rank 4/10, 129 channel subs. Native analytics available without reauth in this run. Preserve existing toe link. No edits, credits or external communications.",
       "handoff": "Keep Flight 914 opening experiment and later Turfan/conditional Jan3 longform unchanged. Native early Tycho view count is above typical but retention slightly lower; prioritize crisp reveal/visual evidence in existing manuscript, no premature winner claim. Next ordinary check 24h native lifespan if available; no duplicate report."
+    },
+    {
+      "at": "2026-12-29T20:40:31.006Z",
+      "role": "JARVIS",
+      "action": "Owner approved exact Glass→Tycho; saved native related-video field only and reloaded to verify. Applied standing request to always attach relevant own next-film links. No other edits or cost. Existing Toe→Khufu remains."
     }
-  ]
+  ],
+  "linkingPolicy": {
+    "approvedAt": "2026-12-29T21:38:54+01:00",
+    "source": "Halvor: Alltid koble på filmer",
+    "scope": "Bizarre Past only; new and appropriate older owned films; one relevant same-channel public and eligible next-video link per source, no forced irrelevant destinations. Shorts native Related video; ordinary longform one appropriate native end-screen video element after payoff if eligible/clear unobtrusive space. Preserve already-set links and end screens; no overwrite or added rendering without exact approval. Do not use clickable claims for descriptions or comments. No unrelated titles, metadata, posts, spend, or publication changes.",
+    "owner": "Vekstmaskin manages older/library referral tests; publication control checks new releases and adds appropriate link after public processing; leadership coordinates without duplicating. Record before/after native field/target and readback; use fresh exact IDs and verify channel."
+  }
 }
