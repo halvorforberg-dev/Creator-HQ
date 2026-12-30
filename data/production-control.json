@@ -22459,24 +22459,26 @@
     "report": "One evening message with release links, subscribers, Glass results, next concrete work and existing related video tradeoff."
   },
   "bizarrePastFlight914Production20261230": {
-    "checkedAtOslo": "2026-12-30T15:48:00+01:00",
-    "status": "FLIGHT914_QA_PASS_EXPORT_READY_FOR_METRICOOL_PREFLIGHT",
-    "authority": "Halvor Dec29 active production window; previously approved Flight914 concept and locked Dec30 manuscript. Included credits only. No new booking or purchase.",
+    "checkedAtOslo": "2026-12-30T15:50:35+01:00",
+    "status": "QA_PASS_PROVIDER_BOOKED_BOTH_PENDING_NOT_YET_PUBLISHED",
+    "authority": "Halvor Dec29 active production window; previously approved Flight914 concept and locked Dec30 manuscript. Prior explicit mandate to book only fully quality-approved films, 18:00 Oslo. Included credits only; no purchase.",
     "brief": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
     "briefPreflightCommit": "8fc81e471ede2b447ea3b63329a9156dd3387922",
     "title": "The Truth Behind the Plane That Vanished for 37 Years",
     "queue": {
       "brand": 7296504,
       "checkedThrough": "2027-01-07",
-      "futureConfirmed": 0,
+      "futureConfirmed": 1,
       "tycho": {
         "metricoolId": 487877661,
         "youtube": "PUBLISHED 6yKQu7JW88c",
         "tiktok": "PUBLISHED 7724775437867535638"
       },
-      "newBookings": 0,
+      "newBookings": 1,
       "unassignedApprovedReserve": 0,
-      "reserveScope": "Latest HQ, four project names, 50 recent jobs and empty Editing Room; prior 26 placed project videos. No verified ready reserve; unlinked assets not exhaustive."
+      "reserveScope": "Latest HQ, four project names, 50 recent jobs and empty Editing Room; prior 26 placed project videos. No verified ready reserve; unlinked assets not exhaustive.",
+      "futureUnique": 1,
+      "note": "Single unique Flight914 cross-post; reserve still unverified/none identified, do not count booked film as reserve."
     },
     "source": "Flight914 manuscript lock Dec30, Library editorial handoff v2; prior JARVIS result log and growth-machine. Exact checklist unavailable locally/Library exact title but explicit latest rules applied.",
     "preflight": {
@@ -22602,7 +22604,8 @@
         "providerResult": "completed / PASS",
         "scope": "Provider confirms actual entire 00:00–00:35 audio+video and transcribes complete narration. Direct personal listening unsupported in current interface; full actual provider AV analysis plus local technical/visual review, not a claimed personal listening.",
         "voice": "Provider reports warm natural male delivery, clear pronunciation, no glitches/cutoff; exact approved preset ID verified separately in original generation. End audible: The plane never traveled through time; the story did.",
-        "findings": "PASS physical plane banking 0–2s, explicit legend qualifier 3–5s, printed artwork and press, two distinct flat portrait symbols, no fabricated archive photos, no readable captions/watermarks, clear complete spoken payoff. Minor brief roller reversal ~7s and later stylized modern plane icon, dark phone by 35s; not material (illustrative rather than archival, no claim of exact aircraft)."
+        "findings": "PASS physical plane banking 0–2s, explicit legend qualifier 3–5s, printed artwork and press, two distinct flat portrait symbols, no fabricated archive photos, no readable captions/watermarks, clear complete spoken payoff. Minor brief roller reversal ~7s and later stylized modern plane icon, dark phone by 35s; not material (illustrative rather than archival, no claim of exact aircraft).",
+        "actualAnalysis": "### Full Review Confirmation\nReviewed full 35-second clip (00:00–00:35) with both video and audio.\n\n### Verbatim Narration & Timestamps\n- **00:00–00:03:** \"A plane vanished for 37 years.\"\n- **00:03–00:05:** \"At least, that's the legend.\"\n- **00:05–00:14:** \"In 1985, the supermarket tabloid Weekly World News claimed a flight from 1955 had landed three decades later.\"\n- **00:14–00:19:** \"Later versions of the story moved that mysterious arrival to 1992.\"\n- **00:19–00:26:** \"But here's the giveaway: two different photographs supposedly showed the very same air traffic controller.\"\n- **00:26–00:31:** \"Fact-checkers found no record of the disappearance in official aviation archives.\"\n- **00:31–00:34:** \"The plane never traveled through time; the story did.\"\n\n### Acoustic Description\nWarm, resonant male voice with a calm, natural, Callum-like delivery. Clear pronunciation, steady pacing, high intelligibility, no glitches or clipping, and a complete audible ending.\n\n### Audit Gates\n- **Full Audio & Narration Quality:** **PASS** — Clear, well-paced, intelligible English narration with no dropouts or abrupt cutoff.\n- **Audio-Visual Sync:** **PASS** — Transitions align with narrative beats (legend qualifier at 00:03–00:05, cut to printing press at 00:05, portraits at 00:21, archive at 00:28).\n- **Physical Motion (0–2s):** **PASS** — Propeller plane smoothly banks through clouds with spinning propellers and drifting vapor trails.\n- **Printing Press & Ink Plane Sequence (00:05–00:20):** **PASS** — Clear switch to printed ink plane illustration; distinct press shots and hands stacking newspapers. Minor AI artifact: the sheet pulls back into the rollers around 00:07 before emerging again at 00:09.\n- **Two Separate Portrait Symbols (00:21–00:27):** **PASS** — Two distinct flat black-and-white stylized portrait illustrations are clearly visible side by side on the wooden table.\n- **No Fake Photograph / Actual Evidence Implication:** **PASS** — Visuals are clearly stylized illustrations and dramatic reenactments rather than fabricated archival photos.\n- **No Readable Captions / Watermarks / Letters:** **PASS** — No captions or watermarks; newspaper print at 00:16–00:20 contains only illegible faux-text texture.\n- **Plausible Physical Movement & Artifacts:** **PASS** — Movements are generally plausible aside from the brief roller reversal at 00:07 and the modern jetliner silhouette (00:32) contrasting with the earlier propeller plane.\n- **Archive & Phone Final Action (00:28–00:35):** **PASS** — Archive filing cabinet shot transitions to hands holding a card and finally a dark smartphone at 00:35. No active swipe occurs on the black screen, though the final beat lands with the completed narration.\n\n### Final Verdict\n**PASS** — The clip meets the intended tabloid hoax-debunk format with strong audio quality, clear pacing, and stylized illustrative visuals. Minor visual quirks (press roller reversal at 00:07, static dark phone screen at 00:35) do not constitute material flaws."
       },
       "cover": {
         "filename": "Bizarre-Past-Flight-914-cover.jpg",
@@ -22611,27 +22614,56 @@
         "libraryId": "libfile_fde3_f-df44a6fbf9c08191bb5c370892a1a473_a051186db4148191abb75d7b8656c8bb",
         "mediaId": "252eeeb2-c1a2-4a8b-81ad-4bd2dcf84dc9",
         "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/252eeeb2-c1a2-4a8b-81ad-4bd2dcf84dc9.jpg",
-        "review": "1080x1920 reviewed at 360x640; plane in motion foreground, ink illustration inset, only small contrasting Did you know? badge top left, lower-right free. Native cover readback/postflight pending; platform frame 1200ms clean if separate image not supported."
+        "review": "1080x1920 reviewed at 360x640; plane in motion foreground, ink illustration inset, only small contrasting Did you know? badge top left, lower-right free. Native cover readback/postflight pending; platform frame 1200ms clean if separate image not supported.",
+        "youtube": "Separate exact labeled thumbnail URL verified in Metricool; native YouTube Studio selected cover cannot be verified until publication; postflight required.",
+        "tiktok": "Metricool frame at 1200ms clean opening; separate labeled cover native display unsupported/unverified in this route. Do not burn badge into the video. Postflight actual selection, approved fallback per brief."
       },
       "editorialQA": {
         "idea": "KLAR",
         "title": "KLAR",
-        "cover": "KLAR separate asset; native readback not yet",
+        "cover": "KLAR exact standalone mobile-sized asset and identical Metricool copy; native postflight outstanding",
         "opening": "KLAR moving aircraft 0–2s, disclaimer at 3–5",
         "pace": "KLAR no dead air or repeated source frames; one minor brief press reversal",
         "reveal": "KLAR two distinct diagrammatic portraits and clear narration",
         "nextFilm": "KLAR self-contained ending, no forced CTA",
-        "verdict": "Actual provider AV PASS and local technical/visual PASS; separate native metadata/booking gate still pending."
+        "verdict": "Actual provider full AV PASS and local technical/visual PASS. Metricool preflight exact bytes and metadata verified; native presentation postflight outstanding."
       }
     },
-    "booking": null,
+    "booking": {
+      "metricoolId": 494265356,
+      "uuid": "-8344609463362369180",
+      "brand": 7296504,
+      "date": "2027-01-01T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "draft": false,
+      "autoPublish": true,
+      "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-4628365837625516085.mp4",
+      "mediaSHA256Verified": true,
+      "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-1237052941185234546.jpeg",
+      "thumbnailSHA256Verified": true,
+      "tiktokCoverMs": 1200,
+      "aiFlagsBoth": true,
+      "notifySubscribers": true,
+      "privacy": "public",
+      "category": "EDUCATION",
+      "madeForKids": false,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=-8344609463362369180",
+      "preflight": "Draft 494264272 with autoPublish=false was created once; exact Metricool MP4 and JPEG copies downloaded and both SHA256 matched local QA files. Activated same UUID after preflight, resulting ID 494265356. Fresh planner Dec29–Jan7 read back one unique future post and both PENDING; earlier Tycho unchanged. Export Dec30 15:43 → release Jan1 18:00 >=50h; prior-day QA/booking deadline satisfied. No public post or comments yet."
+    },
     "otherPriorities": {
       "turfan": "next after Flight914; not started",
       "treasures": "Jan3 conditional; Jan1 export quality gate. Not started or booked."
     },
-    "next": "Fresh Metricool queue Dec29–Jan7 only prior published Tycho. Preflight single Flight914 draft, verify exact media hashes, cover and metadata before enabling autopublish for Jan1 18 Oslo if clear. No extra render.",
+    "next": "Do not regenerate or rebook Flight914. Existing publication control checks same booking, after Jan1 18 verifies actual public URLs and native cover/AI; 24h Jan2 and 7d Jan8 based on verified time. Next Short Turfan; no parallel job or new credit spend in this run. Treasures Jan3 conditional on independent preflight, Jan1 QA; no promise or move.",
     "briefTimingCommit": "807fc5e8bf2317c5752d293dc9a7b3ced4de18cd",
-    "lastProviderCheck": "Opening shot in_progress after jobs_wait; exact ID retained; no duplicate. Actual balance 2597.46, delta 14.00 from preflight.",
-    "afternoonHandoff": "Read 30 Dec noon leadership and midday growth. Tycho age 19h16m: 721 engaged, 57.3% stayed, 56.7% average viewed, net +2 video subs; gross gained unknown, no mature effect. Preserve single opening test. No distribution action."
+    "lastProviderCheck": "Metricool brand 7296504 queue Dec29–Jan7 at 15:50:35 Oslo; Flight914 ID 494265356 both PENDING, autoPublish true draft false, Tycho unchanged public both.",
+    "afternoonHandoff": "Read 30 Dec noon leadership and midday growth. Tycho age 19h16m: 721 engaged, 57.3% stayed, 56.7% average viewed, net +2 video subs; gross gained unknown, no mature effect. Preserve single opening test. No distribution action.",
+    "test": {
+      "variable": "Aircraft in immediate movement, hard cut to original printed depiction on spoken legend qualifier. Keep approved title, Callum, story, 18:00 Oslo, text-free format, payoff and thumbnail style stable.",
+      "actualChange": "Opening hard cut at 3.84s vs planned exact silhouette match (different illustrated aircraft); nonoverlapping press shot order to align disclaimer. No second render.",
+      "measurement": "First matched age 24h Jan2 18 Oslo then 48h Jan3 and 7d Jan8 after actual publication timestamp; engaged views, stayed-to-watch, retention and actual acquired subs/1000 engaged separately from net/unknown; raw views and TikTok separate. Compare typical Shorts at equal age, toe separately; not causal proof.",
+      "owner": "Publication control / existing growth machine; native cover/AI postflight and metrics; no distribution duplication."
+    }
   }
 }
