@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T16:18:41.441Z",
+  "updatedAt": "2026-12-30T17:59:15.257Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -444,5 +444,98 @@
       "owner": "Vekstmaskin, first ordinary run after elapsed window",
       "measure": "Do not label generic SHORTS_CONTENT_LINKS as exact Tycho-origin views or as caused subscriber gains; source-specific evidence required, unknown otherwise. Keep Glass→Tycho experiment separate."
     }
+  },
+  "eveningLeadership20261230": {
+    "at": "2026-12-30T17:59:15.257Z",
+    "role": "JARVIS leadership",
+    "sources": [
+      "Native YouTube Studio exact channel UCBO7keO3jYYoXbc_TtkXiTA dashboard, Tycho overview and engagement (fresh near 24h observation)",
+      "Metricool brand 7296504 Dec30–Jan6 pending queue and evolution",
+      "production-control.json.publicationPostflight20261230",
+      "growth-machine.json.tychoRelatedVideo20261230"
+    ],
+    "channel": {
+      "subscribers": 130,
+      "gapTo150": 20,
+      "gapTo1000": 870,
+      "netVsDec29": 2,
+      "delta28days": 82,
+      "rawViews28DaysRounded": 122900,
+      "watchHours28Days": 571.6
+    },
+    "tycho": {
+      "id": "6yKQu7JW88c",
+      "ageDashboard": "1 day 44 minutes",
+      "rawViewsRounded": 1400,
+      "rawRealtime48h": 1406,
+      "engagedViews": 733,
+      "stayedPct": 57.4,
+      "averagePctViewed": 57,
+      "typicalRawRange": [
+        150,
+        690
+      ],
+      "typicalAveragePctRange": [
+        62.1,
+        72.7
+      ],
+      "rank": 3,
+      "rankOutOf": 10,
+      "averageDuration": "0:17",
+      "likes": 13,
+      "comments": 0,
+      "shares": 1,
+      "watchHours": 3.9,
+      "netVideoSubs": 2,
+      "netPer1000Engaged": 2.728512960436562,
+      "grossGained": null,
+      "retentionCurve": null,
+      "trafficShortsFeedPct": 95,
+      "tiktok": {
+        "raw": 260,
+        "observedAt": "18:37 Oslo via publication control; freshness unknown"
+      }
+    },
+    "link": {
+      "status": "Tycho→Toe (verified native saved, readback observed again; no repeated edit)",
+      "glassToTychoPreserved": true,
+      "toeToKhufuPreserved": true,
+      "glass24h": "after 21:40 Oslo tonight, growth machine",
+      "tycho24h": "after 17:18 Oslo Dec31",
+      "causalClaims": false
+    },
+    "queue": {
+      "todayApprovedRelease": false,
+      "tomorrowApprovedRelease": false,
+      "flight": {
+        "booking": 494265356,
+        "at": "2027-01-01T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "fullExportProviderAvAndLocalQa": "PASS",
+        "nativeCoverAfterRelease": "pending",
+        "creditsIncluded": 92.29,
+        "remaining": 2519.17,
+        "purchases": 0
+      },
+      "treasures": {
+        "target": "Jan3 conditional",
+        "booked": false,
+        "exportGate": "Jan1"
+      },
+      "turfan": {
+        "status": "editorial only; no booking"
+      }
+    },
+    "decision": "Keep the already booked Flight914 and test its immediate physical action and explanatory payoff; Tycho reaches more viewers than typical but average viewed trails the typical range and only two net subscribers. Do not declare format winner on one result; no new credits or public action.",
+    "nextPriority": {
+      "owner": "Manus / Filmanalyse",
+      "deadline": "Dec31 09:00 Oslo existing handoff",
+      "action": "For Turfan, check that the first two seconds visibly demonstrate real supported action (intact bent left leg with external peg, no invented missing limb), and that later reveal adds meaning instead of repeating opening. One exact opening variant in handoff, no extra render; existing production gate and queue unchanged.",
+      "metric": "Stayed-to-watch and average viewed versus same-age typical baseline, and gross gained subs/1000 engaged if reported; distinguish net and raw views.",
+      "followUp": "Vekstmaskin checks Glass→Tycho after elapsed 24h tonight, Tycho→Toe 24h tomorrow; Flight postflight Jan1 and measured Jan2."
+    },
+    "costThisRun": 0,
+    "publicChangesThisRun": 0
   }
 }
