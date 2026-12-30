@@ -22459,8 +22459,8 @@
     "report": "One evening message with release links, subscribers, Glass results, next concrete work and existing related video tradeoff."
   },
   "bizarrePastFlight914Production20261230": {
-    "checkedAtOslo": "2026-12-30T10:34:00+01:00",
-    "status": "FLIGHT914_VOICE_COMPLETED_OPENING_SHOT_IN_PROGRESS",
+    "checkedAtOslo": "2026-12-30T15:32:00+01:00",
+    "status": "FLIGHT914_OPENING_VERIFIED_SHOT2_SUBMITTED",
     "authority": "Halvor Dec29 active production window; previously approved Flight914 concept and locked Dec30 manuscript. Included credits only. No new booking or purchase.",
     "brief": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
     "briefPreflightCommit": "8fc81e471ede2b447ea3b63329a9156dd3387922",
@@ -22529,10 +22529,21 @@
       {
         "role": "opening aircraft",
         "id": "b7270918-a4b5-4970-a3b7-20163035de05",
-        "status": "in_progress",
+        "status": "completed",
         "quotedCredits": 12.5,
         "durationSeconds": 5,
-        "actualBalanceDelta": 12.5
+        "actualBalanceDelta": 12.5,
+        "assetUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261230_093438_b7270918-a4b5-4970-a3b7-20163035de05.mp4",
+        "durationActual": 5.2,
+        "sha256": "fd73111d7fc55c72c58cfd90efda977e4548bb6328c27169c1056b430bbf939a",
+        "review": "20 frames at 4fps: aircraft banking, rolling wing propellers/cloud movement within 0–2s, nose right, transitions to unmistakable dark side silhouette at ~3.75s, no lettering or logo observed; final motion/AV QA remains."
+      },
+      {
+        "role": "physical newspaper/press",
+        "id": "6d3b661a-6a2b-4c63-af2b-0fddc9056edf",
+        "status": "pending",
+        "quotedCredits": 40,
+        "durationSeconds": 16
       }
     ],
     "actualExport": null,
@@ -22541,8 +22552,9 @@
       "turfan": "next after Flight914; not started",
       "treasures": "Jan3 conditional; Jan1 export quality gate. Not started or booked."
     },
-    "next": "15:30 window: recover exact shot 1 by ID and review real first 2s, clean silhouette, no text/branding, then continue remaining three clips sequentially within measured timing quote. Need complete edit, actual full AV-QA/native separate cover before any booking. No slot promised. Do not start another film.",
+    "next": "Recover shot2 by ID and visually check printed silhouette/physical press motion, no readable text, then continue shot3/4 only sequentially. No booking.",
     "briefTimingCommit": "807fc5e8bf2317c5752d293dc9a7b3ced4de18cd",
-    "lastProviderCheck": "Opening shot in_progress after jobs_wait; exact ID retained; no duplicate. Actual balance 2597.46, delta 14.00 from preflight."
+    "lastProviderCheck": "Opening shot in_progress after jobs_wait; exact ID retained; no duplicate. Actual balance 2597.46, delta 14.00 from preflight.",
+    "afternoonHandoff": "Read 30 Dec noon leadership and midday growth. Tycho age 19h16m: 721 engaged, 57.3% stayed, 56.7% average viewed, net +2 video subs; gross gained unknown, no mature effect. Preserve single opening test. No distribution action."
   }
 }
