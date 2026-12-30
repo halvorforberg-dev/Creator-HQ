@@ -22459,8 +22459,8 @@
     "report": "One evening message with release links, subscribers, Glass results, next concrete work and existing related video tradeoff."
   },
   "bizarrePastFlight914Production20261230": {
-    "checkedAtOslo": "2026-12-30T10:32:00+01:00",
-    "status": "IN_PROGRESS_EXACT_CALLUM_VOICE_SUBMITTED_SEQUENTIAL_PRODUCTION",
+    "checkedAtOslo": "2026-12-30T10:34:00+01:00",
+    "status": "FLIGHT914_VOICE_COMPLETED_OPENING_SHOT_IN_PROGRESS",
     "authority": "Halvor Dec29 active production window; previously approved Flight914 concept and locked Dec30 manuscript. Included credits only. No new booking or purchase.",
     "brief": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
     "briefPreflightCommit": "8fc81e471ede2b447ea3b63329a9156dd3387922",
@@ -22494,24 +22494,42 @@
       "model": "magi_2",
       "videoQuotes": [
         12.5,
-        22.5,
-        25,
-        25
+        40,
+        15,
+        22.5
       ],
       "voiceQuote": 1.5,
-      "generationTotal": 86.5,
+      "generationTotal": 91.5,
       "qaReserveUpTo": 3.5,
-      "planningCeiling": 90,
+      "planningCeiling": 95,
       "qaExact": null,
       "qaPreviousTycho": 0.82,
-      "purchases": 0
+      "purchases": 0,
+      "balanceAfterVoice": 2609.96,
+      "voiceActual": 1.5,
+      "videoDurations": [
+        5,
+        16,
+        6,
+        9
+      ]
     },
     "jobs": [
       {
-        "role": "exact Callum narration",
+        "role": "Callum narration",
         "id": "2b57d382-9b6e-48b3-9ad2-f9fec30dce97",
+        "status": "completed",
+        "actualCredits": 1.5,
+        "durationSeconds": 34.690612,
+        "sha256": "328c91231dcd62ace4798f86a5f5c5a5f853195740218413ce4ab06bfd31dc07",
+        "assetUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261230_093214_2b57d382-9b6e-48b3-9ad2-f9fec30dce97.mp3"
+      },
+      {
+        "role": "opening aircraft",
+        "id": "b7270918-a4b5-4970-a3b7-20163035de05",
         "status": "in_progress",
-        "quotedCredits": 1.5
+        "quotedCredits": 12.5,
+        "durationSeconds": 5
       }
     ],
     "actualExport": null,
@@ -22520,6 +22538,7 @@
       "turfan": "next after Flight914; not started",
       "treasures": "Jan3 conditional; Jan1 export quality gate. Not started or booked."
     },
-    "next": "Continue exact existing job, inspect completed audio and measured timing, then sequential shot 1–4 only if supported, no parallel render. Full actual AV review, separate native cover and metadata gate before booking. Second window 15:30; no published date promise."
+    "next": "15:30 window: recover exact shot 1 by ID and review real first 2s, clean silhouette, no text/branding, then continue remaining three clips sequentially within measured timing quote. Need complete edit, actual full AV-QA/native separate cover before any booking. No slot promised. Do not start another film.",
+    "briefTimingCommit": "807fc5e8bf2317c5752d293dc9a7b3ced4de18cd"
   }
 }
