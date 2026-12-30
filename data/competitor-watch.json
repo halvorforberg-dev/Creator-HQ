@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "updatedTimezone": "Europe/Oslo",
   "mission": "Ongoing original, copyright-respecting competitive research for ACTIVE Bizarre Past and What If in 40 Seconds only. Little Wild paused indefinitely since Nov17; historical records retained but no new research. Organic views, retention and qualifying watch time.",
   "cadence": "Weekly two-active-channel research plus active channel agent micro-research; no Telegram.",
@@ -3309,6 +3309,36 @@
         "https://doi.org/10.34780/a2egh146",
         "https://publications.dainst.org/books/dai/catalog/view/2114/3141/6023#page=6"
       ],
+      "noProduction": true
+    },
+    {
+      "id": "bizarre-past-source-visual-followup-2026-12-30",
+      "observedOn": "2026-12-30",
+      "channel": "bizarre",
+      "scope": "Wednesday source/visual follow-up, not a new deep Shorts comparison or separate experiment.",
+      "sources": [
+        {
+          "url": "https://factcheck.afp.com/story-american-plane-reappearing-after-37-years-myth",
+          "published": "2021-03-25",
+          "finding": "Fact check identifies the tabloid airplane image as an unrelated stock photograph with a different airline's livery; also documents the inconsistent witness portraits."
+        },
+        {
+          "url": "https://leadstories.com/hoax-alert/2024/06/fact-check-new-york-to-florida-flight-did-not-disappear-then-land-37-years-later.html",
+          "published": "2024-06-13",
+          "finding": "Fact check traces the 1985 story and later reprints, and identifies generic or unrelated aviation images in a newer version."
+        }
+      ],
+      "decision": {
+        "status": "PAPER_EXECUTION_DETAIL_EXISTING_TEST_NOT_EXECUTED",
+        "reference": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
+        "change": "At the existing spoken legend disclaimer, resolve the moving fictional plane silhouette into visible printed halftone dots on a flexible paper sheet emerging from the existing press scene. A clean cut at the disclaimer is the fallback; no extra render or scene. Keep subsequent generic portrait tokens separate and visibly illustrative.",
+        "hold": "Existing approved narration, title, voice, cover rules, proof beat and queue. No additional experiment, copy, fake archival image, logo or readable text.",
+        "test": "Same existing opening experiment: stayed-to-watch vs comparable owned Shorts median at actual elapsed 24h/48h/7d/28d, with average percentage viewed and known attributed subscribers per 1000 engaged views. Toe breakout separate. No new result or causal claim.",
+        "rights": "No reproduction of AFP/tabloid photos; own cleared illustrative material only.",
+        "owner": "Existing manuscript and production workflow.",
+        "nextControl": "Ordinary manuscript and pre-render QA; next comparable post-release window."
+      },
+      "limitations": "No new matched-age competitor playback or retention data today; this is a source-based execution detail, not evidence that an opening technique causes reach. Private metrics and detailed handoff remain in private Library.",
       "noProduction": true
     }
   ],
