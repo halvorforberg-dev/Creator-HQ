@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T17:59:15.257Z",
+  "updatedAt": "2026-12-30T20:28:52.946Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -223,6 +223,12 @@
       "role": "Vekstmaskin",
       "window": "13:30 Oslo",
       "action": "Native Tycho 19h16 rank3/10 and 1.4k rounded vs typical140–600; 56.7% avg viewed vs57.2–71.3; 721 engaged,57.3% stayed,+2 video-level net subscribers (2.77/1000 engaged net, gross unknown),13 likes,1 share,0 comments. Native channel130 (20 to150). Glass related field verified unchanged; no 24h elapsed milestone yet. Keep scheduled new-film link handoff and existing quality gate; no new public actions."
+    },
+    {
+      "at": "2026-12-30T20:28:52.946Z",
+      "role": "Vekstmaskin",
+      "window": "21:30 Oslo",
+      "action": "Link checkpoint not yet elapsed 24h; deferred to first ordinary later run, no duplicate stats or edits. Sent internal paper-stage improvement: distinguish Turfan opening weight-bearing from later hoof/horn mechanism reveal; use own matched-age stayed and average viewed, keep other choices constant."
     }
   ],
   "linkingPolicy": {
@@ -537,5 +543,36 @@
     },
     "costThisRun": 0,
     "publicChangesThisRun": 0
+  },
+  "eveningGrowth20261230": {
+    "at": "2026-12-30T20:28:52.946Z",
+    "role": "Vekstmaskin",
+    "window": "21:30 Oslo (ran before 21:40 link milestone)",
+    "sourceEvidence": "Native 19:00 leadership snapshot in this file; existing verified native link records; production-control.json.publicationPostflight20261230; creative-prompt-upgrades.json.bizarrePastYouTube20261227.toeFollowUps.selected",
+    "glassLink": {
+      "source": "5I7cCtSaSEY",
+      "target": "6yKQu7JW88c",
+      "savedApproxUTC": "2026-12-29T20:40:00Z",
+      "dueUTC": "2026-12-30T20:40:00Z",
+      "elapsedAtRunHours": 23.81470722222222,
+      "status": "Not yet 24h at run. Existing 19:00 native stats are before link milestone; do not label as 24h or infer attribution.",
+      "next": "First ordinary run after elapsed window (02:30 Oslo Dec31 if no newer result), record actual elapsed time, native source Glass lifetime and realtime opportunity, destination traffic source detail with dates and actual resolution. If provider has only calendar-day or combined Shorts link data, record it separately and mark exact Glass→Tycho attribution unknown. No replacement. 7d Jan5 after 21:40 Oslo."
+    },
+    "tychoLink": {
+      "status": "Saved and verified; preserve, do not duplicate.",
+      "dueUTC": "2026-12-31T16:18:41.441Z",
+      "next": "First ordinary run after Dec31 17:18:41 Oslo; distinguish from Glass."
+    },
+    "editorial": {
+      "owner": "Manus/Filmanalyse",
+      "deadline": "Dec31 09:00 Oslo",
+      "film": "Turfan existing selected editorial card; no new master or render",
+      "evidence": "At first ordinary Tycho age 1d44m: 733 engaged, 57.4% stayed, 57% average viewed, native typical average viewed 62.1–72.7%, rank3/10, +2 net video subs, 2.73 per 1,000 engaged net. Comparison not proof of hook or given referral.",
+      "oneTest": "Keep approved 75-word narration and one action-first opening, but check the two soil-contact beats for repetition before any generation. At 0–2s the peg physically takes weight and immediately prompts the two-legs question; at 17–24s the separate visible horn-point/hoof cross-section should answer a different question (why it resisted sinking), not simply replay the opening footfall. Finally distinct split-wood/repair evidence, not repeated hoof footage. On mute at phone size, each reveal must be legible by itself. Preserve intact left leg, correctly positioned external support, documented uncertainty and rights.",
+      "metric": "At first comparable 24h/48h, seek improved stayed-to-watch vs Tycho 57.4% without sacrificing avg viewed (Tycho 57%; aim for own matched typical range, not a universal threshold). Reevaluate if early retention increases but later average viewed falls; wait for mature curve if available and use gross subscriber gain per 1,000 engaged only if same window. Toe separated as outlier. No guarantee or claim of causal comparison.",
+      "decision": "AVVENT. Keep Flight914 Jan1 booked, Turfan next editorial, conditional Jan3 longform. No new public link, cost, renderer, metadata or publication action."
+    },
+    "newCredits": 0,
+    "newPublicEdits": 0
   }
 }
