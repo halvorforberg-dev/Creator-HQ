@@ -22762,5 +22762,155 @@
       "publicComments": 0,
       "alertsChanged": 0
     }
+  },
+  "publicationPostflight20261230": {
+    "checkedAtOslo": "2026-12-30T18:37:52+01:00",
+    "status": "NO_RELEASE_DUE_FLIGHT914_BOOKING_RECONFIRMED_TYCHO_NATIVE_LINK_DOCUMENTED_PARTIAL_24H_AVVENT",
+    "sources": [
+      "Authenticated Metricool brand 7296504 queue Dec30–Jan6, library and video reports; free vidIQ user_channels; Higgsfield workspace, four project asset inventories and empty Editing Room",
+      "Current production-control and creative-prompt-upgrades; Library editorial handoff Dec30; growth-machine.json tychoRelatedVideo20261230 commit 13491fc15ffe72b2d0f27fe7cb0b483bee9859b9"
+    ],
+    "today": {
+      "date": "2026-12-30",
+      "approvedReleaseDue": false,
+      "booking": false,
+      "action": "No incident, no recovery"
+    },
+    "tomorrow": {
+      "date": "2026-12-31",
+      "approvedReleaseDue": false,
+      "booking": false,
+      "action": "No incident"
+    },
+    "queue": {
+      "checkedThrough": "2027-01-06T23:59:59+01:00",
+      "futureConfirmedUnique": 1,
+      "flight914": {
+        "metricoolId": 494265356,
+        "uuid": "-8344609463362369180",
+        "scheduledAt": "2027-01-01T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "draft": false,
+        "autoPublish": true,
+        "channelId": "UCBO7keO3jYYoXbc_TtkXiTA",
+        "tiktokAccount": "bizzare.past",
+        "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-4628365837625516085.mp4",
+        "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-1237052941185234546.jpeg",
+        "tiktokCoverMs": 1200,
+        "qa": "Prior exact-master provider AV PASS documented in bizarrePastFlight914Production20261230; same selected file, metadata and cover URLs as preflight. Native cover and public status only after release; no rebooking.",
+        "relatedCandidate": "Glass 5I7cCtSaSEY, verify same-channel public and blank native field after Flight release"
+      },
+      "turfan": "Editorial only, not booked",
+      "treasures": "Jan3 conditional, not booked; Jan1 18 export gate if confirmed"
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "scope": "Fresh 4 project inventories, 26 placed videos, no approved placements; zero Editing Room projects and Metricool library posts. Unlinked assets not exhaustive.",
+      "action": "Existing production role owns reserve; no new generation."
+    },
+    "nativeLink": {
+      "sourceId": "6yKQu7JW88c",
+      "targetId": "lGaLBLlhKEE",
+      "status": "SAVED_AND_VERIFIED_BY_OTHER_AUTHORIZED_RUN",
+      "at": "2026-12-30T16:18:41.441Z",
+      "evidence": "growth-machine.json tychoRelatedVideo20261230, commit 13491fc15ffe72b2d0f27fe7cb0b483bee9859b9 documents native save toast and reload readback. No new independent native access here; supersedes preflight access gap. No repeat.",
+      "preserve": [
+        "Glass→Tycho",
+        "Toe→Khufu"
+      ],
+      "followUp": "Growth machine owns elapsed 24h/7d link checks; first Tycho link window Dec31 after 17:18:41 Oslo; Glass link Dec30 after 21:40 Oslo not yet elapsed. No causal attribution."
+    },
+    "results": {
+      "channel": {
+        "subscribers": 130,
+        "publicVideos": 48,
+        "lifetimeRawViews": 137777,
+        "source": "Free vidIQ user_channels; channel totals not video attribution"
+      },
+      "windows": {
+        "tycho": {
+          "window": "First ordinary observation after 24h; partial, YouTube missing",
+          "observedAtOslo": "2026-12-30T18:37:52+01:00",
+          "youtube": {
+            "id": "6yKQu7JW88c",
+            "url": "https://www.youtube.com/shorts/6yKQu7JW88c",
+            "publishedAtExact": null,
+            "approxNativePublishedAtOslo": "2026-12-29T18:14",
+            "approxAge": "24h24m",
+            "rawViews": null,
+            "engagedViews": null,
+            "stayedToWatch": null,
+            "averagePctViewed": null,
+            "watchTime": null,
+            "attributedGrossSubs": null,
+            "subsPer1000Engaged": null,
+            "trafficSource": null,
+            "organicPaidSplit": null,
+            "source": "Fresh Metricool published-in-range no matching row and all-videos Dec29–30 zero rows; public direct link not accessible. Missing, not zero. No new credit-based vidIQ analytics."
+          },
+          "tiktok": {
+            "id": "7724775437867535638",
+            "url": "https://www.tiktok.com/@bizzare.past/video/7724775437867535638",
+            "publishedAt": "2026-12-29T17:13:54Z",
+            "observedAge": "24h23m58s",
+            "rawViews": 260,
+            "likes": 0,
+            "comments": 0,
+            "shares": 0,
+            "completionRate": null,
+            "watchTime": null,
+            "trafficSource": null,
+            "source": "Metricool TKPO, unchanged since afternoon; reporting freshness unknown. Not exact historical 24h total."
+          },
+          "priorNativeSnapshot": {
+            "observedAge": "19h16m",
+            "engagedViews": 721,
+            "stayedToWatchPct": 57.3,
+            "averagePctViewed": 56.7,
+            "videoNetSubscribers": 2,
+            "videoGrossGained": null,
+            "source": "growth-machine middayGrowth20261230; not a new 24h observation or causal attribution"
+          },
+          "decision": "AVVENT",
+          "uncertainty": "Fresh YouTube per-video data and matched age baseline absent. Native prior data not eligible as 24h; TikTok separate. Actual displayed cover still not independently verified.",
+          "learning": [
+            "Do not treat delayed analytics as failed publication or zero views.",
+            "Net channel/video subscribers cannot substitute for gross attributed gains.",
+            "Keep new link test distinct from earlier viewing performance."
+          ],
+          "prioritizedTest": {
+            "film": "Flight 914",
+            "change": "Existing match-cut from moving aircraft to printed illustration at legend disclaimer, already booked",
+            "heldConstant": "Approved Callum, format, words, cover-only label, timing and later payoff",
+            "target": "Stayed-to-watch versus own matched Shorts median without weaker percentage viewed or gross gains/1000 engaged",
+            "owner": "Production and analysis roles; no new action",
+            "nextReview": "First actual 24h/48h/7d after Flight release"
+          },
+          "nextCheck": "Dec31 ordinary check for YouTube 24h backfill with actual age; 48h after ~18:14 Oslo Dec31. Do not duplicate partial TikTok window unless new evidence."
+        },
+        "glass": {
+          "decision": "SKIP 7d already logged; link window not elapsed"
+        },
+        "caesar": {
+          "decision": "SKIP 24/48h already logged; 7d Jan1 after 18:03:59 Oslo"
+        }
+      }
+    },
+    "notes": {
+      "editorialHandoff": "Read full Dec30 Library handoff; exact checklist not found in Library, both repo agent_notes paths 404; explicit latest rules and upgrades used.",
+      "web": "Search found unrelated videos; direct public URLs unavailable. No claim of fresh native cover readback."
+    },
+    "credits": {
+      "higgsfield": 2519.17,
+      "spentThisRun": 0,
+      "vidIQCreditsUsed": 0,
+      "purchases": 0
+    },
+    "writes": {
+      "providerChanges": 0,
+      "publicComments": 0,
+      "alertsChanged": 0
+    }
   }
 }
