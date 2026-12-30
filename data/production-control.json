@@ -22459,8 +22459,8 @@
     "report": "One evening message with release links, subscribers, Glass results, next concrete work and existing related video tradeoff."
   },
   "bizarrePastFlight914Production20261230": {
-    "checkedAtOslo": "2026-12-30T15:43:00+01:00",
-    "status": "FLIGHT914_ALL_ASSETS_COMPLETE_LOCAL_EDIT_IN_PROGRESS",
+    "checkedAtOslo": "2026-12-30T15:48:00+01:00",
+    "status": "FLIGHT914_QA_PASS_EXPORT_READY_FOR_METRICOOL_PREFLIGHT",
     "authority": "Halvor Dec29 active production window; previously approved Flight914 concept and locked Dec30 manuscript. Included credits only. No new booking or purchase.",
     "brief": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
     "briefPreflightCommit": "8fc81e471ede2b447ea3b63329a9156dd3387922",
@@ -22502,7 +22502,7 @@
       "generationTotal": 91.5,
       "qaReserveUpTo": 3.5,
       "planningCeiling": 95,
-      "qaExact": null,
+      "qaExact": 0.79,
       "qaPreviousTycho": 0.82,
       "purchases": 0,
       "balanceAfterVoice": 2609.96,
@@ -22521,7 +22521,9 @@
       "actualIncludedDeltaAfterShot3": 69,
       "balanceAfterAllGeneration": 2519.96,
       "actualIncludedDeltaAfterAllGeneration": 91.5,
-      "actualGeneration": 91.5
+      "actualGeneration": 91.5,
+      "actualTotal": 92.29,
+      "balanceAfterQA": 2519.17
     },
     "jobs": [
       {
@@ -22579,13 +22581,55 @@
         "review": "27 frames at 3fps: researcher opens unmarked card-folder drawer, physically turns folders, then hand-held graphic airplane ink page, hard cut to phone with generic same aircraft icon, swipe to black screen. Real motion and no visible caption/legible text, no actual official record represented. Ends cleanly on hand holding phone."
       }
     ],
-    "actualExport": null,
+    "actualExport": {
+      "exportedAtOslo": "2026-12-30T15:43:00+01:00",
+      "filename": "Bizarre-Past-Flight-914-review.mp4",
+      "sha256": "737c726d34d93c0b88615b1ac92a60c4fd8256723ad6c6f31ea1d9c46b1315b4",
+      "bytes": 33186870,
+      "duration": 35,
+      "resolution": "1080x1920",
+      "codec": "H.264 25fps / AAC 48kHz mono",
+      "integratedLufs": -18.5,
+      "truePeakDb": -2.3,
+      "libraryId": "libfile_fde3_f-5d3bfc0c79408191bb9ededd9085f463_a051186db4148191abb75d7b8656c8bb",
+      "mediaId": "5e205935-a82c-483f-be94-8a107c40fff2",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/5e205935-a82c-483f-be94-8a107c40fff2.mp4",
+      "technicalQA": "Full decode error-free; hash of private upload round-trip matched. Complete visual contact sheet 70 frames at 2fps; final film text-free. Exact Callum original at unchanged pitch/speed, gain only; no music/other audio.",
+      "cutTimeline": "0–3.84 moving plane; 3.84–5.20 printed plane; 5.20–9.20 press; 9.20–19.84 print/hands/pile; 19.84–26.00 distinct portrait symbols; 26.00–35.00 archive and phone. Nonoverlapping source intervals; no repeat.",
+      "avQA": {
+        "analysisId": "808cd81b-40a0-4b9a-a972-68bd8deefc77",
+        "mode": "deep",
+        "providerResult": "completed / PASS",
+        "scope": "Provider confirms actual entire 00:00–00:35 audio+video and transcribes complete narration. Direct personal listening unsupported in current interface; full actual provider AV analysis plus local technical/visual review, not a claimed personal listening.",
+        "voice": "Provider reports warm natural male delivery, clear pronunciation, no glitches/cutoff; exact approved preset ID verified separately in original generation. End audible: The plane never traveled through time; the story did.",
+        "findings": "PASS physical plane banking 0–2s, explicit legend qualifier 3–5s, printed artwork and press, two distinct flat portrait symbols, no fabricated archive photos, no readable captions/watermarks, clear complete spoken payoff. Minor brief roller reversal ~7s and later stylized modern plane icon, dark phone by 35s; not material (illustrative rather than archival, no claim of exact aircraft)."
+      },
+      "cover": {
+        "filename": "Bizarre-Past-Flight-914-cover.jpg",
+        "sha256": "b08e708fd11c3b47f577931f20a4cbf2a8e21a565f3366458abdb90baaf5e299",
+        "bytes": 335957,
+        "libraryId": "libfile_fde3_f-df44a6fbf9c08191bb5c370892a1a473_a051186db4148191abb75d7b8656c8bb",
+        "mediaId": "252eeeb2-c1a2-4a8b-81ad-4bd2dcf84dc9",
+        "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/252eeeb2-c1a2-4a8b-81ad-4bd2dcf84dc9.jpg",
+        "review": "1080x1920 reviewed at 360x640; plane in motion foreground, ink illustration inset, only small contrasting Did you know? badge top left, lower-right free. Native cover readback/postflight pending; platform frame 1200ms clean if separate image not supported."
+      },
+      "editorialQA": {
+        "idea": "KLAR",
+        "title": "KLAR",
+        "cover": "KLAR separate asset; native readback not yet",
+        "opening": "KLAR moving aircraft 0–2s, disclaimer at 3–5",
+        "pace": "KLAR no dead air or repeated source frames; one minor brief press reversal",
+        "reveal": "KLAR two distinct diagrammatic portraits and clear narration",
+        "nextFilm": "KLAR self-contained ending, no forced CTA",
+        "verdict": "Actual provider AV PASS and local technical/visual PASS; separate native metadata/booking gate still pending."
+      }
+    },
     "booking": null,
     "otherPriorities": {
       "turfan": "next after Flight914; not started",
       "treasures": "Jan3 conditional; Jan1 export quality gate. Not started or booked."
     },
-    "next": "No new renders. Export from exact reviewed shots with cut to original print during disclaimer, reuse nonoverlapping shot2 source ranges, exact Callum unpitched, no soundtrack or filmed words. Verify actual full MP4 and separate cover; book only if all gates.",
+    "next": "Fresh Metricool queue Dec29–Jan7 only prior published Tycho. Preflight single Flight914 draft, verify exact media hashes, cover and metadata before enabling autopublish for Jan1 18 Oslo if clear. No extra render.",
     "briefTimingCommit": "807fc5e8bf2317c5752d293dc9a7b3ced4de18cd",
     "lastProviderCheck": "Opening shot in_progress after jobs_wait; exact ID retained; no duplicate. Actual balance 2597.46, delta 14.00 from preflight.",
     "afternoonHandoff": "Read 30 Dec noon leadership and midday growth. Tycho age 19h16m: 721 engaged, 57.3% stayed, 56.7% average viewed, net +2 video subs; gross gained unknown, no mature effect. Preserve single opening test. No distribution action."
