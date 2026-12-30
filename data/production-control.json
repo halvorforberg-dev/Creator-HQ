@@ -22457,5 +22457,69 @@
     },
     "decision": "No mature evidence to repeat or stop. Preserve the existing Flight914 single opening test, next ordinary review tomorrow; no duplicate generation or schedule. Native cover and AI disclosure on YouTube pass; TikTok display and exact publication timestamps not proven.",
     "report": "One evening message with release links, subscribers, Glass results, next concrete work and existing related video tradeoff."
+  },
+  "bizarrePastFlight914Production20261230": {
+    "checkedAtOslo": "2026-12-30T10:32:00+01:00",
+    "status": "IN_PROGRESS_EXACT_CALLUM_VOICE_SUBMITTED_SEQUENTIAL_PRODUCTION",
+    "authority": "Halvor Dec29 active production window; previously approved Flight914 concept and locked Dec30 manuscript. Included credits only. No new booking or purchase.",
+    "brief": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
+    "briefPreflightCommit": "8fc81e471ede2b447ea3b63329a9156dd3387922",
+    "title": "The Truth Behind the Plane That Vanished for 37 Years",
+    "queue": {
+      "brand": 7296504,
+      "checkedThrough": "2027-01-07",
+      "futureConfirmed": 0,
+      "tycho": {
+        "metricoolId": 487877661,
+        "youtube": "PUBLISHED 6yKQu7JW88c",
+        "tiktok": "PUBLISHED 7724775437867535638"
+      },
+      "newBookings": 0,
+      "unassignedApprovedReserve": 0,
+      "reserveScope": "Latest HQ, four project names, 50 recent jobs and empty Editing Room; prior 26 placed project videos. No verified ready reserve; unlinked assets not exhaustive."
+    },
+    "source": "Flight914 manuscript lock Dec30, Library editorial handoff v2; prior JARVIS result log and growth-machine. Exact checklist unavailable locally/Library exact title but explicit latest rules applied.",
+    "preflight": {
+      "paperQA": "All 7 planned gates KLAR, not actual export QA",
+      "voiceMatch": "Prior approved Tycho job 334cf05a-2080-4553-b075-80b4ee75e19a, text2speech_v2 ElevenLabs Callum 858499d9-fef5-40e1-bc29-b4dc661dc283. No pitch changes.",
+      "opening": "Aircraft already banks from frame 0, cut to physically moving ink-halftone airplane on spoken legend disclaimer. Single existing test.",
+      "payoff": "Distinct explicitly diagrammatic portrait symbols on matching paper layouts, not real portraits/photos; tabloid narrative changes, not a real time-travel flight.",
+      "rights": "Only original illustrative render, no unlicensed source scans or music, source links and AI context in description. Cover separate from text-free video.",
+      "cover": "Existing source frames and badge, no new credit cost; native review remains gate.",
+      "metrics": "24h/48h/7d engaged/stayed/retention/subscriber conversion; compare equal age, toe separate; raw views/TikTok separate; no causal claim."
+    },
+    "price": {
+      "balanceBefore": 2611.46,
+      "plan": "Ultra",
+      "model": "magi_2",
+      "videoQuotes": [
+        12.5,
+        22.5,
+        25,
+        25
+      ],
+      "voiceQuote": 1.5,
+      "generationTotal": 86.5,
+      "qaReserveUpTo": 3.5,
+      "planningCeiling": 90,
+      "qaExact": null,
+      "qaPreviousTycho": 0.82,
+      "purchases": 0
+    },
+    "jobs": [
+      {
+        "role": "exact Callum narration",
+        "id": "2b57d382-9b6e-48b3-9ad2-f9fec30dce97",
+        "status": "in_progress",
+        "quotedCredits": 1.5
+      }
+    ],
+    "actualExport": null,
+    "booking": null,
+    "otherPriorities": {
+      "turfan": "next after Flight914; not started",
+      "treasures": "Jan3 conditional; Jan1 export quality gate. Not started or booked."
+    },
+    "next": "Continue exact existing job, inspect completed audio and measured timing, then sequential shot 1–4 only if supported, no parallel render. Full actual AV review, separate native cover and metadata gate before booking. Second window 15:30; no published date promise."
   }
 }
