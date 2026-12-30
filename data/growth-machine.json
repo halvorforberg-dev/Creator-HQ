@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T12:32:09.799Z",
+  "updatedAt": "2026-12-30T16:18:41.441Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -406,5 +406,43 @@
     },
     "cost": 0,
     "publicEdits": 0
+  },
+  "tychoRelatedVideo20261230": {
+    "at": "2026-12-30T16:18:41.441Z",
+    "channel": "UCBO7keO3jYYoXbc_TtkXiTA",
+    "action": "Native Shorts Related video only",
+    "source": {
+      "id": "6yKQu7JW88c",
+      "title": "The Astronomer Who Wore a Metal Nose",
+      "url": "https://www.youtube.com/shorts/6yKQu7JW88c",
+      "visibility": "public",
+      "fieldBefore": "None / Ingen"
+    },
+    "target": {
+      "id": "lGaLBLlhKEE",
+      "title": "This 3,000-Year-Old Toe Could Walk",
+      "url": "https://www.youtube.com/shorts/lGaLBLlhKEE",
+      "eligibility": "Exact title returned uniquely by same-channel native picker; public and ID verified in earlier preflight",
+      "relevance": "Two historical prostheses, metal nose to ancient functional toe"
+    },
+    "authorization": "Halvor 29 Dec 21:38:54 Oslo: Alltid koble på filmer; previously blank source field, not replacement",
+    "verified": {
+      "nativeStudio": "https://studio.youtube.com/video/6yKQu7JW88c/edit",
+      "saveToast": "Alle endringene er lagret.",
+      "afterReload": "This 3,000-Year-Old Toe Could Walk; Save disabled; source public",
+      "status": "saved and verified"
+    },
+    "preserve": [
+      "Glass 5I7cCtSaSEY → Tycho 6yKQu7JW88c",
+      "Toe lGaLBLlhKEE → Khufu RlPDwbNq-Yc"
+    ],
+    "otherChanges": 0,
+    "cost": 0,
+    "followUp": {
+      "after24h": "2026-12-31T16:18:41.441Z",
+      "after7d": "2027-01-06T16:18:41.441Z",
+      "owner": "Vekstmaskin, first ordinary run after elapsed window",
+      "measure": "Do not label generic SHORTS_CONTENT_LINKS as exact Tycho-origin views or as caused subscriber gains; source-specific evidence required, unknown otherwise. Keep Glass→Tycho experiment separate."
+    }
   }
 }
