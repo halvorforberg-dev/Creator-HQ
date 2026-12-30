@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T01:27:18.280Z",
+  "updatedAt": "2026-12-30T10:58:57.548Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -283,5 +283,43 @@
       "metric": "Record before/after exact time and 24h/7d source opportunity and target Shorts-link traffic. Distinguish generic from exact source detail; no causal attribution. Do not combine with Glass→Tycho outcome or overwrite Toe→Khufu. Stop adding if missing eligibility/relevance or existing link; no automatic swap."
     },
     "editorial": "Tycho early distribution is well above typical raw view band, avg viewed below typical; do not treat it as proof of referral effect. Flight914 evidence-led hook and no premature claims unchanged; manuscript agent retains own queue."
+  },
+  "noonLeadership20261230": {
+    "at": "2026-12-30T10:58:57.548Z",
+    "role": "JARVIS leadership",
+    "status": "Flight914 voice and opening shot provider-completed, quality gate pending",
+    "sources": {
+      "productionControl": "data/production-control.json.bizarrePastFlight914Production20261230",
+      "script": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
+      "night": "nightHandoff20261230",
+      "queue": "Metricool 7296504 Dec30–Jan5: no scheduled entries",
+      "higgsfieldBalance": 2597.46
+    },
+    "production": {
+      "voiceJob": "2b57d382-9b6e-48b3-9ad2-f9fec30dce97",
+      "openingJob": "b7270918-a4b5-4970-a3b7-20163035de05",
+      "openingStatus": "completed on fresh jobs_wait snapshot; not viewed or quality-cleared",
+      "remainingShots": "3 unsubmitted at last production log; do not repeat completed jobs",
+      "includedSpentPrior": 14,
+      "ceiling": 95,
+      "master": null,
+      "booking": null
+    },
+    "onePriority": {
+      "owner": "Produksjon",
+      "deadline": "2026-12-30 15:30 Oslo existing window",
+      "hypothesis": "A physically banking plane within 2 seconds, matched by silhouette to clearly illustrative printed ink on the legend disclaimer, keeps more viewers watching than a static museum-like opening. Retain other elements exactly.",
+      "action": "Review the exact completed opening at ordinary playback, then align cut to actual 34.69s Callum narration and continue only sequential approved shots if clean. The print must read as original illustration, not genuine evidence; distinguish later graphic witness tokens. Keep current no-text master, cover-only Did you know?, and source-disclosed metadata. No extra generation solely for leadership.",
+      "measure": "At first actual post-publication 24h, 48h, 7d compare stayed-to-watch, engaged views, average percent and attributed subscriber gains / 1000 engaged against matched own Shorts; toe separate; no inferred attribution or raw-view causality.",
+      "decision": "AVVENT: no matured new evidence; do not repeat format yet. Existing Tycho early 1.3k raw at 8h12 vs typical 120–460, average viewed 55% vs 58–73%; stronger distribution, weaker retention. Keep test, do not change Tycho packaging."
+    },
+    "links": {
+      "owner": "Publication control 16:35",
+      "handoff": "If still empty and eligible, one native Tycho→Toe field only; recheck exact target, source and save/readback. Glass→Tycho elapsed 24h window after 21:40 today; Vekstmaskin owns existing test. Preserve Toe→Khufu."
+    },
+    "longform": "Corrected 620-word narration and storyboard ready for preflight; Jan3 target conditional, Jan1 QA gate only, no booked release. No parallel render.",
+    "newCredits": 0,
+    "newBookings": 0,
+    "newPublicEdits": 0
   }
 }
