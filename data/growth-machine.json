@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T10:58:57.548Z",
+  "updatedAt": "2026-12-30T12:32:09.799Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -217,6 +217,12 @@
       "role": "Vekstmaskin",
       "window": "02:30 Oslo",
       "action": "Checked actual native 48h library traffic: Tycho 1322, Glass118, all others ≤3; declined another older link now. New Tycho public Short 0:31 has Related video None, exact public Toe target appears in own-video picker. Closed without selection; no changes. Publication control handoff Tycho→Toe→existing Khufu as relevant prosthesis path. First Glass test continues untouched, no spend."
+    },
+    {
+      "at": "2026-12-30T12:32:09.799Z",
+      "role": "Vekstmaskin",
+      "window": "13:30 Oslo",
+      "action": "Native Tycho 19h16 rank3/10 and 1.4k rounded vs typical140–600; 56.7% avg viewed vs57.2–71.3; 721 engaged,57.3% stayed,+2 video-level net subscribers (2.77/1000 engaged net, gross unknown),13 likes,1 share,0 comments. Native channel130 (20 to150). Glass related field verified unchanged; no 24h elapsed milestone yet. Keep scheduled new-film link handoff and existing quality gate; no new public actions."
     }
   ],
   "linkingPolicy": {
@@ -321,5 +327,84 @@
     "newCredits": 0,
     "newBookings": 0,
     "newPublicEdits": 0
+  },
+  "middayGrowth20261230": {
+    "at": "2026-12-30T12:32:09.799Z",
+    "role": "Vekstmaskin",
+    "window": "13:30 Oslo",
+    "channel": "UCBO7keO3jYYoXbc_TtkXiTA",
+    "sources": [
+      "Native dashboard https://studio.youtube.com/channel/UCBO7keO3jYYoXbc_TtkXiTA",
+      "Native Tycho since-publication overview and engagement https://studio.youtube.com/video/6yKQu7JW88c/analytics/hub_overview",
+      "Metricool brand 7296504 evolution Dec29–30"
+    ],
+    "nativeChannel": {
+      "subscribers": 130,
+      "netVsDec29Baseline128": 2,
+      "netVsDec29Evening129": 1,
+      "gapTo150": 20,
+      "delta28days": 82,
+      "rawViews28daysRounded": 122900,
+      "watchHours28days": 571.6
+    },
+    "tycho": {
+      "id": "6yKQu7JW88c",
+      "age": "19h16m dashboard; engagement graph Dec29 18:14 to Dec30 13:31 Oslo",
+      "rawDashboardRounded": "1.4k",
+      "rawOverviewRounded": "1.3k (separate Studio surface, processing difference)",
+      "rank": 3,
+      "rankOutOf": 10,
+      "typicalRawRange": [
+        140,
+        600
+      ],
+      "averagePctViewed": 56.7,
+      "typicalPctRange": [
+        57.2,
+        71.3
+      ],
+      "engagedViews": 721,
+      "averageViewDuration": "0:17",
+      "stayedToWatchPct": 57.3,
+      "swipedPct": 42.7,
+      "likes": 13,
+      "shares": 1,
+      "comments": 0,
+      "watchHours": 3.8,
+      "videoNetSubscribers": 2,
+      "videoNetSubsPer1000Engaged": 2.7739251040221915,
+      "videoGrossGained": null,
+      "videoGrossGainedPer1000Engaged": null,
+      "sourceMix": {
+        "ShortsFeedPct": 96,
+        "otherYouTubeFeaturesPct": 2,
+        "otherPct": 1
+      },
+      "sourceSpecificGlassAttribution": null,
+      "retentionCurve": "not processed; Studio says up to 2 days",
+      "last60minOverview": 0
+    },
+    "glass": {
+      "nativeLifetimeRaw": 476,
+      "recentRaw48h": 129,
+      "likes": 15,
+      "comments": 0,
+      "relatedFieldReadback": "The Astronomer Who Wore a Metal Nose; save disabled",
+      "elapsed24hDue": "2026-12-30T20:40:00Z",
+      "causalConclusion": null
+    },
+    "metricool": {
+      "subsDec30": 130,
+      "subsDec29": 128,
+      "dailyViewsAndGainsNoFreshData": "Zeros/nulls in partial calendar-day report, not actual zeros; no video rows yet."
+    },
+    "decision": {
+      "status": "Continue one existing experiment; no additional old source link",
+      "why": "Tycho is now rank 3/10; matched age raw above typical band while average viewed is 0.5 percentage point below lower typical bound. 57.3% stayed, 721 engaged and video-level net +2; gross subscriber gains unknown, link attribution unknown. Realtime opportunity is now largely Tycho and Glass; Glass already linked and Tycho is new release publication control responsibility. No meaningful comments to draft responses to.",
+      "action": "Publication control at 16:35 verify empty Tycho field and link only to eligible public Toe; snapshot pre-link metrics now available; no duplicate edit here. Preserve Glass→Tycho and Toe→Khufu. Production: Flight 914 opening active movement, immediate silhouette, crisp evidence reveal already specified; no new format change.",
+      "measure": "First actual elapsed Glass→Tycho 24h after 21:40 Oslo, 7d Jan5 after 21:40; may need next scheduled run for data. Confirm video-level gross gains separately if exposed; compare equal-age stayed and engaged/1k after Flight launch. Stop if no exact source detail or meaningful traffic, report inconclusive, no automatic swap."
+    },
+    "cost": 0,
+    "publicEdits": 0
   }
 }
