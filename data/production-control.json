@@ -22912,5 +22912,45 @@
       "publicComments": 0,
       "alertsChanged": 0
     }
+  },
+  "romanSurgeryReservePaperTest20261230": {
+    "at": "2026-12-30T18:16:33.007Z",
+    "status": "PAPER_TEST_OPTION_ONLY_NOT_PRODUCTION_READY_NOT_BOOKED",
+    "parentCard": "publicationPreflight20261224.nextEditorial.romanSurgery; publicationPostflight20261225.editorial.romanSurgery",
+    "reason": "Existing script-level reserve, no approved unassigned master; no change to Turfan, booked Flight 914 or conditional Treasures priority. Check existing rights-cleared assets, voice and master first at next ordinary reserve review.",
+    "singleVariable": "Alternate action-first opening with visibly spring-returning shears on loose thread; no patient, gore, or medical instruction. Existing scalpel-led option retained for comparison. Use actual period-style replica or explicitly illustrative physical mockup, no purchase or render.",
+    "paperScript": "These shears spring open by themselves. The design goes back to Roman times. Archaeologists found more than forty surgical instruments in a Pompeii house, including scalpels and probes. These are museum replicas of Roman tools found there. And this separate bronze Roman scalpel is nearly two thousand years old. Look how familiar its shape is. Roman medicine was far from modern, but its instruments were remarkably sophisticated.",
+    "words": 67,
+    "estimatedSecondsAt150wpm": 26.8,
+    "beatPlan": [
+      "0–2s macro shears gently close around loose thread then reopen; use no actual patient model and no surgical procedure. Subject fills frame.",
+      "2–7s match cut from curved spring shape to credited still of replica set; spoken qualifier identifies replica imagery in same scene.",
+      "7–17s actual reference image only briefly, intercut physically opening replica tool roll if already available; sourced >40 discovery, no claim all pictured instruments are original or countable in photograph.",
+      "17–29s separate Met bronze scalpel macro, compare silhouette to generic simple modern instrument illustration; voice explicitly distinguishes provenance; no invented owner, surgery, or operating room.",
+      "29–34s earned recognition payoff, no repeat of first gesture; quality hold if only static zooms."
+    ],
+    "qaPhone": "Before any credits test 360×640 or similar, muting audio: spring branches clearly recognizable and open-close motion visible within 2s, distinct later reveal not identical to opening. If movement cannot be shown from existing assets or mockup, keep editorial only. No animation QA claimed. Exact Callum, text-free film, separate cover-only small Did you know?; no new costs or booking.",
+    "sources": [
+      {
+        "url": "https://pompeiisites.org/wp-content/uploads/A-Guide-to-the-Pompeii-Excavations-2.pdf#page=73",
+        "evidence": "Official park guide, printed p.73, House of the Surgeon named for discovery of more than forty surgical instruments including probes and scalpels. Independently confirmed 30 Dec."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Romansurgicaltools.jpg",
+        "evidence": "Otis Historical Archives, Reeve 69760, 1024x832, museum reproductions of Roman surgical tools found at Pompeii. Commons annotation identifies U-shaped scissors; CC BY 2.0 confirmed, original Flickr upload license reviewed. Not original artifacts or authentic excavation footage.",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "credit": "Roman surgical tool replicas, Reeve 69760 — Otis Historical Archives, National Museum of Health and Medicine, via Wikimedia Commons, CC BY 2.0 (cropped if applicable). Include source and license links, indicate modifications."
+      },
+      {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/The_principal_objets_%28%21%29_of_art_in_the_National_museum_of_Naples%2C_engraved_on_copperplates_by_the_best_Italian_artists_%28IA_principalobjetso00muserich%29.pdf#page=35",
+        "evidence": "Dreamer reported historic Naples catalogue entry 129(c) describing non-crossed branches joined by curved spring; parent web tool could not open PDF. Reverify original before asserting precise mechanical history beyond visible replica."
+      },
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/244206",
+        "evidence": "Met object 74.51.5327, 1st–2nd century CE, Bronze, length 8.71 cm, Cesnola collection, Public Domain. Roman comparison only, NOT Pompeii house find."
+      }
+    ],
+    "next": "Existing Filmanalyse/Manus and reserve review may evaluate this option with existing footage, preserving active queues and QA. No new project, rendering, credits, master, approval, or release.",
+    "credits": 0
   }
 }
