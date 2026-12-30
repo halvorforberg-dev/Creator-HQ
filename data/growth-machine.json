@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:40:31.006Z",
+  "updatedAt": "2026-12-30T01:27:18.280Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -211,6 +211,12 @@
       "at": "2026-12-29T20:40:31.006Z",
       "role": "JARVIS",
       "action": "Owner approved exact Glass→Tycho; saved native related-video field only and reloaded to verify. Applied standing request to always attach relevant own next-film links. No other edits or cost. Existing Toe→Khufu remains."
+    },
+    {
+      "at": "2026-12-30T01:27:18.280Z",
+      "role": "Vekstmaskin",
+      "window": "02:30 Oslo",
+      "action": "Checked actual native 48h library traffic: Tycho 1322, Glass118, all others ≤3; declined another older link now. New Tycho public Short 0:31 has Related video None, exact public Toe target appears in own-video picker. Closed without selection; no changes. Publication control handoff Tycho→Toe→existing Khufu as relevant prosthesis path. First Glass test continues untouched, no spend."
     }
   ],
   "linkingPolicy": {
@@ -218,5 +224,64 @@
     "source": "Halvor: Alltid koble på filmer",
     "scope": "Bizarre Past only; new and appropriate older owned films; one relevant same-channel public and eligible next-video link per source, no forced irrelevant destinations. Shorts native Related video; ordinary longform one appropriate native end-screen video element after payoff if eligible/clear unobtrusive space. Preserve already-set links and end screens; no overwrite or added rendering without exact approval. Do not use clickable claims for descriptions or comments. No unrelated titles, metadata, posts, spend, or publication changes.",
     "owner": "Vekstmaskin manages older/library referral tests; publication control checks new releases and adds appropriate link after public processing; leadership coordinates without duplicating. Record before/after native field/target and readback; use fresh exact IDs and verify channel."
+  },
+  "nightHandoff20261230": {
+    "at": "2026-12-30T01:27:18.280Z",
+    "role": "Vekstmaskin",
+    "window": "02:30 Oslo",
+    "channel": "UCBO7keO3jYYoXbc_TtkXiTA",
+    "source": "Native YouTube Studio channel analytics real-time report and content list; no new spend",
+    "realTime": {
+      "last48hTotal": 1451,
+      "last60minTotal": 27,
+      "tycho48h": 1322,
+      "tycho60min": 27,
+      "glass48h": 118,
+      "khufu48h": 3,
+      "caesar48h": 2,
+      "dog48h": 2,
+      "maya48h": 1,
+      "galloway48h": 1,
+      "pool48h": 1,
+      "viking48h": 1
+    },
+    "tychoLifespan": {
+      "age": "first 8 hours 12 minutes",
+      "rawViewsRounded": "1.3k",
+      "typicalRawRange": [
+        120,
+        460
+      ],
+      "avgPercentageViewed": 55,
+      "typicalRange": [
+        58,
+        73
+      ],
+      "likes": 11,
+      "comments": 0,
+      "engagedViews": null,
+      "stayedToWatch": null,
+      "videoAttributedSubs": null,
+      "channelSubs": null
+    },
+    "decision": "No older source receives meaningful fresh traffic apart from Glass, already linked. No additional older link now; avoid disturbing Glass→Tycho and do not force irrelevant pair. Current largest referral opportunity is newly published Tycho; publication control owns this single edit.",
+    "handoff": {
+      "owner": "Publiseringskontroll; JARVIS leadership coordinate",
+      "sourceTitle": "The Astronomer Who Wore a Metal Nose",
+      "sourceId": "6yKQu7JW88c",
+      "sourcePublicAndShortVerified": true,
+      "sourceFieldBefore": "Ingen (None)",
+      "sourceSavedChanges": false,
+      "targetTitle": "This 3,000-Year-Old Toe Could Walk",
+      "targetId": "lGaLBLlhKEE",
+      "targetUrl": "https://www.youtube.com/shorts/lGaLBLlhKEE",
+      "targetPublicVerified": true,
+      "targetVisibleInNativePicker": true,
+      "targetNativeLifetimeRaw": 115452,
+      "reason": "Both physical prosthesis/evidence-led history topics; current Tycho audience can continue to the strongest original artifact film, whose existing link to Khufu remains intact.",
+      "action": "At next ordinary publication control run, if still empty, add only native Related video to exact Toe title/ID, verify same channel and public, save and reload. This is standing approved; no need to ask. No changes to Glass incoming link or any other metadata. No new render/credits.",
+      "metric": "Record before/after exact time and 24h/7d source opportunity and target Shorts-link traffic. Distinguish generic from exact source detail; no causal attribution. Do not combine with Glass→Tycho outcome or overwrite Toe→Khufu. Stop adding if missing eligibility/relevance or existing link; no automatic swap."
+    },
+    "editorial": "Tycho early distribution is well above typical raw view band, avg viewed below typical; do not treat it as proof of referral effect. Flight914 evidence-led hook and no premature claims unchanged; manuscript agent retains own queue."
   }
 }
