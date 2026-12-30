@@ -22665,5 +22665,102 @@
       "measurement": "First matched age 24h Jan2 18 Oslo then 48h Jan3 and 7d Jan8 after actual publication timestamp; engaged views, stayed-to-watch, retention and actual acquired subs/1000 engaged separately from net/unknown; raw views and TikTok separate. Compare typical Shorts at equal age, toe separately; not causal proof.",
       "owner": "Publication control / existing growth machine; native cover/AI postflight and metrics; no distribution duplication."
     }
+  },
+  "publicationPreflight20261230": {
+    "checkedAtOslo": "2026-12-30T16:37:28+01:00",
+    "status": "FLIGHT914_BOOKING_CONFIRMED_JAN1_NO_DUE_TODAY_OR_TOMORROW_NATIVE_LINK_UNVERIFIED",
+    "sources": [
+      "Metricool brand 7296504 authenticated settings, scheduled queue Dec30–Jan6, library (0), video reports Dec23–30",
+      "Current production-control.json.bizarrePastFlight914Production20261230 exact SHA and prior provider AV QA; creative-prompt-upgrades.json.bizarrePastYouTube20261227; growth-machine.json middayGrowth20261230",
+      "Library editorial handoff updated Dec30, all 7 lines; both repo agent_notes paths 404 and exact checklist not found in Library",
+      "Higgsfield fresh balance, four projects, all 26 placed video assets, empty Editing Room",
+      "Free vidIQ owned-channel read; public web direct links inaccessible; native YouTube Studio related-video picker not exposed by available connected tools"
+    ],
+    "today": {
+      "date": "2026-12-30",
+      "approvedReleaseDue": false,
+      "booking": false,
+      "action": "No incident, no recovery"
+    },
+    "tomorrow": {
+      "date": "2026-12-31",
+      "approvedReleaseDue": false,
+      "booking": false,
+      "action": "No incident"
+    },
+    "queue": {
+      "checkedThrough": "2027-01-06T23:59:59+01:00",
+      "futureConfirmedUnique": 1,
+      "flight914": {
+        "title": "The Truth Behind the Plane That Vanished for 37 Years",
+        "metricoolId": 494265356,
+        "uuid": "-8344609463362369180",
+        "scheduledAt": "2027-01-01T18:00:00+01:00",
+        "youtube": "PENDING",
+        "tiktok": "PENDING",
+        "draft": false,
+        "autoPublish": true,
+        "channelId": "UCBO7keO3jYYoXbc_TtkXiTA",
+        "tiktokAccount": "bizzare.past",
+        "mediaUrl": "https://static.metricool.com/planner/202612/7296504-file-4628365837625516085.mp4",
+        "thumbnailUrl": "https://static.metricool.com/planner/202612/7296504-file-1237052941185234546.jpeg",
+        "tiktokCoverMs": 1200,
+        "metadata": "English title/description, AFP and Lead Stories sources, 3 hashtags, public, AI flags both, not for kids, no first comment; matches production record",
+        "qa": "Existing exact file and thumbnail SHA matched by production; full provider AV analysis and local technical/visual checks documented; no independent personal listening in prior interface. Preserve approved booking. Export Dec30 15:43, more than 48h before Jan1 18. Actual native cover pending.",
+        "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7296504&openWithPostUuid=-8344609463362369180",
+        "relatedCandidate": "Glass 5I7cCtSaSEY as a story investigating a historical claim, candidate only; verify public same-channel and empty native field/picker after actual Flight publication; choose another if more relevant."
+      },
+      "turfan": "Editorial next, no booking",
+      "treasures": "Jan3 conditional, export gate Jan1 18 if confirmed; no booking"
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "scope": "Fresh 4 projects 26 video assets no approved review placements, empty Editing Room and Metricool library; latest production record found no ready reserve. Unlinked uploads not exhaustive.",
+      "action": "No new generation in publication control; existing production role owns reserve."
+    },
+    "nativeLink": {
+      "sourceId": "6yKQu7JW88c",
+      "targetId": "lGaLBLlhKEE",
+      "sourceUrl": "https://www.youtube.com/shorts/6yKQu7JW88c",
+      "targetUrl": "https://www.youtube.com/shorts/lGaLBLlhKEE",
+      "status": "NOT_EXECUTED_NATIVE_PICKER_UNAVAILABLE",
+      "authority": "Standing Dec29 approval; midday growth handoff requests Tycho to Toe only if field empty",
+      "reason": "Current connected Metricool/vidIQ tools do not expose native Related video read/write. No native browser access in this run; public pages inaccessible. Cannot confirm current empty field or target picker eligibility, so no substitute metadata change.",
+      "action": "Recheck native field and exact target when authorized native access available. Preserve Glass→Tycho and Toe→Khufu; no repeated action."
+    },
+    "results": {
+      "channel": {
+        "subscribers": 130,
+        "publicVideos": 48,
+        "lifetimeRawViews": 137646,
+        "source": "Free vidIQ user_channels current snapshot; channel total not video-attributed"
+      },
+      "windows": {
+        "tycho": {
+          "youtubeId": "6yKQu7JW88c",
+          "decision": "SKIP_NOT_MATURE",
+          "next24h": "Dec30 after ~18:14 Oslo, confirm exact actual timestamp",
+          "lastNativeSnapshot": "Growth-machine midday 19h16m, 721 engaged, 57.3% stayed, 56.7% average viewed, video net +2, gross unknown; not new measurement or attribution",
+          "freshMetricool": "No matching YouTube published-in-range row; TikTok report 260 raw, 0 likes and comments, other metrics null; publication time 2026-12-29 17:13:54 UTC, observed ~23h24m. Not 24h observation."
+        },
+        "glass": {
+          "decision": "SKIP_7D_ALREADY_LOGGED; link 24h due after 21:40 Oslo Dec30, growth machine owns"
+        },
+        "caesar": {
+          "decision": "SKIP_7D_NOT_MATURE; Jan1 after 18:03:59 Oslo"
+        }
+      }
+    },
+    "credits": {
+      "higgsfield": 2519.17,
+      "spentThisRun": 0,
+      "vidIQCreditsUsed": 0,
+      "purchases": 0
+    },
+    "writes": {
+      "providerChanges": 0,
+      "publicComments": 0,
+      "alertsChanged": 0
+    }
   }
 }
