@@ -22459,8 +22459,8 @@
     "report": "One evening message with release links, subscribers, Glass results, next concrete work and existing related video tradeoff."
   },
   "bizarrePastFlight914Production20261230": {
-    "checkedAtOslo": "2026-12-30T15:38:00+01:00",
-    "status": "FLIGHT914_TWO_SHOTS_REVIEWED_PORTRAIT_REVEAL_IN_PROGRESS",
+    "checkedAtOslo": "2026-12-30T15:40:00+01:00",
+    "status": "FLIGHT914_REVEAL_REVIEWED_FINAL_SCENE_IN_PROGRESS",
     "authority": "Halvor Dec29 active production window; previously approved Flight914 concept and locked Dec30 manuscript. Included credits only. No new booking or purchase.",
     "brief": "data/bizarre-past-flight-914-short-brief-2026-12-27.md",
     "briefPreflightCommit": "8fc81e471ede2b447ea3b63329a9156dd3387922",
@@ -22516,7 +22516,9 @@
       "balanceAfterOpeningSubmission": 2597.46,
       "actualIncludedDeltaSoFar": 14,
       "balanceAfterShot2": 2557.46,
-      "actualIncludedDeltaAfterShot2": 54
+      "actualIncludedDeltaAfterShot2": 54,
+      "balanceAfterShot3": 2542.46,
+      "actualIncludedDeltaAfterShot3": 69
     },
     "jobs": [
       {
@@ -22554,9 +22556,20 @@
       {
         "role": "two distinct portrait symbols",
         "id": "1c3e8bcd-5a4e-460f-9f0e-69cbe5585ac3",
-        "status": "in_progress",
+        "status": "completed",
         "quotedCredits": 15,
-        "durationSeconds": 6
+        "durationSeconds": 6,
+        "assetUrl": "https://d8j0ntlcm91z4.cloudfront.net/user_3KEwZ8d6kIJfqfz4KULWre5pMv8/hf_20261230_143724_1c3e8bcd-5a4e-460f-9f0e-69cbe5585ac3.mp4",
+        "durationActual": 6.16,
+        "sha256": "1a0829222aac8ba74798c5b04b8ec4a5b41b83830a976607f76b61d7da8916cf",
+        "review": "24 frames at 4 fps: researcher moves two printed sheets into clear side-by-side comparison, round head/glasses vs narrow face/no glasses, deliberately graphic flat ink pictograms, no words, no actual historical portraits. Distinct reveal readable mute, both symbols stay visible several seconds."
+      },
+      {
+        "role": "anonymous archive and swipe final",
+        "id": "6d38d64e-daf9-44e6-9220-b878d16b838c",
+        "status": "in_progress",
+        "quotedCredits": 22.5,
+        "durationSeconds": 9
       }
     ],
     "actualExport": null,
@@ -22565,7 +22578,7 @@
       "turfan": "next after Flight914; not started",
       "treasures": "Jan3 conditional; Jan1 export quality gate. Not started or booked."
     },
-    "next": "Wait exact shot3, verify difference as nonphotographic symbols with no real faces/legible words, then shot4 only if quality allows. Edit clean master, cover, full AV gate; no booking.",
+    "next": "Wait exact shot4, review full clip, export clean master if all pass and separate cover. Actual provider AV review of exact master and metadata/native cover gate before booking. No extra render.",
     "briefTimingCommit": "807fc5e8bf2317c5752d293dc9a7b3ced4de18cd",
     "lastProviderCheck": "Opening shot in_progress after jobs_wait; exact ID retained; no duplicate. Actual balance 2597.46, delta 14.00 from preflight.",
     "afternoonHandoff": "Read 30 Dec noon leadership and midday growth. Tycho age 19h16m: 721 engaged, 57.3% stayed, 56.7% average viewed, net +2 video subs; gross gained unknown, no mature effect. Preserve single opening test. No distribution action."
