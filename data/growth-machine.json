@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T01:31:54.516Z",
+  "updatedAt": "2026-12-31T10:58:37.870Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -658,6 +658,60 @@
     },
     "tiktok": "No new verified comparable-age data in this native YouTube run; prior 260 remains dated, not refreshed.",
     "queue": "Flight914 Jan1 booked; Turfan editorial; Jan3 Treasures conditional; no queue changes",
+    "newCredits": 0,
+    "newPublicEdits": 0
+  },
+  "noonLeadership20261231": {
+    "at": "2026-12-31T10:58:37.870Z",
+    "role": "JARVIS – Ledelse",
+    "window": "31 Dec noon Oslo",
+    "channelLastVerified": {
+      "at": "2026-12-31T01:31:54.516Z",
+      "subscribers": 130,
+      "gapTo150": 20,
+      "gapTo1000": 870,
+      "tychoEngaged": 758,
+      "tychoNetSubs": 2,
+      "tychoStayedPct": 57.9,
+      "tychoAvgViewedPct": 56.7,
+      "attribution": "Unknown. No fresh native metric claimed; Vekstmaskin has 13:30 and 21:30 windows."
+    },
+    "queue": {
+      "window": "31 Dec–7 Jan Oslo",
+      "confirmed": [
+        {
+          "id": 494265356,
+          "title": "The Truth Behind the Plane That Vanished for 37 Years",
+          "time": "2027-01-01T18:00:00+01:00",
+          "youtube": "PENDING",
+          "tiktok": "PENDING",
+          "coverMilliseconds": 1200,
+          "youtubeAiDisclosure": true,
+          "tiktokAiDisclosure": true
+        }
+      ],
+      "otherBookings": 0,
+      "conditional": "Three Lost Treasures, Jan3 18:00 target only. Current 10:30 production record: one narration job in progress, zero generated video clips, no completed export/AV QA. Do not open another job.",
+      "balance": {
+        "credits": 2508.22,
+        "plan": "Ultra",
+        "note": "Current provider workspace balance, not a per-film cost ledger. No credits spent by leadership."
+      }
+    },
+    "priority": {
+      "owner": "Produksjon, next ordinary 15:30 Oslo Dec31; Jan1 export/QA gate",
+      "deadline": "Jan1 ordinary export gate; if missing, hold Jan3 conditional release",
+      "film": "Three Lost Treasures, exact locked 620-word script and already-started Callum narration",
+      "hypothesis": "A visually distinct three-clue opening and early honest evidence contrast will give the viewer a reason to continue rather than an interchangeable montage. This is a quality gate, not a second title/cover experiment.",
+      "action": "First complete or inspect the same existing narration job and conform actual duration to the existing source-checked storyboard. Before any new video generation, prepare the existing first three shot proofs: 0–2s gold-colored illustrative prop physically rolls across a deck (not an invented proven cache), then distinct hands close an amber crate, then clouds move over the mountain range. On a mute phone-size preview, each action must read without text/zoom-only or three static thumbnails. Ensure the narrated distinctions (documented wreck, two returned objects, real ransom vs unproven legend) are visually different; avoid false pin/route or archival-footage claim. Keep the same locked VO and cover/title candidates; if existing assets cannot support the distinct opening and later reveals, hold rather than use filler or duplicate production. Final actual 16:9 full AV playback with Callum and cover-only Did you know? mandatory. No new authorization or spend here.",
+      "measurement": "If published and title-only native A/B eligible, use same master/cover/end-screen for both; watch time is test outcome, not CTR alone. Record native first 30s retention and comparable longform AVD/qualified watch time separately at first 24h/7d; no claim of improvement before data. Title-test dates conditional on actual release. No extra experiment on booked Flight or Turfan.",
+      "source": "data/bizarre-past-lost-treasures-fact-visual-preflight-2026-12-27.md; production-control.json.bizarrePastProductionWindow20261231; existing native Tycho results show lower average viewed than typical, not causation or comparable longform benchmark."
+    },
+    "otherHandoffs": {
+      "turfan": "Manus 09:00 distinct action/hoof cross-section/repair revised and held paper-only; preserve that single visual test after current production, exact 75-word Callum VO. No new render.",
+      "flight": "Unique booked Jan1 unchanged; publication control confirms native cover and AI, then Glass related video only if public and empty.",
+      "links": "Glass→Tycho 24h first observation inconclusive, hold Jan5; Tycho→Toe 24h not due until 17:18:41 today. Do not duplicate native link or infer clicks. Existing Toe→Khufu preserve."
+    },
     "newCredits": 0,
     "newPublicEdits": 0
   }
