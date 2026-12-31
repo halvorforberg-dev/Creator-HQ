@@ -22952,5 +22952,34 @@
     ],
     "next": "Existing Filmanalyse/Manus and reserve review may evaluate this option with existing footage, preserving active queues and QA. No new project, rendering, credits, master, approval, or release.",
     "credits": 0
+  },
+  "bizarrePastProductionWindow20261231": {
+    "checkedAtOslo": "2026-12-31T10:41:46+01:00",
+    "channel": "Bizarre Past",
+    "window": "10:30",
+    "queueVerification": {
+      "confirmedPending": {
+        "metricoolId": 494265356,
+        "scheduledOslo": "2027-01-01T18:00:00+01:00",
+        "platforms": [
+          "YouTube",
+          "TikTok"
+        ]
+      },
+      "existingBookingsChanged": false
+    },
+    "production": {
+      "state": "ONE_NARRATION_JOB_IN_PROGRESS",
+      "longFormTarget": "2027-01-03T18:00:00+01:00",
+      "targetConditional": true,
+      "generatedVideoClips": 0,
+      "exportReady": false,
+      "fullAVQAPassed": false,
+      "bookingConfirmed": false,
+      "onlyIncludedCredits": true,
+      "noPurchases": true,
+      "privateOperationalHandoffUpdated": true
+    },
+    "next": "Continue the same job in the next ordinary window; no parallel generation. Jan 1 export/QA check remains conditional. Preserve existing bookings. No verified unassigned QA-passed reserve."
   }
 }
