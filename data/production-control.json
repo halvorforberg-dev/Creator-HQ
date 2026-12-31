@@ -23071,5 +23071,58 @@
       "alertsChanged": 0,
       "publicComments": 0
     }
+  },
+  "publicationPostflight20261231": {
+    "checkedAtOslo": "2026-12-31T18:39:00+01:00",
+    "status": "NO_RELEASE_DUE_TODAY_FLIGHT914_RECONFIRMED_TOMORROW",
+    "source": [
+      "Authenticated Metricool scheduled queue Dec31–Jan7 and brand/library",
+      "Existing exact-file approval record bizarrePastFlight914Production20261230",
+      "Fresh Higgsfield project asset summaries and Editing Room",
+      "Shared checklist and private editorial handoff"
+    ],
+    "today": {
+      "date": "2026-12-31",
+      "approvedReleaseDue": false,
+      "action": "No recovery or incident"
+    },
+    "tomorrow": {
+      "date": "2027-01-01",
+      "metricoolId": 494265356,
+      "scheduledAt": "2027-01-01T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "matchingPreviouslyApprovedMediaAndMetadata": true,
+      "selectedCoverMatchesBooking": true,
+      "nativePublicCover": "verify after actual publication",
+      "action": "Preserve existing booking"
+    },
+    "queue": {
+      "checkedThrough": "2027-01-07",
+      "uniqueConfirmedFuture": 1,
+      "turfan": "Editorial only, no date",
+      "treasures": "Jan3 conditional, no booking, full export and audible voice QA unresolved per latest production handoff; Jan1 18:00 export gate"
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "scope": "Metricool library empty; four Higgsfield projects with 26 placed videos, zero approved placements; Editing Room empty; unplaced assets not exhaustive",
+      "action": "No generation or duplicate booking"
+    },
+    "relatedVideo": {
+      "flightCandidate": "Glass 5I7cCtSaSEY, only after public status and eligible empty native field verified; no action now",
+      "existingLinks": "preserve"
+    },
+    "measurement": {
+      "status": "48h window checked; partial reporting and missing native fields; private handoff updated, no private analytics in public log",
+      "next": "Tycho 72h after actual publication age; separate link measurement owned by growth role"
+    },
+    "writes": {
+      "providerChanges": 0,
+      "newCreditsSpent": 0,
+      "purchases": 0,
+      "alertsChanged": 0,
+      "publicComments": 0
+    }
   }
 }
