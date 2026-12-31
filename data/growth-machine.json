@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T10:58:37.870Z",
+  "updatedAt": "2026-12-31T12:29:01.601Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -712,6 +712,117 @@
       "flight": "Unique booked Jan1 unchanged; publication control confirms native cover and AI, then Glass related video only if public and empty.",
       "links": "Glass→Tycho 24h first observation inconclusive, hold Jan5; Tycho→Toe 24h not due until 17:18:41 today. Do not duplicate native link or infer clicks. Existing Toe→Khufu preserve."
     },
+    "newCredits": 0,
+    "newPublicEdits": 0
+  },
+  "middayGrowth20261231": {
+    "at": "2026-12-31T12:29:01.601Z",
+    "role": "Vekstmaskin",
+    "window": "31 Dec midday 13:30 Oslo",
+    "sources": [
+      "https://studio.youtube.com/channel/UCBO7keO3jYYoXbc_TtkXiTA",
+      "https://studio.youtube.com/video/6yKQu7JW88c/analytics/hub_overview",
+      "https://studio.youtube.com/video/6yKQu7JW88c/analytics/hub_engagement",
+      "https://studio.youtube.com/video/5I7cCtSaSEY/analytics/hub_overview",
+      "https://studio.youtube.com/video/5I7cCtSaSEY/analytics/hub_engagement"
+    ],
+    "channel": {
+      "subs": 131,
+      "netVsNight": 1,
+      "netVsDec29": 3,
+      "gapTo150": 19,
+      "gapTo1000": 869,
+      "raw28dRounded": 123000,
+      "watchHours28d": 571.4,
+      "net28d": 82
+    },
+    "tycho": {
+      "id": "6yKQu7JW88c",
+      "age": "first 1 day 19 hours, not 48 hours",
+      "rank": 3,
+      "rankOutOf": 10,
+      "dashboardRawRounded": 1500,
+      "dashboardTypicalRaw": [
+        160,
+        740
+      ],
+      "rawRealtime48h": 1485,
+      "advancedDec3ThroughDec30Raw": 1475,
+      "advancedDec3ThroughDec30Subs": 2,
+      "engagedSincePublish": 786,
+      "netSubsSincePublish": 2,
+      "netSubsPer1000Engaged": 2.544529262086514,
+      "stayed": 58.2,
+      "swiped": 41.8,
+      "likes": 14,
+      "shares": 1,
+      "viewSources48hRounded": {
+        "shortsFeed": 95,
+        "otherFeatures": 2,
+        "other": 1
+      },
+      "commentsDashboard": 0,
+      "retentionConflict": {
+        "dashboardPct": 98.2,
+        "dashboardTypical": [
+          62.3,
+          72.1
+        ],
+        "engagementTopAvd": "0:30",
+        "retentionCardAvd": "0:17",
+        "retentionCardAvgPct": 56,
+        "note": "Conflicting provider surfaces. Do not claim retention improved or choose a favorable figure. Use stable stay rate for current decisions; reconcile exact mature retention at evening/7d."
+      },
+      "deltaVsNight": {
+        "engaged": 28,
+        "netSubs": 0,
+        "stayedPercentagePoints": 0.3
+      },
+      "grossSubs": null
+    },
+    "glass": {
+      "id": "5I7cCtSaSEY",
+      "age": "published 22 Dec, substantially older than Tycho",
+      "rawSincePublish": 588,
+      "dashboardRaw": 577,
+      "raw48h": 137,
+      "search48hPctRounded": 97,
+      "searchLifetimePctRounded": 40,
+      "shortsFeedLifetimePctRounded": 55,
+      "engagedSincePublish": 303,
+      "netSubsSincePublish": 3,
+      "netSubsPer1000Engaged": 9.900990099009901,
+      "stayedPct": 69.8,
+      "retentionCardAvgPct": 94,
+      "retentionCardAvd": "0:34",
+      "likes": 15,
+      "shares": 1,
+      "newViewersPctRounded": 98,
+      "uniqueViewers": 236,
+      "note": "Lifetime snapshot, not same age as Tycho; net rate not gross and not attributed to link. New viewers is reported fraction of unique viewers, not a causal search cohort. Since night raw +47, net +1, stayed +1.1 points, rolling 48h views down 34; overlapping rolling windows not separate cohorts."
+    },
+    "commentCheck": "Tycho dashboard 0 comments; Glass native published/unanswered filter returned no comments, so no fabricated replies or drafts.",
+    "priority": {
+      "owner": "Vekstmaskin with packaging role",
+      "deadline": "Jan2 after Flight actual 24h; Jan8 7d; first future unbooked source-backed myth only",
+      "hypothesis": "Named historical-myth search intent can supplement Shorts feed and reach new viewers with a higher potential for relevant next-video click. Glass still shows 97% of last48h views via search and 98% new lifetime viewers, with +3 net subs and 303 engaged, versus Tycho +2/786. These rates are descriptive and unequal age, not evidence search caused conversion.",
+      "action": "Continue existing named-myth title-wording test, NOT a new experiment. Freeze existing booked Flight title, thumbnail, exact master, description and timing; on the first future unbooked evidence-backed myth, compare an exact named-entity phrase with the generic mystery title on paper only. Retain truthful framing and compare real named search query in native Reach at matched 24h/7d, absolute search views as well as share. Do not modify Glass, Tycho or their linked targets, or introduce a third linked source while attribution unresolved. The existing publish-control role adds Flight→Glass only after release, if eligible and empty. No new comments, keywords or live metadata.",
+      "score": {
+        "editorialClarity": 8,
+        "searchEvidence": 7,
+        "conversionEvidence": 4,
+        "overall": 6,
+        "scale": "1–10 qualitative readiness, not algorithm score; small nonmatched sample."
+      },
+      "testVariable": "Name the historically accurate searched entity in English title on a later unbooked episode, all other format choices kept constant; no live title change or A/B claim from distinct topics.",
+      "stopRule": "Hold if exact query is unavailable, low demand, misleading wording, or no two mature comparable films. Measure absolute engaged raw, gross/net subs only matched window; never infer direct link attribution. Review Jan10."
+    },
+    "links": {
+      "glassToTycho": "Preserve, next scheduled 7d Jan5 after 21:40. No source-specific clicks observed.",
+      "tychoToToe": "Preserve; 24h due 17:18:41 Oslo today, evening growth run. No premature report.",
+      "toeToKhufu": "Preserve."
+    },
+    "next": "Evening leadership reports 131 last verified, no fresh TikTok comparison; next growth 21:30 takes true elapsed Tycho link observation and reconciles retention surfaces. Longform voice job remains production-owned, Turfan paper-only; no duplicate pipeline.",
     "newCredits": 0,
     "newPublicEdits": 0
   }
