@@ -355,7 +355,54 @@
         "rights": "Kun kildegrunnlag. Lag egne historisk troverdige demonstrasjoner. Ingen gjenbruk av publiserte figurer eller bilder uten klarering. Skill rekonstruert bevegelse fra dokumentert gjenstand.",
         "packaging": "Vertikalt bilde i 9:16. Nært, lett leselig sidebilde av det bøyde kneet og trestøtten som bærer vekten i sanden. Liten «Did you know?» øverst til venstre på forsiden der mulig. Ingen tekst i filmen.",
         "test": "Åpne med hovstykket i bevegelse før helheten vises. Mål hvor mange som blir værende i feeden etter 24 og 48 timer og 7 dager. Sammenlign med egen typisk Short, bruk tåfilmen som separat referanse. Følg også abonnenter per 1 000 engasjerte visninger. Ikke konkluder om årsak ut fra én utgivelse.",
-        "qa": "Bruk denne tekstversjonen foran tidligere utkast. Sjekk anatomien, at samme støtte følger venstre lår, at spissen kommer under hovstykket, og at reparasjonen kan forstås uten lyd. Alle ordinære krav til sjekk før mediebruk, kostnader, rettigheter, stemme, avspilling og godkjenning gjelder."
+        "qa": "Bruk denne tekstversjonen foran tidligere utkast. Sjekk anatomien, at samme støtte følger venstre lår, at spissen kommer under hovstykket, og at reparasjonen kan forstås uten lyd. Alle ordinære krav til sjekk før mediebruk, kostnader, rettigheter, stemme, avspilling og godkjenning gjelder.",
+        "manusHandoff20261231": {
+          "at": "2026-12-31T08:43:32.137Z",
+          "decision": "KLAR: manuscript and revised paper shot plan. AVVENT: physical preview, quote, generation, AV QA and release. No booking.",
+          "queue": "Fresh Metricool 30 Dec–10 Jan returns exactly one future booking, Flight 914 ID 494265356 Jan 1 18:00 Oslo both pending. Preserve. Lost Treasures Jan 3 conditional, existing 620-word corrected script already complete; prepare only according to its Jan 1 quality gate. Turfan next unbooked Short, no parallel render.",
+          "sourceVerified": {
+            "study": "https://www.sciencedirect.com/science/article/pii/S1040618212003370",
+            "DAI": "https://publications.dainst.org/books/dai/catalog/view/2114/3141/6023#page=6",
+            "findings": "Original study and DAI pp.5–6, figures 7B/8: both limbs present, left knee fixed flexion; external support on lateral left thigh; flat stabilizer transitioning to round peg; peg tip reinforced with animal horn and separate hoof around it; partial break at transition repaired through lowest hole with leather; wear supports use. Exact harness/anti-slip mechanism uncertain. No metal, horseshoe, amputated foot, exact species/cause or years. DAI terms exclude commercial reuse: use source for factual anatomy only, no copied drawings/photos, no tracing or facsimile."
+          },
+          "voiceOver": "This man had a wooden leg. He still had both of his own. More than two thousand years ago, in western China, his left knee was stuck in a deep bend. So someone strapped a wooden support to his thigh. An animal’s hoof near the bottom probably kept it from sinking into soft ground. See those leather loops? The wood underneath had split. Someone had repaired his wooden leg so he could keep using it.",
+          "voicePreset": "858499d9-fef5-40e1-bc29-b4dc661dc283",
+          "wordCount": 75,
+          "estimatedDuration": "33–35 s; lock timing to actual original Callum recording only after approved production preflight.",
+          "beats": [
+            "0–2 s: Original side-view reconstruction, external wooden peg takes weight in one clear step, the intact bent left lower leg partly in frame, right foot behind. Show contact and load, not detail of layered tip. No human limb deformation.",
+            "2–5 s: Camera tilts to mid-body: two intact legs plus third wooden support. Hold broad leg/peg silhouette, answer the opening visual question without text.",
+            "5–12 s: Distinct neutral side-view of man in documented period-inspired clothing, intact left knee fixed in deep flexion and foot behind, right leg bears weight between steps. No unsupported exact anatomy/diagnosis; never depict missing leg.",
+            "12–17 s: Macro of original illustrative plate and leather straps against outside of left thigh; hand pulls loose strap on a separate model, not claim exact fastening. Keep thigh plate and shaft joined; no buckles.",
+            "17–24 s: Different visual, top-down oblique tabletop macro of an original split demonstration mockup: thin pointed horn within a broader hoof-shaped surround. A hand applies gentle downward force to the two separate demonstration shapes on loose material side by side, same force implied only qualitatively; show broader contact area vs narrow point. Do not replay the walking contact, claim measured performance, detach actual historical material, wear horseshoe or use a real animal leg. Match spoken 'probably'. If contrast cannot be made clear with two non-misleading models, use simple slow rotation of cutaway to expose distinct horn and hoof layers, not another step.",
+            "24–33/35 s: New evidence macro at plate-to-peg transition; model rotates, diffuse side-light reveals crack beneath separate repair loops through the lowest plate hole. Contrast with thigh straps; no disassembly of actual artifact. End on full side silhouette in a different camera angle with one small weight-transfer movement, then short breathing space as spoken repair payoff lands."
+          ],
+          "paperTest": {
+            "status": "Distinct beats PASS on paper only; actual silent phone-size moving preview not yet available, required before generation or credit spend. Use existing available original storyboard/asset or a no-cost mockup with production's ordinary workflow; no new render from manuscript role.",
+            "questions": [
+              "0–2 s: Can viewer tell a wooden support takes a step before narration?",
+              "2–5 s: Can viewer distinguish both legs from support?",
+              "17–24 s: Can viewer see why a wider contact surface may resist sinking, without repeating step?",
+              "24–35 s: Can viewer identify a crack and its visibly different binding as evidence of repair?",
+              "If any answer is no, revise plan; do not book until actual phone-size motion and complete AV QA pass."
+            ]
+          },
+          "packaging": [
+            "A (preferred): Why Did a Man With Two Legs Need a Wooden One? — knee/peg side silhouette planted in sand, right leg and bent intact left leg both legible; no reveal of crack.",
+            "B (reserve): The 2,000-Year-Old Wooden Leg That Helped a Man Walk — close side-view of supported step with carved thigh plate visible.",
+            "C (reserve): Why Did This Ancient Wooden Leg Have a Hoof? — macro of foot support and visible horn/hoof contrast in sand, man silhouette secondary. Do not make this test concurrently with the preferred hook."
+          ],
+          "cover": "9:16, action-led, premium warm natural light, one leg/peg subject dominates, small high-contrast Did you know? top safe corner only. Respectful non-graphic human depiction. No other cover text, text-free film.",
+          "description": "A man buried more than 2,000 years ago near Turfan in western China had both legs, but one knee was locked in a deep bend. Archaeologists found a wooden walking support and evidence that it had been repaired. The hoof attachment may have helped keep it from sinking into soft ground. Sources: Li et al., Quaternary International (2013), https://doi.org/10.1016/j.quaint.2012.05.010 ; Deutsches Archäologisches Institut, https://doi.org/10.34780/a2egh146 . AI-assisted reconstructions illustrate the interpreted device and use, not original footage or a verified reconstruction of its exact attachment. #BizarrePast #AncientHistory #HistoricalInventions",
+          "pinnedCommentDraft": "What surprised you most: the hoof at the bottom, or the fact that someone repaired the wooden leg?",
+          "test": {
+            "variable": "Opening weight-bearing action followed by two distinct evidence reveals instead of repeating the same hoof contact; all other selected script/voice/title/cover standard and release time preserved.",
+            "basis": "Tycho first ordinary 1d44m 733 engaged, 57.4% stayed, 57% avg viewed, +2 net subs; later overnight 758 engaged, 57.9% stayed, 56.7% avg viewed, typical matched age 62.7–72.4%. Separate timestamps; not causal evidence. Flight search packaging test not applied to booked Film or Turfan.",
+            "measure": "At matched 24h/48h/7d, stay rate and average %/curve; look for improved start without weaker middle/end, net and gross subscribers per 1,000 engaged separately when available, raw YT and TikTok separate. Toe is outlier reference. No more than one test; no guarantee."
+          },
+          "next": "Production/Filmanalyse: read this revision as superseding original beats only; exact approved VO unchanged. Check actual asset/provider catalog, physical preview, exact costs and original Callum before production. No renders, bookings, new credits or channel changes in manuscript run.",
+          "credits": 0
+        }
       }
     }
   }
