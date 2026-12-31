@@ -605,8 +605,6 @@
       "sourceLifetimeStayedPct": 68.7,
       "sourceNetSubsLifetime": 2,
       "sourceLikes": 16,
-      "sourcePriorLifetimeRaw486": 55,
-      "sourcePriorRecent48h148": 23,
       "note": "Changes relative to prior evening dashboard, not exact 24h post-link exposure or clicks. Different surfaces update at different times. Native source retained from verified saved/readback; no action taken.",
       "targetSincePublish": {
         "rawViews": 1441,
@@ -641,7 +639,9 @@
         "attributableGlassClicks": null,
         "attributableGlassSubs": null
       },
-      "decision": "Inconclusive. Continue unchanged to Jan5 21:40 Oslo. Do not replace existing link or claim increment was caused by it."
+      "decision": "Inconclusive. Continue unchanged to Jan5 21:40 Oslo. Do not replace existing link or claim increment was caused by it.",
+      "sourceLifetimeRawDeltaFrom486": 55,
+      "sourceRecent48hDeltaFrom148": 23
     },
     "newOrganicOpportunity": {
       "owner": "Vekstmaskin with future packaging/analysis role",
@@ -650,7 +650,7 @@
       "draftOnlyExample": "Pan Am Flight 914: The Truth Behind the 37-Year Mystery",
       "draftDescriptionOpening": "The Pan Am Flight 914 legend claims that a missing plane returned decades later. Here is why the story was a tabloid hoax, not a real disappearance.",
       "singleVariable": "Exact historically accurate searched entity phrase in English title, vs a generic mystery phrase. Do not change video or cover as part of this test; no concurrent action on booked Flight or existing Glass.",
-      "measure": "After Flight release, record native search raw count and share at first actual 24h/7d and identifiable search term. Compare future unbooked myth episode at same age with same length and format; different topics are confounded, not true A/B. Track engaged/1000 subscribers only from matching windows; stop if no relevant search demand or if evidence requires misleading claim.",
+      "measure": "After Flight release, record native search raw count and share at first actual 24h/7d and identifiable search term. Compare future unbooked myth episode at same age with same length and format; different topics are confounded, not true A/B. Track net and gross subscriber gains per 1,000 engaged views separately only from matching windows; stop if no relevant search demand or if evidence requires misleading claim.",
       "deadline": "Jan2 first ordinary post-24h Flight review and Jan8 7d if released as scheduled. Packaging draft only; no publishing/metadata change."
     },
     "tychoToToe": {
