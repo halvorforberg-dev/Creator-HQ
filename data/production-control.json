@@ -23018,5 +23018,58 @@
       "privateOperationalHandoffUpdated": true
     },
     "next": "1 January: continue the same assets and verify audible narration against the approved reference before further generation. Recheck exact cost and queue. Preserve Flight 914 booking, Turfan remains next Short; no parallel render. Jan 3 is conditional; skip if 48-hour export or QA gate fails."
+  },
+  "publicationPreflight20261231": {
+    "checkedAtOslo": "2026-12-31T16:37:18+01:00",
+    "status": "NO_RELEASE_DUE_TODAY_FLIGHT914_RECONFIRMED_TOMORROW",
+    "source": [
+      "Authenticated Metricool brand and scheduled queue Dec31–Jan7; library",
+      "Existing exact-file approval and booking record bizarrePastFlight914Production20261230",
+      "Fresh Higgsfield project video inventory and Editing Room",
+      "Current editorial handoff and shared checklist read; private metrics stay in private handoff"
+    ],
+    "today": {
+      "date": "2026-12-31",
+      "approvedReleaseDue": false,
+      "action": "No recovery or incident"
+    },
+    "tomorrow": {
+      "date": "2027-01-01",
+      "metricoolId": 494265356,
+      "scheduledAt": "2027-01-01T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "matchingPreviouslyApprovedMediaAndMetadata": true,
+      "selectedCoverMatchesBooking": true,
+      "nativePublicCover": "verify after actual publication",
+      "action": "Preserve existing booking"
+    },
+    "queue": {
+      "checkedThrough": "2027-01-07",
+      "uniqueConfirmedFuture": 1,
+      "turfan": "Editorial only, no date",
+      "treasures": "Jan3 conditional, no booking; latest production handoff records no complete export and audible voice QA unresolved; Jan1 18:00 export gate"
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "scope": "Metricool library empty, four Higgsfield projects with 26 placed videos and no approved placements, Editing Room empty; unplaced assets not exhaustive",
+      "action": "No new generation or duplicate booking"
+    },
+    "relatedVideo": {
+      "flightCandidate": "Glass 5I7cCtSaSEY, only after Flight actual public status and eligible blank field verified; no action now",
+      "existingLinks": "preserve"
+    },
+    "measurement": {
+      "status": "No new publication-age window due; existing records retained; private handoff updated with intermediate observation and next check",
+      "next": "Tycho 48h after approximately 18:14 Oslo; separate link measurements owned by growth role"
+    },
+    "writes": {
+      "providerChanges": 0,
+      "newCreditsSpent": 0,
+      "purchases": 0,
+      "alertsChanged": 0,
+      "publicComments": 0
+    }
   }
 }
