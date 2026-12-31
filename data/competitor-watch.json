@@ -4726,5 +4726,78 @@
     "date": "2026-12-22",
     "hypothesis": "A concrete contradiction that can be resolved through a visible demonstration is worth testing against a purely verbal curiosity question. This is not proof that any title or cover caused reach.",
     "scope": "Public research only; not a production or booking decision."
+  },
+  "bizarrePastPublicShorts20261231": {
+    "checkedAtOslo": "2026-12-31T08:17:34+01:00",
+    "scope": "Public-only Shorts observations; no owner analytics, unpublished concepts or booking information.",
+    "coverage": {
+      "attempted": 10,
+      "datedShortsLists": 3,
+      "notes": {
+        "Squire Explains": "Public vidIQ list dated Dec27; older than previous observation, no new matched count.",
+        "History Piece": "Dec29 public list, two updated counts.",
+        "Kings and Generals": "Dec28 public list, new candidate identified.",
+        "The Archaeologist’s Notebook": "Fresh long-form only; no dated Short verified.",
+        "Dig It With Raven": "Channel/Shorts titles, no dated counts.",
+        "Miniminuteman": "Dec29 long-form result; no dated Short verified.",
+        "Time Team Official": "Long-form and quiz results; no dated Short verified.",
+        "The History Guy": "Channel/Shorts titles without dated counts.",
+        "Medical History": "Shorts page unavailable.",
+        "History in 60 Seconds": "Channel/Shorts titles without dated counts."
+      }
+    },
+    "observations": [
+      {
+        "channel": "History Piece",
+        "videoId": "8gs4J_182Ko",
+        "url": "https://www.youtube.com/shorts/8gs4J_182Ko",
+        "title": "This Tiny Doorway Hides an Entire Labyrinth",
+        "publishedAsListed": "2026-12-22 04:10",
+        "sourceSnapshot": "2026-12-29 11:06 JST",
+        "approxCalendarAgeDays": 7,
+        "durationSeconds": 35,
+        "views": 325459,
+        "likes": 4329,
+        "comments": 144,
+        "publicSubscribersApprox": 907000,
+        "source": "https://digitalcreators.jp/en/channel/en/UC2Yayv7hngDZU_lp8FKrzsQ/videos/"
+      },
+      {
+        "channel": "History Piece",
+        "videoId": "mcEzrqBXL6g",
+        "url": "https://www.youtube.com/shorts/mcEzrqBXL6g",
+        "title": "What Was Hidden Inside This 2,500-Year-Old Tomb",
+        "publishedAsListed": "2026-12-25 23:41",
+        "sourceSnapshot": "2026-12-29 11:06 JST",
+        "approxCalendarAgeDays": 4,
+        "durationSeconds": 53,
+        "views": 14672,
+        "likes": 308,
+        "comments": 12,
+        "publicSubscribersApprox": 907000,
+        "source": "https://digitalcreators.jp/en/channel/en/UC2Yayv7hngDZU_lp8FKrzsQ/videos/"
+      },
+      {
+        "channel": "Kings and Generals",
+        "videoId": "GiAQMg0fSPw",
+        "url": "https://www.youtube.com/shorts/GiAQMg0fSPw",
+        "title": "They Ruled Egypt But We Don’t Know Their Names #AncientEgypt #History #Shorts",
+        "publishedAsListed": "2026-12-25 23:00",
+        "sourceSnapshot": "2026-12-28 12:53 JST",
+        "approxCalendarAgeDays": 3,
+        "durationSeconds": 48,
+        "views": 34253,
+        "likes": 1471,
+        "comments": 37,
+        "publicSubscribersApprox": 4230000,
+        "source": "https://digitalcreators.jp/en/channel/en/UCMmaBzfCCwZ2KqaBJjkj0fw/videos/",
+        "idSource": "https://digitalcreators.jp/en/channel/en/UCMmaBzfCCwZ2KqaBJjkj0fw/videos/GiAQMg0fSPw/",
+        "idCaveat": "ID from listing link; detail/playback inaccessible."
+      }
+    ],
+    "limitations": "Third-party dated snapshots not live YouTube. Ages approximate, source publication clock not independently established. Opening, rhythm, cover, visual payoff, retention, traffic mix and attributed subscribers unknown. No matched-age positive median with n>=5, no 3x classification, no cause attributed to title or cover.",
+    "observation": "Titles offer spatial contrast, a concrete tomb question or identity mystery; different reach, lengths and ages, no causal inference.",
+    "hypothesis": "A single visible clue that adds information beyond the opening may help viewers follow a historical explanation. Existing single-variable test only; no new production decision. Verify with matched-age own results when available.",
+    "paidCredits": 0
   }
 }
