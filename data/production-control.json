@@ -22981,5 +22981,42 @@
       "privateOperationalHandoffUpdated": true
     },
     "next": "Continue the same job in the next ordinary window; no parallel generation. Jan 1 export/QA check remains conditional. Preserve existing bookings. No verified unassigned QA-passed reserve."
+  },
+  "bizarrePastProductionWindow20261231Afternoon": {
+    "checkedAtOslo": "2026-12-31T15:36:31+01:00",
+    "channel": "Bizarre Past",
+    "window": "15:30",
+    "queueVerification": {
+      "confirmedPending": {
+        "metricoolId": 494265356,
+        "scheduledOslo": "2027-01-01T18:00:00+01:00",
+        "platforms": [
+          "YouTube",
+          "TikTok"
+        ]
+      },
+      "existingBookingsChanged": false,
+      "noVerifiedUnassignedQAPassedReserve": true
+    },
+    "production": {
+      "state": "NARRATION_FILE_COMPLETE_AUDIBLE_QA_HOLD",
+      "longFormTarget": "2027-01-03T18:00:00+01:00",
+      "targetConditional": true,
+      "existingNarrationJobCompleted": true,
+      "exactConfiguredVoicePresetVerified": true,
+      "audibleVoiceComparisonPassed": false,
+      "audibleReviewAvailableThisWindow": false,
+      "technicalAudioDecodePassed": true,
+      "localMapInsertsPrepared": 4,
+      "newAIClipJobsSubmitted": 0,
+      "activeRenderVerified": false,
+      "exportReady": false,
+      "fullAVQAPassed": false,
+      "bookingConfirmed": false,
+      "additionalCreditsUsed": false,
+      "noPurchases": true,
+      "privateOperationalHandoffUpdated": true
+    },
+    "next": "1 January: continue the same assets and verify audible narration against the approved reference before further generation. Recheck exact cost and queue. Preserve Flight 914 booking, Turfan remains next Short; no parallel render. Jan 3 is conditional; skip if 48-hour export or QA gate fails."
   }
 }
