@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T20:28:52.946Z",
+  "updatedAt": "2026-12-31T01:31:54.516Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -572,6 +572,92 @@
       "metric": "At first comparable 24h/48h, seek improved stayed-to-watch vs Tycho 57.4% without sacrificing avg viewed (Tycho 57%; aim for own matched typical range, not a universal threshold). Reevaluate if early retention increases but later average viewed falls; wait for mature curve if available and use gross subscriber gain per 1,000 engaged only if same window. Toe separated as outlier. No guarantee or claim of causal comparison.",
       "decision": "AVVENT. Keep Flight914 Jan1 booked, Turfan next editorial, conditional Jan3 longform. No new public link, cost, renderer, metadata or publication action."
     },
+    "newCredits": 0,
+    "newPublicEdits": 0
+  },
+  "nightGrowth20261231": {
+    "at": "2026-12-31T01:31:54.516Z",
+    "role": "Vekstmaskin",
+    "window": "31 Dec 02:30 Oslo night; first ordinary observation after Glass→Tycho elapsed 24h",
+    "sources": [
+      "https://studio.youtube.com/video/5I7cCtSaSEY/analytics/hub_overview",
+      "https://studio.youtube.com/video/6yKQu7JW88c/analytics/hub_overview",
+      "Native Tycho reach Advanced Mode, since publication (29 Dec–now), and engagement",
+      "https://studio.youtube.com/channel/UCBO7keO3jYYoXbc_TtkXiTA"
+    ],
+    "channel": {
+      "subscribers": 130,
+      "netVsDec29": 2,
+      "gapTo150": 20,
+      "gapTo1000": 870,
+      "rawViews28dRounded": 122900,
+      "watchHours28d": 571.6
+    },
+    "glassToTycho": {
+      "source": "5I7cCtSaSEY",
+      "target": "6yKQu7JW88c",
+      "elapsedHoursApprox": 28.9,
+      "sourceLifetimeRaw": 541,
+      "sourceDashboardRaw": 527,
+      "sourceRecent48h": 171,
+      "sourceLast48hSearchPctRounded": 96,
+      "sourceLifetimeSearchPct": 35.1,
+      "sourceLifetimeStayedPct": 68.7,
+      "sourceNetSubsLifetime": 2,
+      "sourceLikes": 16,
+      "sourcePriorLifetimeRaw486": 55,
+      "sourcePriorRecent48h148": 23,
+      "note": "Changes relative to prior evening dashboard, not exact 24h post-link exposure or clicks. Different surfaces update at different times. Native source retained from verified saved/readback; no action taken.",
+      "targetSincePublish": {
+        "rawViews": 1441,
+        "engagedViews": 758,
+        "stayedPct": 57.9,
+        "averagePctViewed": 56.7,
+        "engagementCardRoundedPct": 56,
+        "averageWatch": "0:17",
+        "netSubs": 2,
+        "netSubsPer1000Engaged": 2.638522427440633,
+        "grossSubs": null,
+        "rank": 3,
+        "rankOutOf": 10,
+        "ageDashboard": "1 day 8 hours",
+        "typicalRawRange": [
+          150,
+          710
+        ],
+        "typicalAveragePctRange": [
+          62.7,
+          72.4
+        ],
+        "traffic": {
+          "shortsFeed": 1380,
+          "otherYouTubeFeatures": 37,
+          "search": 15,
+          "channelPages": 8,
+          "notifications": 1,
+          "directUnknown": 0
+        },
+        "trafficResolution": "Since publication, not elapsed-link window; no source video detail or isolated Shorts link row. The 37 other-feature views cannot be attributed to Glass.",
+        "attributableGlassClicks": null,
+        "attributableGlassSubs": null
+      },
+      "decision": "Inconclusive. Continue unchanged to Jan5 21:40 Oslo. Do not replace existing link or claim increment was caused by it."
+    },
+    "newOrganicOpportunity": {
+      "owner": "Vekstmaskin with future packaging/analysis role",
+      "evidence": "Glass has 171 raw views in 48h, 96% from YouTube search; search is 35.1% lifetime and 'roman flexible glass myth' accounts for 4.7% of search traffic, not all views. Tycho search is only 1%, predominantly Shorts feed. There is a genuine search-led second discovery path for named historical myths, not proven universal demand.",
+      "candidate": "Flight 914 already booked Jan1 18:00; preserve current title/cover/master and planned Glass related field only after eligible public release. Test the named-myth wording in a later unbooked, fact-checked myth episode or draft-only metadata review, not a change to Flight booking.",
+      "draftOnlyExample": "Pan Am Flight 914: The Truth Behind the 37-Year Mystery",
+      "draftDescriptionOpening": "The Pan Am Flight 914 legend claims that a missing plane returned decades later. Here is why the story was a tabloid hoax, not a real disappearance.",
+      "singleVariable": "Exact historically accurate searched entity phrase in English title, vs a generic mystery phrase. Do not change video or cover as part of this test; no concurrent action on booked Flight or existing Glass.",
+      "measure": "After Flight release, record native search raw count and share at first actual 24h/7d and identifiable search term. Compare future unbooked myth episode at same age with same length and format; different topics are confounded, not true A/B. Track engaged/1000 subscribers only from matching windows; stop if no relevant search demand or if evidence requires misleading claim.",
+      "deadline": "Jan2 first ordinary post-24h Flight review and Jan8 7d if released as scheduled. Packaging draft only; no publishing/metadata change."
+    },
+    "tychoToToe": {
+      "status": "Preserve existing; elapsed24h not yet due; Dec31 17:18:41 Oslo"
+    },
+    "tiktok": "No new verified comparable-age data in this native YouTube run; prior 260 remains dated, not refreshed.",
+    "queue": "Flight914 Jan1 booked; Turfan editorial; Jan3 Treasures conditional; no queue changes",
     "newCredits": 0,
     "newPublicEdits": 0
   }
