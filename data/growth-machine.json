@@ -940,5 +940,35 @@
     },
     "newCredits": 0,
     "newPublicEdits": 0
+  },
+  "eveningLeadership20270101": {
+    "at": "2027-01-01T18:08:59.960Z",
+    "role": "JARVIS – Ledelse",
+    "window": "1 Jan evening Oslo",
+    "publication": {
+      "metricoolId": 497940349,
+      "previousMetricoolId": 494265356,
+      "recordedOslo": "2027-01-01T17:20:00+01:00",
+      "samePostUuid": true,
+      "youtube": {
+        "id": "6vyqB2d_pWk",
+        "status": "Native public and HD/SD processed; native uploaded separate cover verified; description identifies legend; optional caption track not observed"
+      },
+      "tiktok": {
+        "id": "7725874989055905046",
+        "status": "Metricool PUBLISHED, native cover not independently verified"
+      },
+      "related": {
+        "target": "5I7cCtSaSEY",
+        "status": "Native field empty, pending single publication-control follow-through; no duplicate action"
+      }
+    },
+    "decision": {
+      "owner": "Production",
+      "action": "Existing Treasures production resumed per user's separate conversation; retain four existing map inserts, confirm currently reported active render and actual complete export/audio/cover QA before booking. Jan 3 conditional target elapsed; no confirmed date. Next Turfan paper script integrates specific spoken Did you know… without delaying frame-one action; exact Callum and separate cover badge; no changes to published Flight.",
+      "growth": "Continue existing named-myth test. Match publication age 24h/7d. Native detail retained privately; no causal claim from early view count, no additional title/cover experiment. Preserve existing links."
+    },
+    "newCreditsThisReview": 0,
+    "newPublicEditsThisReview": 0
   }
 }
