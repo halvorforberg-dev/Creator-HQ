@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T18:36:08+01:00",
+  "updatedAt": "2027-01-01T09:41:18.000Z",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1283,6 +1283,23 @@
         "youtubeUrl": "https://www.youtube.com/shorts/EcxsjmYBkmA",
         "tiktokUrl": "https://www.tiktok.com/@bizzare.past/video/7723288426442706198"
       }
+    },
+    {
+      "id": "bizarre-lost-treasures-audible-qa-2027-01-01",
+      "channel": "Bizarre Past",
+      "category": "quality_gate_blocker",
+      "state": "open",
+      "severity": "blocker",
+      "confirmed": true,
+      "confirmedAt": "2027-01-01T10:41:18+01:00",
+      "lastCheckedAt": "2027-01-01T10:41:18+01:00",
+      "notificationRevision": 1,
+      "ownerActionRequired": true,
+      "notificationPolicy": "ChatGPT only; no Telegram. One stable alert, no further notifications unless materially changed.",
+      "source": "Fresh authenticated Higgsfield generation and Metricool queue read; direct audio QA attempt in Jan 1 production window returned unsupported audio input, repeat of Dec 31. Private handoff verifies comparison file.",
+      "summary": "Skattefilmens eksisterende tale er ferdig med konfigurert, korrekt stemmepreset; faktisk hørbar sammenligning kan fremdeles ikke utføres i kontrollgrensesnittet. Videre generering holdes tilbake. Dette er ikke påvist feil ved stemmen eller en brutt booking.",
+      "action": "Gjennomfør full hørbar sammenligning mot tidligere godkjent Callum ved hjelp av den private kontrollfilen. Fortsett bare når talekvalitet og manus er verifisert og pris/øvrig preflight er klar. Behold betinget Jan 3 uten booking; stå over hvis 48-timers eksport eller full QA ikke består.",
+      "latestControl": "bizarrePastProductionWindow20270101Morning"
     }
   ]
 }
