@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-01",
   "updatedTimezone": "Europe/Oslo",
   "mission": "Ongoing original, copyright-respecting competitive research for ACTIVE Bizarre Past and What If in 40 Seconds only. Little Wild paused indefinitely since Nov17; historical records retained but no new research. Organic views, retention and qualifying watch time.",
   "cadence": "Weekly two-active-channel research plus active channel agent micro-research; no Telegram.",
@@ -4798,6 +4798,137 @@
     "limitations": "Third-party dated snapshots not live YouTube. Ages approximate, source publication clock not independently established. Opening, rhythm, cover, visual payoff, retention, traffic mix and attributed subscribers unknown. No matched-age positive median with n>=5, no 3x classification, no cause attributed to title or cover.",
     "observation": "Titles offer spatial contrast, a concrete tomb question or identity mystery; different reach, lengths and ages, no causal inference.",
     "hypothesis": "A single visible clue that adds information beyond the opening may help viewers follow a historical explanation. Existing single-variable test only; no new production decision. Verify with matched-age own results when available.",
+    "paidCredits": 0
+  },
+  "bizarrePastPublicShorts20270101": {
+    "observedOn": "2027-01-01",
+    "scope": "Public-only daily check; no private channel analytics, drafts or production decisions",
+    "coverage": {
+      "attempted": 10,
+      "withNewDatedShortsSnapshots": 2,
+      "channels": [
+        {
+          "name": "Squire Explains",
+          "source": "https://vidiq.com/youtube-stats/channel/@squireexplains/videos/",
+          "status": "New dated Shorts snapshot Dec31; public subscriber count 29.2K Jan1, rounded"
+        },
+        {
+          "name": "History Piece",
+          "source": "https://digitalcreators.jp/en/channel/en/UC2Yayv7hngDZU_lp8FKrzsQ/videos/",
+          "status": "New Dec31 11:03 JST snapshot; newer Short and two previous IDs refreshed"
+        },
+        {
+          "name": "Kings and Generals",
+          "source": "https://vidiq.com/youtube-stats/channel/@kingsandgenerals/",
+          "status": "Dec31 channel snapshot, latest Dec29 ordinary upload; no verified new dated Shorts relative to prior log"
+        },
+        {
+          "name": "The Archaeologist's Notebook",
+          "source": "https://prepublish.ai/youtube-channel/archaeologistsnotebook",
+          "status": "Recent list primarily longform; no new comparable Short measurement"
+        },
+        {
+          "name": "Dig It With Raven",
+          "source": "https://www.youtube.com/channel/UC6P0a1_YLM0i2LoLmP9jCRw",
+          "status": "Shorts titles without dates and counts; channel post indicates break in uploads"
+        },
+        {
+          "name": "Miniminuteman",
+          "source": "https://www.youtube.com/channel/UC-SrCCzkGq0wmSAuRs7EBFg",
+          "status": "Shorts titles undated; recent 40-minute upload excluded"
+        },
+        {
+          "name": "Time Team Official",
+          "source": "https://www.youtube.com/channel/UCDvcavTI2xgfXZdF9MaPKIQ/shorts",
+          "status": "Direct Shorts tab inaccessible; latest surfaced longform excluded"
+        },
+        {
+          "name": "The History Guy",
+          "source": "https://www.youtube.com/channel/UC4sEmXUuWIFlxRIFBRV6VXQ",
+          "status": "Shorts titles without counts or dates; public Dec30 vidIQ sample all longform"
+        },
+        {
+          "name": "Medical History",
+          "source": "https://www.youtube.com/channel/UC6UXuG3sgmY5PZPuR8QMbFQ",
+          "status": "Channel identity confirmed, Shorts titles only; direct Shorts tab inaccessible"
+        },
+        {
+          "name": "History in 60 Seconds",
+          "source": "https://www.youtube.com/channel/UC4S6IXMpXvNaew8VuexgFtw",
+          "status": "Shorts titles without comparable dates/counts"
+        }
+      ]
+    },
+    "observations": [
+      {
+        "channel": "Squire Explains",
+        "videoId": "nbGlLmfPrgc",
+        "url": "https://www.youtube.com/shorts/nbGlLmfPrgc",
+        "title": "They Jumped Over the Same Horse for 114 Days",
+        "published": "2026-12-30 UTC",
+        "sourceSnapshot": "2026-12-31 UTC (time unknown)",
+        "approxCalendarAgeDays": 1,
+        "durationSeconds": 66,
+        "views": 5811,
+        "likes": null,
+        "comments": null,
+        "publicSubscribersApprox": 29200,
+        "subscriberSnapshot": "2027-01-01 (not exactly same window)",
+        "source": "https://vidiq.com/youtube-stats/channel/@squireexplains/videos/"
+      },
+      {
+        "channel": "History Piece",
+        "videoId": "Nj2BzqToYHE",
+        "url": "https://www.youtube.com/shorts/Nj2BzqToYHE",
+        "title": "The Creepiest ‘Artifact’ in the Museum",
+        "publishedAsListed": "2026-12-31 01:59",
+        "sourceSnapshot": "2026-12-31 11:03 JST",
+        "approxCalendarAgeDays": 0,
+        "durationSeconds": 19,
+        "views": 8026,
+        "likes": 220,
+        "comments": 9,
+        "publicSubscribersApprox": 907000,
+        "source": "https://digitalcreators.jp/en/channel/en/UC2Yayv7hngDZU_lp8FKrzsQ/videos/",
+        "idCaveat": "ID from listing detail link; video detail inaccessible"
+      },
+      {
+        "channel": "History Piece",
+        "videoId": "8gs4J_182Ko",
+        "url": "https://www.youtube.com/shorts/8gs4J_182Ko",
+        "title": "This Tiny Doorway Hides an Entire Labyrinth",
+        "publishedAsListed": "2026-12-22 04:10",
+        "sourceSnapshot": "2026-12-31 11:03 JST",
+        "approxCalendarAgeDays": 9,
+        "durationSeconds": 35,
+        "views": 359716,
+        "likes": 4728,
+        "comments": 156,
+        "publicSubscribersApprox": 907000,
+        "source": "https://digitalcreators.jp/en/channel/en/UC2Yayv7hngDZU_lp8FKrzsQ/videos/",
+        "previousObservationViews": 325459,
+        "previousSnapshot": "2026-12-29 11:06 JST"
+      },
+      {
+        "channel": "History Piece",
+        "videoId": "mcEzrqBXL6g",
+        "url": "https://www.youtube.com/shorts/mcEzrqBXL6g",
+        "title": "What Was Hidden Inside This 2,500-Year-Old Tomb",
+        "publishedAsListed": "2026-12-25 23:41",
+        "sourceSnapshot": "2026-12-31 11:03 JST",
+        "approxCalendarAgeDays": 5,
+        "durationSeconds": 53,
+        "views": 16871,
+        "likes": 344,
+        "comments": 12,
+        "publicSubscribersApprox": 907000,
+        "source": "https://digitalcreators.jp/en/channel/en/UC2Yayv7hngDZU_lp8FKrzsQ/videos/",
+        "previousObservationViews": 14672,
+        "previousSnapshot": "2026-12-29 11:06 JST"
+      }
+    ],
+    "limitations": "Third-party dated public snapshots; publication clock zone not independently verified, age calendar approximate. No comparable same-age sample of >=5; no 3x classification. Squire's 66s duration differs from typical 30–40s. No video playback or thumbnail inspected; retention, viewer source, subscriber attribution unknown.",
+    "observation": "The two previously logged History Piece Shorts gained different absolute numbers in the newer snapshot, +34257 and +2199. Their different ages, lengths, topics and exposure prevent causal or matched-age comparison. No new validated editorial test from reach alone.",
     "paidCredits": 0
   }
 }
