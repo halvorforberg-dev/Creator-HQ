@@ -23124,5 +23124,49 @@
       "alertsChanged": 0,
       "publicComments": 0
     }
+  },
+  "bizarrePastProductionWindow20270101Morning": {
+    "checkedAtOslo": "2027-01-01T10:41:18+01:00",
+    "channel": "Bizarre Past",
+    "window": "10:30",
+    "queueVerification": {
+      "confirmedPending": {
+        "metricoolId": 494265356,
+        "scheduledOslo": "2027-01-01T18:00:00+01:00",
+        "platforms": [
+          "YouTube",
+          "TikTok"
+        ]
+      },
+      "existingBookingsChanged": false,
+      "checkedThrough": "2027-01-09",
+      "noVerifiedUnassignedQAPassedReserve": true
+    },
+    "production": {
+      "state": "AUDIBLE_QA_BLOCKED_RECHECKED",
+      "longFormTarget": "2027-01-03T18:00:00+01:00",
+      "targetConditional": true,
+      "exportGate": "2027-01-01T18:00:00+01:00",
+      "exportGateStatus": "NOT_YET_DUE_EXPORT_NOT_READY",
+      "existingNarrationJobCompleted": true,
+      "exactConfiguredVoicePresetVerified": true,
+      "audibleVoiceComparisonPassed": false,
+      "audibleReviewAvailableThisWindow": false,
+      "technicalAudioDecodePassed": true,
+      "humanAudibleReviewNeeded": true,
+      "existingMapInsertsRetained": true,
+      "openingMotionPreflightPrepared": true,
+      "turfanSilentGeometryPreflightPrepared": true,
+      "providerPriceRechecked": true,
+      "newAIClipJobsSubmitted": 0,
+      "activeRenderVerified": false,
+      "exportReady": false,
+      "fullAVQAPassed": false,
+      "bookingConfirmed": false,
+      "additionalCreditsUsed": false,
+      "noPurchases": true,
+      "privateOperationalHandoffUpdated": true
+    },
+    "next": "Same film, no duplicate generation: use the private full-length voice comparison to verify the audible gate. Continue only after that and other preflight gates pass; skip conditional Jan 3 if 48-hour export or full QA gates fail. Flight 914 unchanged; Turfan next Short, no parallel render."
   }
 }
