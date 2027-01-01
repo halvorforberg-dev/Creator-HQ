@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T10:57:46.619Z",
+  "updatedAt": "2027-01-01T12:36:51.086Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -923,6 +923,20 @@
       "action": "Prioritize exact audible narrator comparison and distinct opening-motion proof using existing assets before any further generation. If the actual audio and full export cannot be reviewed, keep the conditional longform unbooked. No new provider or paid service. Keep the already confirmed Short booking unchanged.",
       "growth": "One test: named myth search intent for the next public Short. Record actual native publication timestamp first, then 24h and 7d exact-age observations: search queries and absolute search views where available, engaged views, stayed-to-watch, and net subscribers per 1,000 engaged views. Distinguish search share from absolute search counts, and don't treat related-video referrals as identifiable without source evidence. Preserve recent links; no simultaneous title/cover change. Continue only if data is meaningful.",
       "nextShort": "Existing approved editorial handoff; separate physically readable opening and reveal, no duplicate generation."
+    },
+    "newCredits": 0,
+    "newPublicEdits": 0
+  },
+  "middayGrowth20270101": {
+    "at": "2027-01-01T12:36:51.086Z",
+    "role": "Vekstmaskin",
+    "window": "1 Jan midday Oslo",
+    "source": "Native Studio read-only, source and engagement surfaces cross-checked; owner analytics retained privately.",
+    "decision": {
+      "glass": "New search-led traffic observation supports preserving the established named-myth content test. Not evidence of causal link or title effect; preserve existing related field.",
+      "flight": "Keep the exact approved booking, English title, cover and named-myth description unchanged. Publication control records actual native public time and ID; growth records matched 24h/7d search query and absolute traffic when available, engaged views and attributable net subscribers. If small or unavailable, wait to day 7. One test; no metadata change.",
+      "existing": "Glass→Tycho and Tycho→Toe next 7-day controls Jan 5/6, Toe→Khufu unchanged; dog→Maya remains held.",
+      "comments": "No new unanswered comments surfaced; no reply needed."
     },
     "newCredits": 0,
     "newPublicEdits": 0
