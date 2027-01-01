@@ -23262,5 +23262,75 @@
       "alertsChanged": 0,
       "publicComments": 0
     }
+  },
+  "publicationPostflight20270101": {
+    "checkedAtOslo": "2027-01-01T18:36:50+01:00",
+    "status": "FLIGHT914_METRICOOL_BOTH_PUBLISHED_NATIVE_POSTFLIGHT_PARTIAL",
+    "source": [
+      "Authenticated Metricool brand 7296504 and queue Jan1–8 plus Dec22–Jan8 readback",
+      "Existing exact-file approval bizarrePastFlight914Production20261230 and current private handoff",
+      "Public direct URL checks unavailable",
+      "Authenticated Higgsfield project asset listings and Editing Room; Metricool library"
+    ],
+    "today": {
+      "title": "The Truth Behind the Plane That Vanished for 37 Years",
+      "previousMetricoolId": 494265356,
+      "metricoolId": 497940349,
+      "uuid": "-8344609463362369180",
+      "originalApprovedScheduledAt": "2027-01-01T18:00:00+01:00",
+      "currentMetricoolPublicationDate": "2027-01-01T17:20:00+01:00",
+      "timeDeviationMinutes": -40,
+      "exactNativePublicTime": null,
+      "timeDeviationNote": "Planner date differs from approved earlier booking. Actual native publication time and cause not independently established; no rescheduling or republishing in this check.",
+      "youtube": {
+        "status": "PUBLISHED",
+        "id": "6vyqB2d_pWk",
+        "url": "https://www.youtube.com/shorts/6vyqB2d_pWk"
+      },
+      "tiktok": {
+        "status": "PUBLISHED",
+        "id": "7725874989055905046",
+        "url": "https://www.tiktok.com/@bizzare.past/video/7725874989055905046"
+      },
+      "sameApprovedMediaAndCoverUrls": true,
+      "providerMetadataMatches": true,
+      "nativePublicProcessing": "Unverified independently",
+      "nativePublicCover": "Unverified; planned separate YouTube image and 1200ms TikTok frame are not proof",
+      "action": "Preserve exact approved release; no duplicate or new upload."
+    },
+    "tomorrow": {
+      "date": "2027-01-02",
+      "confirmedBooking": false,
+      "action": "No scheduled release; not an incident."
+    },
+    "queue": {
+      "checkedThrough": "2027-01-08",
+      "uniqueConfirmedFuture": 0,
+      "turfan": "Editorial, no fixed date",
+      "treasures": "Conditional Jan3 target not booked; 48h export gate elapsed without verified complete export and audible QA; skip this target per latest production handoff, not a missed confirmed booking."
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "scope": "Metricool library empty; four current Higgsfield projects, 26 placed video assets, zero approved placements, Editing Room empty; unplaced assets not exhaustive."
+    },
+    "relatedVideo": {
+      "candidate": "Glass 5I7cCtSaSEY",
+      "status": "NOT_SAVED_NATIVE_PICKER_UNAVAILABLE",
+      "reason": "No supported related-video read/write action or independently verified native source/target in available integrations; existing links unchanged. Not a release blocker."
+    },
+    "newSpokenStandard": {
+      "applies": "New unlocked or unapproved productions only; exact initial spoken Did you know… using Callum and immediate action; RETT before booking when missing. Flight914 grandfathered."
+    },
+    "measurement": {
+      "status": "Ordinary 72h and 7d windows checked with available Metricool reporting; no fresh native detailed analytics, no unsupported attribution. Details in existing private handoff, no private analytics published.",
+      "next": "First Flight 24h after independently verified actual time, 7d Tycho and separate link windows."
+    },
+    "writes": {
+      "providerChanges": 0,
+      "newCreditsSpent": 0,
+      "purchases": 0,
+      "alertsChanged": 0,
+      "publicComments": 0
+    }
   }
 }
