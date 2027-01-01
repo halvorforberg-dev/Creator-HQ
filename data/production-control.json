@@ -23168,5 +23168,48 @@
       "privateOperationalHandoffUpdated": true
     },
     "next": "Same film, no duplicate generation: use the private full-length voice comparison to verify the audible gate. Continue only after that and other preflight gates pass; skip conditional Jan 3 if 48-hour export or full QA gates fail. Flight 914 unchanged; Turfan next Short, no parallel render."
+  },
+  "bizarrePastProductionWindow20270101Afternoon": {
+    "checkedAtOslo": "2027-01-01T15:35:08+01:00",
+    "channel": "Bizarre Past",
+    "window": "15:30",
+    "queueVerification": {
+      "confirmedPending": {
+        "metricoolId": 494265356,
+        "scheduledOslo": "2027-01-01T18:00:00+01:00",
+        "platforms": [
+          "YouTube",
+          "TikTok"
+        ]
+      },
+      "existingBookingsChanged": false,
+      "checkedThrough": "2027-01-09",
+      "noVerifiedUnassignedQAPassedReserve": true
+    },
+    "production": {
+      "state": "AUDIBLE_QA_HOLD_CONTINUED_PRIVATE_EDIT_PREFLIGHT",
+      "longFormTarget": "2027-01-03T18:00:00+01:00",
+      "targetConditional": true,
+      "exportGate": "2027-01-01T18:00:00+01:00",
+      "exportGateStatus": "NOT_YET_DUE_EXPORT_NOT_READY",
+      "existingNarrationJobCompleted": true,
+      "exactConfiguredVoicePresetVerified": true,
+      "submittedNarrationMatchesLockedScript": true,
+      "audibleVoiceComparisonPassed": false,
+      "humanAudibleReviewNeeded": true,
+      "existingAlertUnchanged": true,
+      "privateEditTimingPreflightUpdated": true,
+      "providerPriceRechecked": true,
+      "existingMapInsertsRetained": true,
+      "newAIClipJobsSubmitted": 0,
+      "activeRenderVerified": false,
+      "exportReady": false,
+      "fullAVQAPassed": false,
+      "bookingConfirmed": false,
+      "additionalCreditsUsed": false,
+      "noPurchases": true,
+      "privateOperationalHandoffUpdated": true
+    },
+    "next": "Do not rely on the conditional Jan 3 target: if the complete export is not ready at the Jan 1 18:00 Oslo 48-hour gate, skip that target. Keep same approved narration and existing assets; continue only after actual audible verification, updated timed cost and quality gates. Preserve Flight 914, Turfan next Short, no parallel render. Publication control owns scheduled release and JARVIS owns evening summary."
   }
 }
