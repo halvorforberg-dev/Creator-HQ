@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T12:29:01.601Z",
+  "updatedAt": "2027-01-01T01:37:12.210Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -872,6 +872,39 @@
       "deadline": "Next ordinary preproduction review",
       "action": "Keep approved Turfan 75-word VO and distinct physically legible 0–2s peg weight-bearing, independent hoof/horn evidence and repair reveal. No generation or booking here. Compare stayed-to-watch and matched-age engaged/subscriber measures in private reports; toe remains outlier."
     },
+    "newCredits": 0,
+    "newPublicEdits": 0
+  },
+  "nightGrowth20270101": {
+    "at": "2027-01-01T01:37:12.210Z",
+    "role": "Vekstmaskin",
+    "window": "1 Jan night Oslo",
+    "source": "Native Studio public-library and exact related-video fields; private current analytics retained separately.",
+    "verifiedExistingLinks": [
+      {
+        "from": "2eUM6AmKGWM",
+        "target": "RlPDwbNq-Yc",
+        "decision": "Preserve"
+      },
+      {
+        "from": "9dbl4f4jlnw",
+        "target": "KdQXM0tU140",
+        "decision": "Preserve"
+      }
+    ],
+    "candidate": {
+      "from": "https://www.youtube.com/shorts/hhZFBiYoZVE",
+      "to": "https://www.youtube.com/shorts/vgdyk12zUqk",
+      "bothPublic": true,
+      "bothRelatedFieldsEmpty": true,
+      "theme": "Historical objects with surprising physical mechanisms",
+      "status": "HOLD_INSUFFICIENT_FRESH_TRAFFIC",
+      "mechanism": "A relevant native next-video link may provide a second optional viewing",
+      "owner": "Vekstmaskin",
+      "review": "Jan 10 or material renewed traffic (operational threshold at least 20 rolling-48h views).",
+      "measurement": "If activated, recheck exact eligible destination and empty source; capture matched pre/post source and destination 24h/7d measures and attributable traffic if observable; unknown stays unknown. No title/cover changes."
+    },
+    "currentExperiments": "Glass→Tycho, Tycho→Toe and Toe→Khufu unchanged. Flight→Glass reserved for release control. No additional simultaneous test.",
     "newCredits": 0,
     "newPublicEdits": 0
   }
