@@ -23211,5 +23211,56 @@
       "privateOperationalHandoffUpdated": true
     },
     "next": "Do not rely on the conditional Jan 3 target: if the complete export is not ready at the Jan 1 18:00 Oslo 48-hour gate, skip that target. Keep same approved narration and existing assets; continue only after actual audible verification, updated timed cost and quality gates. Preserve Flight 914, Turfan next Short, no parallel render. Publication control owns scheduled release and JARVIS owns evening summary."
+  },
+  "publicationPreflight20270101": {
+    "checkedAtOslo": "2027-01-01T16:35:00+01:00",
+    "status": "FLIGHT914_BOTH_PENDING_VERIFIED",
+    "source": [
+      "Authenticated Metricool brand and scheduled queue Jan1–Jan8",
+      "Existing exact-file documented approval, same selected media and cover",
+      "Current shared checklist and private editorial handoff"
+    ],
+    "today": {
+      "metricoolId": 494265356,
+      "scheduledAt": "2027-01-01T18:00:00+01:00",
+      "youtube": "PENDING",
+      "tiktok": "PENDING",
+      "autoPublish": true,
+      "matchingPreviouslyApprovedMediaAndMetadata": true,
+      "selectedCoverMatchesBooking": true,
+      "nativePublicCover": "Unverified until release",
+      "action": "Preserve existing booking"
+    },
+    "tomorrow": {
+      "date": "2027-01-02",
+      "confirmedBooking": false,
+      "action": "No scheduled release; no incident"
+    },
+    "queue": {
+      "checkedThrough": "2027-01-08",
+      "uniqueConfirmedFuture": 1,
+      "turfan": "Editorial only, no fixed release",
+      "treasures": "Jan3 conditional; not booked, full export and QA unresolved, Jan1 18:00 export gate not yet due"
+    },
+    "reserve": {
+      "verifiedUnassigned": 0,
+      "scope": "Fresh Metricool library empty; latest same-day production inspection no verified unassigned QA-passed master; not exhaustive",
+      "action": "No new render or duplicate booking"
+    },
+    "relatedVideo": {
+      "candidate": "Glass 5I7cCtSaSEY after verified public status, empty native field, eligible public target",
+      "action": "No edit before publication"
+    },
+    "measurement": {
+      "status": "Newly available delayed report recorded in existing private handoff; no private analytics in public log",
+      "next": "Ordinary elapsed windows at evening check"
+    },
+    "writes": {
+      "providerChanges": 0,
+      "newCreditsSpent": 0,
+      "purchases": 0,
+      "alertsChanged": 0,
+      "publicComments": 0
+    }
   }
 }
