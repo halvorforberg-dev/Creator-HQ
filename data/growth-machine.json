@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T01:37:12.210Z",
+  "updatedAt": "2027-01-01T10:57:46.619Z",
   "role": "Bizarre Past – Vekstmaskin",
   "automationId": "6b33f7e34f348191b3127b42a0506b0b",
   "objective": {
@@ -905,6 +905,25 @@
       "measurement": "If activated, recheck exact eligible destination and empty source; capture matched pre/post source and destination 24h/7d measures and attributable traffic if observable; unknown stays unknown. No title/cover changes."
     },
     "currentExperiments": "Glass→Tycho, Tycho→Toe and Toe→Khufu unchanged. Flight→Glass reserved for release control. No additional simultaneous test.",
+    "newCredits": 0,
+    "newPublicEdits": 0
+  },
+  "noonLeadership20270101": {
+    "at": "2027-01-01T10:57:46.619Z",
+    "role": "JARVIS – Ledelse",
+    "window": "1 Jan noon Oslo",
+    "channelPublic": {
+      "subscribers": 131,
+      "goal150Remaining": 19,
+      "goal1000Remaining": 869
+    },
+    "decision": {
+      "owner": "Production",
+      "deadline": "Jan 1 18:00 Oslo quality gate",
+      "action": "Prioritize exact audible narrator comparison and distinct opening-motion proof using existing assets before any further generation. If the actual audio and full export cannot be reviewed, keep the conditional longform unbooked. No new provider or paid service. Keep the already confirmed Short booking unchanged.",
+      "growth": "One test: named myth search intent for the next public Short. Record actual native publication timestamp first, then 24h and 7d exact-age observations: search queries and absolute search views where available, engaged views, stayed-to-watch, and net subscribers per 1,000 engaged views. Distinguish search share from absolute search counts, and don't treat related-video referrals as identifiable without source evidence. Preserve recent links; no simultaneous title/cover change. Continue only if data is meaningful.",
+      "nextShort": "Existing approved editorial handoff; separate physically readable opening and reveal, no duplicate generation."
+    },
     "newCredits": 0,
     "newPublicEdits": 0
   }
