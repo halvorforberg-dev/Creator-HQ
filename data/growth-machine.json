@@ -984,5 +984,31 @@
     },
     "newCredits": 0,
     "newPublicEdits": 0
+  },
+  "nightGrowth20270102": {
+    "at": "2027-01-02T01:27:51.561Z",
+    "role": "Vekstmaskin",
+    "window": "2 Jan night Oslo",
+    "source": "Native Studio dashboard, realtime report, content list and exact same-channel related-video picker. Private metrics recorded separately.",
+    "candidate": {
+      "source": "https://www.youtube.com/shorts/y-N6IlVyNtQ",
+      "title": "They Found the Pool Named in John—What Does It Prove?",
+      "published": "28 Nov 2026",
+      "public": true,
+      "relatedField": "None",
+      "target": "https://www.youtube.com/watch?v=KdQXM0tU140",
+      "targetTitle": "They Opened Jesus’ Tomb—What Did They Find?",
+      "targetPublic": true,
+      "targetPicker": "Unique exact title observed; no selection",
+      "fit": "Archaeological evidence and historical setting, not proof of miracles. Relevant follow-up to longer archaeological explanation.",
+      "status": "HOLD_INSUFFICIENT_FRESH_TRAFFIC",
+      "owner": "Vekstmaskin",
+      "review": "Jan 10 or material renewed source traffic (operational threshold: at least 20 rolling-48h views). Check exact blank field and eligible public target again; no edit to Nov27 duplicate.",
+      "measurement": "If applied later, log source opportunity and direct source-specific referral when visible; target watch minutes and engaged viewers at 24h/7d. Keep other traffic separate; no inferred subscribers or qualifying watch time. No automatic swap."
+    },
+    "flight": "Early observation before first 24h; retain approved published version, next evening exact-age analysis. Dashboard average viewed is a preliminary signal only.",
+    "existing": "Glass→Tycho, Tycho→Toe, Toe→Khufu; preserve. Flight→Glass publication control; no duplicate. Dog→Maya still hold.",
+    "newCredits": 0,
+    "newPublicEdits": 0
   }
 }
