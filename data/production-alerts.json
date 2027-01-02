@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T09:41:18.000Z",
+  "updatedAt": "2027-01-02T09:39:00Z",
   "purpose": "Track confirmed creator-production blockers. Telegram notifications are disabled by user request 2026-11-18; the GitHub Telegram workflow is validation-only.",
   "policy": {
     "notifyIf": "A production/publication/dependency has actually stopped or is blocked; proven by recent provider data, authenticated live check or direct provider confirmation, with explicit next action.",
@@ -1288,18 +1288,24 @@
       "id": "bizarre-lost-treasures-audible-qa-2027-01-01",
       "channel": "Bizarre Past",
       "category": "quality_gate_blocker",
-      "state": "open",
+      "state": "resolved",
       "severity": "blocker",
       "confirmed": true,
       "confirmedAt": "2027-01-01T10:41:18+01:00",
-      "lastCheckedAt": "2027-01-01T10:41:18+01:00",
+      "lastCheckedAt": "2027-01-02T10:39:00+01:00",
       "notificationRevision": 1,
-      "ownerActionRequired": true,
+      "ownerActionRequired": false,
       "notificationPolicy": "ChatGPT only; no Telegram. One stable alert, no further notifications unless materially changed.",
       "source": "Fresh authenticated Higgsfield generation and Metricool queue read; direct audio QA attempt in Jan 1 production window returned unsupported audio input, repeat of Dec 31. Private handoff verifies comparison file.",
-      "summary": "Skattefilmens eksisterende tale er ferdig med konfigurert, korrekt stemmepreset; faktisk hørbar sammenligning kan fremdeles ikke utføres i kontrollgrensesnittet. Videre generering holdes tilbake. Dette er ikke påvist feil ved stemmen eller en brutt booking.",
-      "action": "Gjennomfør full hørbar sammenligning mot tidligere godkjent Callum ved hjelp av den private kontrollfilen. Fortsett bare når talekvalitet og manus er verifisert og pris/øvrig preflight er klar. Behold betinget Jan 3 uten booking; stå over hvis 48-timers eksport eller full QA ikke består.",
-      "latestControl": "bizarrePastProductionWindow20270101Morning"
+      "summary": "Videre produksjon av samme skattefilm er gjenopptatt etter at eier godtok vanlig stemme ved samme dokumenterte preset. Ingen påvist stemmefeil; faktisk hørbar og full audiovisuelle QA er fortsatt ikke bestått.",
+      "action": "Fortsett eksisterende jobb sekvensielt. Ikke book før hele den faktiske eksporten med lyd og native cover/metadata består. Ingen ny eierhandling for preset nå.",
+      "latestControl": "bizarrePastProductionWindow20270102Morning",
+      "resolvedAt": "2027-01-02T10:39:00+01:00",
+      "resolution": {
+        "scope": "Continuation stoppage only, not final or audible QA",
+        "source": "Owner clarified ordinary approved voice accepted if same preset; authenticated provider metadata confirmed same exact previously approved Callum preset and continuation job completed. Private handoff documents evidence.",
+        "remaining": "Actual audible first line, whole narration and complete finished-film AV QA still outstanding; no QA pass, no booking, no new date. Reopen only if a real unresolved blocker stops release when the complete film is ready."
+      }
     }
   ]
 }
