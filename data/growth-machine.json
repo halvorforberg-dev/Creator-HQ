@@ -1033,5 +1033,91 @@
     },
     "newCreditsThisReview": 0,
     "newPublicEditsThisReview": 0
+  },
+  "middayGrowth20270102": {
+    "at": "2027-01-02T12:35:42.712Z",
+    "role": "Vekstmaskin",
+    "window": "2 Jan midday Oslo",
+    "source": "Metricool BIZZARE PAST 7296504, date range through 2 Jan (calendar date, latency unknown); morning owner screenshot and previously verified native Studio retained separately",
+    "youtube": {
+      "subscribers": 131,
+      "reportedOn": "2027-01-02",
+      "to150": 19,
+      "to1000": 869,
+      "dailyViewsGainLoss": null,
+      "metricoolPublishedRange": [
+        {
+          "videoId": "6yKQu7JW88c",
+          "views": 1475,
+          "likes": 13,
+          "comments": 0,
+          "shares": 1
+        },
+        {
+          "videoId": "EcxsjmYBkmA",
+          "views": 173,
+          "likes": 4,
+          "comments": 0,
+          "shares": 0
+        },
+        {
+          "videoId": "5I7cCtSaSEY",
+          "views": 563,
+          "likes": 15,
+          "comments": 0,
+          "shares": 1
+        }
+      ],
+      "flightRow": "Not returned; no 0 inferred",
+      "ownerScreenshot": {
+        "atOslo": "2027-01-02T10:06:50+01:00",
+        "flightViews": 187,
+        "tychoRoundedViews": 1500,
+        "glassViews": 749,
+        "caesarViews": 173
+      },
+      "nativeStudio": "Browser timed out; latest native source not refreshed. Earlier 9h05m Flight 170 views, rank 7/10, provisional watched 81.4%; not a 24h comparison."
+    },
+    "tiktok": {
+      "flight": {
+        "videoId": "7725874989055905046",
+        "views": 266,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      "tycho": {
+        "views": 265,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      "caesar": {
+        "views": 257,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      "glass": {
+        "views": 253,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      "fullWatchedRate": null,
+      "averageWatch": null,
+      "searchSource": null,
+      "comparison": "Different publication ages; not matched-age; no causal or conversion claim."
+    },
+    "decision": {
+      "owner": "Vekstmaskin / publication control for new-video linking",
+      "deadline": "2027-01-02 after 17:20 Oslo, evening review",
+      "score": "HOLD – no defensible matched age / target-specific new source traffic or comment text now",
+      "evidence": "Flight TikTok 266 raw views, older comparators 253–265 at unspecified snapshots; no TikTok completion/traffic details. Native Studio timeout and Metricool YouTube Flight absent. The owner's 10:06 grid shows a clipped top badge on Flight; actual mobile-grid safe placement already added to production controls; no change to this published test.",
+      "next": "At first 24h compare Flight native raw/engaged/stayed/watched and net subscriptions (same window denominator), actual absolute search traffic only if returned. Keep one named-myth test and existing older links on hold until fresh source threshold or Jan10 review. No fresh comment text available; zero in the returned older video reports and TikTok is not a channel-wide zero. If verified meaningful comment arrives, draft specific response, do not post.",
+      "stop": "No new metadata, linked field, production, credit, spend or duplicate post. Unknown remains null. If evening native access still fails use dated evidence and note gap; no routine identity prompt."
+    },
+    "newCost": 0,
+    "newPublicChanges": 0
   }
 }
