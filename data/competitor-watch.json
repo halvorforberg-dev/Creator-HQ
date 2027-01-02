@@ -4930,5 +4930,99 @@
     "limitations": "Third-party dated public snapshots; publication clock zone not independently verified, age calendar approximate. No comparable same-age sample of >=5; no 3x classification. Squire's 66s duration differs from typical 30–40s. No video playback or thumbnail inspected; retention, viewer source, subscriber attribution unknown.",
     "observation": "The two previously logged History Piece Shorts gained different absolute numbers in the newer snapshot, +34257 and +2199. Their different ages, lengths, topics and exposure prevent causal or matched-age comparison. No new validated editorial test from reach alone.",
     "paidCredits": 0
+  },
+  "bizarrePastPublicShorts20270102": {
+    "checkedAtOslo": "2027-01-02",
+    "scope": "Public-only observations; no private analytics or unpublished concepts.",
+    "coverage": {
+      "attempted": 10,
+      "usableDatedShortsLists": 2,
+      "notes": {
+        "Squire Explains": "Updated public vidIQ list Jan 2; dated Shorts rows.",
+        "History Piece": "Updated listing, source footer Jan 1 11:06 JST conflicts with Jan 2 upload label; exclude that row for age-based comparisons.",
+        "Kings and Generals": "Native Shorts tab returned only shell; no fresh dated Short verified.",
+        "The Archaeologist’s Notebook": "Recent list long-form only.",
+        "Dig It With Raven": "Native channel lists Shorts titles without dated metrics.",
+        "Miniminuteman": "Recent long-form and inaccessible Shorts data.",
+        "Time Team Official": "Recent long-form; Shorts tab inaccessible.",
+        "The History Guy": "Shorts tab only shell.",
+        "Medical History": "Exact ID query yielded no verifiable fresh Short.",
+        "History in 60 Seconds": "Native channel has Shorts titles, no dated counts."
+      },
+      "additionalReference": "Wild Clippings, dated public third-party Short statistics."
+    },
+    "observations": [
+      {
+        "channel": "Squire Explains",
+        "videoId": "jDBQ7o4UWB0",
+        "url": "https://www.youtube.com/shorts/jDBQ7o4UWB0",
+        "title": "Why Did the Bottom Fall Off This Rescue Plane?",
+        "published": "2026-12-23",
+        "sourceSnapshot": "2027-01-02 list; approximate",
+        "approxCalendarAgeDays": 10,
+        "durationSeconds": 73,
+        "views": 81216,
+        "likes": null,
+        "comments": null,
+        "publicSubscribersApprox": 29200,
+        "source": "https://vidiq.com/youtube-stats/channel/@squireexplains/videos/"
+      },
+      {
+        "channel": "Squire Explains",
+        "videoId": "yqjkO9lRP9I",
+        "url": "https://www.youtube.com/shorts/yqjkO9lRP9I",
+        "title": "Why Did This Army Run From a Broken Wall?",
+        "published": "2026-12-25",
+        "sourceSnapshot": "2027-01-02 list; approximate",
+        "approxCalendarAgeDays": 8,
+        "durationSeconds": 76,
+        "views": 2336,
+        "likes": null,
+        "comments": null,
+        "publicSubscribersApprox": 29200,
+        "source": "https://vidiq.com/youtube-stats/channel/@squireexplains/videos/"
+      },
+      {
+        "channel": "Wild Clippings",
+        "videoId": "vrsU9omppZw",
+        "url": "https://www.youtube.com/shorts/vrsU9omppZw",
+        "title": "Why Castle Walls Are Thicker at the Bottom #shorts #science",
+        "published": "2026-12-25",
+        "sourceSnapshot": "2026-12-29 09:15 UTC",
+        "approxCalendarAgeDays": 4,
+        "durationSeconds": 40,
+        "views": 7239177,
+        "likes": 25507,
+        "comments": 81,
+        "publicSubscribersApprox": null,
+        "source": "https://mail.chartslist.com/youtube/video/vrsU9omppZw/why-castle-walls-are-thicker-at-the-bottom-shorts-science/",
+        "laterSnapshot": {
+          "views": 12946416,
+          "date": "2026-12-31",
+          "source": "https://www.veedio.co/data/history-youtube-shorts"
+        }
+      },
+      {
+        "channel": "History Piece",
+        "videoId": "Nj2BzqToYHE",
+        "url": "https://www.youtube.com/shorts/Nj2BzqToYHE",
+        "title": "The Creepiest ‘Artifact’ in the Museum",
+        "publishedAsListed": "2026-12-31 01:59",
+        "sourceSnapshot": "2027-01-01 11:06 JST per footer; inconsistent with newest listed row",
+        "approxCalendarAgeDays": null,
+        "durationSeconds": 19,
+        "views": 25010,
+        "likes": 452,
+        "comments": 24,
+        "publicSubscribersApprox": 907000,
+        "source": "https://digitalcreators.jp/en/channel/en/UC2Yayv7hngDZU_lp8FKrzsQ/videos/",
+        "previousObservationViews": 8026,
+        "previousSnapshot": "2026-12-31 11:03 JST",
+        "ageComparison": "excluded due to inconsistent listing chronology"
+      }
+    ],
+    "limitations": "Public third-party snapshots; no verified same-age sample >=5, no 3x label. Squire videos longer than target format. Video playback, covers, opening, rhythm, payoff, retention, traffic and video-attributed subscriptions not inspected. Comments counts not comment contents.",
+    "observation": "Both strong and weak Squire titles pose a physical why-question. Different age, audience and exposure prevent causal inference. Castle-wall Short offers a public reach signal for a visible functional question, not proof of audience motive. No new separate editorial test justified.",
+    "paidCredits": 0
   }
 }
