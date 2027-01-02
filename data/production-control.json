@@ -23332,5 +23332,43 @@
       "alertsChanged": 0,
       "publicComments": 0
     }
+  },
+  "bizarrePastProductionWindow20270102Morning": {
+    "checkedAtOslo": "2027-01-02T10:39:00+01:00",
+    "channel": "Bizarre Past",
+    "window": "10:30",
+    "queueVerification": {
+      "checkedThrough": "2027-01-10",
+      "uniqueConfirmedFuture": 0,
+      "existingBookingsChanged": false,
+      "noVerifiedUnassignedQAPassedReserve": true
+    },
+    "production": {
+      "state": "EXISTING_LONGFORM_CONTINUED_PARTIAL_ASSETS",
+      "conditionalJan3TargetSkipped": true,
+      "newDateConfirmed": false,
+      "existingNarrationPresetConfirmed": true,
+      "continuationAuthorizedByOwner": true,
+      "fullAudibleQAPassed": false,
+      "completedOpeningShots": 2,
+      "existingMapInsertsRetained": true,
+      "newNecessaryClipJobsSubmitted": 1,
+      "latestJobCompleted": true,
+      "activeRenderAtLastCheck": false,
+      "partialWorkprintCreated": true,
+      "coverDraftLocallyInspected": true,
+      "nativeCoverVerified": false,
+      "exportReady": false,
+      "fullAVQAPassed": false,
+      "bookingConfirmed": false,
+      "onlyIncludedCreditsUsed": true,
+      "noPurchases": true,
+      "privateOperationalHandoffUpdated": true
+    },
+    "standards": {
+      "spoken": "Every new production begins in the exact words Did you know… in its first fact-checked natural Callum sentence; immediate physical action. Verify actual audible opening before booking.",
+      "cover": "Separate small exact Did you know? badge, readable and integrated in safe negative space; check actual full 9:16 and three-column mobile Shorts grid, or 16:9 for long form. Verify actual native cover before/after publication where available; document limits. No burned-in text, no credits solely for badge, no changes to published/booked items."
+    },
+    "next": "Continue the same existing film in the ordinary afternoon window, only the next necessary sequential shot after job, cost, and quality checks. Full audible and audiovisual QA outstanding. Preserve Flight 914; Turfan next selected Short, no date or parallel production. Private details retained in existing handoff; JARVIS owns evening summary."
   }
 }
