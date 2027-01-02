@@ -337,7 +337,7 @@
         "topic": "Trebeinet fra Turfan",
         "queue": "Første nye Short etter Flight 914. Behold Tycho og det betingede målet for skattefilmen. Ingen dato er satt. Jernhånden og tennene er reserveideer. Prioriteringen utløser ingen ny parallell produksjon.",
         "authority": "Halvor overlot valget til redaksjonen 27.12.2026. Dette er et redaksjonelt valg, ingen godkjent slutteksport eller bekreftet booking.",
-        "voiceOver": "This man had a wooden leg. He still had both of his own. More than two thousand years ago, in western China, his left knee was stuck in a deep bend. So someone strapped a wooden support to his thigh. An animal’s hoof near the bottom probably kept it from sinking into soft ground. See those leather loops? The wood underneath had split. Someone had repaired his wooden leg so he could keep using it.",
+        "voiceOver": "Did you know this man needed a wooden leg despite having two legs? More than two thousand years ago, in western China, his left knee was stuck in a deep bend. So someone strapped a wooden support to his thigh. An animal’s hoof near the bottom probably kept it from sinking into soft ground. See those leather loops? The wood underneath had split. Someone had repaired his wooden leg so he could keep using it.",
         "timing": "75 talte ord, anslått 33 sekunder inkludert 3 sekunder bildepauser ved 150 ord i minuttet. Tilpass klipp til den faktiske godkjente Callum-stemmen.",
         "beats": [
           "0–5 s · Vis en spiss som trykkes ned i løs jord og det bredere hovstykket som bremser den. Følg treet oppover til begge menneskebeina blir tydelige. Lyd av sand under ett steg.",
@@ -365,7 +365,7 @@
             "DAI": "https://publications.dainst.org/books/dai/catalog/view/2114/3141/6023#page=6",
             "findings": "Original study and DAI pp.5–6, figures 7B/8: both limbs present, left knee fixed flexion; external support on lateral left thigh; flat stabilizer transitioning to round peg; peg tip reinforced with animal horn and separate hoof around it; partial break at transition repaired through lowest hole with leather; wear supports use. Exact harness/anti-slip mechanism uncertain. No metal, horseshoe, amputated foot, exact species/cause or years. DAI terms exclude commercial reuse: use source for factual anatomy only, no copied drawings/photos, no tracing or facsimile."
           },
-          "voiceOver": "This man had a wooden leg. He still had both of his own. More than two thousand years ago, in western China, his left knee was stuck in a deep bend. So someone strapped a wooden support to his thigh. An animal’s hoof near the bottom probably kept it from sinking into soft ground. See those leather loops? The wood underneath had split. Someone had repaired his wooden leg so he could keep using it.",
+          "voiceOver": "Did you know this man needed a wooden leg despite having two legs? More than two thousand years ago, in western China, his left knee was stuck in a deep bend. So someone strapped a wooden support to his thigh. An animal’s hoof near the bottom probably kept it from sinking into soft ground. See those leather loops? The wood underneath had split. Someone had repaired his wooden leg so he could keep using it.",
           "voicePreset": "858499d9-fef5-40e1-bc29-b4dc661dc283",
           "wordCount": 75,
           "estimatedDuration": "33–35 s; lock timing to actual original Callum recording only after approved production preflight.",
@@ -400,8 +400,22 @@
             "basis": "Tycho first ordinary 1d44m 733 engaged, 57.4% stayed, 57% avg viewed, +2 net subs; later overnight 758 engaged, 57.9% stayed, 56.7% avg viewed, typical matched age 62.7–72.4%. Separate timestamps; not causal evidence. Flight search packaging test not applied to booked Film or Turfan.",
             "measure": "At matched 24h/48h/7d, stay rate and average %/curve; look for improved start without weaker middle/end, net and gross subscribers per 1,000 engaged separately when available, raw YT and TikTok separate. Toe is outlier reference. No more than one test; no guarantee."
           },
-          "next": "Production/Filmanalyse: read this revision as superseding original beats only; exact approved VO unchanged. Check actual asset/provider catalog, physical preview, exact costs and original Callum before production. No renders, bookings, new credits or channel changes in manuscript run.",
+          "next": "Production/Filmanalyse: use the 2 January reconciled spoken opening in both canonical VO fields; the 31 December revised beats supersede earlier beats. Check actual asset/provider catalog, physical preview, exact costs and original Callum before production. No renders, bookings, new credits or channel changes in manuscript run.",
           "credits": 0
+        },
+        "manusHandoff20270102": {
+          "at": "2027-01-02T08:20:19.725Z",
+          "decision": "KLAR: revised 75-word exact voice-over and existing paper shot plan. AVVENT: actual silent phone-size motion proof, cost quote, original Callum audio and full AV QA. No booking.",
+          "canonicalVoiceOver": "Both selected.voiceOver and selected.manusHandoff20261231.voiceOver now contain the same 75 words. Only the first two sentences were replaced with the question; remaining 62 words unchanged.",
+          "hook": "Did you know this man needed a wooden leg despite having two legs?",
+          "visual": "Action from frame one: weight transfer onto the external wooden peg; 2–5 s reveal both intact legs and peg. Preserve the 31 December distinct hoof/horn demonstration and repaired crack. Match actual narration, not estimated word timing.",
+          "proof": "Li et al., Quaternary International 2013, https://doi.org/10.1016/j.quaint.2012.05.010. Both legs present and fixed left knee; assistive wooden support. No unverified cause, exact duration, world-first or copied DAI imagery.",
+          "packaging": "Retain preferred title/cover pair A, small separate Did you know? badge, text-free master, three existing alternatives. Do not open another test or change published Flight 914.",
+          "queue": "Metricool checked Jan 2 through Jan 10, no scheduled posts. Flight released Jan 1; Treasures conditional Jan 3 target expired, existing production continues subject to actual complete export/AV gate. Turfan next unbooked Short; no parallel queue.",
+          "measurement": "Flight early dashboard signal promising but not mature. Maintain the physical action and distinct reveal test; compare actual 24h/7d and relevant native cohort, no attribution.",
+          "newCredits": 0,
+          "rendered": false,
+          "booked": false
         }
       }
     }
